@@ -17,7 +17,7 @@ Either way, check it before committing (`npm run check -- <file>`; see [Checking
 
 ## File conventions
 
-- **Word outlines** (`"theme": "structured"` in `subject.json`) use real Heading 1 for `PART I — …`, Heading 2 for numbered sections, Heading 3 for subheads, and List Bullet for points. One-cell tables that start `RULE`, `TIP`, `NOTE` or `TRAP` plus three spaces become callouts. A case is a title line tagged `MAIN CASE · CLASS 1` followed by `Facts:`, `Held:` and `Why it matters:` lines.
+- **Word outlines** (`"theme": "structured"` in `subject.json`) use real Heading 1 for `PART I — …`, Heading 2 for numbered sections, Heading 3 for subheads, and List Bullet for points. One-cell tables that start `RULE`, `TIP`, `NOTE` or `TRAP` plus three spaces become callouts. A case is a title line tagged `MAIN CASE · CLASS 1` followed by `Facts:`, `Issue:`, `Held:`, `Rule:` and `Why it matters:` lines (Issue and Rule are optional).
 - **HTML outlines** carry their own styles and use the same labeling rules below.
 - Text from outside the class materials keeps the subject's `outsideColor`, usually gray italic.
 
@@ -68,7 +68,7 @@ Numbered steps on separate lines (a bold `1.` starting each paragraph) are also 
 
 ## How it renders
 
-In structured Word outlines, `scripts/lib/docx.mjs` colors each element of a run that counts up from `(1)` or `(a)`, and when a run has three or more items it starts each item on its own line. Tip boxes get the line breaks but keep their own color. Runs inside tables and `Facts:` or `Held:` lines stay in the sentence, so keep case narrative in sentences. The Word file itself keeps the labels inline.
+In structured Word outlines, `scripts/lib/docx.mjs` colors each element of a run that counts up from `(1)` or `(a)`, and when a run has three or more items it starts each item on its own line. Tip boxes get the line breaks but keep their own color. Runs inside tables and `Facts:` or `Held:` lines stay in the sentence, so keep case narrative in sentences and put a case's labeled test on its `Rule:` line. The Word file itself keeps the labels inline.
 
 ## When revising an outline
 
@@ -181,22 +181,34 @@ Case cards feed the popup's case index: a case name in a question or rationale b
 MAIN CASE ★   Roth Steel Products v. Sharon Steel Corp. (6th Cir. 1983) — modification and good faith   (bold-only)
 Source: principal case, casebook pp. 105–110. Slide W2-S8.
 Facts: …
+Issue: …
 Held: …
+Rule: …
 Why it matters: …
 ```
 
-**Inline.** Outside any table, a paragraph with the bold case name, then plain spaces, then a separately bold label `KIND · DETAIL`, followed immediately by `Facts:` / `Held:` / `Why it matters:` paragraphs:
+**Inline.** Outside any table, a paragraph with the bold case name, then plain spaces, then a separately bold label `KIND · DETAIL`, followed immediately by `Facts:` / `Issue:` / `Held:` / `Rule:` / `Why it matters:` paragraphs:
 
 ```
 **Tanner v. United States, 483 U.S. 107 (1987)**   ** MAIN CASE · CLASS 1 **
 **Facts:**   …
+**Issue:**   …
 **Held:**   …
+**Rule:**   …
 **Why it matters:**   …
 ```
 
-The detail after `·` is required (`CLASS 1`, `CLASSES 2–3`, `WEEK 4`). Inline cards hold only those three field lines and no star; use a box for anything more.
+The detail after `·` is required (`CLASS 1`, `CLASSES 2–3`, `WEEK 4`). Inline cards hold only those field lines and no star; use a box for anything more.
 
-**Field lines.** In both forms, a paragraph starting with bold `Facts:`, `Held:` or `Why it matters:` gets its own class (`case-field case-facts` …). Rainbow elements are not applied to Facts and Held.
+**Field lines.** In both forms, a paragraph starting with bold `Facts:`, `Issue:`, `Held:`, `Rule:` or `Why it matters:` gets its own class (`case-field case-facts`, `case-issue`, `case-held`, `case-rule`, `case-why`) and color. Write them in that order; Issue and Rule are optional.
+
+- **Facts:** who did what, what evidence was offered and by whom, the objection, and how the lower courts ruled.
+- **Issue:** the evidence question the court decided, as a question.
+- **Held:** the answer and disposition, the author and vote, the court's reasons, and any dissent or concurrence worth knowing.
+- **Rule:** the black-letter rule the case stands for, written to be applied to new facts, with its elements labeled `(1), (2), (3)` and a lead-in (`(all required)` …).
+- **Why it matters:** how the case is used on the exam, what it connects to, and notes from the slides or casebook.
+
+Rainbow elements are not applied to Facts and Held, so a labeled test belongs on the Rule line, where each element takes its color.
 
 **Names and lookup keys** (`outlineCases()`):
 
@@ -236,7 +248,7 @@ When the popup opens a statute, it lists "In the outline": every section whose t
 
 | You write | The site shows |
 | --- | --- |
-| `(1) … (2) … (3) …` or `(a) … (b) …` in running text | Each element in the next rainbow color. A run must start at (1) or (a) and count up; each marker must follow a space. A lone `(c)` or `§ 2-207(2)` is left alone. Not applied in tables or Facts/Held lines. Tip boxes get the line breaks but keep their pink. |
+| `(1) … (2) … (3) …` or `(a) … (b) …` in running text | Each element in the next rainbow color. A run must start at (1) or (a) and count up; each marker must follow a space. A lone `(c)` or `§ 2-207(2)` is left alone. Not applied in tables or Facts/Held lines (it is applied on Rule lines). Tip boxes get the line breaks but keep their pink. |
 | Two or more consecutive paragraphs starting with a bold number and period: `**1.  Agreement** on risk? → follow it` | A rainbow-numbered list (`el-line el-1` …). Outside a box, each line needs plain text after its bold lead, or it becomes a subsection. |
 | A table with a header row (*Repeat as header row*) | Rainbow data rows; on phones each row becomes a card labeled by the header cells. |
 | Text in the `outsideColor` font color | Kept in its color as outside-the-materials text. Explain the color in the `KEY` box. |
@@ -276,7 +288,7 @@ The input to `scripts/templates/build-outline-docx.mjs`.
 | `steps` | `items` | `1.  ` numbered lines (rainbow) |
 | `table` | `header`, `rows`, `widths` (fractions) | Table with a header row |
 | `callout` | `kind` (`RULE`, `ROADMAP`, `EXAM TIPS`, `TIP`, `TRAP`, `NOTE`, `KEY`, `CASE`), `title`, `star`, `body` (blocks) | Callout box |
-| `case` | `kind` (`MAIN CASE`, `NOTE CASE`, `CITED ONLY`, `SLIDE REFERENCE`, `SUPPLEMENTAL READING`), `name`, `court`, `topic`, `star`, `source`, `facts`, `held`, `why`, `body`, `style` (`box` default, or `inline` with `detail`) | Case card |
+| `case` | `kind` (`MAIN CASE`, `NOTE CASE`, `CITED ONLY`, `SLIDE REFERENCE`, `SUPPLEMENTAL READING`), `name`, `court`, `topic`, `star`, `source`, `facts`, `issue`, `held`, `rule`, `why`, `body`, `style` (`box` default, or `inline` with `detail`) | Case card |
 | `problem` | `number` (`"4-3"`), `title`, `text`, `parts` (`[{ label: "(a)", title, text }]`), `style` (`item` default, `paragraph`, `heading` with `body`, `table` with `table`) | Worked problem in that form |
 | `answers` | `rows` (`[["6-6(a)", "answer"], …]`), `header` | `Problem │ Answer` table |
 

@@ -113,11 +113,11 @@ function caseCard(c, ctx) {
   if (!CASE_TAGS.includes(kind) && kind !== 'CASE') fail(c, `kind must be one of ${CASE_TAGS.join(', ')} or CASE`);
   if (!/ v\. /.test(c.name || '')) fail(c, 'name must read "Party v. Party" so the reference popup can key it');
   const title = `${c.name}${c.court ? ` (${c.court})` : ''}${c.topic ? ` — ${c.topic}` : ''}`;
-  const fields = [['Facts', c.facts], ['Held', c.held], ['Why it matters', c.why]].filter(([, v]) => v);
+  const fields = [['Facts', c.facts], ['Issue', c.issue], ['Held', c.held], ['Rule', c.rule], ['Why it matters', c.why]].filter(([, v]) => v);
   if ((c.style || 'box') === 'inline') {
     if (kind === 'CASE') fail(c, 'an inline card needs a case kind such as MAIN CASE');
     if (!c.detail) fail(c, 'an inline card needs "detail", such as "CLASS 1"');
-    if (c.source || c.body || c.star) fail(c, 'an inline card holds only Facts, Held and Why it matters; use style "box" for a Source line, a star or more');
+    if (c.source || c.body || c.star) fail(c, 'an inline card holds only Facts, Issue, Held, Rule and Why it matters; use style "box" for a Source line, a star or more');
     return para([bold(title), plain('   '), bold(` ${kind} · ${String(c.detail).toUpperCase()} `)], ctx, { keep: true })
       + fields.map(([k, v]) => para([bold(`${k}:`), plain(' '), ...inline(v)], ctx)).join('');
   }

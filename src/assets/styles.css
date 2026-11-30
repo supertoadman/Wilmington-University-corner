@@ -2088,11 +2088,13 @@ body.is-viewer { height: 100vh; height: 100dvh; overflow: hidden; background: va
 .prose-structured .outside-gray, .prose-structured .outside-gray strong { color: var(--outside-gray); }
 
 /* ---------- Color coding: case cards, rule elements, table rows ---------- */
-/* Case cards: the name takes the card's color (red for main cases); Facts blue, Held green, Why it matters yellow. */
+/* Case cards: the name takes the card's color (red for main cases); Facts blue, Issue teal, Held green, Rule violet, Why it matters yellow. */
 .prose-structured {
   --f-facts: #2563eb; --f-facts-ink: #1d4ed8; --f-facts-bg: #eff5ff;
   --f-held: #16a34a; --f-held-ink: #15803d; --f-held-bg: #effbf3;
   --f-why: #eab308; --f-why-ink: #8a5a00; --f-why-bg: #fefbe8;
+  --f-issue: #0d9488; --f-issue-ink: #0f766e; --f-issue-bg: #edfbf8;
+  --f-rule: #7c3aed; --f-rule-ink: #6d28d9; --f-rule-bg: #f6f2ff;
   /* Rainbow for rule elements and table rows: text, highlight, edge, row tint. */
   --el-1: #b91c1c; --el-1-bg: #fde4e4; --el-1-edge: #ef4444; --rb-1: #fef4f4;
   --el-2: #c2410c; --el-2-bg: #ffead6; --el-2-edge: #f97316; --rb-2: #fff7ef;
@@ -2105,6 +2107,8 @@ body.is-viewer { height: 100vh; height: 100dvh; overflow: hidden; background: va
   --f-facts: #60a5fa; --f-facts-ink: #93c5fd; --f-facts-bg: rgba(96, 165, 250, .1);
   --f-held: #4ade80; --f-held-ink: #86efac; --f-held-bg: rgba(74, 222, 128, .09);
   --f-why: #facc15; --f-why-ink: #fde047; --f-why-bg: rgba(250, 204, 21, .09);
+  --f-issue: #2dd4bf; --f-issue-ink: #5eead4; --f-issue-bg: rgba(45, 212, 191, .09);
+  --f-rule: #a78bfa; --f-rule-ink: #c4b5fd; --f-rule-bg: rgba(167, 139, 250, .1);
   --el-1: #fca5a5; --el-1-bg: rgba(248, 113, 113, .16); --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
   --el-2: #fdba74; --el-2-bg: rgba(251, 146, 60, .16); --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
   --el-3: #fde047; --el-3-bg: rgba(250, 204, 21, .14); --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
@@ -2117,6 +2121,8 @@ body.is-viewer { height: 100vh; height: 100dvh; overflow: hidden; background: va
     --f-facts: #60a5fa; --f-facts-ink: #93c5fd; --f-facts-bg: rgba(96, 165, 250, .1);
     --f-held: #4ade80; --f-held-ink: #86efac; --f-held-bg: rgba(74, 222, 128, .09);
     --f-why: #facc15; --f-why-ink: #fde047; --f-why-bg: rgba(250, 204, 21, .09);
+    --f-issue: #2dd4bf; --f-issue-ink: #5eead4; --f-issue-bg: rgba(45, 212, 191, .09);
+    --f-rule: #a78bfa; --f-rule-ink: #c4b5fd; --f-rule-bg: rgba(167, 139, 250, .1);
     --el-1: #fca5a5; --el-1-bg: rgba(248, 113, 113, .16); --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
     --el-2: #fdba74; --el-2-bg: rgba(251, 146, 60, .16); --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
     --el-3: #fde047; --el-3-bg: rgba(250, 204, 21, .14); --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
@@ -2132,6 +2138,8 @@ body.is-viewer { height: 100vh; height: 100dvh; overflow: hidden; background: va
 }
 .prose-structured .case-held { --f: var(--f-held); --f-ink: var(--f-held-ink); --f-bg: var(--f-held-bg); }
 .prose-structured .case-why { --f: var(--f-why); --f-ink: var(--f-why-ink); --f-bg: var(--f-why-bg); }
+.prose-structured .case-issue { --f: var(--f-issue); --f-ink: var(--f-issue-ink); --f-bg: var(--f-issue-bg); }
+.prose-structured .case-rule { --f: var(--f-rule); --f-ink: var(--f-rule-ink); --f-bg: var(--f-rule-bg); }
 .prose-structured .case-label { color: var(--f-ink); font-size: 11.5px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; margin-right: 2px; }
 .prose-structured .callout > .case-field:last-child { margin-bottom: 0; }
 

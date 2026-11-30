@@ -62,6 +62,8 @@ export const CALLOUT_KINDS = { RULE: 'rule', CASE: 'case', ROADMAP: 'roadmap', '
 // Principal cases; cases the casebook only notes; cases only cited; cases only on a slide; cases only in the casebook.
 export const CASE_KINDS = { 'MAIN CASE': 'main', 'NOTE CASE': 'note', 'CITED ONLY': 'cited', 'SLIDE REFERENCE': 'slide', 'SUPPLEMENTAL READING': 'supp' };
 const CASE_LABEL = Object.keys(CASE_KINDS).join('|');
+// The labeled lines a case card may hold, in the order outlines write them.
+const CASE_FIELDS = 'Facts|Issue|Held|Rule|Why it matters';
 export function structureOutline(html, tone) {
   let first = true;
   html = html
@@ -83,8 +85,8 @@ export function structureOutline(html, tone) {
       const week = text.match(/^([\s\S]*?)\s{2,}(WEEKS? [^<]+)$/);
       return week ? `<div class="section-band"><h2>${week[1].trim()}</h2><span class="section-week">${week[2].trim().toLowerCase()}</span></div>` : `<div class="section-band"><h2>${text}</h2></div>`;
     })
-    // "Name (Court Year)  MAIN CASE · CLASS 1" followed by Facts / Held / Why it matters lines.
-    .replace(new RegExp(`<p><strong>([^<]+)</strong>\\s*<strong>\\s*(${CASE_LABEL})\\s*·\\s*([^<]*?)\\s*</strong></p>((?:<p><strong>(?:Facts|Held|Why it matters):[\\s\\S]*?</p>)*)`, 'g'),
+    // "Name (Court Year)  MAIN CASE · CLASS 1" followed by Facts / Issue / Held / Rule / Why it matters lines.
+    .replace(new RegExp(`<p><strong>([^<]+)</strong>\\s*<strong>\\s*(${CASE_LABEL})\\s*·\\s*([^<]*?)\\s*</strong></p>((?:<p><strong>(?:${CASE_FIELDS}):[\\s\\S]*?</p>)*)`, 'g'),
       (_, name, label, detail, body) => `<aside class="callout callout-case case-${CASE_KINDS[label]}"><span class="callout-tag">${label.toLowerCase()} · ${detail.toLowerCase()}</span><p class="callout-title">${name}</p>${body}</aside>`)
     // The outline's key to those labels.
     .replace(new RegExp(`<p>\\s*<strong>\\s*(${CASE_LABEL})((?:\\s*·\\s*[^<]*?)?)\\s*</strong>\\s*`, 'g'),
@@ -116,8 +118,8 @@ export function structureOutline(html, tone) {
   // Bold-only paragraphs outside tables and callouts are subheadings.
   const headed = out.split(/(<table>[\s\S]*?<\/table>|<aside[\s\S]*?<\/aside>|<header[\s\S]*?<\/header>)/).map((part, i) =>
     i % 2 ? part : part.replace(/<p><strong>([^<]+)<\/strong><\/p>/g, '<h3>$1</h3>')).join('');
-  // A case card's Facts / Held / Why it matters lines each get their own class, so each can wear its color.
-  const fields = headed.replace(/<p><strong>(Facts|Held|Why it matters):\s*<\/strong>\s*/g, (_, label) =>
+  // A case card's Facts / Issue / Held / Rule / Why it matters lines each get their own class, so each can wear its color.
+  const fields = headed.replace(new RegExp(`<p><strong>(${CASE_FIELDS}):\\s*</strong>\\s*`, 'g'), (_, label) =>
     `<p class="case-field case-${label === 'Why it matters' ? 'why' : label.toLowerCase()}"><strong class="case-label">${label}:</strong> `);
   return rainbowElements(numberedLines(fields)).replace(/\((all required|any one suffices|weighed together)\)/g, '<span class="el-conn">$1</span>');
 }
