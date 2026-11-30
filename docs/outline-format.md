@@ -217,6 +217,7 @@ Rainbow elements are not applied to Facts and Held, so a labeled test belongs on
 - The key needs the other side's name ("Davis v. Washington") when the first party is a government (`United States`, `People`, `State`, `Commonwealth`, `City`, `County`, `Equal Employment Opportunity Commission`, or a state's name alone), when two cards share a first party, or when `refs.fullNames` lists it.
 - A one-word key that also appears in lowercase in the outline (Windows → "the windows") needs its `v.`: the key becomes **Windows, Inc. v.**.
 - Two cases in one card: `Davis v. Washington; Hammon v. Indiana (2006)` keys both.
+- Two cards with the same name (`State v. Smith` from Iowa and from Louisiana) share a key. A cite opens the one whose card best matches the paragraph, choice, or rationale the cite sits in, so write enough context around the name (the rule or topic) for the right card to win.
 - Keys match questions case-sensitively, as whole words, and never right after `v.` (so "Watteau v. Fenwick" doesn't match a Fenwick case). `npm run check -- <outline>` lists every card's keys: questions must use them exactly.
 
 ### Worked casebook problems

@@ -285,7 +285,7 @@
       if (idx.byStatute[id] && !seen.has(key)) { seen.add(key); out.push({ kind: 's', id, sub, ...(cmt && { cmt }) }); }
     }
     if (CASE_RE) for (const m of text.matchAll(CASE_RE)) {
-      const i = caseIndex(m[0]);
+      const i = caseIndex(m[0], text);
       if (i >= 0 && !seen.has(`c:${i}`)) { seen.add(`c:${i}`); out.push({ kind: 'c', i }); }
     }
     for (const m of text.matchAll(PROB)) {
@@ -297,7 +297,16 @@
   }
   // A ref's identity, for dropping repeats from lists.
   const refKey = (r) => r.kind + (r.id ?? r.n ?? r.i) + (r.cmt ? `c${r.cmt}` : '');
-  const caseIndex = (key) => idx.cases.findIndex((c) => (c.keys || [c.key]).includes(key));
+  // Two cards can share a key ("State v. Smith" from Iowa and from Louisiana): the one whose card
+  // best matches the text around the cite wins, and the first one does when nothing tells them apart.
+  const caseIndex = (key, context) => {
+    const all = idx.cases.flatMap((c, i) => ((c.keys || [c.key]).includes(key) ? [i] : []));
+    if (all.length < 2 || !context) return all.length ? all[0] : -1;
+    const best = rank(context, ['c'], idx.cases.length).find((h) => all.includes(h.d.i));
+    return best ? best.d.i : all[0];
+  };
+  // The text a cite sits in: its paragraph, choice, rationale, stem, list item, or table cell.
+  const contextOf = (node) => (node.parentElement?.closest('p, li, td, th, dd, blockquote, .rat, .opt, .stem, .sq-stem, .sq-why') || node.parentElement)?.textContent || node.nodeValue;
 
   // ---------------------------------------------------------------------------
   // Linking cites in question text
@@ -318,7 +327,7 @@
     for (const node of nodes) {
       const text = node.nodeValue, spots = [];
       for (const c of idx.style.cites(text)) if (idx.byStatute[c.id]) spots.push({ at: c.at, end: c.end, ref: { kind: 's', id: c.id, sub: c.sub, ...(c.cmt && { cmt: c.cmt }) } });
-      if (CASE_RE) for (const m of text.matchAll(CASE_RE)) spots.push({ at: m.index, end: m.index + m[0].length, ref: { kind: 'c', i: caseIndex(m[0]) } });
+      if (CASE_RE) for (const m of text.matchAll(CASE_RE)) spots.push({ at: m.index, end: m.index + m[0].length, ref: { kind: 'c', i: caseIndex(m[0], contextOf(node)) } });
       for (const m of text.matchAll(PROB)) {
         for (const { n, sub, at, end } of problemsIn(m)) if (idx.byProblem[n]) spots.push({ at, end, ref: { kind: 'p', n, sub } });
       }
