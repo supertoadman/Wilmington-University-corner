@@ -108,7 +108,7 @@ All of this runs in `convertDocx()` (`scripts/lib/docx.mjs`), the same function 
 | `"outsideColor": "64748B"` | the outline's `documents` entry | The Word font color (hex, no `#`) that marks text from outside the class materials. Runs in exactly that color become `<span class="outside outside-gray">` (gray, purple, orange or accent, from the hue) and keep their color on the site. `64748B` is the house color. |
 | `"type": "outline"`, `"slug"` | the outline's `documents` entry | Fix the type and the slug that `refs.outline` names. |
 | `refs.outline` | subject level | The outline's slug. Makes the popup index it. |
-| `refs.statutes` | subject level | The supplement's slug ([supplement-format.md](supplement-format.md)). |
+| `refs.statutes` | subject level | The supplement's slug ([supplement-format.md](supplement-format.md)). It may name another course's supplement when the course has none of its own (Contracts I uses `sales-and-leases-statutory-supplement` for UCC Article 2). |
 | `refs.cite` | subject level | How statutes are cited: `ucc` (default), `fre`, `mrpc`, `frcp`, `restatement`, `section`. Decides which cites in the outline count for "In the outline" links. |
 | `refs.fullNames` | subject level | Case parties the course's questions also use for other cases (`["Davis", "Smith"]`): those cases only link with both names ("Davis v. Washington"). |
 

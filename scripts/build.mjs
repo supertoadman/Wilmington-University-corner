@@ -399,7 +399,10 @@ const refPages = new Set();
 const refsHash = createHash('sha1');
 for (const f of ['refs.js', 'refs.css']) refsHash.update(fs.readFileSync(path.join(ROOT, 'src', 'assets', f)));
 for (const s of subjects.filter((x) => x.refs)) {
-  const find = (slug) => slug && s.documents.find((d) => d.slug === slug);
+  // A course without its own supplement may borrow another course's (Contracts I uses the
+  // Sales and Leases supplement for UCC Article 2), so look in its own documents first, then all.
+  const find = (slug) => slug && (s.documents.find((d) => d.slug === slug)
+    || subjects.flatMap((x) => x.documents).find((d) => d.slug === slug));
   const statutes = find(s.refs.statutes), outline = find(s.refs.outline);
   if (!statutes && !outline) { console.warn(`  refs: no statutes or outline found for ${s.slug}`); continue; }
   if (s.refs.cite && !['ucc', 'fre', 'mrpc', 'frcp', 'restatement', 'section'].includes(s.refs.cite)) console.warn(`  refs: ${s.slug} has an unknown "cite" (${s.refs.cite}); cites will read as UCC sections`);
