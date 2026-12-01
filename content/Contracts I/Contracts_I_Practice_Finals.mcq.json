@@ -1,0 +1,727 @@
+{
+  "schema": "mcq/v1",
+  "id": "contracts-i-practice-finals",
+  "title": "Contracts I Practice Finals",
+  "description": "One 30-question practice final covering the whole Weeks 1–15 outline in order, sized like the exam's 60-minute multiple-choice part: enforceable agreements and which law governs, the objective theory, offers, termination, irrevocable offers, acceptance and silence, the battle of the forms, misunderstanding, indefiniteness, consideration, modification, promissory estoppel, the Statute of Frauds, duress, misrepresentation, public policy, unconscionability, mistake, conditions, impossibility and frustration, and substantial performance, closing with an integrated problem. Bar-style fact patterns with five choices (A–E), and every choice is explained.",
+  "course": "Contracts I",
+  "areas": [
+    "Is There a Legally Enforceable Agreement?",
+    "The Objective Theory of Assent and Implied-in-Fact Contracts",
+    "The Offer",
+    "Termination of the Power of Acceptance",
+    "Irrevocable Offers: Options, Part Performance, Reliance, Firm Offers",
+    "Acceptance: Manner, Timing, and Silence",
+    "The Mirror-Image Rule and UCC § 2-207 (Battle of the Forms)",
+    "Misunderstanding — No Meeting of the Minds (R2d § 20)",
+    "Indefiniteness, Missing Terms, and Letters of Intent",
+    "Consideration",
+    "Modification and the Pre-Existing Duty Rule",
+    "Promissory Estoppel (R2d § 90)",
+    "The Statute of Frauds",
+    "Duress",
+    "Misrepresentation and Nondisclosure",
+    "Public Policy: Exculpatory Clauses and Covenants Not to Compete",
+    "Unconscionability (UCC § 2-302; R2d § 208)",
+    "Mistake (R2d §§ 151–158)",
+    "Conditions (R2d §§ 224–229)",
+    "Impossibility, Impracticability, and Frustration of Purpose (R2d §§ 261–265; UCC §§ 2-613, 2-615)",
+    "Performance and Breach: Substantial Performance and Perfect Tender (R2d §§ 237, 241; UCC § 2-601)",
+    "Review: Working a Contracts I Problem"
+  ],
+  "exams": [
+    { "id": 1, "title": "Practice Final 1", "description": "30 questions through the whole outline, in outline order." }
+  ],
+  "questions": [
+    {
+      "id": "1.1",
+      "exam": 1,
+      "area": "Is There a Legally Enforceable Agreement?",
+      "tag": "Which law governs: predominant purpose",
+      "q": "Rivera, a homeowner, signs a contract with KitchenCraft, a cabinet retailer, for a kitchen remodel. The price is $52,000: $46,000 for custom cabinets, countertops and appliances that KitchenCraft will order and deliver, and $6,000 for installation by its crew. A dispute later arises over whether KitchenCraft's written acknowledgment, which added terms, formed a contract.\n\nWhich body of law most likely governs the dispute?",
+      "o": [
+        "The common law, because the contract calls for services, and any services take a contract outside Article 2.",
+        "Article 2 for the cabinets and appliances, and the common law for the installation, each applied to its part.",
+        "UCC Article 2, because the deal's predominant purpose is the sale of goods; installation is incidental.",
+        "The common law, because the cabinets are custom-made to order and so are not goods.",
+        "Article 2 only if both parties are merchants, since the Code's formation rules apply only between merchants."
+      ],
+      "a": 2,
+      "oe": [
+        "Most mixed contracts include some services. Courts don't drop Article 2 whenever services appear; they ask whether goods or services are the essence of the deal.",
+        "Splitting the contract and applying different law to each part is not the course test. Most courts classify the whole contract by its predominant purpose.",
+        "Correct. Article 2 applies to transactions in goods (§ 2-102), and most courts sort a mixed goods-and-services contract by its predominant purpose (§ 2-102 cmt. 2). Here $46,000 of the $52,000 buys goods; installation is incidental.",
+        "Goods include specially manufactured goods (§ 2-105(1)). Custom cabinets are movable when identified to the contract, so they are goods.",
+        "Article 2 governs all transactions in goods, merchant or not. Only a few rules, such as § 2-205 and § 2-207(2), turn on merchant status."
+      ],
+      "e": "UCC Article 2 governs transactions in goods (§ 2-102), including specially manufactured goods (§ 2-105(1)). For a mixed goods-and-services contract, most courts apply the predominant-purpose test."
+    },
+    {
+      "id": "1.2",
+      "exam": 1,
+      "area": "The Objective Theory of Assent and Implied-in-Fact Contracts",
+      "tag": "Secret jest; drinking is not incapacity",
+      "q": "At a marina bar, after several drinks, Hale told Dana he would never sell his restored 1968 wooden boat. Dana said, “I bet you wouldn't take $18,000 for it.” Hale said, “Sure I would.” They talked about the boat's engine and trailer for half an hour. Hale then wrote on a menu, “I agree to sell my boat to Dana for $18,000, survey satisfactory to buyer,” and when Dana asked that Hale's wife, a co-owner, sign too, he rewrote it so both could sign. Hale whispered to his wife that it was a joke, and she signed. Dana did not hear the whisper and paid a $100 deposit. The next day Hale refused to sell, saying he had been joking and was tipsy.\n\nIs there an enforceable contract?",
+      "o": [
+        "Yes, because Hale's words and conduct would lead a reasonable person in Dana's position to think he meant it.",
+        "No, because Hale did not subjectively intend to sell, and a contract requires a real meeting of the minds.",
+        "No, because Hale had been drinking, which makes a contract made at a bar voidable at his option.",
+        "No, because the bet-like setting made the offer a dare, which a reasonable person would treat as a jest.",
+        "Yes, but only because Dana paid a deposit, which supplied the consideration the writing lacked."
+      ],
+      "a": 0,
+      "oe": [
+        "Correct. Assent is judged objectively (R2d §§ 17–19; Lucy). A secret jest doesn't prevent formation unless the other party knew or should have known of it. A half-hour discussion, a complete writing, and a redraft for the wife's signature all looked serious.",
+        "Undisclosed subjective intent is immaterial. The law imputes to a party the intention that matches the reasonable meaning of his words and acts.",
+        "Intoxication makes a contract voidable only if the other party had reason to know it left the person unable to understand the deal (R2d § 16). Being merely tipsy is not enough.",
+        "Banter can turn into a serious offer. Unlike the televised hyperbole in Kolodziej, the long discussion and the redrafted writing showed a real deal.",
+        "The exchange of promises (to sell and to pay $18,000) was consideration. The deposit wasn't needed, and the result doesn't turn on it."
+      ],
+      "e": "Mutual assent is judged by outward manifestations; an undisclosed intent to jest is immaterial unless the other party knew or should have known of it (Lucy). Intoxication defeats assent only if the other party had reason to know of the incapacity (R2d § 16)."
+    },
+    {
+      "id": "1.3",
+      "exam": 1,
+      "area": "The Offer",
+      "tag": "Quote with a home-office approval clause",
+      "q": "Conveyco emailed Mill Co. a detailed proposal for a conveyor system at $220,000, with delivery dates and its standard terms. The proposal said: “All orders are subject to approval by Conveyco's credit department and acceptance at its home office.” The next day Mill Co. sent a purchase order for the system “per your proposal.” Two days later, before Conveyco had approved or acted on the order, Mill Co. emailed that it was canceling. Conveyco sues for breach.\n\nWhat is the most likely result?",
+      "o": [
+        "Conveyco wins, because its proposal was detailed and complete, so the purchase order accepted it.",
+        "Conveyco wins, because the purchase order was a definite and seasonable expression of acceptance under § 2-207(1).",
+        "Mill Co. wins, because a seller's price quotation can never be an offer, however detailed it is.",
+        "Mill Co. wins, because its order was only an offer, and it revoked the order before Conveyco accepted.",
+        "Conveyco wins, because a merchant's signed written proposal is a firm offer that binds both sides for its term."
+      ],
+      "a": 3,
+      "oe": [
+        "Detail helps, but a quote that reserves the seller's own further approval is not an offer: the buyer's assent alone could not conclude the deal (R2d § 26).",
+        "Section 2-207(1) applies to a response to an offer. Because the proposal was not an offer, the purchase order was the offer, not an acceptance.",
+        "Too broad. A quote is usually an invitation to deal, but it can be an offer if it is detailed, unconditional and needs only assent. This one failed because of the approval clause.",
+        "Correct. A home-office acceptance clause reserves the seller's final say, so its proposal is not an offer (Eureka Resources). The buyer's purchase order is the offer, and Mill Co. revoked it before Conveyco accepted (R2d § 42).",
+        "A firm offer under § 2-205 makes the offeror's own offer irrevocable; it never binds the offeree. And the proposal wasn't an offer at all, given the approval clause."
+      ],
+      "e": "A price quotation is usually an invitation to negotiate, and the buyer's purchase order is the offer. A home-office acceptance clause keeps the seller's document from being an offer (R2d § 26; Eureka Resources)."
+    },
+    {
+      "id": "1.4",
+      "exam": 1,
+      "area": "Termination of the Power of Acceptance",
+      "tag": "Indirect revocation; unsupported promise to hold open",
+      "q": "On Monday, Owens handed Patel a signed note: “I will sell you my lake lot for $80,000. This offer stays open until Friday at noon.” Patel paid nothing for the promise. On Wednesday Owens signed a contract selling the lot to Quinn. On Thursday morning Patel's neighbor, a title agent who had handled the Owens–Quinn paperwork, told Patel about the sale. That afternoon Patel delivered a signed acceptance to Owens.\n\nIs there a contract between Owens and Patel?",
+      "o": [
+        "Yes, because Owens promised in a signed writing to keep the offer open until Friday at noon.",
+        "No, because Patel's power of acceptance ended when he learned reliably that Owens had sold the lot.",
+        "Yes, because a revocation is effective only when the offeror himself communicates it to the offeree.",
+        "No, because Owens's sale to Quinn ended Patel's power of acceptance on Wednesday, whether or not Patel knew.",
+        "Yes, because a signed written offer to sell land is a firm offer, irrevocable for the time it states."
+      ],
+      "a": 1,
+      "oe": [
+        "A promise to keep an offer open needs consideration or another basis (an option under R2d § 87, or a merchant's firm offer). Without one it is a bare promise, and Owens could revoke.",
+        "Correct. Under R2d § 43, an offer is revoked when the offeror takes definite action inconsistent with it and the offeree acquires reliable information of it (Dickinson). The unsupported promise to hold the offer open didn't prevent revocation.",
+        "Indirect revocation doesn't need the offeror's own words. Reliable information from a third person that the offeror has acted inconsistently is enough (§ 43; Dickinson).",
+        "Inconsistent action alone doesn't end the power. The offeree must also acquire reliable information of it (§ 43), so the power ended Thursday morning, not Wednesday.",
+        "A firm offer under § 2-205 covers only a merchant's offer to buy or sell goods. A lake lot is land."
+      ],
+      "e": "An offer is revocable before acceptance despite a promise to hold it open, unless the promise is supported (R2d § 87; UCC § 2-205). Indirect revocation (R2d § 43) takes effect when the offeror takes definite inconsistent action and the offeree acquires reliable information of it (Dickinson)."
+    },
+    {
+      "id": "1.5",
+      "exam": 1,
+      "area": "Irrevocable Offers: Options, Part Performance, Reliance, Firm Offers",
+      "tag": "Option with an unpaid $1 recital",
+      "q": "Garner signed a document, prepared by the city's agent, giving the city a 90-day option to buy her lot for $300,000 and acknowledging “receipt of $1.00 and other valuable consideration.” The city never paid or tendered the dollar or anything else. Ten days later Garner told the city's agent by phone that she had changed her mind and would not sell. Within the 90 days the city sent written notice exercising the option and sued for specific performance.\n\nIn a court that follows Board of Control of Eastern Michigan University v. Burgess, what is the most likely result?",
+      "o": [
+        "The city wins, because a signed writing reciting consideration and proposing a fair exchange binds as an option.",
+        "The city wins, because the recital of receipt conclusively establishes consideration and cannot be contradicted.",
+        "Garner wins, because without paid consideration the option was a mere offer, which she revoked before acceptance.",
+        "The city wins, because courts don't weigh adequacy, so a $1 recital supports an option whether paid or not.",
+        "The city wins, because the option was a firm offer that she could not revoke during the stated period."
+      ],
+      "a": 2,
+      "oe": [
+        "That is the R2d § 87(1)(a) view, under which even a false recital works. Burgess took the opposite view: $1 supports an option only if it is actually paid or tendered.",
+        "A written acknowledgment of consideration creates only a rebuttable presumption. Neither the parol evidence rule nor estoppel bars proof that nothing was paid (Board of Control of Eastern Michigan University v. Burgess).",
+        "Correct. Under Burgess, $1 is valid consideration for a land option only if paid or tendered. With nothing paid, the document was a simple offer, and Garner communicated her revocation before the city accepted.",
+        "Nominal consideration can support an option, but only if it is actually given. An unpaid recital is a mere pretense of bargain (R2d § 71 cmt. b).",
+        "A firm offer under § 2-205 is a merchant's signed offer to buy or sell goods. This is a homeowner's offer to sell land."
+      ],
+      "e": "An option needs consideration. A court following Board of Control of Eastern Michigan University v. Burgess treats a $1 recital as enough only if the dollar was paid or tendered; otherwise the document is a revocable offer. The R2d (§ 87(1)(a)) would enforce a signed writing with a false recital."
+    },
+    {
+      "id": "1.6",
+      "exam": 1,
+      "area": "Acceptance: Manner, Timing, and Silence",
+      "tag": "Rejection mailed, acceptance arrives first",
+      "q": "On May 1 Seller mailed Buyer an offer to sell 500 cases of olive oil at $40 a case, saying nothing about how to accept. On May 3 Buyer mailed a letter rejecting the offer. On May 4, before the letter arrived, Buyer phoned Seller and said, “I accept your offer.” Seller received the rejection letter on May 5 and, without having relied on it, refused to perform, saying Buyer had rejected the offer.\n\nIs there a contract?",
+      "o": [
+        "No, because Buyer's rejection took effect when it was mailed on May 3, ending the power to accept.",
+        "No, because once an offeree mails a rejection, any later acceptance can operate only as a counter-offer.",
+        "No, because the offer came by mail, so an acceptance by telephone was not in an authorized medium.",
+        "Yes, because an acceptance is effective on dispatch, while a rejection is never effective until relied on.",
+        "Yes, because Buyer's phoned acceptance reached Seller before the mailed rejection did."
+      ],
+      "a": 4,
+      "oe": [
+        "Rejections are not governed by the dispatch rule. They take effect only when received (R2d § 40), and this one arrived after the acceptance.",
+        "That is only half of § 40. A later acceptance is a counter-offer unless it arrives before the rejection, and this one did.",
+        "Unless the offer says otherwise, it invites acceptance by any medium reasonable in the circumstances (R2d § 30; UCC § 2-206(1)(a)). A prompt phone call is reasonable.",
+        "A rejection is effective on receipt, not on reliance. Reliance matters in the reverse case, where the acceptance is mailed first and the offeror relies on a rejection that arrives first (§ 63 cmt. c).",
+        "Correct. A rejection is effective only on receipt (R2d § 40). When an offeree sends a rejection and then an acceptance, the acceptance works if it arrives first, as the phone call did on May 4."
+      ],
+      "e": "Acceptances are generally effective on dispatch (R2d § 63(a)); rejections, counter-offers and revocations only on receipt (§§ 40, 42). If an offeree mails a rejection and then sends an acceptance, the acceptance controls only if it arrives first (§ 40)."
+    },
+    {
+      "id": "1.7",
+      "exam": 1,
+      "area": "Acceptance: Manner, Timing, and Silence",
+      "tag": "Silence after soliciting the offer",
+      "q": "Ortiz, an outside lawyer, was handling a lawsuit for Midland Bank on a contingent fee. While negotiating a settlement, the bank wired Ortiz: “Must know at once what your fee will be if we accept the settlement. Reply today.” Ortiz wired back: “Flat fee of $15,000.” The bank never answered. It accepted the settlement and asked Ortiz to file the dismissal papers, which he did. It then offered him $6,000 as the reasonable value of his work.\n\nIs the bank bound to pay $15,000?",
+      "o": [
+        "Yes, because the bank demanded the figure, then took the services, so its silence was acceptance.",
+        "No, because silence is never acceptance, so Ortiz may recover only the reasonable value of his services.",
+        "No, because Ortiz's reply was only a price quotation inviting an offer, which the bank never made.",
+        "Yes, but only if the bank and Ortiz had a prior course of dealing in which silence meant assent.",
+        "No, because a fee term left open is filled with a reasonable fee, which here is the $6,000 offered."
+      ],
+      "a": 0,
+      "oe": [
+        "Correct. Silence is ordinarily not acceptance, but it is when the offeree solicited the offer and the relationship justified expecting a reply, especially once it takes the benefit (Laredo National Bank; R2d § 69(1)(a)).",
+        "Silence is ordinarily not acceptance, but § 69(1) lists exceptions. An offeree who demands a figure and then takes the offered services with reason to know they were offered for pay is bound.",
+        "The bank asked for Ortiz's fee and he gave a definite figure for a defined task. That was an offer, not an invitation to deal.",
+        "Prior dealings are one exception (§ 69(1)(c)), not a requirement. The bank's demand for the figure and its taking of the services were enough here.",
+        "Nothing was left open: Ortiz named a definite fee. And the UCC's open-price gap-filler (§ 2-305) applies to goods, not to a lawyer's services."
+      ],
+      "e": "Silence is ordinarily not acceptance, but it is when the offeree takes offered services with reason to know they were offered for pay (R2d § 69(1)(a)), when the offeror said silence would do and the offeree meant to accept, or when prior dealings make a reply expected (§ 69(1)(b)–(c)). Laredo National Bank bound an offeree that demanded a fee quote, stayed silent, and took the benefit."
+    },
+    {
+      "id": "1.8",
+      "exam": 1,
+      "area": "The Mirror-Image Rule and UCC § 2-207 (Battle of the Forms)",
+      "tag": "Additional term between merchants: warranty disclaimer",
+      "q": "Bakery, a commercial baker, sent Mixer Co. a purchase order for an industrial mixer at $38,000. The order said nothing about warranties. Mixer Co. replied with a signed acknowledgment: “We accept your order,” followed by preprinted terms including a conspicuous disclaimer of all implied warranties. Bakery did not respond. The mixer was delivered and paid for, then failed within a month. Bakery sues for breach of the implied warranty of merchantability.\n\nIs the disclaimer part of the contract?",
+      "o": [
+        "Yes, because the acknowledgment was the last form sent before performance, so its terms control.",
+        "No, because a warranty disclaimer materially alters the contract, so it drops out even between merchants.",
+        "Yes, because both parties are merchants and Bakery did not object to the added term within a reasonable time.",
+        "No, because the acknowledgment added a term, so it was a counter-offer that Bakery never accepted.",
+        "No, because conflicting terms knock each other out and are replaced by the Code's gap-fillers."
+      ],
+      "a": 1,
+      "oe": [
+        "That is the common-law last-shot rule. Under § 2-207(1) the acknowledgment accepted Bakery's order, and its added terms are only proposals.",
+        "Correct. The acknowledgment was a definite expression of acceptance, not expressly conditional, so a contract formed on Bakery's order (§ 2-207(1)). Between merchants an additional term joins the contract unless it materially alters it (§ 2-207(2)(b)), and a disclaimer of implied warranties is a standard example of material alteration (§ 2-207 cmt. 4).",
+        "Silence matters only for terms that don't materially alter the contract. A material alteration stays out even if the offeror never objects (§ 2-207(2)(b)).",
+        "Under § 2-207(1), a definite acceptance operates as an acceptance even though it states additional terms, unless it is expressly conditional on assent to them. This one was not.",
+        "The knock-out rule is for different (conflicting) terms. Bakery's order was silent on warranties, so the disclaimer was an additional term governed by § 2-207(2)."
+      ],
+      "e": "Under § 2-207(1), a definite acceptance that adds terms is still an acceptance unless expressly conditional on assent. Between merchants the added terms join the contract unless (any one suffices) the offer limits acceptance to its terms, they materially alter it, or the offeror objects (§ 2-207(2))."
+    },
+    {
+      "id": "1.9",
+      "exam": 1,
+      "area": "The Mirror-Image Rule and UCC § 2-207 (Battle of the Forms)",
+      "tag": "Expressly conditional acceptance; § 2-207(3)",
+      "q": "Over three years, Blender Inc. sent Motorworks 25 purchase orders for motor parts, each listing item, quantity, price and payment terms and saying nothing about warranties. Motorworks answered each with an acknowledgment stating, “Seller's acceptance is expressly conditional on Buyer's assent to all terms below,” including a term limiting Blender's remedy to repair or replacement. Blender never replied to those terms but kept ordering, and every shipment was delivered and paid for. A defective batch then caused Blender $400,000 in losses.\n\nDoes the repair-or-replace limit bind Blender?",
+      "o": [
+        "Yes, because Blender's continued orders over three years showed its assent to Motorworks's terms.",
+        "Yes, because the repeated acknowledgments created a course of dealing that made the terms part of each deal.",
+        "No, because the contract arose from conduct, so it holds only the shared terms plus the Code's gap-fillers.",
+        "No, because without a contract formed by the writings, Blender has no contract claim for the defects at all.",
+        "Yes, because the remedy limit is an additional term that doesn't materially alter a deal between merchants."
+      ],
+      "a": 2,
+      "oe": [
+        "Silence and continued ordering are not assent to an expressly conditional acceptance, even over many transactions (SFEG-Corp.).",
+        "A course of dealing can't supply terms the buyer never agreed to; otherwise the seller's form would win by repetition alone. SFEG-Corp. rejected this argument.",
+        "Correct. Making acceptance expressly conditional on assent invokes the § 2-207(1) proviso, so without Blender's assent the writings formed no contract. Both sides' performance formed one under § 2-207(3), on the terms the writings agree on plus Code gap-fillers (SFEG-Corp.).",
+        "The deal doesn't vanish. Conduct by both parties recognizing a contract establishes one under § 2-207(3), with the implied warranties supplied as gap-fillers.",
+        "Section 2-207(2) applies only if the writings formed a contract under § 2-207(1). The expressly conditional language sent this case to § 2-207(3) instead."
+      ],
+      "e": "A response expressly conditional on assent to new terms is not an acceptance (§ 2-207(1) proviso). If the offeror doesn't assent but both parties perform, § 2-207(3) forms a contract on the terms the writings agree on plus gap-fillers; silence and continued ordering are not assent (SFEG-Corp.)."
+    },
+    {
+      "id": "1.10",
+      "exam": 1,
+      "area": "Misunderstanding — No Meeting of the Minds (R2d § 20)",
+      "tag": "Only one party knows the other's meaning",
+      "q": "Coastal Feed agreed in writing to sell Farmer 200 tons of hay “now stored at the Harbor Street warehouse” for $40,000. There are two Harbor Street warehouses in the county, one in Ashford and one in Brookline. Farmer knew only of the Ashford warehouse, which holds premium hay, and meant that one. Coastal Feed meant the Brookline warehouse, which holds lower-grade hay, but its manager knew that Farmer had inspected the Ashford hay and knew nothing of Brookline.\n\nWhich is most likely?",
+      "o": [
+        "There is no contract, because the parties attached materially different meanings to a latently ambiguous term.",
+        "There is a contract for the Ashford hay, because only Coastal Feed knew what the other side meant.",
+        "There is a contract for the Brookline hay, because the seller decides which goods to tender under a sale contract.",
+        "The contract is voidable by either party for mutual mistake about which warehouse was meant.",
+        "There is a contract for whichever hay a reasonable buyer would have understood the words to describe."
+      ],
+      "a": 1,
+      "oe": [
+        "That is § 20(1), which applies when neither party (or each party) knows the other's meaning. Here only Coastal Feed knew, so § 20(2) applies instead.",
+        "Correct. Under R2d § 20(2), if one party knows or has reason to know the other's meaning and the other does not, the contract is formed on the innocent party's meaning. Coastal Feed knew Farmer meant Ashford. Compare Raffles, where neither side knew.",
+        "The seller has no unilateral right to pick the meaning of an ambiguous term. Its knowledge of Farmer's meaning binds it to that meaning.",
+        "This is misunderstanding (different meanings attached to the same words), not mutual mistake (a shared wrong belief about an existing fact). And misunderstanding, when it applies, means no contract, not a voidable one.",
+        "A latently ambiguous term has no single reasonable meaning to apply. Section 20 resolves the problem by asking what each party knew."
+      ],
+      "e": "Under R2d § 20(1), there is no contract if the parties attach materially different meanings and neither (or each) knows the other's meaning, as in Raffles. Under § 20(2), if only one party knows or has reason to know the other's meaning, the contract is formed on the innocent party's meaning."
+    },
+    {
+      "id": "1.11",
+      "exam": 1,
+      "area": "Indefiniteness, Missing Terms, and Letters of Intent",
+      "tag": "Renewal rent: agreed method vs. agreement to agree",
+      "q": "A ten-year commercial lease gives the tenant an option to renew for ten more years. In a jurisdiction that follows Walker v. Keith, which renewal-rent clause is most likely enforceable if the parties later cannot agree on the rent?",
+      "o": [
+        "“Rent will be such amount as the parties actually agree upon at the time of renewal.”",
+        "“Rent will be a reasonable rent for the premises, measured at the time of renewal.”",
+        "“Rent will be fixed on the basis of comparative business conditions at the two dates.”",
+        "“Rent will be fair market rent as set by the appraiser named in this lease.”",
+        "“Rent will be renegotiated in good faith, giving weight to the tenant's improvements.”"
+      ],
+      "a": 3,
+      "oe": [
+        "A bare agreement to agree on a material term is unenforceable under the traditional rule Walker follows.",
+        "Walker treated vague criteria like a “reasonable rent” as no cure, because the clause names no method that produces a figure. A court following Moolenaar would imply a reasonable rent, but the question asks about Walker.",
+        "That was essentially the clause in Walker, which held it too indefinite to enforce.",
+        "Correct. Rent is certain enough if the parties fix an amount or an agreed method that yields it without further agreement, such as an appraiser's decision (Walker). The appraiser's figure needs no further assent from either side.",
+        "A promise to renegotiate is still an agreement to agree. Adding good faith or a factor to weigh doesn't supply a method that yields the rent."
+      ],
+      "e": "Terms must be reasonably certain (R2d § 33). Under Walker, a renewal option is enforceable only if the rent is stated or fixed by an agreed method (a formula, a computation, or an arbitrator's or appraiser's decision); a bare agreement to agree fails. The modern trend (Moolenaar) implies a reasonable rent."
+    },
+    {
+      "id": "1.12",
+      "exam": 1,
+      "area": "Consideration",
+      "tag": "Conditional gift vs. bargain",
+      "q": "Aunt Rosa wrote to her niece Lena, who rented an apartment two hours away: “If you will move here, you can live in my guest cottage rent-free while you finish nursing school. I want to see you do well.” Lena broke her lease, paying a $1,200 penalty, and moved into the cottage. Six months later, after a family quarrel, Rosa told Lena to leave. Lena sues for breach of contract.\n\nWas Rosa's promise supported by consideration?",
+      "o": [
+        "Yes, because Lena gave up her apartment and paid a penalty, a legal detriment that supports the promise.",
+        "No, because Lena's moving was only the condition of receiving a gift, not a price Rosa sought in exchange.",
+        "No, because consideration requires a benefit to the promisor, and Lena's moving gave Rosa nothing she valued.",
+        "Yes, because once a bargain exists, courts don't ask whether the values exchanged are equivalent.",
+        "Yes, because Rosa's wish to see Lena do well was the motive for the promise, and motive supplies consideration."
+      ],
+      "a": 1,
+      "oe": [
+        "A detriment counts only if it is bargained for (R2d § 71(2)). Moving was the necessary step to receive the cottage, like the widow's move in Kirksey, so it was a condition of a gift.",
+        "Correct. Under Kirksey, an act that is merely a necessary step toward receiving a gift is a condition, not a price. Rosa's words (“I want to see you do well”) show a gratuitous motive, and she gained nothing from the move.",
+        "The result is right but the reason is wrong. Consideration doesn't require a benefit to the promisor (Hamer; R2d § 79). The problem is that the move wasn't bargained for.",
+        "The adequacy rule (§ 79) applies only after the bargain requirement is met. Here there was no bargain to begin with.",
+        "Motive alone is not consideration. The question is whether Rosa sought the move in exchange for her promise, and the facts show she offered help as a gift."
+      ],
+      "e": "Consideration must be bargained for: sought by the promisor in exchange for the promise and given in exchange for it (R2d § 71). An act that is only a necessary step toward receiving a gift is a condition, not consideration (Kirksey); a benefit to the promisor is not required (Hamer)."
+    },
+    {
+      "id": "1.13",
+      "exam": 1,
+      "area": "Consideration",
+      "tag": "Illusory promise: saving a change-of-terms right",
+      "q": "Techline asks each new hire to sign a stand-alone arbitration agreement in which both Techline and the employee promise to arbitrate all employment claims. Techline's lawyer worries that a court will find Techline's own promise illusory.\n\nWhich added term would best ensure that Techline's promise is consideration for the employee's?",
+      "o": [
+        "“Techline may amend or end this agreement at any time, in its sole discretion, as to any claim.”",
+        "“Techline may end this agreement at any time, including as to pending claims, but will try to give notice.”",
+        "“The employee acknowledges receiving $10 and other valuable consideration for signing this agreement.”",
+        "“The parties agree that this agreement is binding and is supported by adequate consideration.”",
+        "“Any change by Techline takes effect only after 30 days' written notice and applies only to later claims.”"
+      ],
+      "a": 4,
+      "oe": [
+        "A reserved, unlimited right to change or cancel at will is an unfettered right not to perform, which makes the promise illusory (R2d § 77; Service Corp. International).",
+        "A promise to try to give notice sets no real limit, and a right to cancel as to pending claims lets Techline escape any arbitration it dislikes.",
+        "A recital of a payment that is never made is a mere pretense of bargain (R2d § 71 cmt. b). And it does nothing to cure Techline's own illusory promise.",
+        "Calling a promise binding doesn't make it so. Whether there is consideration turns on what each side actually promised.",
+        "Correct. A notice requirement and changes that operate only prospectively are the standard saving devices. They limit Techline's freedom to escape its promise, so the promise is real consideration (Coleman)."
+      ],
+      "e": "A promise is illusory if the promisor keeps an unfettered right not to perform (R2d § 77). Saving devices include an implied duty of good faith, a notice requirement before termination or change, and changes that operate only prospectively (Coleman; Service Corp. International)."
+    },
+    {
+      "id": "1.14",
+      "exam": 1,
+      "area": "Modification and the Pre-Existing Duty Rule",
+      "tag": "Goods: modification without consideration; good faith",
+      "q": "Widgetco agreed to supply Assembler 10,000 brackets at $5 each over a year. Midway through, an unforeseen fire at the only domestic mill making the required grade of steel doubled Widgetco's material costs. Widgetco explained the problem and asked for $5.60 a bracket on the remaining deliveries. Assembler agreed by signed email. After the last delivery Assembler paid only $5 each, arguing that it got nothing new for the higher price.\n\nCan Widgetco recover the extra $0.60 per bracket?",
+      "o": [
+        "No, because Widgetco promised only what it was already bound to do, which is not consideration for a higher price.",
+        "Yes, but only if a court finds the increase fair and equitable in light of circumstances not anticipated at signing.",
+        "No, because a promise to pay more for the same goods is unenforceable unless both sides sign a formal amendment.",
+        "Yes, because a modification of a contract for goods needs no consideration if it is sought in good faith.",
+        "No, because Widgetco's request was a threat not to perform, so Assembler agreed under economic duress."
+      ],
+      "a": 3,
+      "oe": [
+        "That is the common-law pre-existing duty rule (R2d § 73; Alaska Packers' Ass'n). For goods, § 2-209(1) drops the consideration requirement.",
+        "That is R2d § 89(a), the common-law route for unanticipated circumstances. Brackets are goods, so § 2-209(1) governs and asks only for good faith.",
+        "Section 2-209 doesn't require a formal amendment unless the contract has a no-oral-modification clause (§ 2-209(2)) or the Statute of Frauds applies (§ 2-209(3)). Assembler's signed email would satisfy either anyway.",
+        "Correct. Under UCC § 2-209(1), an agreement modifying a contract for goods needs no consideration. Comment 2 requires good faith, and a legitimate commercial reason, such as a sudden doubling of costs, meets it.",
+        "A request for more money backed by an honest explanation is not an improper threat. Widgetco never threatened to stop delivering, and Assembler was free to refuse."
+      ],
+      "e": "At common law, a promise to do what one already owes is not consideration (R2d § 73), unless § 89 applies. For goods, § 2-209(1) enforces a modification without consideration if it meets comment 2's good-faith test: a legitimate commercial reason, not extortion."
+    },
+    {
+      "id": "1.15",
+      "exam": 1,
+      "area": "Promissory Estoppel (R2d § 90)",
+      "tag": "No definite promise",
+      "q": "Kim, an at-will associate at a law firm, asked the managing partner about her future. Kim said she hoped to make partner and earn $150,000 within five years if her work stayed strong. The partner replied, “That sounds like a reasonable trajectory.” Relying on that conversation, Kim turned down a job at another firm. Five years later she had not made partner and was earning $110,000. She sues the firm under R2d § 90.\n\nWhat is the most likely result?",
+      "o": [
+        "Kim loses, because the partner made no promise, only an expression of opinion about her own plan.",
+        "Kim wins, because the firm should have expected its statement to induce her to stay, and it did so.",
+        "Kim loses, because an at-will employee can never rely reasonably on what her employer says about the future.",
+        "Kim wins, but she may recover only her reliance damages, measured by the job she turned down.",
+        "Kim loses, because she gave no consideration for the partner's statement about partnership."
+      ],
+      "a": 0,
+      "oe": [
+        "Correct. Section 90 requires a promise, a specific and definite commitment. Agreeing that an employee's own proposed path is “reasonable” is an opinion or hope, so the claim fails at the first element (Pettersen).",
+        "Foreseeable reliance doesn't help without a promise. Promissory estoppel begins with a clear and definite commitment (Pettersen).",
+        "Overbroad. An at-will employee can rely on a definite promise. Kim loses because there was no promise, not because of her at-will status.",
+        "The court may limit the remedy as justice requires (§ 90(1)), but there is no remedy at all when the claim fails for want of a promise.",
+        "Promissory estoppel substitutes for consideration. Its absence is the reason to invoke § 90, not a reason the claim fails."
+      ],
+      "e": "Under R2d § 90(1), a promise binds without consideration if the promisor should reasonably expect it to induce action or forbearance, it does, and injustice can be avoided only by enforcement. There must first be a definite promise; opinions, predictions and hopes are not promises (Pettersen)."
+    },
+    {
+      "id": "1.16",
+      "exam": 1,
+      "area": "The Statute of Frauds",
+      "tag": "Which contracts fall within the statute",
+      "q": "Which of the following oral agreements falls within the Statute of Frauds?",
+      "o": [
+        "A builder's agreement to build a warehouse that both parties expect will take 18 months to finish.",
+        "An employer's agreement to employ a store manager for the rest of the manager's life.",
+        "Two adults' mutual promises to marry each other next summer.",
+        "A neighbor's agreement to sell a used lawn tractor to another neighbor for $450.",
+        "None of the above."
+      ],
+      "a": 4,
+      "oe": [
+        "The one-year provision covers only a contract that cannot be fully performed within a year of its making (R2d § 130). Finishing within a year is possible, even if unlikely.",
+        "A lifetime contract can be fully performed within a year if the manager dies, so it is outside the one-year provision.",
+        "The marriage provision covers agreements made upon consideration of marriage, such as a prenuptial agreement. Mutual promises to marry are not covered.",
+        "The goods provision (§ 2-201) applies to sales for $500 or more. At $450, this sale is outside it.",
+        "Correct. None of the listed agreements is within the statute: each falls outside the one-year, marriage or goods provision."
+      ],
+      "e": "The statute covers executor and suretyship promises, agreements upon consideration of marriage, contracts for an interest in land, contracts that cannot be performed within one year of their making (R2d §§ 110, 130), and sales of goods for $500 or more (§ 2-201). If performance within a year is possible, the one-year provision doesn't apply.",
+      "fixed": true
+    },
+    {
+      "id": "1.17",
+      "exam": 1,
+      "area": "The Statute of Frauds",
+      "tag": "Merchant's confirmation; farmer as merchant",
+      "q": "Hollis has farmed for 30 years and sells his soybean crop every year, often by forward contracts with grain elevators. On March 1 he orally agreed by phone to sell 5,000 bushels of soybeans to Prairie Elevator for fall delivery at $11 a bushel. On March 2 Prairie mailed Hollis a signed confirmation stating the quantity, price and delivery terms, which he received on March 4 and never answered. In April prices rose and Hollis repudiated.\n\nIn a court that follows Sierens v. Clausen, can Prairie enforce the contract?",
+      "o": [
+        "No, because Hollis signed nothing, and the Statute of Frauds requires the signature of the party to be charged.",
+        "No, because a farmer selling his own crop is not a merchant, so the confirmation rule does not apply to him.",
+        "Yes, because Hollis is a merchant and did not object in writing within 10 days after receiving the confirmation.",
+        "Yes, but only if Hollis admits in court that he made the contract, and then only for the quantity admitted.",
+        "No, because a confirmation must be signed by the recipient as well as the sender to satisfy the statute."
+      ],
+      "a": 2,
+      "oe": [
+        "Ordinarily true, but § 2-201(2) makes an exception between merchants: a confirmation sufficient against the sender satisfies the statute against a recipient who doesn't object in writing within 10 days.",
+        "Some courts so hold, but Sierens rejected that view: an experienced farmer who regularly markets his crop is a merchant in goods of that kind.",
+        "Correct. Under § 2-201(2) and Sierens, an experienced farmer who regularly sells his crops is a merchant. Prairie's signed confirmation, sent within a reasonable time and received without written objection within 10 days, satisfies the statute against him.",
+        "The admission exception (§ 2-201(3)(b)) is another route, but it isn't needed. The merchant's confirmation already satisfies the statute.",
+        "The point of the merchant's confirmation rule is that the recipient need not sign. Ten days of silence binds him."
+      ],
+      "e": "Between merchants, a written confirmation sent within a reasonable time and sufficient against the sender satisfies § 2-201(1) against a recipient who has reason to know its contents, unless he objects in writing within 10 days of receipt (§ 2-201(2)). Sierens treats an experienced farmer who regularly sells his crops as a merchant."
+    },
+    {
+      "id": "1.18",
+      "exam": 1,
+      "area": "Duress",
+      "tag": "Economic duress: no other source in time",
+      "q": "Radarco held a Navy contract with tight delivery dates and heavy penalties for delay. Its subcontractor, Gearworks, which made precision parts for the radar sets, announced that it would stop delivering unless Radarco agreed to a 25% price increase on all parts, including those already delivered. Radarco called every supplier on its approved list; none could make the parts in time. Radarco agreed, writing that it did so “under protest,” and paid the higher prices. A month after the last delivery, Radarco sued to recover the increases.\n\nWhat is the most likely result?",
+      "o": [
+        "Radarco loses, because a threat to breach a contract is simply a breach, which the law never treats as duress.",
+        "Radarco loses, because it ratified the increases by paying them and waiting until deliveries ended to sue.",
+        "Radarco loses, because it could have refused the increase and sued Gearworks for breach of contract.",
+        "Radarco recovers, because an improper threat left it no reasonable alternative and induced its assent.",
+        "Radarco recovers only if Gearworks's threatened conduct would itself have been a crime or a tort."
+      ],
+      "a": 3,
+      "oe": [
+        "A threat to breach is not duress by itself, but it can be. It is improper as a breach of the duty of good faith (R2d § 176(1)(d)), and it is duress when it leaves the victim no reasonable alternative.",
+        "The victim may wait until the threat has passed, here the last delivery, and then protest and sue promptly. Radarco protested in writing and sued a month later.",
+        "A suit for breach is a reasonable alternative only if it is adequate. Missing the Navy's deadlines would have exposed Radarco to penalties and cancellation that damages couldn't repair.",
+        "Correct. Under R2d § 175(1), a contract is voidable if an improper threat that leaves no reasonable alternative induces assent. A threat to withhold goods meets that test when no other source could supply them in time and a later suit for breach would be inadequate (Austin Instrument).",
+        "A threatened crime or tort is one kind of improper threat (§ 176(1)(a)), not the only one. A bad-faith threat to breach also qualifies (§ 176(1)(d))."
+      ],
+      "e": "A contract is voidable for duress if (all required) an improper threat induces assent and leaves no reasonable alternative (R2d § 175(1)). A threat to withhold contracted goods qualifies when no other source could supply them in time and a suit for breach would be inadequate (Austin Instrument)."
+    },
+    {
+      "id": "1.19",
+      "exam": 1,
+      "area": "Misrepresentation and Nondisclosure",
+      "tag": "Innocent material misrepresentation; rescission",
+      "q": "Before signing a contract to buy Vance's house for $410,000, Ruiz asked whether the basement ever flooded. Vance's agent said, “Never. No water problems at all,” honestly believing it, and Ruiz signed without hiring an inspector. Before closing, a heavy rain revealed that the basement floods regularly, a condition that will cost $40,000 to fix. Ruiz refused to close, and Vance sued to keep Ruiz's $20,000 deposit.\n\nWhat is the most likely result?",
+      "o": [
+        "Vance wins, because the agent believed the statement was true, so there was no fraud.",
+        "Vance wins, because Ruiz could have discovered the flooding by hiring an inspector before signing.",
+        "Ruiz wins, because even an innocent material misrepresentation makes the contract voidable.",
+        "Ruiz wins, but only if Vance had a duty to disclose the flooding because of a relation of trust.",
+        "Ruiz wins and may also recover damages in deceit for the cost of finding another house."
+      ],
+      "a": 2,
+      "oe": [
+        "Knowledge of falsity is needed for damages in deceit, not for rescission. An innocent misrepresentation that is material supports avoidance (Halpert).",
+        "Reliance must be justified, but a buyer may rely on a direct answer to a direct question without investigating. In Halpert the buyer relied without an inspection and still rescinded.",
+        "Correct. Under R2d § 164(1), a contract is voidable if a fraudulent or material misrepresentation induces assent and the recipient justifiably relies. An innocent statement that the basement never floods is material, so Ruiz may rescind (Halpert).",
+        "Duty-to-disclose rules (§ 161) govern silence. The agent made an affirmative assertion, which is a misrepresentation without any special relationship.",
+        "Tort damages for deceit require scienter: knowledge of falsity or recklessness. The agent spoke honestly, so Ruiz gets rescission, not deceit damages."
+      ],
+      "e": "A contract is voidable if (all required) a misrepresentation that is fraudulent or material induces assent and the recipient is justified in relying (R2d § 164(1)). Rescission needs no scienter (Halpert); tort damages for deceit do."
+    },
+    {
+      "id": "1.20",
+      "exam": 1,
+      "area": "Public Policy: Exculpatory Clauses and Covenants Not to Compete",
+      "tag": "Negligence release for a public recreational business",
+      "q": "Bounce Zone, a trampoline park open to anyone who pays the $25 entry fee, requires every patron to sign a standard one-page release on arrival. In bold capitals it releases the park from all claims “INCLUDING CLAIMS ARISING FROM THE PARK'S OWN NEGLIGENCE,” including inadequate padding, supervision and warnings. No one may enter without signing, and there is no option to pay more for protection. Tran signs and is hurt when he lands on a steel frame the park negligently left unpadded.\n\nIn a jurisdiction that follows Hanks v. Powder Ridge Restaurant Corp., does the release bar Tran's negligence claim?",
+      "o": [
+        "Yes, because the release expressly and conspicuously covers the park's own negligence.",
+        "Yes, because trampolining is a voluntary recreational activity, and Tran could have walked away.",
+        "No, because a release can cover only the risks inherent in an activity, never the operator's negligence.",
+        "No, because the release, though clear, adversely affects the public interest and so violates public policy.",
+        "No, because Tran received nothing in exchange for signing, so the release lacks consideration."
+      ],
+      "a": 3,
+      "oe": [
+        "Clear language passes only the first step, construction. Hanks held that a release that clearly names negligence can still be void as against public policy.",
+        "That was the Hanks dissent's view, and most states enforce clear recreational releases. But Hanks held that a public, fee-based activity on a take-it-or-leave-it form involves unequal bargaining power even though participation is voluntary.",
+        "Too broad. A release that names negligence expressly does cover it as a matter of construction. The problem here is public policy, not wording.",
+        "Correct. Under Hanks, a negligence release must be clear and must not adversely affect the public interest, judged on the totality of the circumstances and guided by the Tunkl factors. An operator serving the public for a fee, on an adhesion form with no option to buy protection and with patrons under its control, cannot shift the risk of its own negligence to them.",
+        "Permission to take part is consideration for a release (Reed v. University of North Dakota). The release fails on public policy, not consideration."
+      ],
+      "e": "A release of future negligence is enforceable only if (all required) it clearly covers the releasee's negligence and it does not adversely affect the public interest (R2d § 195; Hanks). A release of intentional or reckless harm is void everywhere (§ 195(1))."
+    },
+    {
+      "id": "1.21",
+      "exam": 1,
+      "area": "Public Policy: Exculpatory Clauses and Covenants Not to Compete",
+      "tag": "Delaware physician covenant; damages clause survives",
+      "q": "Dr. Shah, a cardiologist, is a partner in a Wilmington, Delaware cardiology group made up of physicians. The partnership agreement provides that a departing partner (1) will not practice medicine within 10 miles of any group office for two years, and (2) will pay the group damages reasonably related to the injury it suffers from the departure, including lost referrals. Dr. Shah leaves and opens a practice three miles away.\n\nWhich is most likely?",
+      "o": [
+        "Both clauses are enforceable if the group proves that 10 miles and two years are reasonable under § 188.",
+        "Both clauses are void, because a damages clause tied to competition is a covenant not to compete in disguise.",
+        "The court may enforce the covenant after narrowing it to a reasonable radius and period by blue-penciling.",
+        "Both clauses are enforceable, because a partner is treated like the seller of a business, not an employee.",
+        "The covenant is void, but the clause requiring reasonably related damages is enforceable."
+      ],
+      "a": 4,
+      "oe": [
+        "Section 2707 is the “legislation provides” route of R2d § 178(1). A covered covenant is void without any § 188 reasonableness balancing, whatever its scope.",
+        "The statute expressly saves damages provisions and says they may include damages related to competition. Delaware trades the injunction for money.",
+        "There is nothing to narrow: the statute makes the covenant void. Blue-penciling is a common-law tool for covenants judged under § 188.",
+        "A partner or physician-shareholder leaving a group is treated like an employee, not a seller (Valley Medical; R2d § 188 cmt. h). And in Delaware the statute decides the question anyway.",
+        "Correct. 6 Del. C. § 2707 voids a covenant between physicians that restricts practice in a locale or for a period after the agreement ends, but keeps every other provision, including damages reasonably related to the injury from the termination, which may include damages related to competition."
+      ],
+      "e": "In Delaware, 6 Del. C. § 2707 voids a covenant not to compete between physicians that restricts practice in a locale or for a period after the agreement ends, but leaves the rest of the agreement enforceable, including damages reasonably related to the injury from the termination."
+    },
+    {
+      "id": "1.22",
+      "exam": 1,
+      "area": "Unconscionability (UCC § 2-302; R2d § 208)",
+      "tag": "Procedural unconscionability: conspicuous clause (Ohio)",
+      "q": "Reyes, a 30-year-old with some college education, took a job at an Ohio warehouse. On her first day she was handed a one-page form. Half the page, under the all-caps heading “MANDATORY ARBITRATION,” required both Reyes and the employer to arbitrate all claims either might have, and it ended just above her signature line. Reyes felt rushed and signed without reading it. No one explained it, but no one refused her more time. She later sued for unpaid wages, and the employer moved to compel arbitration.\n\nApplying Ohio law as the court did in Hines, what is the most likely ruling?",
+      "o": [
+        "Arbitration is denied, because a take-it-or-leave-it form is an adhesion contract and so unconscionable.",
+        "Arbitration is compelled, because a conspicuous, plainly worded clause is not procedurally unconscionable.",
+        "Arbitration is denied, because the employer never explained the clause to Reyes before she signed it.",
+        "Arbitration is denied, because the employer's greater bargaining power alone made the clause oppressive.",
+        "Arbitration is compelled, because only the arbitrator may decide whether the clause is unconscionable."
+      ],
+      "a": 1,
+      "oe": [
+        "Adhesion alone is not unconscionability (Iravanian). The challenger must show oppression or surprise, and under Ohio law a party who could walk away still had a choice.",
+        "Correct. Ohio requires both procedural and substantive unconscionability. A conspicuous, plainly written clause on a one-page form, signed by a capable adult who could have asked for more time, is not procedurally unconscionable, and a signer is presumed to know what she signs (Hines). The clause was also mutual.",
+        "A conspicuous, plainly written clause need not be explained orally. Reyes's failure to read it is her own responsibility (Hines).",
+        "Mere inequality of bargaining power is not enough without facts showing coercion (Hines).",
+        "Absent a clear and unmistakable delegation clause, the court decides challenges aimed at the arbitration clause itself. Nothing here delegated that question."
+      ],
+      "e": "Unconscionability requires procedural unconscionability (oppression or surprise) and substantive unconscionability (one-sided terms), weighed on a sliding scale in most states (UCC § 2-302; R2d § 208). Under Ohio law (Hines), a conspicuous, plainly worded, mutual clause signed by a capable adult is enforceable even if unread."
+    },
+    {
+      "id": "1.23",
+      "exam": 1,
+      "area": "Mistake (R2d §§ 151–158)",
+      "tag": "Conscious ignorance: the seller bears the risk",
+      "q": "After their mother died, two siblings hired a general estate-sale appraiser, who told them she did not appraise musical instruments and that they should get a specialist if they found any of value. They didn't. They priced an old guitar from the attic at $150, and Bell, a casual buyer who knew little about guitars, bought it. Bell later learned it was a rare 1930s instrument and sold it at auction for $240,000. The estate sues to rescind the sale for mutual mistake.\n\nWhat is the most likely result?",
+      "o": [
+        "The estate loses, because it knowingly sold on limited knowledge, so it bears the risk.",
+        "The estate wins, because both sides shared a basic mistaken belief that drastically changed the exchange.",
+        "The estate wins, because enforcing a $150 sale of a $240,000 instrument would be unconscionable.",
+        "The estate loses, because a mistake about the value of an item can never support rescission.",
+        "The estate wins, because not consulting a specialist was ordinary negligence, which doesn't bar relief."
+      ],
+      "a": 0,
+      "oe": [
+        "Correct. Under R2d § 154(b), a party bears the risk of a mistake when it knows at formation that its knowledge is limited but treats it as sufficient. Told to get a specialist, the estate sold anyway, so it bears the risk (Estate of Nelson).",
+        "Even a basic, material mutual mistake gives no relief if the party seeking it bears the risk under § 154. That element decides this case (Estate of Nelson).",
+        "Unconscionability is judged at formation. The estate set the price itself, and Bell did nothing to overreach; a bargain that looks bad only in hindsight is not unconscionable.",
+        "Too broad. A value mistake rarely justifies relief, but modern courts decide these cases through risk allocation under § 154, not a flat bar.",
+        "Section 157 forgives carelessness about facts a party thought it knew. The estate knew it didn't know, which is conscious ignorance under § 154(b)."
+      ],
+      "e": "Mutual mistake (R2d § 152) makes a contract voidable only if the adversely affected party does not bear the risk. A party bears it by agreement, by conscious ignorance (knowingly proceeding on limited knowledge), or by the court's allocation (§ 154; Estate of Nelson)."
+    },
+    {
+      "id": "1.24",
+      "exam": 1,
+      "area": "Mistake (R2d §§ 151–158)",
+      "tag": "Unilateral clerical error the other side had reason to know of",
+      "q": "Owner solicited bids to re-roof a school. Five roofers bid between $138,000 and $152,000. Apex, through a clerical error that dropped a line item, bid $61,000. Owner accepted Apex's bid the same day. The next morning, before Owner had done anything in reliance, Apex discovered the error, explained it, and asked to withdraw.\n\nUnder the Restatement (Second) of Contracts, may Apex avoid the contract?",
+      "o": [
+        "No, because a mistake by only one party never permits avoidance unless the other party caused it.",
+        "No, because Apex's own carelessness in preparing the bid bars it from any relief for mistake.",
+        "Yes, but the court will reform the contract to the $140,000 Apex would have bid without the error.",
+        "Yes, because Owner had reason to know of the mistake from how far the bid fell below the others.",
+        "No, because Apex bore the risk of its own computations by submitting a fixed-price bid."
+      ],
+      "a": 3,
+      "oe": [
+        "Under § 153(b), a unilateral mistake also permits avoidance when the other party had reason to know of it, not only when it caused it. Unconscionable enforcement is another route (§ 153(a)).",
+        "Under § 157, fault in failing to discover a mistake bars relief only if it amounts to a failure of good faith and fair dealing. An honest clerical slip is ordinary negligence.",
+        "Reformation (§ 155) corrects a writing that misstates an agreement the parties actually reached. Owner never agreed to $140,000, so the remedy is avoidance.",
+        "Correct. Under R2d § 153, a party may avoid for a unilateral mistake about a basic assumption with a material adverse effect, whose risk he does not bear, if the other party had reason to know of it. A bid less than half of every other bid is a red flag (compare Dale).",
+        "A fixed price allocates the risk of cost and market changes, not of a clerical error the other side could see. Relief is far more likely for a clerical slip than for a misjudgment."
+      ],
+      "e": "A unilateral mistake makes a contract voidable if the § 152 elements are met as to the mistaken party, he does not bear the risk, and either enforcement would be unconscionable or the other party had reason to know of, or caused, the mistake (R2d § 153). Ordinary negligence doesn't bar relief (§ 157)."
+    },
+    {
+      "id": "1.25",
+      "exam": 1,
+      "area": "Conditions (R2d §§ 224–229)",
+      "tag": "Express condition: strict compliance",
+      "q": "Buyers contracted to buy Sellers' house for $500,000 and paid a $50,000 deposit. The contract was “subject to and conditional upon Buyers obtaining a 30-year first mortgage of $400,000 from a bank at an interest rate not exceeding 6.0%,” and Buyers promised to use due diligence. Buyers promptly applied to the three local banks making such loans; the best commitment was at 6.25%. Sellers offered to pay Buyers the difference in interest over the life of the loan. Buyers declined, canceled, and demanded the deposit.\n\nWhat is the most likely result?",
+      "o": [
+        "Sellers keep the deposit, because a commitment at 6.25% substantially complies with the condition.",
+        "Sellers keep the deposit, because their offer to cover the interest difference put Buyers in the promised position.",
+        "Buyers recover the deposit, because the condition was not met as written, and Sellers' offer is no substitute.",
+        "Buyers recover the deposit but owe Sellers damages for failing to obtain the promised financing.",
+        "Sellers keep the deposit, because Buyers had to apply to every lender in the area to show due diligence."
+      ],
+      "a": 2,
+      "oe": [
+        "Substantial performance is the standard for constructive conditions. An express condition requires strict compliance, and a commitment at 6.25% doesn't meet a 6.0% ceiling (Luttinger).",
+        "The condition called for financing from a bank on stated terms. Sellers' offer was a different deal that Buyers were free to reject (Luttinger).",
+        "Correct. An express condition must be strictly satisfied, and the other party cannot satisfy it with a substitute of its own. With no commitment on the stated terms despite due diligence, Buyers' duty never arose, and they recover the deposit (Luttinger).",
+        "Failure of a condition is not a breach by anyone (R2d § 225(3)). Buyers promised only due diligence, and they used it.",
+        "Due diligence doesn't require futile acts. Applying to the lenders that actually make such loans is enough (Luttinger)."
+      ],
+      "e": "An express condition requires strict compliance; if it fails and is not excused, the conditional duty never arises, and no one is in breach (R2d §§ 224, 225; Luttinger). A party whose duty is conditional must make good-faith efforts to bring the condition about."
+    },
+    {
+      "id": "1.26",
+      "exam": 1,
+      "area": "Conditions (R2d §§ 224–229)",
+      "tag": "Late renewal notice; disproportionate forfeiture",
+      "q": "Rosa's Café has leased its building for 15 years under a lease giving it an option to renew for 10 more years by certified-mail notice at least six months before the term ends. Rosa's spent $250,000 on a kitchen and dining room and built a loyal neighborhood clientele. Through an office manager's oversight, the notice went out five weeks late. The landlord had not relied on the lapse or made other commitments for the space, but it refuses to renew.\n\nIn a jurisdiction that follows J.N.A. Realty Corp. v. Cross Bay Chelsea, Inc., what is the most likely result?",
+      "o": [
+        "The tenant may renew, because its late notice substantially complied with the notice requirement.",
+        "The landlord wins, because a late option notice is ineffective and equity never excuses a condition precedent.",
+        "The tenant may renew only if the landlord's conduct waived the deadline before it passed.",
+        "The landlord wins, because the tenant's delay, however short, was a material breach of the lease.",
+        "The tenant may renew, because the inadvertent delay caused no prejudice and would forfeit its investment."
+      ],
+      "a": 4,
+      "oe": [
+        "At law, a late notice exercising an option is ineffective; time is of the essence. Relief, if any, comes from equity or excuse, not from calling a late notice substantial compliance (J.N.A. Realty).",
+        "That was the J.N.A. Realty dissent's view. The majority held that a tenant in possession with valuable improvements can suffer a real forfeiture, which equity may relieve.",
+        "Waiver is one excuse, but not the only one. Disproportionate forfeiture (R2d § 229) can excuse the condition without any waiver.",
+        "Timely notice is a condition of the option, not a promise. Missing it is not a breach; the question is whether its non-occurrence is excused.",
+        "Correct. Equity may relieve a tenant from a late renewal notice if (all required) the default came from negligence or inadvertence, strict enforcement would forfeit substantial improvements or goodwill out of proportion to the fault, and the landlord was not prejudiced (J.N.A. Realty; R2d § 229)."
+      ],
+      "e": "A court may excuse the non-occurrence of a condition to avoid disproportionate forfeiture unless its occurrence was a material part of the agreed exchange (R2d § 229). J.N.A. Realty relieves a tenant's inadvertently late renewal notice when strict enforcement would forfeit its improvements and the landlord was not prejudiced."
+    },
+    {
+      "id": "1.27",
+      "exam": 1,
+      "area": "Impossibility, Impracticability, and Frustration of Purpose (R2d §§ 261–265; UCC §§ 2-613, 2-615)",
+      "tag": "Destruction of a specific thing",
+      "q": "Lee and Park booked the Old Mill, a historic barn, for their June 14 wedding reception, paying $2,000 down on a $10,000 rental. The contract said nothing about fire or other casualty. In May, lightning struck and the barn burned to the ground through no fault of the owner. The couple rented another venue for $14,000 and sued the Old Mill's owner for the $4,000 difference.\n\nWhat is the most likely result?",
+      "o": [
+        "The owner is liable, because contract liability is strict and the owner did not exclude the risk of fire.",
+        "The owner is not liable, because the barn was a specific thing whose destruction discharged its duty.",
+        "The owner is liable, because lightning is a foreseeable risk that the owner could have insured against.",
+        "The owner is not liable, because the couple's purpose in renting the barn was frustrated by the fire.",
+        "The contract is voidable for mutual mistake, because both sides wrongly assumed the barn would be available."
+      ],
+      "a": 1,
+      "oe": [
+        "Contract liability is strict as a starting point, but where performance depends on the continued existence of a specific thing, the law implies an excuse if it perishes without fault (Taylor).",
+        "Correct. Under R2d §§ 261 and 263, destruction of a specific thing necessary for performance, without the party's fault, is a basic-assumption event that discharges the duty. This is Taylor v. Caldwell.",
+        "Under the R2d, foreseeability is evidence of risk allocation, not a separate bar (§ 261 cmt. c). Nothing in the contract or the price shows that the owner took the risk of fire.",
+        "Frustration discharges the duties of the party who pays for a performance it no longer values, here the couple, not the owner. The owner's excuse is that its own performance became impossible.",
+        "Mistake concerns facts that exist at formation. The barn was standing when they signed and burned later, so this is a supervening-event problem, not mistake."
+      ],
+      "e": "A party's duty is discharged when, after formation and without its fault, an event whose non-occurrence was a basic assumption makes performance impracticable, unless it assumed the risk (R2d § 261). Destruction of a specific thing necessary for performance is such an event (§ 263; Taylor)."
+    },
+    {
+      "id": "1.28",
+      "exam": 1,
+      "area": "Impossibility, Impracticability, and Frustration of Purpose (R2d §§ 261–265; UCC §§ 2-613, 2-615)",
+      "tag": "Frustration of a shared purpose",
+      "q": "Harborview Tower advertised its rooftop terrace for July 4 evening rental as “the best seat in town for the harbor fireworks.” Brightline Co. rented it for that evening at $12,000, three times the usual rate, paying $3,000 down; the contract did not mention the fireworks. Two days before July 4, the fireworks barge sank in a storm, and the city canceled the show, which could not be rescheduled. The terrace remained available. Brightline refused to pay the $9,000 balance.\n\nIs Brightline excused?",
+      "o": [
+        "Yes, because a shared purpose was the deal's foundation, and an unforeseen event destroyed it.",
+        "No, because the terrace was still available, so Harborview could perform exactly as promised.",
+        "No, because the fireworks were not mentioned in the written contract, so they were not its basis.",
+        "Yes, because the city's cancellation was a government order that made the performance impracticable.",
+        "No, because viewing the fireworks was only Brightline's private motive for renting the terrace."
+      ],
+      "a": 0,
+      "oe": [
+        "Correct. Under R2d § 265 and Krell, a party's remaining duties are discharged when an unforeseen event after formation substantially frustrates a principal purpose both parties understood, without its fault. Harborview's own ad and the tripled price show the fireworks were the basis of the deal.",
+        "Frustration applies precisely when performance remains possible but its value is gone (R2d § 265). Possibility of performance answers impracticability, not frustration.",
+        "The purpose need not be written into the contract. Krell inferred it from circumstances both parties recognized, such as the window notice and the hire for those days only.",
+        "The cancellation didn't make providing the terrace, or paying for it, impracticable. The doctrine here is frustration, not § 264.",
+        "A private motive isn't enough, as Krell's Derby Day cab example shows. But Harborview marketed the fireworks view and charged for it, so the purpose was shared."
+      ],
+      "e": "Frustration (R2d § 265) discharges a party's remaining duties when, after formation and without its fault, an event whose non-occurrence was a basic assumption substantially frustrates its principal purpose, a purpose both parties understood (Krell). A private motive or a mere drop in value is not enough (A/R Retail)."
+    },
+    {
+      "id": "1.29",
+      "exam": 1,
+      "area": "Performance and Breach: Substantial Performance and Perfect Tender (R2d §§ 237, 241; UCC § 2-601)",
+      "tag": "Innocent, trivial deviation; measure of the allowance",
+      "q": "Builder built a $900,000 house for Owner. The specifications called for “Cedar Ridge” brand roof shingles. Through a supplier's mix-up that Builder didn't notice, Builder installed “Northline” shingles, identical in quality, appearance and warranty. The contract did not make exact compliance a condition of payment. Owner discovered the substitution after moving in and refused to pay the $90,000 balance. Replacing the roof would cost $60,000; the house is worth the same either way.\n\nWhat is Builder most likely entitled to?",
+      "o": [
+        "Nothing on the contract, because Owner's duty to pay was conditioned on Builder's full performance.",
+        "The $90,000 balance less $60,000, the cost of replacing the roof with the specified shingles.",
+        "Only the reasonable value of its work in quantum meruit, because any deviation is a breach of a condition.",
+        "The $90,000 balance less the difference in value, which here is nominal or nothing.",
+        "The full $90,000 with no deduction, because a substitution of equal quality is not a breach at all."
+      ],
+      "a": 3,
+      "oe": [
+        "Unless the parties make exact performance an express condition by apt and certain words, a builder who substantially performs may recover. An innocent, trivial deviation doesn't defeat recovery (Jacob & Youngs).",
+        "The usual allowance is the cost of completion, but not when that cost is grossly out of proportion to the good to be attained. Then the measure is the difference in value (Jacob & Youngs).",
+        "Quantum meruit is the fallback for a party who has not substantially performed, such as the willful transgressor. Builder's oversight was innocent.",
+        "Correct. Builder substantially performed: the deviation was innocent and trivial and couldn't be fixed without tearing off a sound roof. Owner pays the price less an allowance, measured by the difference in value when replacement cost is grossly disproportionate (Jacob & Youngs; R2d § 241).",
+        "Builder still breached the specification, so Owner is entitled to an allowance for the shortfall. Here it happens to be nominal, but the right to it remains."
+      ],
+      "e": "Under R2d § 237, each side's remaining duties are conditioned on no uncured material failure by the other, so substantial performance satisfies a constructive condition. An innocent, trivial deviation earns the price less an allowance, measured by the difference in value when the cost of completion is grossly disproportionate (Jacob & Youngs)."
+    },
+    {
+      "id": "1.30",
+      "exam": 1,
+      "area": "Review: Working a Contracts I Problem",
+      "tag": "Statute of Frauds, § 2-207 and excuse together",
+      "q": "Lumberyard and Builder, both merchants, orally agreed by phone that Lumberyard would sell Builder 20,000 board feet of lumber for $14,000, delivery in 60 days. The next day Lumberyard mailed Builder a signed confirmation repeating those terms and adding a term requiring arbitration of disputes. Builder never responded. A month later, in a strong housing market, lumber prices rose 40%, and Lumberyard refused to deliver. Builder sues Lumberyard for breach.\n\nWhat is the most likely result?",
+      "o": [
+        "Lumberyard wins, because Builder signed nothing, so the contract is unenforceable under § 2-201.",
+        "Lumberyard wins, because the added arbitration term made the confirmation a counter-offer, never accepted.",
+        "Builder wins, because Lumberyard signed a writing that satisfies the Statute of Frauds against it.",
+        "Lumberyard wins, because the steep price rise made its performance impracticable under § 2-615.",
+        "Builder wins, but only because Builder failed to object to the confirmation within 10 days."
+      ],
+      "a": 2,
+      "oe": [
+        "Builder isn't the party to be charged; Lumberyard is, and it signed the confirmation. Builder's signature would matter only if Lumberyard were suing Builder.",
+        "The contract was formed in the phone call. Under § 2-207(1), a written confirmation operates as such even though it states additional terms; the arbitration term is at most a proposal under § 2-207(2).",
+        "Correct. A $14,000 sale of goods is within § 2-201, but Lumberyard's own signed confirmation is a writing sufficient against the party to be charged (§ 2-201(1)). The added term doesn't undo the oral contract (§ 2-207(1)), and a market price rise is not impracticability (§ 2-615 cmt. 4).",
+        "Increased cost alone doesn't excuse a seller. A rise in the market is the very risk a fixed-price contract allocates (§ 2-615 cmt. 4).",
+        "The 10-day objection rule (§ 2-201(2)) makes a confirmation binding against the recipient, Builder. It isn't needed here, because Lumberyard, the sender, is the party being sued."
+      ],
+      "e": "Work a problem in order: formation (§ 2-207 for added terms), the Statute of Frauds (a writing signed by the party to be charged, § 2-201(1)), then defenses and excuse (§ 2-615). A merchant's own signed confirmation satisfies the statute against it, and a price rise does not excuse performance."
+    }
+  ]
+}
