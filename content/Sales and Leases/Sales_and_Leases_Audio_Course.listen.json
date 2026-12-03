@@ -466,12 +466,12 @@
     },
     {
      "id": "sl-d1-e06",
-     "title": "The battle of the forms: § 2-207 and Daitom v. Pennwalt",
+     "title": "The battle of the forms: § 2-207",
      "minutes": 9,
      "segments": [
       {
        "id": "s1",
-       "say": "Roadmap. The most tested section in the course. Three subsections, three questions, one main case, and the comment 4 and 5 lists of material and immaterial terms."
+       "say": "Roadmap. The most tested section in the course. Three subsections, three questions, a worked example, and the comment 4 and 5 lists of material and immaterial terms."
       },
       {
        "id": "s2",
@@ -499,31 +499,31 @@
       },
       {
        "id": "s8",
-       "say": "Now the main case. Daitom versus Pennwalt, Tenth Circuit, 1984."
+       "say": "Now a worked example of a form fight."
       },
       {
        "id": "s9",
-       "say": "The seller, Pennwalt, sent a typed proposal to sell the buyer, Daitom, two rotary vacuum dryers. That proposal was the offer. Its attached printed terms limited the warranties and required any suit to be brought within one year of delivery."
+       "say": "A seller sends a typed proposal to sell two industrial dryers. That proposal is the offer. Its printed terms limit the warranties and require any suit within one year of delivery."
       },
       {
        "id": "s10",
-       "say": "Daitom answered with its own purchase order. The boilerplate on the back reserved all of its rights and remedies available at law, and said acceptance was expressly limited to such terms."
+       "say": "The buyer answers with its own purchase order. The boilerplate on the back reserves all of its rights and remedies available at law, and says acceptance is expressly limited to its terms."
       },
       {
        "id": "s11",
-       "say": "The dryers were delivered in May 1977. But they sat in their crates while Daitom's plant was being built. When they were finally run in June 1978, they were seriously defective. Daitom sued in March 1980. Too late under the one-year term. Timely under the UCC's four years."
+       "say": "The dryers sit in their crates for a year while the buyer's plant is built, then prove defective. The buyer sues 22 months after delivery. Too late under the one-year term. Timely under the UCC's four years."
       },
       {
        "id": "s12",
-       "say": "Held, in two parts. First, the purchase order was an acceptance, not a counteroffer. To be expressly conditional, the offeree must clearly say it will not proceed unless its terms are accepted. That is the Dorton standard. Form language like expressly limited to such terms is not enough."
+       "say": "First question: is the purchase order an acceptance? Yes. Under the majority view, to make acceptance expressly conditional, the offeree must clearly say it will not proceed unless its terms are accepted. Form language like expressly limited to its terms is not enough."
       },
       {
        "id": "s13",
-       "say": "Second, the one-year limit and Daitom's reservation of all its legal remedies, which impliedly reserved the statutory limitations period, were different terms. They conflicted. So the court applied the knock-out rule from comment 6. Both terms drop out, and the gap filler applies: § 2-725's four-year statute of limitations. Summary judgment for Pennwalt was reversed. A dissent would have affirmed, reasoning that Daitom had simply accepted Pennwalt's offer."
+       "say": "Second question: which terms control? The one-year limit and the buyer's reservation of all its legal remedies are different terms, and they conflict. Under the knock-out rule from comment 6, both drop out and the gap filler applies: § 2-725's four-year statute of limitations. The suit is timely."
       },
       {
        "id": "s14",
-       "say": "Why it matters. Daitom is the textbook illustration that § 2-207 abolished mirror image and last shot. A nonconforming acceptance still forms a contract. And when the forms conflict, neither side's boilerplate wins; the UCC default does. The court also stressed a fairness point: the one-year period would have run before the machines were even installed."
+       "say": "Why it matters. Section 2-207 abolished mirror image and last shot. A nonconforming acceptance still forms a contract. And when the forms conflict, neither side's boilerplate wins; the UCC default does."
       },
       {
        "id": "s15",
@@ -553,22 +553,22 @@
       },
       {
        "id": "s20",
-       "say": "The traps. One, additional terms versus different terms. Subsection (2) speaks of additional terms; for different, conflicting terms, Daitom and comment 6 knock both out. Two, boilerplate like expressly limited to such terms does not make an acceptance expressly conditional. Three, under subsection (3), you never get either side's extra terms; you get only the agreed terms plus gap fillers."
+       "say": "The traps. One, additional terms versus different terms. Subsection (2) speaks of additional terms; for different, conflicting terms, the knock-out rule of comment 6 drops both. Two, boilerplate like expressly limited to such terms does not make an acceptance expressly conditional. Three, under subsection (3), you never get either side's extra terms; you get only the agreed terms plus gap fillers."
       },
       {
        "id": "s21",
-       "say": "Recap. Section 2-207(1): an expression of acceptance with extra terms is still an acceptance unless expressly conditional. Section 2-207(2): additional terms are proposals; between merchants they come in unless the offer limits acceptance, they materially alter, or there is objection. Section 2-207(3): conduct creates a contract on the agreed terms plus gap fillers. Daitom: the one-year limit and the reservation of remedies knocked each other out, and the four-year default under § 2-725 governed."
+       "say": "Recap. Section 2-207(1): an expression of acceptance with extra terms is still an acceptance unless expressly conditional. Section 2-207(2): additional terms are proposals; between merchants they come in unless the offer limits acceptance, they materially alter, or there is objection. Section 2-207(3): conduct creates a contract on the agreed terms plus gap fillers. Different terms knock each other out, and the gap filler, like § 2-725's four years, governs."
       },
       {
        "id": "s22",
-       "ask": "In Daitom, which document was the offer, and which was the acceptance?",
-       "answer": "Pennwalt's typed proposal was the offer. Daitom's purchase order was the acceptance.",
+       "ask": "In the dryer example, which document was the offer, and which was the acceptance?",
+       "answer": "The seller's typed proposal was the offer. The buyer's purchase order was the acceptance.",
        "pause": 9
       },
       {
        "id": "s23",
-       "ask": "Why didn't Daitom's expressly limited to such terms language make its purchase order a counteroffer?",
-       "answer": "Because expressly conditional requires the offeree to clearly show it will not proceed unless its terms are accepted, the Dorton standard. Boilerplate like that is not enough.",
+       "ask": "Why didn't the buyer's expressly limited to its terms language make its purchase order a counteroffer?",
+       "answer": "Because expressly conditional requires the offeree to clearly show it will not proceed unless its terms are accepted. Boilerplate like that is not enough.",
        "pause": 10
       },
       {
@@ -602,7 +602,7 @@
       },
       {
        "id": "s4",
-       "say": "So only quantity is essential. Price and delivery can be missing or wrong. A record includes an email under the 2022 amendments, and the Uniform Electronic Transactions Act reaches the same result elsewhere. A typed name can be a signature. And several papers can be read together if they are connected, as we will see in Casazza."
+       "say": "So only quantity is essential. Price and delivery can be missing or wrong. A record includes an email under the 2022 amendments, and the Uniform Electronic Transactions Act reaches the same result elsewhere. A typed name can be a signature. And several papers can be read together if they are connected and the signed one refers to the deal."
       },
       {
        "id": "s5",
@@ -688,53 +688,53 @@
     },
     {
      "id": "sl-d1-e08",
-     "title": "Casazza v. Kiser: every escape route, and why each failed",
+     "title": "The statute of frauds: every escape route, and why each failed",
      "minutes": 4,
      "segments": [
       {
        "id": "s1",
-       "say": "Roadmap. The second main case. A sailboat, a handshake, a software license, and a buyer who tried every exception."
+       "say": "Roadmap. One big oral deal, a handshake, a side purchase, and a buyer who tries every exception."
       },
       {
        "id": "s2",
-       "say": "Casazza versus Kiser, Eighth Circuit, 2002. Casazza found Kiser's internet listing for the Andante, a 52-foot sailboat. He inspected it in Fort Lauderdale. He says they orally agreed on a price of $200,000, subject to a survey and a sea trial."
+       "say": "A buyer and a private seller agree orally on a $90,000 restored tractor. The buyer types up the terms, but the seller never signs them."
       },
       {
        "id": "s3",
-       "say": "Each side jotted terms on separate sheets, and Casazza typed them up. But Kiser never signed anything about the boat. The only document both of them signed was a license transferring the boat's navigation software, and it never mentioned the boat."
+       "say": "In a separate deal, the buyer also pays for and takes a GPS unit the seller bought long after the tractor. The seller signs a bill of sale for the GPS unit, and it never mentions the tractor."
       },
       {
        "id": "s4",
-       "say": "Casazza booked a survey and rented a slip in Virginia. A week later Kiser backed out and sold the boat to someone else."
+       "say": "The buyer books an inspection and rents barn space. A week later the seller backs out and sells the tractor to someone else."
       },
       {
        "id": "s5",
-       "say": "Held: dismissal affirmed. No enforceable contract. Walk the escape routes."
+       "say": "No enforceable contract. Walk the escape routes."
       },
       {
        "id": "s6",
-       "say": "Part performance failed. Accepting the software was not accepting the boat. They were not one commercial unit. The software was bought years after the boat, and the boat was later sold without it."
+       "say": "Part performance fails. Paying for and accepting the GPS unit is not accepting the tractor. They are not one commercial unit, so part performance reaches only the GPS unit."
       },
       {
        "id": "s7",
-       "say": "No sufficient writing. The typed terms were not signed by Kiser. And the signed software license did not refer to a boat sale, so the papers could not be read together."
+       "say": "No sufficient writing. The typed terms aren't signed by the seller. And the signed bill of sale doesn't refer to a tractor sale, so the papers can't be read together."
       },
       {
        "id": "s8",
-       "say": "Admission failed. Hoping Kiser might admit the deal in a deposition is not an admission."
+       "say": "No admission, at least not yet. That exception applies only if the seller actually admits the contract in a pleading, testimony, or otherwise in court, and only to the quantity admitted."
       },
       {
        "id": "s9",
-       "say": "And promissory estoppel could not get around § 2-201 under any test. Casazza's reliance was not the kind that makes refusing to perform a fraud."
+       "say": "And no merchant's confirmation. Neither party is a merchant, and nobody sent a confirmation."
       },
       {
        "id": "s10",
-       "say": "Why it matters. Casazza walks through every § 2-201 escape route and shows how narrow each one is. A big oral deal with no signature from the party being sued is unenforceable, even between two individuals. Article 2 still applies to them, because scope never depends on merchant status."
+       "say": "Why it matters. Each § 2-201 exception is narrow. A big oral deal with no signature from the party being sued is unenforceable, even between two individuals. Article 2 still applies to them, because scope never depends on merchant status."
       },
       {
        "id": "s11",
        "ask": "A buyer and seller agree orally on a $12,000 used car. The seller signs a bill of sale for the car's aftermarket stereo, which the buyer pays for and takes. Does that make the car deal enforceable?",
-       "answer": "No. Like the software in Casazza, the stereo is not the same commercial unit as the car, and the stereo bill of sale does not refer to the car sale. Part performance reaches only the goods accepted.",
+       "answer": "No. The stereo is not the same commercial unit as the car, and the stereo bill of sale does not refer to the car sale. Part performance reaches only the goods accepted.",
        "pause": 14
       },
       {
@@ -743,24 +743,24 @@
       },
       {
        "id": "s13",
-       "say": "Recap. Casazza lost on part performance, on writing, on admission, and on promissory estoppel. Each exception is narrow, and estoppel does not save an oral deal unless refusal would amount to a fraud."
+       "say": "Recap. The tractor buyer loses on part performance, on writing, on admission, and on the merchant's confirmation. Each exception is narrow."
       },
       {
        "id": "s14",
-       "ask": "In Casazza, what was the only document both parties signed?",
-       "answer": "A license transferring the boat's navigation software, which never mentioned the boat.",
+       "ask": "In the tractor example, what was the only paper the seller signed?",
+       "answer": "A bill of sale for the GPS unit, which never mentioned the tractor.",
        "pause": 8
       },
       {
        "id": "s15",
-       "ask": "Why did part performance fail in Casazza?",
-       "answer": "The software and the boat were not one commercial unit, so accepting the software was not accepting the boat.",
+       "ask": "Why did part performance fail for the tractor?",
+       "answer": "The GPS unit and the tractor are not one commercial unit, so accepting the GPS unit was not accepting the tractor.",
        "pause": 9
       },
       {
        "id": "s16",
-       "ask": "Why didn't promissory estoppel save Casazza?",
-       "answer": "His reliance, like booking a survey and a slip, was not the kind that would make Kiser's refusal a fraud.",
+       "ask": "Could the admission exception still help the tractor buyer?",
+       "answer": "Only if the seller actually admits the deal in a pleading, testimony, or otherwise in court, and then only for the quantity admitted.",
        "pause": 9
       }
      ]
@@ -893,12 +893,12 @@
     },
     {
      "id": "sl-d1-e11",
-     "title": "Good faith: § 1-304, Market Street v. Frey, Brunswick Hills, and Vintage Rodeo",
+     "title": "Good faith: § 1-304, what it can and cannot do",
      "minutes": 6,
      "segments": [
       {
        "id": "s1",
-       "say": "Roadmap. The definition of good faith, what it can and cannot do, and Judge Posner's opinion in Market Street."
+       "say": "Roadmap. The definition of good faith, what it can and cannot do, and the line between negotiation and performance."
       },
       {
        "id": "s2",
@@ -918,32 +918,16 @@
       },
       {
        "id": "s6",
-       "say": "And the central limit. Good faith in performance is not a fiduciary duty. You need not be your partner's keeper or relax the terms when it struggles. But you may not deliberately exploit its oversight about its own contract rights. That is Market Street."
-      },
-      {
-       "id": "s7",
-       "say": "Market Street Associates versus Frey, Seventh Circuit, 1991, Judge Posner. J.C. Penney sold properties to the GE Pension Trust and leased them back. Paragraph 34 of the lease said: if the tenant asks the Trust to finance improvements and the negotiations fail, the tenant may buy the property back at roughly the original price plus 6 percent a year. That could be far below market."
-      },
-      {
-       "id": "s8",
-       "say": "Market Street took over the lease of a Milwaukee shopping center. It could not get outside financing, and it found the Trust's $3 million asking price too high. So it wrote asking the Trust to finance $2 million of improvements, and did not mention paragraph 34. The Trust's slow, unresponsive manager turned down the request without realizing the consequence. Market Street sent a letter saying it would look elsewhere. A month later it exercised the paragraph 34 option, at about $1 million, and sued for specific performance."
+       "say": "And the central limit. Good faith in performance is not a fiduciary duty. You need not be your partner's keeper or relax the terms when it struggles. But you must be honest and deal fairly in how you perform and enforce the deal."
       },
       {
        "id": "s9",
-       "say": "Held: the summary judgment for the Trust was reversed and remanded, because liability turned on Market Street's state of mind. Good faith lies between a fiduciary duty and merely avoiding fraud. Before contracting, you may exploit superior knowledge. After contracting, deliberately taking advantage of your partner's oversight about its contract rights, when you could correct it at no cost, is opportunistic sharp dealing. On remand, the trial court found that Market Street's partner, Orenstein, knew the Trust was overlooking paragraph 34 and kept sending ambiguous letters. Bad faith. No specific performance. Affirmed."
-      },
-      {
-       "id": "s10",
-       "say": "Why it matters. It defines good faith in performance under § 1-304, and the line between formation and performance. Note the case was common law, a land lease, but the court used the same concept the UCC uses."
-      },
-      {
-       "id": "s11",
-       "say": "Two note cases to contrast. Brunswick Hills, New Jersey: a landlord evaded a tenant's requests for 19 months and then declared the tenant's option void. That was bad faith. And Vintage Rodeo, Delaware Chancery: a party that merely benefited from the other side's own missed deadline, in a heavily negotiated deal, did nothing wrong. Good faith only fills gaps."
+       "say": "Where the line falls. Before contracting, a party may generally use superior knowledge, because good faith governs performance and enforcement, not negotiation. After contracting, you must deal fairly, but you may still insist on the express terms."
       },
       {
        "id": "s12",
-       "ask": "After signing, a buyer notices the seller has forgotten a clause that lets the buyer cancel for free. The buyer quietly waits until the cancel window is about to close, then cancels. Is that bad faith under Market Street?",
-       "answer": "Probably not, on Vintage Rodeo's reasoning, if the buyer only uses an express right and does nothing to mislead. Market Street turned on deliberately exploiting the other side's oversight with misleading conduct, when correcting it would have cost nothing. Exercising a clear express right is not bad faith; good faith cannot contradict express terms.",
+       "ask": "After signing, a buyer notices the seller has forgotten a clause that lets the buyer cancel for free. The buyer quietly waits until the cancel window is about to close, then cancels. Is that bad faith?",
+       "answer": "Probably not, if the buyer only uses an express right and does nothing to mislead. Good faith cannot contradict express terms, and exercising a clear express right is not bad faith.",
        "pause": 16
       },
       {
@@ -952,7 +936,7 @@
       },
       {
        "id": "s14",
-       "say": "Recap. Good faith is honesty in fact plus reasonable commercial standards of fair dealing. It cannot be disclaimed, but standards may be set if not manifestly unreasonable. It is not fiduciary. Market Street: deliberately exploiting your partner's oversight after contracting is bad faith. Brunswick Hills: stringing a tenant along was bad faith. Vintage Rodeo: benefiting from the other side's own missed deadline was not."
+       "say": "Recap. Good faith is honesty in fact plus reasonable commercial standards of fair dealing. It cannot be disclaimed, but standards may be set if not manifestly unreasonable. It is not fiduciary, it is not a claim of its own, and it cannot override express terms."
       },
       {
        "id": "s15",
@@ -962,8 +946,8 @@
       },
       {
        "id": "s16",
-       "ask": "What did the trial court find on remand in Market Street?",
-       "answer": "That Orenstein knew the Trust was overlooking paragraph 34 and kept sending ambiguous letters, so there was bad faith and no specific performance.",
+       "ask": "Does the § 1-304 duty of good faith govern contract negotiations?",
+       "answer": "No. It governs performance and enforcement. Before contracting, a party may generally use superior knowledge.",
        "pause": 10
       },
       {
@@ -1197,7 +1181,7 @@
       },
       {
        "id": "s6",
-       "ask": "In Daitom, what filled the gap after the conflicting terms were knocked out?",
+       "ask": "Under the knock-out rule, what fills the gap when conflicting limitation terms drop out?",
        "answer": "The four-year statute of limitations in § 2-725.",
        "pause": 8
       },
@@ -1221,8 +1205,8 @@
       },
       {
        "id": "s10",
-       "ask": "In Market Street, was good faith a fiduciary duty?",
-       "answer": "No. It lies between a fiduciary duty and merely avoiding fraud. You may not deliberately exploit your partner's oversight about its contract rights after contracting.",
+       "ask": "Is good faith in performance a fiduciary duty?",
+       "answer": "No. It is honesty in fact plus reasonable commercial standards of fair dealing, well short of a fiduciary's duties.",
        "pause": 10
       },
       {
@@ -1309,8 +1293,8 @@
       },
       {
        "id": "s9",
-       "ask": "What sank Casazza's part-performance argument?",
-       "answer": "Accepting the navigation software was not accepting the boat; they were not one commercial unit.",
+       "ask": "Why doesn't paying for a separate add-on make an oral deal for the main item enforceable?",
+       "answer": "Part performance reaches only the goods paid for and accepted, and the add-on and the main item aren't one commercial unit.",
        "pause": 8
       },
       {
@@ -1321,8 +1305,8 @@
       },
       {
        "id": "s11",
-       "ask": "What is the rule from Market Street?",
-       "answer": "After contracting, deliberately exploiting your partner's oversight about its contract rights, when you could correct it at no cost, is bad faith.",
+       "ask": "What may good faith never do to an express term?",
+       "answer": "Contradict it. Good faith is a lens for interpreting and performing the contract, not a way to rewrite it.",
        "pause": 10
       },
       {
@@ -2524,7 +2508,7 @@
       },
       {
        "id": "s14",
-       "ask": "From Day 1: in Daitom, what was the knock-out rule's source?",
+       "ask": "From Day 1: what is the knock-out rule's source?",
        "answer": "Comment 6 to § 2-207.",
        "pause": 6
       },
@@ -5326,8 +5310,8 @@
       },
       {
        "id": "s14",
-       "ask": "From Day 1: in Casazza, did promissory estoppel save the buyer?",
-       "answer": "No. His reliance wasn't the kind that makes refusal a fraud.",
+       "ask": "From Day 1: which § 2-201 exception is limited to merchants?",
+       "answer": "The merchant's confirmation, § 2-201(2), with no written objection within 10 days.",
        "pause": 6
       },
       {
@@ -5771,7 +5755,7 @@
       },
       {
        "id": "s9",
-       "say": "One housekeeping note: casebook pages 313 to 325, on risk of loss after a seller's breach, the statute of limitations, Mydlach, and Problems 7-29 and 7-30, are not assigned. The outline gives only the short limitations rule, and so do we."
+       "say": "One housekeeping note: casebook pages 313 to 325, on risk of loss after a seller's breach and the statute of limitations, with Problems 7-29 and 7-30, are not assigned. The outline gives only the short limitations rule, and so do we."
       },
       {
        "id": "s10",
@@ -6397,15 +6381,15 @@
       },
       {
        "id": "s4",
-       "say": "Section 2-207, three questions. Is there a contract despite the deviation: an expression of acceptance not expressly conditional? Which terms: additional terms are proposals; between merchants they come in unless the offer limits acceptance, they materially alter, or there's objection; different terms knock out, Daitom. If the writings fail, does conduct create a contract: terms agreed in writing plus gap fillers."
+       "say": "Section 2-207, three questions. Is there a contract despite the deviation: an expression of acceptance not expressly conditional? Which terms: additional terms are proposals; between merchants they come in unless the offer limits acceptance, they materially alter, or there's objection; different terms knock out. If the writings fail, does conduct create a contract: terms agreed in writing plus gap fillers."
       },
       {
        "id": "s5",
-       "say": "Section 2-201. Five hundred dollars or more; a record indicating a contract, signed by the party to be charged; enforceable only to the quantity shown. Four exceptions: merchant's confirmation with no written objection in 10 days; specially manufactured goods with a substantial beginning; admission, to the quantity admitted; part performance, only for goods paid for and accepted, or received and accepted. Casazza: each is narrow, and estoppel doesn't help."
+       "say": "Section 2-201. Five hundred dollars or more; a record indicating a contract, signed by the party to be charged; enforceable only to the quantity shown. Four exceptions: merchant's confirmation with no written objection in 10 days; specially manufactured goods with a substantial beginning; admission, to the quantity admitted; part performance, only for goods paid for and accepted, or received and accepted. Each is narrow."
       },
       {
        "id": "s6",
-       "say": "Good faith and modification. Section 1-304: honesty in fact plus fair dealing; not independent; not disclaimable. Market Street: don't exploit your partner's oversight. Section 2-209: no consideration; good faith, Roth Steel; the statute of frauds as modified; NOM clauses enforceable; failed modification as waiver; retract waiver on notice unless reliance. Section 1-303: express terms, course of performance, course of dealing, usage of trade."
+       "say": "Good faith and modification. Section 1-304: honesty in fact plus fair dealing; not independent; not disclaimable. It can't override express terms. Section 2-209: no consideration; good faith, Roth Steel; the statute of frauds as modified; NOM clauses enforceable; failed modification as waiver; retract waiver on notice unless reliance. Section 1-303: express terms, course of performance, course of dealing, usage of trade."
       },
       {
        "id": "s7",
@@ -6545,14 +6529,14 @@
       },
       {
        "id": "s3",
-       "ask": "What does an offeree need to say to make an acceptance expressly conditional under Daitom?",
+       "ask": "What does an offeree need to say to make an acceptance expressly conditional?",
        "answer": "Clearly that it won't proceed unless its terms are accepted; boilerplate isn't enough.",
        "pause": 8
       },
       {
        "id": "s4",
-       "ask": "What did Casazza teach about reading papers together?",
-       "answer": "The signed paper must refer to the deal; the boat-software license didn't, so the typed terms couldn't be joined to it.",
+       "ask": "When can separate papers be read together to satisfy § 2-201?",
+       "answer": "When they are connected and the signed one refers to the deal. A signed paper that never mentions the sale can't be joined to unsigned terms.",
        "pause": 9
       },
       {

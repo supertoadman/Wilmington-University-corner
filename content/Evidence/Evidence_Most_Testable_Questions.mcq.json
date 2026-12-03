@@ -374,13 +374,13 @@
       ],
       "a": 2,
       "oe": [
-        "Under Mahlandt, Rule 801(d)(2) has no personal-knowledge requirement.",
-        "Mahlandt admitted statements made inside an organization. An opposing party's statement doesn't have to reach outsiders.",
-        "Correct. Rule 801(d)(2)(D) covers a statement by a party's employee on a matter within the scope of the relationship while it existed. Mahlandt requires no personal knowledge.",
+        "Rule 801(d)(2) has no personal-knowledge requirement.",
+        "Statements made inside an organization count. An opposing party's statement doesn't have to reach outsiders.",
+        "Correct. Rule 801(d)(2)(D) covers a statement by a party's employee on a matter within the scope of the relationship while it existed. No personal knowledge is required.",
         "Authority to speak is Rule 801(d)(2)(C). Rule 801(d)(2)(D) needs only the employment relationship and scope.",
         "Rule 803(6) requires a regular practice and a qualified foundation. An email isn't a business record just because a company kept it."
       ],
-      "e": "Rule 801(d)(2)(D) admits an employee's statement against the employer if it concerns a matter within the scope of employment and was made while employed. Personal knowledge isn't required (Mahlandt)."
+      "e": "Rule 801(d)(2)(D) admits an employee's statement against the employer if it concerns a matter within the scope of employment and was made while employed. Personal knowledge isn't required."
     },
     {
       "id": "1.16",
@@ -620,7 +620,7 @@
       "id": "1.26",
       "exam": 1,
       "area": "Lay and Expert Opinion",
-      "tag": "Rule 704(b) and Diaz",
+      "tag": "Rule 704(b): the defendant vs. people in general",
       "q": "Rivera is charged with knowingly importing heroin hidden in a car door. Her defense is that she didn't know it was there. A government agent testifies as an expert. Which testimony is barred by Rule 704(b)?",
       "o": [
         "\"Most couriers in loads of this size know they are carrying drugs.\"",
@@ -631,13 +631,13 @@
       ],
       "a": 2,
       "oe": [
-        "Diaz allows testimony about most people in the defendant's position. Rule 704(b) doesn't bar it.",
+        "Testimony about most people in the defendant's position isn't an opinion about Rivera herself. Rule 704(b) doesn't bar it.",
         "Concealment methods are general background, not an opinion on the defendant's mental state.",
         "Correct. Rule 704(b) bars an expert's opinion about whether the defendant had the mental state that is an element of the crime. This opinion is about Rivera herself.",
         "Value is outside Rule 704(b) altogether.",
-        "This describes organizations' practices in general and stops short of an opinion on Rivera's own state of mind, so Diaz allows it."
+        "This describes organizations' practices in general and stops short of an opinion on Rivera's own state of mind, so Rule 704(b) allows it."
       ],
-      "e": "Rule 704(b) bars an opinion that the defendant had or lacked the required mental state. Under Diaz, testimony about most people in the defendant's position is allowed."
+      "e": "Rule 704(b) bars an opinion that the defendant had or lacked the required mental state. Testimony about most people in the defendant's position is allowed."
     },
     {
       "id": "1.27",
@@ -1221,7 +1221,7 @@
       "id": "2.22",
       "exam": 2,
       "area": "Confrontation and Bruton",
-      "tag": "Bruton redaction: Gray and Samia",
+      "tag": "Bruton redaction: Gray and a neutral phrase",
       "q": "Ruiz and Beck are tried together. Beck, who won't testify, confessed to police. The confession will be read to the jury with a limiting instruction. Which version may be admitted against Beck without violating Ruiz's rights?",
       "o": [
         "\"Ruiz and I did the robbery.\"",
@@ -1236,9 +1236,9 @@
         "Gray holds that obvious redactions like \"deleted\" fall within Bruton as a class.",
         "A blank works the same way as \"deleted\" under Gray: it points directly at someone.",
         "This is directly accusatory. It identifies Ruiz as plainly as his name would.",
-        "Correct. Samia allows a natural neutral descriptor with a limiting instruction, since it isn't an obvious redaction that directly accuses the defendant."
+        "Correct. A natural neutral phrase, read with a limiting instruction, isn't an obvious redaction that directly accuses the defendant. Gray itself suggested that a phrase like “Me and a few other guys” would have been acceptable."
       ],
-      "e": "Bruton bars a nontestifying codefendant's facially incriminating confession at a joint trial. Removing all reference is fine (Richardson). Obvious blanks aren't (Gray). A natural neutral phrase is (Samia)."
+      "e": "Bruton bars a nontestifying codefendant's facially incriminating confession at a joint trial. Removing all reference is fine (Richardson). Obvious blanks aren't (Gray). A natural neutral phrase is."
     },
     {
       "id": "2.23",

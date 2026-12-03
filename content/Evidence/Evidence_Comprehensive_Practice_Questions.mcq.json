@@ -529,13 +529,13 @@
       "id": "1.22",
       "exam": 1,
       "area": "Confrontation, Bruton, and the Defense",
-      "tag": "Arbitrariness: Rock, Scheffer, Egelhoff, and Holmes",
+      "tag": "Arbitrariness: Rock, Chambers, Egelhoff, and Holmes",
       "q": "Each rule below was applied to exclude evidence offered by a criminal defendant. Which application is most likely to violate the defendant's constitutional right to present a defense?",
       "o": [
         "A per se rule barring hypnotically refreshed testimony, applied to keep the defendant from describing what she now remembers.",
         "A rule excluding third-party-guilt evidence that raises only a bare suspicion, applied to a vague rumor about another man.",
         "A statute making voluntary intoxication irrelevant to mental state, applied to exclude evidence that he was drunk.",
-        "A per se rule barring polygraph evidence, applied to exclude a favorable polygraph result the defendant offered.",
+        "The hearsay rule, applied to exclude an unsworn statement by an absent stranger that bears no sign of reliability.",
         "Rule 403, applied to exclude the defendant's fourth alibi witness as cumulative of the other three."
       ],
       "a": 0,
@@ -543,16 +543,16 @@
         "Correct. Under the arbitrariness test of Washington v. Texas, Rock, and Holmes, a rule is unconstitutional if it infringes a weighty interest of the accused and is arbitrary or disproportionate to its purposes. Rock v. Arkansas held that a per se bar on a defendant's own hypnotically refreshed testimony is arbitrary, because it excludes all of it without asking whether this testimony is reliable.",
         "Holmes v. South Carolina approved ordinary third-party-guilt rules that exclude evidence raising only a bare suspicion. What it struck down was judging the defense evidence solely by the strength of the prosecution's case.",
         "Montana v. Egelhoff upheld such a statute. A state may decide that voluntary intoxication is irrelevant to mental state, which makes the evidence immaterial rather than arbitrarily excluded.",
-        "United States v. Scheffer upheld a per se ban on polygraph evidence: given the scientific disagreement about its reliability, the ban is neither arbitrary nor disproportionate to its purposes.",
+        "Chambers involved hearsay with persuasive assurances of trustworthiness that was critical to the defense, and it disclaimed any lessening of the respect owed to the states' own evidence rules. Excluding unreliable hearsay is an ordinary, rational application of the rule.",
         "Holmes reaffirmed that rules like Rule 403, which exclude evidence whose probative value is outweighed by dangers such as needless cumulation, are well within constitutional limits."
       ],
-      "e": "A rule violates the right to present a defense if it infringes a weighty interest of the accused and is arbitrary or disproportionate to its purposes (Washington v. Texas; Rock v. Arkansas; Holmes). Per se polygraph bans (Scheffer), bare-suspicion rules, and Egelhoff-type statutes survive."
+      "e": "A rule violates the right to present a defense if it infringes a weighty interest of the accused and is arbitrary or disproportionate to its purposes (Washington v. Texas; Rock v. Arkansas; Holmes). Ordinary hearsay rulings against unreliable statements, bare-suspicion rules, and Egelhoff-type statutes survive."
     },
     {
       "id": "1.23",
       "exam": 1,
       "area": "Confrontation, Bruton, and the Defense",
-      "tag": "Bruton redaction: Gray and Samia",
+      "tag": "Bruton redaction: Gray and a neutral phrase",
       "q": "Ash and Bly are tried jointly for robbing a pharmacy. After his arrest, Ash gave police a written confession: “Bly and I planned it for a week. Bly had the gun; I drove.” Neither defendant will testify. Other evidence, including surveillance footage of a getaway car and phone records, connects Bly to Ash on the day of the robbery. The prosecution proposes to introduce Ash’s confession.\n\nWhich proposal is most likely constitutional as to Bly?",
       "o": [
         "Introduce it with Bly’s name replaced by “the other guy,” with a limiting instruction, even if other evidence suggests who that is.",
@@ -563,13 +563,13 @@
       ],
       "a": 0,
       "oe": [
-        "Correct. This is the neutral-substitution redaction approved in Samia.",
+        "Correct. A neutral substitute isn't an obvious redaction that points at Bly, and other evidence linking him doesn't change that (Richardson). Gray itself suggested that a phrase like “Me and a few other guys” would have been acceptable.",
         "Ash’s confession is an opposing-party statement only against Ash. Rule 801(d)(2)(A) does not make it admissible against Bly.",
         "Bruton held that a limiting instruction cannot cure a facially incriminating confession by a non-testifying co-defendant.",
         "The Supreme Court has rejected an interlocking-confession exception: a codefendant’s confession that names the defendant is not cured by the defendant’s own similar confession.",
         "Gray v. Maryland treats obvious deletions as equivalent to naming the defendant."
       ],
-      "e": "At a joint trial, admitting a non-testifying co-defendant’s confession that facially incriminates the defendant violates the Confrontation Clause, even with a limiting instruction. Bruton v. United States. A confession redacted to eliminate any reference to the defendant may be admitted with a limiting instruction (Richardson v. Marsh), but obvious redactions such as blanks or “deleted” are treated like unredacted confessions (Gray v. Maryland). A neutral substitute such as “the other person,” with a limiting instruction, is permissible even if other evidence links it to the defendant. Samia v. United States (2023)."
+      "e": "At a joint trial, admitting a non-testifying co-defendant’s confession that facially incriminates the defendant violates the Confrontation Clause, even with a limiting instruction. Bruton v. United States. A confession redacted to eliminate any reference to the defendant may be admitted with a limiting instruction (Richardson v. Marsh), but obvious redactions such as blanks or “deleted” are treated like unredacted confessions (Gray v. Maryland). A neutral substitute such as “the other person,” with a limiting instruction, is permissible even if other evidence links it to the defendant."
     },
     {
       "id": "1.24",
@@ -1196,7 +1196,7 @@
       "id": "2.21",
       "exam": 2,
       "area": "Hearsay Exceptions",
-      "tag": "Beech Aircraft and Rule 803(8) in a criminal case",
+      "tag": "Rule 803(8) in a criminal case: findings vs. police observations",
       "q": "Holt is prosecuted for setting fire to his own warehouse. The state fire marshal’s office, an agency authorized by statute to investigate fires, issued a report concluding after investigation that the fire “was most likely accidental, caused by faulty wiring in the east wall.” The same report records the observation of a police detective who toured the scene: “strong odor of gasoline near the loading door.”\n\nConsider two offers:\n(I) Holt offers the marshal’s conclusion that the fire was most likely accidental.\n(II) The prosecution offers the detective’s observation of a gasoline odor, as recorded in the report, without calling the detective.\n\nWhich is admissible under Rule 803(8)?",
       "o": [
         "I only.",
@@ -1211,7 +1211,7 @@
         "Rule 803(8) applies in criminal cases, subject to the law-enforcement exclusion and the against-the-government limit on findings.",
         "The police observation is excluded in a criminal case under 803(8)(A)(ii).",
         "This reverses the rule’s asymmetry.",
-        "Beech Aircraft held that conclusions and opinions based on a factual investigation are within “factual findings.”"
+        "Conclusions and opinions based on a factual investigation are within “factual findings.”"
       ],
       "e": "A public record setting out factual findings from a legally authorized investigation is admissible in a civil case or against the government in a criminal case. FRE 803(8)(A)(iii). Matters observed by law-enforcement personnel are excluded in criminal cases. FRE 803(8)(A)(ii). In either case, the opponent may show that the source of information or other circumstances indicate a lack of trustworthiness. FRE 803(8)(B)."
     },
@@ -1395,9 +1395,9 @@
         "The privilege protects only communications made to facilitate professional legal services. A lawyer acting as a broker, lobbyist, or business agent isn't providing legal services, so his license doesn't matter.",
         "Confidentiality is necessary but not sufficient. The communication must also be made to obtain legal services from the lawyer in that capacity.",
         "Cruz's emails are communications, and if they had been made to get legal advice, the privilege would protect them even though the mold itself could be proved another way. The problem is the purpose, not the subject.",
-        "Correct. One of the privilege's common elements is that the communication be made to obtain professional legal services. Corwin was hired to sell the property and earn a commission; another firm did the legal work. As in People v. Gionis, the question is whether the lawyer was consulted in his professional capacity, and here he wasn't."
+        "Correct. One of the privilege's common elements is that the communication be made to obtain professional legal services. Corwin was hired to sell the property and earn a commission; another firm did the legal work. The question is whether the lawyer was consulted in his professional capacity, and here he wasn't."
       ],
-      "e": "The lawyer-client privilege protects only confidential communications made to obtain professional legal services. A lawyer acting as a business agent, broker, or friend isn't acting in a professional capacity (People v. Gionis)."
+      "e": "The lawyer-client privilege protects only confidential communications made to obtain professional legal services. A lawyer acting as a business agent, broker, or friend isn't acting in a professional capacity."
     },
     {
       "id": "2.30",
@@ -2473,12 +2473,12 @@
       "a": 3,
       "oe": [
         "Rule 804(b)(3) requires an unavailable declarant and a statement against the declarant's own interest when made. Neither applies, and no exception is needed for an opposing party's statement.",
-        "The personal-knowledge requirement applies to declarants whose statements come in under the Rule 803 and 804 exceptions. An opposing party's statement, including an agent's, need not rest on personal knowledge (Advisory Committee Note to Rule 801(d)(2); Mahlandt).",
+        "The personal-knowledge requirement applies to declarants whose statements come in under the Rule 803 and 804 exceptions. An opposing party's statement, including an agent's, need not rest on personal knowledge (Advisory Committee Note to Rule 801(d)(2)).",
         "Nothing in the rules separates the apology from the description. The whole statement is the daycare's under Rule 801(d)(2)(D), and Rule 409 covers only offers to pay medical expenses.",
-        "Correct. Under Rule 801(d)(2)(D), a statement by a party's employee on a matter within the scope of that relationship, made while it existed, is admissible against the party. Telling a parent how a child was hurt is within a daycare director's job, and Mahlandt holds such statements need not be based on personal knowledge.",
+        "Correct. Under Rule 801(d)(2)(D), a statement by a party's employee on a matter within the scope of that relationship, made while it existed, is admissible against the party. Telling a parent how a child was hurt is within a daycare director's job, and such statements need not be based on personal knowledge.",
         "That describes Rule 801(d)(2)(C). Rule 801(d)(2)(D) separately admits an employee's statements on matters within the scope of employment, whether or not the employer authorized that particular statement."
       ],
-      "e": "Rule 801(d)(2)(D) admits against a party its agent's or employee's statement on a matter within the scope of that relationship while it existed. Opposing-party statements need not rest on the declarant's personal knowledge (Mahlandt)."
+      "e": "Rule 801(d)(2)(D) admits against a party its agent's or employee's statement on a matter within the scope of that relationship while it existed. Opposing-party statements need not rest on the declarant's personal knowledge."
     },
     {
       "id": "4.17",
@@ -2634,7 +2634,7 @@
       "a": 3,
       "oe": [
         "Bruton's concern is a jury that can't follow instructions. Before a judge alone, courts presume the evidence will be considered only against its maker.",
-        "Redaction under Richardson, Gray, and Samia addresses a jury's inability to ignore the confession. It isn't required when a judge is the factfinder.",
+        "Redaction under Richardson and Gray addresses a jury's inability to ignore the confession. It isn't required when a judge is the factfinder.",
         "The rules of evidence apply in federal bench trials (Rule 1101), and Kim's confession is admissible only against Kim (Rule 801(d)(2)(A)). Against Fenn it is testimonial hearsay he can't cross-examine.",
         "Correct. Bruton rests on the risk that a jury can't follow a limiting instruction. Judges are presumed able to keep evidence in separate boxes, so a bench trial is one of the prosecution's options for using a codefendant's confession, as long as the defendant voluntarily waives a jury.",
         "Hearing evidence admissible against one defendant doesn't disqualify a judge from deciding the other's case. Judges routinely hear evidence and then disregard it."
@@ -3294,7 +3294,7 @@
       "o": [
         "There is no violation, because the jury must link the description to Tate through evidence outside the confession.",
         "There is a Bruton violation only if the prosecutor points out the tattoo in closing argument.",
-        "There is no violation, because Samia permits replacing a defendant's name with a neutral descriptor.",
+        "There is no violation, because replacing a defendant's name with a descriptor is enough redaction.",
         "There is a Bruton violation, because the description identifies Tate as clearly as his name would.",
         "There is no violation, because Burke's confession stops being testimonial once it has been redacted."
       ],
@@ -3302,11 +3302,11 @@
       "oe": [
         "Richardson's linkage exception covers confessions that become incriminating only through other trial evidence. Here the jury needs nothing but a glance at the defendant; the confession itself does the identifying.",
         "The violation lies in admitting the confession, not in how the prosecutor argues it. Stressing the tattoo in closing would make things worse, but it isn't required.",
-        "Samia approved a neutral reference like “the other person,” which doesn't itself point to the defendant. A unique physical description that fits only Tate isn't neutral; it names him in all but name.",
+        "A neutral reference like “the other person” may be enough, because it doesn't itself point to the defendant. A unique physical description that fits only Tate isn't neutral; it names him in all but name.",
         "Correct. Bruton bars a nontestifying codefendant's confession that facially incriminates the defendant. A description that fits only Tate, like the unique description in Harrington v. California, incriminates him as directly as his name. The error may still be harmless if the other evidence is overwhelming.",
         "Redaction doesn't change whether a statement is testimonial. A confession to police is testimonial, and that is why Bruton applies."
       ],
-      "e": "Bruton bars a nontestifying codefendant's confession that facially incriminates the defendant. Removing the name isn't enough if a unique description identifies him; a neutral reference may be enough (Samia), and a confession that incriminates only through linkage to other evidence is allowed (Richardson)."
+      "e": "Bruton bars a nontestifying codefendant's confession that facially incriminates the defendant. Removing the name isn't enough if a unique description identifies him; a neutral reference may be enough, and a confession that incriminates only through linkage to other evidence is allowed (Richardson)."
     },
     {
       "id": "5.23",
@@ -3346,13 +3346,13 @@
       ],
       "a": 3,
       "oe": [
-        "Testimony about general patterns, without an opinion about this defendant's mental state, is allowed. Diaz v. United States held that Rule 704(b) bars only opinions about whether the particular defendant had the required mental state.",
+        "Testimony about general patterns, without an opinion about this defendant's mental state, is allowed. Rule 704(b) bars only opinions about whether the particular defendant had the required mental state.",
         "The yield of the tablets is a technical fact about chemistry, not an opinion about what Hollis intended.",
         "Explaining what the ingredients are and how they combine is classic expert testimony that helps the jury. It leaves the inference about intent to the jurors.",
         "Correct. Rule 704(b) provides that in a criminal case an expert must not state an opinion about whether the defendant had a mental state that is an element of the crime. Intent to manufacture is an element. The permissible version explains the recipe and leaves intent to the jury.",
         "Explaining how one ingredient is used in the process is background the jury needs. It says nothing about Hollis's mental state."
       ],
-      "e": "Rule 704(b) bars an expert in a criminal case from stating an opinion about whether the defendant had a mental state that is an element of the crime or a defense. Under Diaz, the expert may still give general testimony, such as patterns typical of a crime, and leave the inference to the jury."
+      "e": "Rule 704(b) bars an expert in a criminal case from stating an opinion about whether the defendant had a mental state that is an element of the crime or a defense. The expert may still give general testimony, such as patterns typical of a crime, and leave the inference to the jury."
     },
     {
       "id": "5.25",

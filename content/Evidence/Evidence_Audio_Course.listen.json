@@ -387,7 +387,7 @@
        "say": "The only exemption from 403: crimen falsi convictions under Rule 609(a)(2), crimes of dishonesty or false statement used to impeach. Those must be admitted with no balancing at all."
       },
       {
-       "say": "Now the flight chain from the slides, the four-link Myers chain. Evidence of flight works only if each link holds. Link one: behavior to flight. Did he really flee? Link two: flight to consciousness of guilt. Link three: consciousness of guilt to consciousness of guilt of the crime charged. Link four: to actual guilt. Each can fail. Race may weaken link two. The outline cites Gonzales Rose, and Commonwealth v. Warren, Massachusetts 2016, which said flight by Black men in Boston is not necessarily probative of guilt. And explaining flight can trap a defendant into revealing a prior record, as in Cutchall, or an uncharged crime, like Johnson's marijuana."
+       "say": "Now the four-link flight chain from the slides. Evidence of flight works only if each link holds. Link one: behavior to flight. Did he really flee? Link two: flight to consciousness of guilt. Link three: consciousness of guilt to consciousness of guilt of the crime charged. Link four: to actual guilt. Each can fail. Race may weaken link two. The outline cites Gonzales Rose, and Commonwealth v. Warren, Massachusetts 2016, which said flight by Black men in Boston is not necessarily probative of guilt. And explaining flight can trap a defendant into revealing a prior record, as in Cutchall, or an uncharged crime, like Johnson's marijuana."
       },
       {
        "say": "The slides' 403 exercises. The Godfather Part Two Pentangeli clip: mob associations versus Stone's deliberate allusion. Chauvin's computer animation: lifelike persuasion versus being less dramatic than the real video, and authentication may be the better objection. And spark-of-life photos showing a homicide victim alive: Minnesota allows them to humanize victims."
@@ -823,7 +823,7 @@
        "pause": 8
       },
       {
-       "ask": "Name the four links in the Myers flight chain.",
+       "ask": "Name the four links in the flight chain.",
        "answer": "Behavior to flight; flight to consciousness of guilt; to consciousness of guilt of the crime charged; to actual guilt.",
        "pause": 8
       },
@@ -2032,7 +2032,7 @@
      "minutes": 8,
      "segments": [
       {
-       "say": "Roadmap. The five kinds of opposing-party statements, the bootstrapping rule, the 2024 successor sentence, no personal knowledge requirement, adoption by silence and the Miranda cases, and Mahlandt."
+       "say": "Roadmap. The five kinds of opposing-party statements, the bootstrapping rule, the 2024 successor sentence, no personal knowledge requirement, party-by-party admissibility, and adoption by silence and the Miranda cases."
       },
       {
        "say": "Plain English. Anything a party said can be used against that party. Plus statements the party adopted, authorized, or that its agents or coconspirators made."
@@ -2065,7 +2065,7 @@
        "say": "The successor sentence explained, from the 2024 Advisory Committee Note. A party who stands in the shoes of a declarant or the declarant's principal gets no better position on hearsay than they had. An estate suing on the decedent's claim takes the decedent's statements. So do an assignee, and a trustee pursuing the debtor's claims. But the sentence does not reach a statement made after the rights or obligations were transferred, or one admissible against an agent but not against the principal, such as one made after the employment ended."
       },
       {
-       "say": "Nuances. No personal knowledge requirement, and no against-interest requirement. That is Mahlandt. Opinions are fine. The justification is the adversary system: a party cannot complain she was unable to cross-examine herself."
+       "say": "Nuances. No personal knowledge requirement, and no against-interest requirement. Opinions are fine. The justification is the adversary system: a party cannot complain she was unable to cross-examine herself."
       },
       {
        "say": "Adoption by silence. Four elements, all required. One, the party heard and understood the statement. Two, the party was free to respond. Three, the circumstances naturally called for a denial. Four, the party did not deny."
@@ -2077,10 +2077,10 @@
        "say": "Related Week 7 reading. Statements taken in violation of Miranda, Harris v. New York, 1971, or of the Sixth Amendment right to counsel, Kansas v. Ventris, 2009, may impeach a testifying defendant, even though they are inadmissible substantively. And post-Miranda silence may not be used as substantive evidence either, such as to prove sanity: Wainwright v. Greenfield, 1986."
       },
       {
-       "say": "The case. Mahlandt v. Wild Canid Survival and Research Center, Eighth Circuit, 1978. No one saw how a child was hurt near a chained wolf named Sophie. Poos, the Center's director of education, left a note saying Sophie bit a child, and told the president so. Board minutes later referred to the incident of Sophie biting the child."
+       "say": "Admissibility is party by party. Say a club's assistant manager, who didn't see an accident, leaves the owner a note saying a machine threw a member, and the board's minutes later discuss the incident. The note comes in against the assistant manager under A, and against the club under D, as an employee's statement within the scope of the job, even without personal knowledge."
       },
       {
-       "say": "Held: personal knowledge is not required under 801(d)(2). Poos's statements came in against Poos under A, and against the Center under D, as an agent's statements within the scope of his employment. The board minutes came in against the Center, but not against Poos. Why it matters: admissibility under 801(d)(2) is party-specific. And statements within an organization, like a note to the boss, count."
+       "say": "The minutes are the club's own statement, so they come in against the club but not against the assistant manager, who neither made nor adopted them. And statements made inside an organization, like a note to the boss, count."
       },
       {
        "ask": "The defendant's truck driver, while on the job, tells a police officer at the scene, I was going too fast. Admissible against the trucking company?",
@@ -2111,7 +2111,7 @@
        "say": "Traps. One: 801(d)(2) statements must be offered against the party who made them. You cannot offer your own statement. Two: no personal knowledge or against-interest requirement. Three: the statement alone cannot establish authority, agency, or conspiracy. Four: agency statements must be made while the relationship existed. Five: Doyle bars post-Miranda silence."
       },
       {
-       "say": "Recap. 801(d)(2): A party's own statement; B adopted; C authorized; D agent or employee within scope while employed; E coconspirator during and in furtherance. The statement is considered but not sufficient alone. 2024: successors take the declarant's statements. Mahlandt: no personal knowledge needed; admissibility is party-specific."
+       "say": "Recap. 801(d)(2): A party's own statement; B adopted; C authorized; D agent or employee within scope while employed; E coconspirator during and in furtherance. The statement is considered but not sufficient alone. 2024: successors take the declarant's statements. No personal knowledge needed, and admissibility is party-specific."
       },
       {
        "ask": "Name the five types of opposing-party statements.",
@@ -2124,8 +2124,8 @@
        "pause": 8
       },
       {
-       "ask": "In Mahlandt, against whom were the board minutes admissible?",
-       "answer": "Against the Center, but not against Poos.",
+       "ask": "A company's board minutes say its employee caused an accident. Against whom are the minutes admissible?",
+       "answer": "Against the company, which made them, but not against the employee, unless he adopted them.",
        "pause": 8
       }
      ]
@@ -2615,7 +2615,7 @@
      "minutes": 7,
      "segments": [
       {
-       "say": "Roadmap. The business-records exception's five elements, absence of entries, public records and their criminal-case limits, absence of a public record, then Palmer v. Hoffman, Johnson v. Lutz, and Beech Aircraft."
+       "say": "Roadmap. The business-records exception's five elements, absence of entries, public records and their criminal-case limits, absence of a public record, then Palmer v. Hoffman and Johnson v. Lutz."
       },
       {
        "say": "803(6), records of a regularly conducted activity. Five elements, all required. A: the record was made at or near the time by, or from information transmitted by, someone with knowledge. B: it was kept in the course of a regularly conducted activity of a business, organization, occupation, or calling. C: making the record was a regular practice of that activity. D: all these conditions are shown by the testimony of the custodian or another qualified witness, or by a certification complying with Rule 902(11) or 902(12). E: the opponent does not show that the source of information or the method or circumstances of preparation indicate a lack of trustworthiness. Since 2014, that is the opponent's burden."
@@ -2645,10 +2645,7 @@
        "say": "Held: excluded. The business-records statute covers statements only by people under a business duty to report, and the bystander had none. Why it matters: each layer needs its own exception under 805. The informant must be part of the business."
       },
       {
-       "say": "Beech Aircraft Corp. v. Rainey, 1988, supplemental reading. After a Navy training plane crashed, killing both pilots, a JAG investigation report concluded the most probable cause was pilot error."
-      },
-      {
-       "say": "Held: 803(8)'s factual findings include opinions and conclusions based on a factual investigation, subject to the rule's trustworthiness check. The syllabus skips it, but the Class 14 and 15 slides mention it."
+       "say": "Findings include opinions. Under 803(8)(A)(iii), factual findings include opinions and conclusions based on a factual investigation, such as an agency report concluding that pilot error was the most probable cause of a crash. The opponent can still show untrustworthiness."
       },
       {
        "ask": "A hospital record says the patient told the nurse, I fell off a ladder. Admissible for the cause of injury?",
@@ -2671,10 +2668,10 @@
        "pause": 8
       },
       {
-       "say": "Traps. One: the opponent bears the untrustworthiness burden since 2014. Two: every person in the chain must have a business duty, or the outsider's layer needs its own exception. Three: 803(8)(A)(ii)'s law-enforcement bar and (A)(iii)'s against-the-government limit in criminal cases. Four: findings include opinions and conclusions under Beech."
+       "say": "Traps. One: the opponent bears the untrustworthiness burden since 2014. Two: every person in the chain must have a business duty, or the outsider's layer needs its own exception. Three: 803(8)(A)(ii)'s law-enforcement bar and (A)(iii)'s against-the-government limit in criminal cases. Four: findings include opinions and conclusions."
       },
       {
-       "say": "Recap. 803(6): at or near the time by someone with knowledge; regular course; regular practice; shown by custodian or certification; opponent fails to show untrustworthiness. 803(8): office activities; matters observed under duty, minus law enforcement in criminal cases; factual findings in civil cases or against the government. Palmer, Johnson v. Lutz, Beech Aircraft."
+       "say": "Recap. 803(6): at or near the time by someone with knowledge; regular course; regular practice; shown by custodian or certification; opponent fails to show untrustworthiness. 803(8): office activities; matters observed under duty, minus law enforcement in criminal cases; factual findings in civil cases or against the government. Palmer and Johnson v. Lutz."
       },
       {
        "ask": "List the five elements of 803(6).",
@@ -3226,7 +3223,7 @@
      "minutes": 6,
      "segments": [
       {
-       "say": "Roadmap. The Bruton rule, its limits, the prosecutors' seven options, redaction under Richardson, Gray, and Samia, and harmless error."
+       "say": "Roadmap. The Bruton rule, its limits, the prosecutors' seven options, redaction under Richardson and Gray, and harmless error."
       },
       {
        "say": "The rule. Bruton v. United States, 1968. At a joint trial, admitting a nontestifying codefendant's confession that facially incriminates the defendant violates the Confrontation Clause, even with a clear limiting instruction. Two limits. The statement must be inadmissible against the defendant, from footnote 3. And, after Crawford, it must be testimonial."
@@ -3250,10 +3247,7 @@
        "say": "Gray v. Maryland, 1998. Bell's confession was read with the word deleted in place of Gray's name. Me, deleted, deleted, and a few other guys. Then the prosecutor asked whether police arrested Gray after the confession. Held, by Justice Breyer, five to four: obvious redactions fall within Bruton as a class. Jurors will infer the blank is the defendant, the blank draws attention, and it points directly at someone. Justice Scalia dissented: it was not facially incriminating. The test from Gray: ask whether the redacted statement would point at the defendant even were the confession the very first item introduced at trial."
       },
       {
-       "say": "Samia v. United States, 2023, supplemental reading. A nontestifying codefendant's confession was introduced with the defendant's name replaced by a neutral descriptor, the other person he was with, with a limiting instruction. Held, by Justice Thomas, six to three: no Confrontation Clause violation. Gray is limited to obvious redactions that are directly accusatory. Justice Kagan dissented: form over substance."
-      },
-      {
-       "say": "So: removing all reference, permitted, per Richardson. An obvious blank, deleted, or a symbol, not permitted, per Gray. A natural neutral phrase like the other person, permitted, per Samia. And harmless-error review applies, per Harrington."
+       "say": "So: removing all reference, permitted, per Richardson. An obvious blank, deleted, or a symbol, not permitted, per Gray. A natural neutral phrase like the other person, permitted, because it is not an obvious redaction. Gray itself suggested that me and a few other guys would have worked. And harmless-error review applies, per Harrington."
       },
       {
        "ask": "At a joint trial, a nontestifying codefendant's stationhouse confession says, Joe and I did the robbery. The jury is told to consider it only against the codefendant. Valid?",
@@ -3267,7 +3261,7 @@
       },
       {
        "ask": "Redacted to say, me and another guy I was with did the robbery. Valid?",
-       "answer": "Yes, under Samia, with a limiting instruction. A natural neutral descriptor is permitted.",
+       "answer": "Yes, with a limiting instruction. A natural neutral descriptor is not an obvious redaction.",
        "pause": 8
       },
       {
@@ -3276,7 +3270,7 @@
        "pause": 8
       },
       {
-       "say": "Recap. Bruton: a nontestifying codefendant's facially incriminating confession at a joint trial violates confrontation despite an instruction; it must be inadmissible against the defendant and testimonial. Seven options: sever, separate juries, codefendant testifies, prior cross-examined testimony, redact, bench trial, statement admissible against both. Richardson: full redaction is fine. Gray: obvious blanks are not. Samia: neutral descriptors are fine."
+       "say": "Recap. Bruton: a nontestifying codefendant's facially incriminating confession at a joint trial violates confrontation despite an instruction; it must be inadmissible against the defendant and testimonial. Seven options: sever, separate juries, codefendant testifies, prior cross-examined testimony, redact, bench trial, statement admissible against both. Richardson: full redaction is fine. Gray: obvious blanks are not. Natural neutral phrases are fine."
       },
       {
        "ask": "Name the seven prosecution options.",
@@ -3325,7 +3319,7 @@
        "say": "Held: reversed, by Justice Alito, unanimous. Judging defense evidence only by the strength of the prosecution's case is arbitrary and denies a meaningful opportunity to present a complete defense. But ordinary rules excluding third-party-guilt evidence that raises only a bare suspicion remain valid."
       },
       {
-       "say": "Why Holmes matters. It's on the arbitrariness line with Washington v. Texas and Rock. Contrast Scheffer, where a per se polygraph ban was upheld, and Egelhoff, where the voluntary-intoxication statute was upheld."
+       "say": "Why Holmes matters. It's on the arbitrariness line with Washington v. Texas and Rock. Contrast Egelhoff, where the voluntary-intoxication statute was upheld."
       },
       {
        "ask": "A state court excludes a defense witness's testimony about a third party's reliable, corroborated confession under a mechanically applied hearsay rule, and also bars cross of the confessor. Which case?",
@@ -3339,11 +3333,11 @@
       },
       {
        "ask": "Can a defendant always present any evidence he wants under Chambers?",
-       "answer": "No. He must still comply with established rules of evidence. Chambers announced no new principles, and rules like Scheffer's polygraph ban have been upheld.",
+       "answer": "No. He must still comply with established rules of evidence. Chambers announced no new principles.",
        "pause": 8
       },
       {
-       "say": "Recap. Crane: a meaningful opportunity to present a complete defense. Chambers: critical and trustworthy evidence cannot be excluded mechanistically. Arbitrariness line: Washington v. Texas, Rock, Holmes. Contrast Scheffer and Egelhoff."
+       "say": "Recap. Crane: a meaningful opportunity to present a complete defense. Chambers: critical and trustworthy evidence cannot be excluded mechanistically. Arbitrariness line: Washington v. Texas, Rock, Holmes. Contrast Egelhoff."
       },
       {
        "ask": "What two rulings combined in Chambers?",
@@ -3405,7 +3399,7 @@
      "minutes": 7,
      "segments": [
       {
-       "say": "Roadmap. Rule 702 as amended in 2023, Rule 704(a) and (b), the three limits on experts, and three cases: Hygh, Diaz, and Batangan."
+       "say": "Roadmap. Rule 702 as amended in 2023, Rule 704(a) and (b), the three limits on experts, and two cases: Hygh and Batangan."
       },
       {
        "say": "The exact rule. Rule 702, as amended 2023. A witness who is qualified as an expert by knowledge, skill, experience, training, or education may testify in the form of an opinion or otherwise if the proponent demonstrates to the court that it is more likely than not that four things are true. (a) the expert's scientific, technical, or other specialized knowledge will help the trier of fact to understand the evidence or to determine a fact in issue. (b) the testimony is based on sufficient facts or data. (c) the testimony is the product of reliable principles and methods. (d) the expert's opinion reflects a reliable application of the principles and methods to the facts of the case."
@@ -3417,7 +3411,7 @@
        "say": "Qualification is topic-specific, and experience can qualify. Helpfulness fails on matters of common knowledge, such as whether Match and Macho sound alike. But not on technical ones, such as the slip resistance of wet tile, or how all-white ads communicate to Black viewers."
       },
       {
-       "say": "Three limits on experts. One, they may not instruct on the law or tell the jury what result to reach, per Hygh. Two, they may not opine on a criminal defendant's own mens rea, per 704(b), though Diaz v. United States, 2024, allows opinions about most people in the defendant's position. Three, they may not vouch for a witness's credibility, though they may explain behavior that seems inconsistent with abuse, per Batangan and Nimely."
+       "say": "Three limits on experts. One, they may not instruct on the law or tell the jury what result to reach, per Hygh. Two, they may not opine on a criminal defendant's own mens rea, per 704(b), though opinions about most people in the defendant's position are allowed. Three, they may not vouch for a witness's credibility, though they may explain behavior that seems inconsistent with abuse, per Batangan and Nimely."
       },
       {
        "say": "Hygh v. Jacobs, Second Circuit, 1992. An excessive-force suit. The plaintiff's police-practices expert said a flashlight blow to the head was deadly physical force that was not justified, not warranted, and totally improper, and he defined deadly force himself."
@@ -3426,7 +3420,7 @@
        "say": "Held: expert testimony stating legal conclusions must be excluded. It instructs the jury on law and tells it what result to reach. Harmless here. The Class 19 slide misprints the cite as 916 F.2d; it's 961. Why it matters: 704(a) does not admit opinions that merely announce the verdict."
       },
       {
-       "say": "Diaz v. United States, 2024, supplemental reading. A drug-courier prosecution. A government expert testified that most couriers know they are carrying drugs. Held: Rule 704(b) bars only an opinion about whether the particular defendant had the required mental state. Testimony about most people in the defendant's position is allowed. Compare Problem 9.10: an opinion that this defendant's purchases showed intent to manufacture is barred."
+       "say": "Where 704(b) draws the line. In a drug-courier prosecution, an expert may say that most couriers know they are carrying drugs, because that is not an opinion about this defendant. An opinion that this defendant knew is barred. Compare Problem 9.10: an opinion that this defendant's purchases showed intent to manufacture is barred."
       },
       {
        "say": "State v. Batangan, Hawaii, 1990. A psychologist who met a child complainant once implicitly told the jury she was truthful and had been abused. Held: inadmissible. Jurors judge credibility. An expert may explain seemingly bizarre behavior, such as delayed reporting and recantation, but may not give a conclusory opinion that abuse occurred or that the child is believable. Why it matters: it's the line between behavioral context and vouching."
@@ -3441,7 +3435,7 @@
       },
       {
        "ask": "A government expert testifies, couriers carrying this quantity almost always know what they are carrying. Allowed?",
-       "answer": "Yes, under Diaz. It is about most people in the defendant's position, not this defendant.",
+       "answer": "Yes. It is about most people in the defendant's position, not this defendant.",
        "pause": 8
       },
       {
@@ -3455,7 +3449,7 @@
        "pause": 8
       },
       {
-       "say": "Recap. 702: qualified, and more likely than not: helpful, sufficient facts or data, reliable methods, reliable application. 704(a): ultimate issues are fine. 704(b): no opinion on a criminal defendant's mental state element. Hygh: no legal conclusions. Diaz: most people is fine. Batangan: no vouching."
+       "say": "Recap. 702: qualified, and more likely than not: helpful, sufficient facts or data, reliable methods, reliable application. 704(a): ultimate issues are fine. 704(b): no opinion on a criminal defendant's mental state element. Hygh: no legal conclusions. 704(b): most people is fine. Batangan: no vouching."
       },
       {
        "ask": "List 702's four requirements after qualification.",
@@ -3614,7 +3608,7 @@
        "say": "The 2023 Advisory Committee Note. Decisions treating the sufficiency of an expert's basis, or the application of the method, as questions of weight are, quote, an incorrect application of Rules 702 and 104(a). Once the court finds the requirements met, remaining attacks go to weight, such as an expert who has not read every study. The proponent need not prove the expert correct, only reliable. Experts on contested facts may both testify, because the jury resolves the facts. The test is help, not appreciably help. Forensic experts should avoid claims of absolute certainty for a subjective method, and the judge should, where possible, receive an error-rate estimate. Fisher, 2022, predates the amendment."
       },
       {
-       "say": "Forensic sciences. Under Frye, handwriting, fingerprint, fiber, and ballistics evidence passed easily, because the relevant community was the practitioners. The 2009 National Academy of Sciences report found that, apart from nuclear DNA, most fields lack standardized protocols, error rates, and criteria for a match. The 2016 PCAST report, from the President's Council of Advisors on Science and Technology, required empirical error rates for foundational validity, which maps to 702(c), and examiner proficiency for validity as applied, which maps to 702(d). It found bitemarks not valid and firearms short of validity. Courts usually admit forensic testimony with limits, no claims of certainty or a zero error rate, and class associations like consistent with for hair and fiber, rather than exclude it. Though bitemark evidence is being pushed out. Polygraph evidence is still excluded almost everywhere, and United States v. Scheffer upheld a per se ban."
+       "say": "Forensic sciences. Under Frye, handwriting, fingerprint, fiber, and ballistics evidence passed easily, because the relevant community was the practitioners. The 2009 National Academy of Sciences report found that, apart from nuclear DNA, most fields lack standardized protocols, error rates, and criteria for a match. The 2016 PCAST report, from the President's Council of Advisors on Science and Technology, required empirical error rates for foundational validity, which maps to 702(c), and examiner proficiency for validity as applied, which maps to 702(d). It found bitemarks not valid and firearms short of validity. Courts usually admit forensic testimony with limits, no claims of certainty or a zero error rate, and class associations like consistent with for hair and fiber, rather than exclude it. Though bitemark evidence is being pushed out. Polygraph evidence is still excluded almost everywhere."
       },
       {
        "say": "The outline's expert steps, six. One, qualified for this opinion. Two, helpful, not a legal conclusion under Hygh, not vouching under Batangan and Guilbert, not a 704(b) mental-state opinion. Three, sufficient facts or data of a kind experts reasonably rely on under 703, not a conduit, and the reverse-403 test before the proponent discloses inadmissible bases. Four, reliable methods reliably applied: the Daubert factors as they fit, Kumho, Joiner's analytical gap, each shown by a preponderance. Five, 403. Six, in a criminal case, confrontation for basis evidence, under Smith v. Arizona."
@@ -3643,7 +3637,7 @@
        "say": "Traps. One: Frye is not the federal standard. Two: Daubert focuses on methodology, but Joiner says conclusions and methodology are not entirely distinct. Three: Kumho extends Daubert to all experts. Four: the proponent bears a preponderance burden on each element, decided by the judge. Five: review is for abuse of discretion."
       },
       {
-       "say": "Recap. Frye: general acceptance. Daubert: gatekeeping under 104(a), five factors, fit. Joiner: analytical gap and abuse-of-discretion review. Kumho: all experts. 2023: each element by a preponderance; basis and application are not just weight. NAS 2009 and PCAST 2016 on forensics. Scheffer: polygraph bans upheld."
+       "say": "Recap. Frye: general acceptance. Daubert: gatekeeping under 104(a), five factors, fit. Joiner: analytical gap and abuse-of-discretion review. Kumho: all experts. 2023: each element by a preponderance; basis and application are not just weight. NAS 2009 and PCAST 2016 on forensics. Polygraph evidence: still excluded almost everywhere."
       },
       {
        "ask": "What did the 2016 PCAST report find about bitemarks and firearms?",
@@ -3686,7 +3680,7 @@
        "pause": 8
       },
       {
-       "ask": "After Samia, is a neutral descriptor like the other person permissible?",
+       "ask": "In a redacted confession, is a neutral descriptor like the other person permissible?",
        "answer": "Yes, with a limiting instruction. Obvious blanks remain barred under Gray.",
        "pause": 8
       },
@@ -4074,11 +4068,11 @@
     },
     {
      "id": "ev-d5-e04",
-     "title": "The lawyer-client privilege: elements, Gionis, fees and identity",
+     "title": "The lawyer-client privilege: elements, professional capacity, fees and identity",
      "minutes": 4,
      "segments": [
       {
-       "say": "Roadmap. The four common elements, Upjohn's communications-not-facts rule, prospective clients, People v. Gionis, and fees and identity."
+       "say": "Roadmap. The four common elements, Upjohn's communications-not-facts rule, prospective clients, professional capacity, and fees and identity."
       },
       {
        "say": "The common elements, from proposed Rule 503. Four of them. One, the privilege is the client's, and only the client may waive it. Two, it protects communications made to facilitate professional legal services, not a lawyer acting as a friend, a lobbyist, or a business agent. Three, only confidential communications: the client intends confidentiality, and precautions bear on reasonableness. Four, only communications, not the underlying facts. That's Upjohn Co. v. United States, 1981, cited in Swidler, in Rakes, and in the Fisher note. A client cannot refuse to state a fact just because he told it to his lawyer."
@@ -4087,10 +4081,10 @@
        "say": "And prospective clients are covered, even if the lawyer declines the case."
       },
       {
-       "say": "People v. Gionis, California, 1995, a syllabus skip but in the outline. A lawyer friend made clear he would not represent Gionis in his divorce, then visited as a friend. Gionis said it would be easy to pay someone to take care of his wife. His wife was later attacked."
+       "say": "Professional capacity. Suppose a lawyer friend makes clear he will not represent a client in his divorce, then visits as a friend, and the client says something damaging about his wife."
       },
       {
-       "say": "Held: not privileged. Discussing legal matters with a lawyer is not enough. The client must consult the lawyer in his professional capacity, and statements made after the lawyer clearly refused to act are not privileged. The party claiming the privilege bears the burden. Why it matters: whether a consultation is professional is a question of fact."
+       "say": "Not privileged. Discussing legal matters with a lawyer is not enough. The client must consult the lawyer in his professional capacity, and statements made after the lawyer clearly refused to act are not privileged. The party claiming the privilege bears the burden, and whether a consultation is professional is a question of fact."
       },
       {
        "say": "Fees and identity. Neither the fee arrangement nor the client's identity is ordinarily privileged. They are facts, not confidential communications. The narrow exception applies only when revealing them would itself disclose a confidential communication. The example is the Baird case, where naming the clients would tie them to admissions about unpaid taxes."
@@ -4107,7 +4101,7 @@
       },
       {
        "ask": "The lawyer says, I won't represent you, and then they chat as friends about the case. Privileged?",
-       "answer": "No, under Gionis. After the lawyer clearly refused, the consultation was not professional.",
+       "answer": "No. After the lawyer clearly refused, the consultation was not professional.",
        "pause": 8
       },
       {
@@ -4116,7 +4110,7 @@
        "pause": 8
       },
       {
-       "say": "Recap. Four elements: the client holds it; professional legal services; confidential; communications, not facts. Prospective clients covered. Gionis: professional capacity required; the claimant bears the burden. Fees and identity are not privileged, except under Baird's narrow exception."
+       "say": "Recap. Four elements: the client holds it; professional legal services; confidential; communications, not facts. Prospective clients covered. Professional capacity required; the claimant bears the burden. Fees and identity are not privileged, except under Baird's narrow exception."
       },
       {
        "ask": "Who holds the lawyer-client privilege?",
@@ -4211,7 +4205,7 @@
      "minutes": 7,
      "segments": [
       {
-       "say": "Roadmap. Swidler and Berlin on death, Zolin on crime-fraud, the government-lawyer cases, Fisher and Doe on documents and the Fifth Amendment, and the privilege steps."
+       "say": "Roadmap. Swidler and Berlin on death, Zolin on crime-fraud, the government-lawyer split, documents and the Fifth Amendment, and the privilege steps."
       },
       {
        "say": "Swidler and Berlin v. United States, 1998. Deputy White House Counsel Vincent Foster consulted a lawyer, who took notes. Nine days later Foster died by suicide. The Independent Counsel subpoenaed the notes, and the D.C. Circuit allowed balancing after death in criminal cases."
@@ -4229,10 +4223,10 @@
        "say": "Why Zolin matters. It's the two-step crime-fraud procedure. Step one, the threshold showing to get in camera review. Step two, the court decides whether the exception applies. And the exception reaches advice sought for future wrongdoing. Past crimes stay protected."
       },
       {
-       "say": "Government lawyers. In re Grand Jury Investigation, the Rowland case, Second Circuit, 2005, a syllabus skip itself. It upheld the Connecticut governor's office's privilege for communications with its official counsel against a federal grand jury subpoena, refusing to abrogate it just because the investigation was criminal. The court acknowledged conflict with Ryan, from the Seventh Circuit, and tension with the Eighth and D.C. Circuits, the Lindsey case. Problem 12.9 asks who controls the privilege if a later governor waives over the ex-governor's objection. Rowland reserved the question. Compare Kitzhaber, Ninth Circuit, 2016."
+       "say": "Government lawyers. The circuits are split on whether a government office's privilege yields to a federal grand jury. The Second Circuit upheld a governor's office's privilege for communications with its official counsel, refusing to abrogate it just because the investigation was criminal, while the Seventh Circuit and others have limited it. Problem 12.9 asks who controls the privilege if a later governor waives over the ex-governor's objection."
       },
       {
-       "say": "Self-incrimination. Fisher v. United States, 1976, and United States v. Doe, 1984. Four points. One, the lawyer-client privilege protects communications, not underlying facts or preexisting documents just handed to a lawyer. Two, the client's Fifth Amendment privilege does not protect documents in the lawyer's hands, because the client is not the one compelled. Three, if the documents would have been protected in the client's hands, and were given to the lawyer in confidence to get legal advice, the lawyer-client privilege protects them in the lawyer's hands. Four, the Fifth Amendment protects only against compelled, testimonial self-incrimination."
+       "say": "Self-incrimination. Four points. One, the lawyer-client privilege protects communications, not underlying facts or preexisting documents just handed to a lawyer. Two, the client's Fifth Amendment privilege does not protect documents in the lawyer's hands, because the client is not the one compelled. Three, if the documents would have been protected in the client's hands, and were given to the lawyer in confidence to get legal advice, the lawyer-client privilege protects them in the lawyer's hands. Four, the Fifth Amendment protects only against compelled, testimonial self-incrimination."
       },
       {
        "say": "The outline's privilege steps, seven. One, which law governs under 501: state law for state-law claims in civil cases. Two, which privilege, and who holds it. Three, a communication, not a fact, confidential, made to obtain professional services. Four, waiver: voluntary disclosure by the holder, 502(b) for inadvertence, 502(a) for scope, 502(d) orders. Five, exceptions: crime-fraud under Zolin, and testamentary. Death does not end it, under Swidler. Six, identity and fees. Seven, no ad hoc balancing, under Jaffee."
@@ -4258,7 +4252,7 @@
        "pause": 8
       },
       {
-       "say": "Recap. Swidler: survives death, no balancing. Zolin: in camera review on a good-faith-belief showing; future wrongdoing only. Rowland: government lawyers' privilege upheld against a grand jury, a circuit split with Ryan and Lindsey. Fisher and Doe: four points on documents and the Fifth Amendment. Seven privilege steps."
+       "say": "Recap. Swidler: survives death, no balancing. Zolin: in camera review on a good-faith-belief showing; future wrongdoing only. Government lawyers: a circuit split on the privilege against a grand jury. Documents and the Fifth Amendment: four points. Seven privilege steps."
       },
       {
        "ask": "What three reasons did Swidler give for the privilege surviving death?",
@@ -4749,7 +4743,7 @@
        "pause": 8
       },
       {
-       "ask": "Mahlandt.",
+       "ask": "Opposing-party statements: personal knowledge, and against whom?",
        "answer": "No personal knowledge requirement under 801(d)(2), and admissibility is party-specific.",
        "pause": 8
       },
@@ -4789,8 +4783,8 @@
        "pause": 8
       },
       {
-       "ask": "Gray versus Samia.",
-       "answer": "Gray: obvious redactions like deleted violate Bruton. Samia: a natural neutral descriptor does not.",
+       "ask": "Gray versus a neutral phrase.",
+       "answer": "Gray: obvious redactions like deleted violate Bruton. A natural neutral phrase like the other person does not.",
        "pause": 8
       },
       {

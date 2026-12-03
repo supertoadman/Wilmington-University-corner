@@ -257,7 +257,7 @@
     {
       "id": "flight-chain",
       "topic": "Unfair Prejudice (403)",
-      "front": "What are the four links in the flight inference (Myers)?",
+      "front": "What are the four links in the flight inference?",
       "back": "Each link can fail:",
       "points": [
         "(1) behavior → flight;",
@@ -1064,7 +1064,7 @@
       "topic": "Opposing Party's Statements (801(d)(2))",
       "cite": "FRE 801(d)(2)",
       "front": "Must an opposing party's statement rest on personal knowledge or be against interest?",
-      "back": "No (Mahlandt), and opinions are fine. The justification is the adversary system: a party cannot complain she was unable to cross-examine herself."
+      "back": "No, and opinions are fine. The justification is the adversary system: a party cannot complain she was unable to cross-examine herself."
     },
     {
       "id": "adoption-by-silence",
@@ -1099,9 +1099,9 @@
     {
       "id": "mahlandt",
       "topic": "Opposing Party's Statements (801(d)(2))",
-      "cite": "Mahlandt",
+      "cite": "FRE 801(d)(2)",
       "front": "Against whom does an opposing party's statement come in?",
-      "back": "Only against the party it fits. An employee's statements came in against him under (A) and against his employer under (D), while the organization's minutes came in against the organization but not the employee (Mahlandt, 8th Cir. 1978).",
+      "back": "Only against the party it fits. An employee's own statement comes in against him under (A) and against his employer under (D), while an organization's own statement, such as its board minutes, comes in against the organization but not the employee.",
       "note": "Statements made within an organization count."
     },
 
@@ -1349,9 +1349,9 @@
     {
       "id": "beech-aircraft",
       "topic": "Exceptions Regardless of Availability (803)",
-      "cite": "Beech Aircraft v. Rainey",
+      "cite": "FRE 803(8)",
       "front": "Do “factual findings” in a public record include opinions and conclusions?",
-      "back": "Yes, when based on a factual investigation, subject to the rule's trustworthiness check (Beech Aircraft, 1988)."
+      "back": "Yes, when based on a factual investigation, subject to the rule's trustworthiness check (Rule 803(8)(B))."
     },
     {
       "id": "fre-803-7-10",
@@ -1568,7 +1568,7 @@
       "topic": "Completeness and Bruton",
       "front": "Which redactions of a codefendant's confession satisfy Bruton?",
       "back": "Removing the defendant's name and any reference to his existence is permitted (Richardson v. Marsh, 1987). Replacing the name with an obvious blank, “deleted,” or a symbol is not (Gray, 1998).",
-      "note": "Test: would it point at the defendant “even were the confession the very first item introduced at trial”? Obvious redactions fall within Bruton only if “directly accusatory” (Samia, 2023). Harmless-error review applies."
+      "note": "Test: would it point at the defendant “even were the confession the very first item introduced at trial”? Harmless-error review applies."
     },
 
     {
@@ -1608,8 +1608,7 @@
       "topic": "Compulsory Process and Due Process",
       "cite": "Holmes v. South Carolina",
       "front": "When is a rule excluding evidence of third-party guilt arbitrary?",
-      "back": "When it judges the defense evidence only by the strength of the prosecution's case (Holmes, 2006). Ordinary rules excluding third-party-guilt evidence that raises only a bare suspicion remain valid.",
-      "note": "Contrast Scheffer: a per se polygraph ban was upheld."
+      "back": "When it judges the defense evidence only by the strength of the prosecution's case (Holmes, 2006). Ordinary rules excluding third-party-guilt evidence that raises only a bare suspicion remain valid."
     },
 
     {
@@ -2083,9 +2082,8 @@
     {
       "id": "gionis",
       "topic": "The Lawyer-Client Privilege",
-      "cite": "People v. Gionis",
       "front": "When is a client consulting a lawyer “in a professional capacity”?",
-      "back": "Discussing legal matters with a lawyer is not enough; the client must consult the lawyer professionally, and statements made after the lawyer clearly refuses to act are not privileged. It is a question of fact, and the party claiming the privilege bears the burden (Gionis, Cal. 1995)."
+      "back": "Discussing legal matters with a lawyer is not enough; the client must consult the lawyer professionally, and statements made after the lawyer clearly refuses to act are not privileged. It is a question of fact, and the party claiming the privilege bears the burden."
     },
     {
       "id": "fre-502b",
@@ -2152,15 +2150,13 @@
     {
       "id": "rowland",
       "topic": "Duration, Crime-Fraud, and Self-Incrimination",
-      "cite": "In re Grand Jury Investigation [Rowland]",
       "front": "Can a state government office claim the lawyer-client privilege against a federal grand jury?",
-      "back": "Rowland (2d Cir. 2005) upheld the Connecticut governor's office's privilege for communications with its official counsel, refusing to abrogate it because the investigation was criminal.",
-      "note": "It conflicts with Ryan (7th Cir.) and is in tension with the Eighth and D.C. Circuits (Lindsey). Who controls the privilege when a later governor waives it is open (Problem 12.9)."
+      "back": "The circuits are split. The Second Circuit upheld a governor's office's privilege for communications with its official counsel, refusing to abrogate it because the investigation was criminal.",
+      "note": "That conflicts with the Seventh Circuit and is in tension with the Eighth and D.C. Circuits. Who controls the privilege when a later governor waives it is open (Problem 12.9)."
     },
     {
       "id": "fisher-doe",
       "topic": "Duration, Crime-Fraud, and Self-Incrimination",
-      "cite": "Fisher v. United States; United States v. Doe",
       "front": "How do the lawyer-client privilege and the Fifth Amendment apply to documents a client gives a lawyer?",
       "back": "Four rules:",
       "points": [

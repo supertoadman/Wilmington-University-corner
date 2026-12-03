@@ -61,7 +61,7 @@
       "id": "1.2",
       "exam": 1,
       "area": "Relevance and Rule 403",
-      "tag": "Flight: the Myers chain and Rule 403",
+      "tag": "Flight: the chain of inferences and Rule 403",
       "q": "Lionel Banks is charged with robbing a pharmacy on May 1. On May 22, two officers approached Banks outside his apartment to serve a bench warrant for unpaid child support. Banks knew about that warrant. He ran, and he was caught three blocks away. Nothing suggests he knew he was a suspect in the robbery. The prosecution offers the flight to show consciousness of guilt of the robbery, and Banks objects.\n\nWhat is the court's best ruling?",
       "o": [
         "Admit it, because flight from police always has some tendency to show consciousness of guilt.",
@@ -75,7 +75,7 @@
         "The evidence may clear Rule 401's low bar, but relevance isn't the end of the analysis. Rule 403 weighs how much it is worth.",
         "Flight is offered for a chain of inferences about consciousness of guilt, not to show character. Rule 404(b) isn't the right objection.",
         "Rule 403 applies to all relevant evidence, including the defendant's own conduct.",
-        "Correct. The Myers chain needs each link to hold: behavior to flight, flight to consciousness of guilt, guilt of the crime charged, and actual guilt. The third link fails when Banks had another reason to run. Explaining that reason would force him to reveal another wrong. Low probative value and real unfair prejudice let the court exclude it under Rule 403.",
+        "Correct. The flight inference needs each link to hold: behavior to flight, flight to consciousness of guilt, guilt of the crime charged, and actual guilt. The third link fails when Banks had another reason to run. Explaining that reason would force him to reveal another wrong. Low probative value and real unfair prejudice let the court exclude it under Rule 403.",
         "A three-week delay weakens the inference but doesn't eliminate it. Rule 401 requires only \"any tendency.\""
       ],
       "e": "Flight is relevant only through a chain of inferences: to flight, to consciousness of guilt, to guilt of the crime charged, and to actual guilt. When a link is weak, as when the defendant had another reason to flee, Rule 403 can exclude it."
@@ -730,7 +730,7 @@
       "id": "1.31",
       "exam": 1,
       "area": "Privileges",
-      "tag": "Lawyer-client: prospective client vs. Gionis",
+      "tag": "Lawyer-client: a prospective client whose case is declined",
       "q": "Maya Lowe met with attorney Carl Day about a dispute with her business partner. Early in the meeting she told him that two months earlier she had moved $60,000 of company funds into her personal account \"to protect it.\" At the end of the meeting, Day said he couldn't take the case because of a conflict. A federal grand jury investigating embezzlement subpoenas Day to testify about what Lowe told him.\n\nMust Day disclose the statement?",
       "o": [
         "No, because a prospective client's confidences are privileged even when declined.",
@@ -741,7 +741,7 @@
       ],
       "a": 0,
       "oe": [
-        "Correct. The privilege covers prospective clients consulting a lawyer in a professional capacity, even if the lawyer later declines. Unlike in People v. Gionis, the lawyer hadn't made clear before the statement that he wouldn't act. Lowe was seeking legal help in confidence.",
+        "Correct. The privilege covers prospective clients consulting a lawyer in a professional capacity, even if the lawyer later declines. Day hadn't made clear before the statement that he wouldn't act as her lawyer, so Lowe was still seeking legal help in confidence.",
         "Prospective clients are covered. The question is whether Lowe consulted Day in his professional capacity, and she did.",
         "The crime-fraud exception reaches advice sought to further a future or ongoing crime or fraud. A disclosure of past conduct while seeking advice is protected.",
         "That's true but doesn't help the government here. The transfer itself can be proved by other means, and Lowe can't refuse to state it if asked. But Day can't be compelled to reveal what Lowe told him.",
@@ -1437,9 +1437,9 @@
         "Rule 803 exceptions apply regardless of the declarant's availability, and the record itself is the evidence.",
         "Rule 803(8)(A)(iii) admits factual findings in civil cases against any party. Its limit applies only in criminal cases, where findings may be used only against the government.",
         "Unavailability isn't required under Rule 803.",
-        "Correct. Rule 803(8)(A)(iii) admits factual findings from a legally authorized investigation in a civil case, and Beech Aircraft extends that to opinions and conclusions. The opponent bears the burden of showing untrustworthiness. The Sixth Amendment protects only the accused."
+        "Correct. Rule 803(8)(A)(iii) admits factual findings from a legally authorized investigation in a civil case, including opinions and conclusions. The opponent bears the burden of showing untrustworthiness. The Sixth Amendment protects only the accused."
       ],
-      "e": "The Confrontation Clause protects only criminal defendants. In civil cases, Rule 803(8)(A)(iii) admits investigative findings, including conclusions (Beech Aircraft), unless the opponent shows untrustworthiness."
+      "e": "The Confrontation Clause protects only criminal defendants. In civil cases, Rule 803(8)(A)(iii) admits investigative findings, including conclusions, unless the opponent shows untrustworthiness."
     },
     {
       "id": "2.29",

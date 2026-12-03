@@ -988,7 +988,7 @@
       "id": "2.12",
       "exam": 2,
       "area": "Opposing Party and Prior Statements",
-      "tag": "Mahlandt: admissibility is party-specific",
+      "tag": "Rule 801(d)(2): admissibility is party-specific",
       "q": "A bus company and its driver, Poe, are co-defendants in a crash suit. The company's board minutes say, \"Poe ran the light.\" Poe didn't attend the meeting and didn't see the minutes. The plaintiff offers the minutes against both. What is the most likely ruling?",
       "o": [
         "Admitted against Poe only, because Poe is the actor.",
@@ -1001,11 +1001,11 @@
       "oe": [
         "The minutes aren't Poe's statement. They were made by the company's agents, not by Poe.",
         "Rule 801(d)(2) is applied party by party, so joinder doesn't extend it.",
-        "Under Mahlandt, personal knowledge isn't required.",
-        "Mahlandt admitted statements made inside an organization.",
-        "Correct. In Mahlandt the minutes came in against the organization, not against the individual who neither made nor adopted them. Rule 105 limits the use."
+        "Personal knowledge isn't required for an opposing party's statement.",
+        "Statements made inside an organization can be opposing-party statements.",
+        "Correct. The minutes are the company's own statement, made by its board, so they come in against the company but not against Poe, who neither made nor adopted them. Rule 105 limits the use."
       ],
-      "e": "Rule 801(d)(2) is party-specific. A statement comes in only against the party who made, adopted, or is responsible for it (Mahlandt)."
+      "e": "Rule 801(d)(2) is party-specific. A statement comes in only against the party who made, adopted, or is responsible for it."
     },
     {
       "id": "2.13",
@@ -1045,13 +1045,13 @@
       ],
       "a": 0,
       "oe": [
-        "Correct. Under Beech Aircraft and Rule 803(8)(A)(iii), conclusions from an authorized investigation qualify in a civil case. Rule 803(8)(B) leaves the opponent to show untrustworthiness.",
+        "Correct. Under Rule 803(8)(A)(iii), conclusions from an authorized investigation qualify in a civil case. Rule 803(8)(B) leaves the opponent to show untrustworthiness.",
         "Rule 803(8)(B) allows an opponent to show untrustworthiness.",
-        "Beech Aircraft held that factual findings include opinions and conclusions based on an investigation.",
+        "Factual findings include opinions and conclusions based on an investigation.",
         "The rule covers findings from a legally authorized investigation, not observation.",
         "Rule 803(8)(A)(iii) applies in civil cases and against the government in criminal cases."
       ],
-      "e": "Rule 803(8)(A)(iii) covers factual findings from a legally authorized investigation, in civil cases and against the government in criminal cases. These include opinions and conclusions, subject to Rule 803(8)(B) (Beech Aircraft)."
+      "e": "Rule 803(8)(A)(iii) covers factual findings from a legally authorized investigation, in civil cases and against the government in criminal cases. These include opinions and conclusions, subject to Rule 803(8)(B)."
     },
     {
       "id": "2.15",
@@ -1236,7 +1236,7 @@
         "If the confessing codefendant testifies and can be crossed, the problem goes away.",
         "Correct. Bruton holds that a clear limiting instruction doesn't cure the problem, because the risk that jurors can't follow it is too great."
       ],
-      "e": "A limiting instruction doesn't cure a facially incriminating confession by a nontestifying codefendant (Bruton). Prosecutors may sever, use separate juries, have the codefendant testify, or redact (Richardson, Gray, Samia)."
+      "e": "A limiting instruction doesn't cure a facially incriminating confession by a nontestifying codefendant (Bruton). Prosecutors may sever, use separate juries, have the codefendant testify, or redact (Richardson, Gray)."
     },
     {
       "id": "2.23",
