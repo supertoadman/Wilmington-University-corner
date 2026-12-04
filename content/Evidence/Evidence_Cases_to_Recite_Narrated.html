@@ -220,9 +220,12 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-where-num:not(:empty) { display: inline-grid; place-items: center; min-width: 32px; height: 26px; padding: 0 7px; border-radius: 8px; background: var(--accent); color: #fff; font: 700 12px/1 var(--sans); letter-spacing: .05em; }
 :root[data-theme="dark"] .nr-where-num:not(:empty) { color: #0f151b; }
 .nr-where-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.nr-trail { position: relative; flex: 1; min-width: 0; display: flex; gap: 5px; margin: 0; padding: 4px 2px; list-style: none; overflow-x: auto; scrollbar-width: none; justify-content: flex-end; }
+.nr-trail { position: relative; flex: 1; min-width: 0; display: flex; gap: 5px; margin: 0; padding: 4px 2px; list-style: none; overflow-x: auto; scrollbar-width: none; }
 .nr-trail::-webkit-scrollbar { display: none; }
 .nr-trail li { flex: none; }
+/* Right-aligned while the chips fit; once they overflow, the margin collapses and they scroll from the first chip
+   (justify-content: flex-end would push the overflow off the unscrollable left edge). */
+.nr-trail li:first-child { margin-left: auto; }
 .nr-trail button { appearance: none; border: 1px solid var(--line-strong); background: var(--glass); color: var(--muted); border-radius: 999px; padding: 2px 10px; font: 600 11.5px/1.6 var(--sans); cursor: pointer; transition: background .4s, color .4s, border-color .4s, transform .4s var(--spring); white-space: nowrap; }
 .nr-trail button:hover { border-color: var(--accent); color: var(--accent-ink); }
 .nr-trail .done button { background: var(--accent-bg); color: var(--accent-ink); border-color: transparent; }
@@ -465,7 +468,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-toc button:hover { background: var(--hover); }
 .nr-toc-s > button { margin-top: 8px; font: 600 15px/1.3 var(--serif); }
 .nr-toc-num { flex: none; min-width: 2.1em; font: 700 12px var(--sans); color: var(--accent); }
-.nr-toc-cite { flex: none; font: 650 11.5px/1.6 var(--sans); padding: 0 6px; border-radius: 5px; background: var(--accent-bg); color: var(--accent-ink); }
+.nr-toc-cite { flex: 0 1 auto; max-width: 60%; font: 650 11.5px/1.6 var(--sans); padding: 0 6px; border-radius: 5px; background: var(--accent-bg); color: var(--accent-ink); }
 .nr-toc-st, .nr-toc-rt { flex: 1; }
 .nr-toc-case { font-style: italic; }
 .nr-toc-court { margin-left: 4px; padding: 0 6px; border-radius: 5px; background: var(--case-bg, var(--accent-bg)); color: var(--case-ink, var(--accent-ink)); font: 650 10.5px/1.6 var(--sans); white-space: nowrap; }
@@ -498,7 +501,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 @media (max-width: 640px) {
   .nr-top { padding: 10px 12px 6px; gap: 8px; flex-wrap: wrap; }
   .nr-where { max-width: 100%; font-size: 14px; }
-  .nr-trail { flex-basis: 100%; justify-content: flex-start; }
+  .nr-trail { flex-basis: 100%; }
+  .nr-trail li:first-child { margin-left: 0; }
   .nr-slide { padding: 6px 10px 24px; }
   .nr-rhead { padding: 14px 14px 10px; flex-wrap: wrap; }
   .nr-card .r-body { padding: 6px 14px 12px; }
