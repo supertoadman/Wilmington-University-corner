@@ -116,6 +116,15 @@ function trackDuration(file, size) {
   }
 }
 
+/** A document's "media" folder (files served beside it), or null when it names none or isn't there. */
+function mediaFolder(dir, folder) {
+  const at = folder && path.join(dir, folder);
+  if (!at || !fs.existsSync(at) || !fs.statSync(at).isDirectory()) return null;
+  const files = fs.readdirSync(at).filter((f) => !f.startsWith('.') && fs.statSync(path.join(at, f)).isFile()).sort()
+    .map((f) => ({ name: f, path: path.join(at, f), size: fs.statSync(path.join(at, f)).size }));
+  return { folder, files };
+}
+
 // ---------------------------------------------------------------------------
 // Canonical sources (docs/mcq-format.md, docs/supplement-format.md, docs/cards-format.md). The build
 // renders them into their standalone pages, so every set gets the current Shuffle-mode shell, every
@@ -190,9 +199,13 @@ async function loadSubjects() {
     };
 
     const usedSlugs = new Set();
+    // Companion folders ("media" on a document, such as a narrated page's audio) are published beside
+    // their document, not as documents of their own.
+    const mediaFolders = new Set(Object.values(meta.documents || {}).map((d) => d.media).filter(Boolean));
     for (const name of fs.readdirSync(dir)) {
       const file = path.join(dir, name);
       if (IGNORED.has(name) || name.endsWith('.meta.json') || name.startsWith('.') || name.startsWith('~$')) continue;
+      if (mediaFolders.has(name)) continue;
       // An audio course is not a document: its checked script goes to the Listen page only.
       if (/\.listen\.json$/i.test(name)) {
         const lm = { ...(meta.documents?.[name] || {}), ...(fs.existsSync(`${file}.meta.json`) ? JSON.parse(fs.readFileSync(`${file}.meta.json`, 'utf8')) : {}) };
@@ -271,6 +284,9 @@ async function loadSubjects() {
         filename: isPlaylist ? `${name}.zip` : dataFile ? `${base}.html` : name,
         source: name,
         tracks: isPlaylist ? tracks : null,
+        // "media": a folder beside the document whose files are served next to it (files/<subject>/<folder>/),
+        // so the page's relative links to them work both on the site and opened straight from content/.
+        media: isPlaylist ? null : mediaFolder(dir, dm.media),
         ext,
         format,
         type,
@@ -372,6 +388,7 @@ const P = {
   json: (d) => `api/documents/${d.subject.slug}/${d.slug}.json`,
   text: (d) => `api/documents/${d.subject.slug}/${d.slug}.txt`,
   track: (d, t) => `files/${d.subject.slug}/${d.slug}/${t.slug}${t.ext}`,
+  media: (d, f) => `files/${d.subject.slug}/${d.media.folder}/${f.name}`,
   subjectJson: (s) => `api/subjects/${s.slug}.json`,
 };
 const abs = (rel) => config.url + rel;
@@ -438,6 +455,7 @@ for (const s of subjects) {
   for (const d of s.documents) {
     if (d.zipped) write(P.file(d), withRefs(d));
     d.tracks?.forEach((t) => copy(t.path, P.track(d, t)));
+    d.media?.files.forEach((f) => copy(f.path, P.media(d, f)));
     // Music stays out of the course and site ZIPs, which would otherwise pass GitHub's 100 MB file limit.
     if (d.type === 'music') continue;
     zip[d.filename] = [new Uint8Array(d.raw), { mtime: new Date(d.updated) }];
