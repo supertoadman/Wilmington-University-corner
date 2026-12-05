@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales and Leases Rules to Recite</title>
+<meta name="description" content="Just the UCC rules to know cold for the Sales and Leases final, Weeks 1–14: each rule, element, formula, and factor list in its own box to open after reciting it, with a Show all button. It ends with a Week 14 review: buyer, seller, and lease remedies side by side, with decision steps.">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --text: #1c2430; --muted: #5d6673; --line: #dde0e6; --line-strong: #c7ccd4;
+  --accent: #2f6f8f; --accent-ink: #1f5470; --accent-bg: #e6f0f5; --hover: #f3f6f8;
+  --t-all: #1d4ed8; --t-all-bg: #e8effe; --t-any: #a15c07; --t-any-bg: #fdf1d6; --t-weigh: #7e22ce; --t-weigh-bg: #f3e8ff;
+  --el-1: #b91c1c; --el-1-edge: #ef4444; --rb-1: #fef4f4;
+  --el-2: #c2410c; --el-2-edge: #f97316; --rb-2: #fff7ef;
+  --el-3: #854d0e; --el-3-edge: #eab308; --rb-3: #fefce9;
+  --el-4: #15803d; --el-4-edge: #22c55e; --rb-4: #f1fcf4;
+  --el-5: #1d4ed8; --el-5-edge: #3b82f6; --rb-5: #f1f6ff;
+  --el-6: #7e22ce; --el-6-edge: #a855f7; --rb-6: #f9f4ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+  --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+  --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+  --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+  --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+  --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+  --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+  --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+  --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+    --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+    --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+    --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+    --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+    --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+    --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+    --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+    --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+.page { max-width: 880px; margin: 0 auto; padding: 28px 18px 72px; }
+strong { font-weight: 650; }
+
+/* Masthead */
+.mast { padding-bottom: 18px; border-bottom: 2px solid var(--accent); }
+.kicker { margin: 0 0 6px; font: 700 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.mast h1 { margin: 0; font: 600 clamp(28px, 5vw, 38px)/1.12 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
+.mast .sub { margin: 8px 0 0; font: 500 18px/1.45 var(--serif); }
+.mast .meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.legend { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Contents */
+.toc { margin: 22px 0 6px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2px 18px; }
+.toc a { display: flex; align-items: baseline; gap: 10px; padding: 5px 4px; border-radius: 6px; color: var(--text); text-decoration: none; font-size: 14.5px; line-height: 1.35; }
+.toc a:hover { background: var(--hover); }
+.toc .num { flex: none; min-width: 2.2em; font: 700 12px var(--sans); color: var(--accent); }
+.toc .st { flex: 1; }
+.toc .n { flex: none; font-size: 12px; color: var(--muted); }
+
+/* Toolbar */
+.bar {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin: 14px -18px 0; padding: 10px 18px; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
+}
+.count { font-size: 13.5px; color: var(--muted); }
+.btn {
+  appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 6px 16px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text);
+  font: 600 14px/1.2 var(--sans); cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible, summary:focus-visible, .toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn-all { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 104px; }
+:root[data-theme="dark"] .btn-all { color: #0f151b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-all { color: #0f151b; } }
+.btn-all:hover { color: #fff; filter: brightness(1.08); }
+:root[data-theme="dark"] .btn-all:hover { color: #0f151b; }
+.btn-sub { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+
+/* Subjects */
+.subject { margin-top: 34px; }
+.subject-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 12px; margin-bottom: 10px; }
+.subject h2 { grid-column: 1; margin: 0; display: flex; align-items: baseline; gap: 12px; font: 600 clamp(22px, 3.4vw, 26px)/1.2 var(--serif); scroll-margin-top: 70px; text-wrap: balance; }
+.subject h2 .num {
+  flex: none; align-self: center; display: inline-grid; place-items: center; min-width: 34px; height: 28px; padding: 0 8px;
+  border-radius: 8px; background: var(--accent-bg); color: var(--accent-ink); font: 700 13px/1 var(--sans); letter-spacing: .04em;
+}
+.cites { grid-column: 1; margin: 0; font-size: 13.5px; color: var(--muted); }
+.btn-sub { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+
+/* Rule boxes */
+.rules { display: grid; gap: 8px; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 70px; }
+.rule[open] { border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
+summary { display: flex; align-items: center; gap: 10px; padding: 11px 14px; min-height: 52px; cursor: pointer; list-style: none; border-radius: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--hover); }
+.rule[open] > summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.r-main { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; }
+.r-cite { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--accent-bg); color: var(--accent-ink); font: 650 12.5px/1.6 var(--sans); }
+.r-title { font: 600 17.5px/1.35 var(--serif); }
+.hint { flex: none; padding: 1px 9px; border: 1px solid var(--line-strong); border-radius: 999px; font: 600 12px/1.6 var(--sans); color: var(--muted); white-space: nowrap; }
+.hint-all { color: var(--t-all); border-color: currentColor; }
+.hint-any { color: var(--t-any); border-color: currentColor; }
+.hint-weigh { color: var(--t-weigh); border-color: currentColor; }
+.chev { flex: none; width: 9px; height: 9px; margin: 0 2px 3px 2px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+.rule[open] .chev { transform: rotate(225deg); margin-bottom: -3px; }
+.r-body { padding: 6px 16px 14px; }
+.r-body > p { margin: 10px 0; }
+.r-body > :first-child { margin-top: 8px; }
+.r-body > :last-child { margin-bottom: 0; }
+.lead { font-weight: 600; }
+.lead + .els { margin-top: -4px; }
+
+/* Lead-in tags */
+.tag { display: inline-block; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font: 600 11.5px/1.6 var(--sans); white-space: nowrap; vertical-align: 1px; }
+.tag-all { color: var(--t-all); background: var(--t-all-bg); }
+.tag-any { color: var(--t-any); background: var(--t-any-bg); }
+.tag-weigh { color: var(--t-weigh); background: var(--t-weigh-bg); }
+
+/* Elements, in the site's rainbow order */
+.els { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 5px; }
+.el { padding: 6px 12px; border-left: 3px solid var(--edge); border-radius: 0 9px 9px 0; background: var(--rb); }
+.el-1 { --ink: var(--el-1); --edge: var(--el-1-edge); --rb: var(--rb-1); }
+.el-2 { --ink: var(--el-2); --edge: var(--el-2-edge); --rb: var(--rb-2); }
+.el-3 { --ink: var(--el-3); --edge: var(--el-3-edge); --rb: var(--rb-3); }
+.el-4 { --ink: var(--el-4); --edge: var(--el-4-edge); --rb: var(--rb-4); }
+.el-5 { --ink: var(--el-5); --edge: var(--el-5-edge); --rb: var(--rb-5); }
+.el-6 { --ink: var(--el-6); --edge: var(--el-6-edge); --rb: var(--rb-6); }
+.lbl { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.conn { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: var(--ink); font: 600 .78em/1.5 var(--sans); opacity: .9; }
+.conn-after { display: table; margin: 6px 0 0; }
+.el > .tag { margin: 6px 0 0; }
+.els.nested { margin: 6px 0 2px; gap: 3px; }
+.els.nested .el { padding: 2px 0 2px 10px; background: none; border-left: 2px solid var(--line-strong); border-radius: 0; }
+.els.nested .lbl, .els.nested .conn { color: var(--muted); }
+
+/* Notes and definitions */
+.note { margin: 12px 0 2px; padding: 2px 0 2px 11px; border-left: 2px solid var(--line-strong); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.note strong { color: var(--text); }
+/* Case facts and reasoning (case boxes only) */
+.cf { margin: 8px 0; font-size: 14.5px; line-height: 1.55; }
+.cf-facts { color: var(--muted); }
+.cf-lab { display: inline-block; margin-right: 4px; padding: 0 6px; border-radius: 5px; background: var(--case-bg, var(--accent-bg)); color: var(--case-ink, var(--accent-ink)); font: 650 11px/1.6 var(--sans); letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
+.defs { margin: 8px 0; }
+.defs > div { display: grid; grid-template-columns: minmax(120px, 28%) 1fr; gap: 2px 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+.defs > div:first-child { border-top: 0; padding-top: 4px; }
+.defs dt { font-weight: 650; color: var(--accent-ink); }
+.defs dd { margin: 0; }
+
+.foot { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+
+@media (max-width: 600px) {
+  .page { padding: 20px 14px 60px; }
+  .bar { margin: 12px -14px 0; padding: 8px 14px; }
+  .subject-head { grid-template-columns: 1fr; }
+  .btn-sub { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  summary { padding: 10px 12px; gap: 8px; }
+  .r-title { font-size: 17px; }
+  .r-body { padding: 4px 12px 12px; }
+  .defs > div { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .toc, .bar, .btn-sub, .chev, .hint { display: none; }
+  .rule { break-inside: avoid; border-color: #bbb; }
+  .subject h2 { break-after: avoid; }
+}
+
+/* Course accent */
+:root { --accent: #3f6b4a; --accent-ink: #2e5237; --accent-bg: #e6f0e8; }
+:root[data-theme="dark"] { --accent: #8fc79c; --accent-ink: #b6dcbe; --accent-bg: rgba(143, 199, 156, .13); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #8fc79c; --accent-ink: #b6dcbe; --accent-bg: rgba(143, 199, 156, .13); } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="mast">
+<p class="kicker">Sales and Leases · Rules outline</p>
+<h1 id="sales-and-leases-rules-to-recite">Sales and Leases Rules to Recite</h1>
+<p class="sub">The black-letter UCC rules and elements for the final · Weeks 1–14</p>
+<p class="meta">Sales and Leases · Prof. Richardson · Fall 2026 · UCC Articles 1, 2, and 2A as in the 2026 statutory supplement (with the 2022 amendments)</p>
+<p class="meta">Each box is one rule. Say it from memory, then open the box to check.</p>
+<p class="legend"><span class="tag tag-all">all required</span> <span class="tag tag-any">any one suffices</span> <span class="tag tag-weigh">weighed together</span></p>
+</header>
+<nav class="toc" aria-label="Subjects">
+<ol>
+<li><a href="#scope-and-which-law-governs"><span class="num">I</span><span class="st">Scope and Which Law Governs</span><span class="n">8</span></a></li>
+<li><a href="#formation"><span class="num">II</span><span class="st">Formation</span><span class="n">8</span></a></li>
+<li><a href="#statute-of-frauds-and-unconscionability"><span class="num">III</span><span class="st">Statute of Frauds and Unconscionability</span><span class="n">4</span></a></li>
+<li><a href="#course-of-dealing-good-faith-modification-and-waiver"><span class="num">IV</span><span class="st">Course of Dealing, Good Faith, Modification, and Waiver</span><span class="n">5</span></a></li>
+<li><a href="#warranties-and-title"><span class="num">V</span><span class="st">Warranties and Title</span><span class="n">10</span></a></li>
+<li><a href="#disclaimers-remedy-limits-and-parol-evidence"><span class="num">VI</span><span class="st">Disclaimers, Remedy Limits, and Parol Evidence</span><span class="n">8</span></a></li>
+<li><a href="#gap-fillers-quantity-price-delivery-and-payment"><span class="num">VII</span><span class="st">Gap Fillers: Quantity, Price, Delivery, and Payment</span><span class="n">7</span></a></li>
+<li><a href="#risk-of-loss"><span class="num">VIII</span><span class="st">Risk of Loss</span><span class="n">4</span></a></li>
+<li><a href="#insecurity-repudiation-and-excuse"><span class="num">IX</span><span class="st">Insecurity, Repudiation, and Excuse</span><span class="n">7</span></a></li>
+<li><a href="#assignment-delegation-and-termination"><span class="num">X</span><span class="st">Assignment, Delegation, and Termination</span><span class="n">4</span></a></li>
+<li><a href="#buyer-s-remedies-the-goods-and-damages"><span class="num">XI</span><span class="st">Buyer's Remedies: The Goods and Damages</span><span class="n">7</span></a></li>
+<li><a href="#rejection-cure-acceptance-and-revocation"><span class="num">XII</span><span class="st">Rejection, Cure, Acceptance, and Revocation</span><span class="n">11</span></a></li>
+<li><a href="#seller-s-remedies"><span class="num">XIII</span><span class="st">Seller's Remedies</span><span class="n">11</span></a></li>
+<li><a href="#leases-lease-vs-sale-and-finance-leases"><span class="num">XIV</span><span class="st">Leases: Lease vs. Sale and Finance Leases</span><span class="n">10</span></a></li>
+<li><a href="#lease-remedies-and-property-rights"><span class="num">XV</span><span class="st">Lease Remedies and Property Rights</span><span class="n">8</span></a></li>
+<li><a href="#final-review-remedies-side-by-side"><span class="num">XVI</span><span class="st">Final Review: Remedies Side by Side</span><span class="n">4</span></a></li>
+</ol>
+</nav>
+<div class="bar" role="toolbar" aria-label="Show or hide the rules">
+<button type="button" class="btn btn-all" id="toggle-all" aria-pressed="false">Show all</button>
+<span class="count" id="open-count" aria-live="polite">0 of 116 open</span>
+</div>
+<main>
+<section class="subject" data-subject="scope-and-which-law-governs">
+<div class="subject-head">
+<h2 id="scope-and-which-law-governs"><span class="num">I</span><span class="st">Scope and Which Law Governs</span></h2>
+<p class="cites">§§ 1-103, 2-102, 2-104, 2-105, 2-107 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="scope-and-which-law-governs" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="four-principal-factors-which-law-governs">
+<summary><span class="r-main"><span class="r-cite">Four principal factors</span><span class="r-title">Which law governs</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Whether Article 2 applies turns on <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the type of property or other subject matter;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the nature or extent of the rights transferred;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the location of the parties;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">what the parties' agreement says about governing law.</span></li></ol>
+<dl class="defs"><div><dt>Sale of goods</dt><dd>Article 2 (or the CISG if international).</dd></div><div><dt>Lease of goods</dt><dd>Article 2A.</dd></div><div><dt>Security interest</dt><dd>Article 9.</dd></div><div><dt>Gift</dt><dd>Common law.</dd></div><div><dt>Bequest or devise</dt><dd>Law of wills.</dd></div></dl></div>
+</details>
+<details class="rule" id="1-103-a-purposes-of-the-ucc">
+<summary><span class="r-main"><span class="r-cite">§ 1-103(a)</span><span class="r-title">Purposes of the UCC</span></span><span class="hint hint-all" title="all required">3 purposes</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Construe the Code liberally to <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">simplify, clarify, and modernize the law governing commercial transactions;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">permit the continued expansion of commercial practices through custom, usage, and agreement; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">make the law uniform among jurisdictions.</span></li></ol></div>
+</details>
+<details class="rule" id="2-105-1-goods">
+<summary><span class="r-main"><span class="r-cite">§ 2-105(1)</span><span class="r-title">Goods</span></span><span class="hint hint-any" title="any one suffices">3 exclusions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Goods are all things (including specially manufactured goods) movable at the time of identification to the contract, except <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the money in which the price is to be paid;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">investment securities (Article 8); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">things in action.</span></li></ol>
+<p class="note">Includes the unborn young of animals, growing crops, and things attached to realty under § 2-107. Article 2 applies whether or not either party is a merchant.</p></div>
+</details>
+<details class="rule" id="2-107-things-attached-to-realty">
+<summary><span class="r-main"><span class="r-cite">§ 2-107</span><span class="r-title">Things attached to realty</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>(1) Minerals, structures</dt><dd>Oil, gas, minerals, or a structure to be removed are goods <strong>only if the seller severs</strong> them.</dd></div><div><dt>(2) Crops, timber</dt><dd>Growing crops, timber to be cut, and other things severable without material harm are goods <strong>whether buyer or seller severs</strong> them.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-102-2-2022-hybrid-transactions">
+<summary><span class="r-main"><span class="r-cite">§ 2-102(2) (2022)</span><span class="r-title">Hybrid transactions</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead"><strong>Predominant purpose</strong> test (slides): is the predominant purpose goods or something else, like services? Factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the contract language;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the nature of the supplier's business;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the relative value of the goods and services;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">whether it makes sense to apply Article 2.</span></li></ol>
+<p><strong>Gravamen of the claim</strong> test: does the claim relate to the goods or the services? Hard to apply, and several limitations periods may govern one deal.</p>
+<dl class="defs"><div><dt>2022 amendments, § 2-102(2)</dt><dd>Goods predominate → Article 2 applies to the whole. Goods don't predominate → only the provisions relating primarily to the goods apply (warranties, tender, risk of loss, acceptance, rejection, cure, nondelivery remedies) — not §§ 2-201, 2-204 to 2-207, or 2-209.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-104-1-merchant">
+<summary><span class="r-main"><span class="r-cite">§ 2-104(1)</span><span class="r-title">Merchant</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A merchant is a person who <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(i)</span> <span class="tx">deals in goods of the kind;</span></li><li class="el el-2"><span class="lbl">(ii)</span> <span class="tx">by occupation holds itself out as having knowledge or skill peculiar to the practices or goods involved; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(iii)</span> <span class="tx">employs an agent, broker, or other intermediary who holds itself out as having that knowledge or skill.</span></li></ol></div>
+</details>
+<details class="rule" id="the-merchant-rules-where-merchant-status-matters">
+<summary><span class="r-main"><span class="r-cite">The merchant rules</span><span class="r-title">Where merchant status matters</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>§ 2-201(2)</dt><dd>Merchant's confirmation — both parties must be merchants.</dd></div><div><dt>§ 2-205</dt><dd>Firm offer — only the offeror must be a merchant.</dd></div><div><dt>§ 2-207(2)</dt><dd>Additional terms become part of the contract only between merchants.</dd></div><div><dt>§ 2-209(2)</dt><dd>A no-oral-modification clause on a merchant's form must be separately signed by a non-merchant.</dd></div><div><dt>§ 2-314</dt><dd>Merchantability — seller must be a merchant in goods of that kind.</dd></div><div><dt>§ 2-312(3)</dt><dd>Non-infringement — merchant regularly dealing in goods of the kind.</dd></div><div><dt>§ 2-509(3)</dt><dd>Risk passes on receipt from a merchant seller, on tender from a non-merchant.</dd></div><div><dt>§ 2-603</dt><dd>A merchant buyer must follow instructions on rejected goods and sell perishables.</dd></div></dl></div>
+</details>
+<details class="rule" id="1-103-b-common-law-supplements-the-code">
+<summary><span class="r-main"><span class="r-cite">§ 1-103(b)</span><span class="r-title">Common law supplements the Code</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Unless displaced by a particular UCC provision, the principles of law and equity — capacity, agency, estoppel, fraud, misrepresentation, duress, coercion, mistake, bankruptcy, and other validating or invalidating causes — supplement the Code.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="formation">
+<div class="subject-head">
+<h2 id="formation"><span class="num">II</span><span class="st">Formation</span></h2>
+<p class="cites">§§ 2-204 to 2-207 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="formation" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="week-1-slides-formation-questions-to-ask">
+<summary><span class="r-main"><span class="r-cite">Week 1 slides</span><span class="r-title">Formation: questions to ask</span></span><span class="hint" title="parts of the rule">4 questions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Questions</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">has an offer for the purchase or sale of goods been made (Restatement § 24: a manifestation of willingness to bargain that justifies another in understanding assent is invited and will conclude it);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">was it a <strong>firm offer</strong> by a merchant (§ 2-205);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">has the offer been properly <strong>accepted</strong> (§ 2-206);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">do the terms of the offer and the acceptance <strong>conflict</strong> (§ 2-207).</span></li></ol>
+<p class="note">Common law requires mutual assent and a mirror-image acceptance; Article 2 forms a contract &quot;in any manner sufficient to show agreement,&quot; with fewer formalities.</p></div>
+</details>
+<details class="rule" id="2-204-formation-in-general">
+<summary><span class="r-main"><span class="r-cite">§ 2-204</span><span class="r-title">Formation in general</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a contract may be made in any manner sufficient to show agreement, including conduct by both parties that recognizes a contract;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">an agreement can be a contract even though the moment of its making is undetermined;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">open terms don't defeat the contract if:</span> <span class="tag tag-all">all required</span><ol class="els nested" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the parties intended to make a contract; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">there is a reasonably certain basis for giving an appropriate remedy.</span></li></ol></li></ol></div>
+</details>
+<details class="rule" id="2-205-firm-offer">
+<summary><span class="r-main"><span class="r-cite">§ 2-205</span><span class="r-title">Firm offer</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Irrevocable without consideration if it is <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an offer by a merchant to buy or sell goods;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">in a signed record; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">that by its terms gives assurance it will be held open.</span></li></ol>
+<p>Irrevocable for the time stated, or a reasonable time — <strong>never more than 3 months</strong>. An assurance on a form supplied by the offeree must be <strong>separately signed</strong> by the offeror.</p></div>
+</details>
+<details class="rule" id="2-206-offer-and-acceptance">
+<summary><span class="r-main"><span class="r-cite">§ 2-206</span><span class="r-title">Offer and acceptance</span></span><span class="hint" title="parts of the rule">2 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">unless the offer unambiguously indicates otherwise:</span><ol class="els nested"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">it invites acceptance in any manner and by any medium reasonable in the circumstances;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">an order for prompt or current shipment invites acceptance by a prompt promise to ship or by prompt shipment of conforming <strong>or nonconforming</strong> goods — but shipping nonconforming goods is not an acceptance if the seller seasonably notifies the buyer it is offered only as an accommodation.</span></li></ol></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">where beginning performance is a reasonable mode of acceptance, an offeror not notified of acceptance within a reasonable time may treat the offer as lapsed.</span></li></ol>
+<p class="note">Shipping nonconforming goods without an accommodation notice is acceptance and breach at once.</p></div>
+</details>
+<details class="rule" id="2-207-battle-of-the-forms-three-questions">
+<summary><span class="r-main"><span class="r-cite">§ 2-207</span><span class="r-title">Battle of the forms: three questions</span></span><span class="hint" title="parts of the rule">3 questions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Questions</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is there an agreement even though the acceptance deviates from the offer (§ 2-207(1));</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if so, which terms control — which vary or conflict (§ 2-207(2));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">if the writings don't form a contract, does the parties' conduct establish one (§ 2-207(3)).</span></li></ol></div>
+</details>
+<details class="rule" id="2-207-1-battle-of-the-forms-acceptance">
+<summary><span class="r-main"><span class="r-cite">§ 2-207(1)</span><span class="r-title">Battle of the forms: acceptance</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A definite and seasonable expression of acceptance, or a written confirmation sent within a reasonable time, <strong>operates as an acceptance</strong> even though it states additional or different terms — <strong>unless acceptance is expressly made conditional</strong> on assent to them.</p>
+<p class="note">Abolishes the mirror-image and last-shot rules, and treats a written confirmation as an acceptance.</p></div>
+</details>
+<details class="rule" id="2-207-2-battle-of-the-forms-additional-terms">
+<summary><span class="r-main"><span class="r-cite">§ 2-207(2)</span><span class="r-title">Battle of the forms: additional terms</span></span><span class="hint hint-any" title="any one suffices">3 exceptions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Additional terms are proposals. <strong>Between merchants</strong> they become part of the contract unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the offer expressly limits acceptance to its terms;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">they materially alter the contract; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">notice of objection has been given or is given within a reasonable time.</span></li></ol>
+<dl class="defs"><div><dt>Material (cmt. 4)</dt><dd>Warranty disclaimers, a 90–100% delivery guarantee where trade allows leeway, cancel-on-any-late-invoice clauses, unusually short complaint periods.</dd></div><div><dt>Not material (cmt. 5)</dt><dd>Reasonable force majeure, customary complaint periods, interest on overdue invoices, rejection limits within trade tolerances.</dd></div><div><dt>Different terms</dt><dd>Courts split; the common knock-out rule (cmt. 6) drops both conflicting terms and applies the UCC gap filler.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-207-3-battle-of-the-forms-contract-by-conduct">
+<summary><span class="r-main"><span class="r-cite">§ 2-207(3)</span><span class="r-title">Battle of the forms: contract by conduct</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Conduct by both parties recognizing a contract establishes one even though the writings don't. Its terms are the terms on which the writings <strong>agree</strong>, plus the UCC's supplementary terms (gap fillers).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="statute-of-frauds-and-unconscionability">
+<div class="subject-head">
+<h2 id="statute-of-frauds-and-unconscionability"><span class="num">III</span><span class="st">Statute of Frauds and Unconscionability</span></h2>
+<p class="cites">§§ 2-201, 2-302 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="statute-of-frauds-and-unconscionability" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-201-1-statute-of-frauds">
+<summary><span class="r-main"><span class="r-cite">§ 2-201(1)</span><span class="r-title">Statute of frauds</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract for the sale of goods for <strong>$500 or more</strong> is not enforceable by action or defense unless there is a record <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">sufficient to indicate that a contract for sale has been made; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">signed by the party against whom enforcement is sought (or its authorized agent or broker).</span></li></ol>
+<p>The record may omit or misstate a term, but the contract is <strong>not enforceable beyond the quantity</strong> shown in the record.</p>
+<p class="note">Only quantity is essential. Email is a record; a typed name is a signature. Satisfying the statute only opens the courthouse door.</p></div>
+</details>
+<details class="rule" id="2-201-2-merchant-s-confirmation">
+<summary><span class="r-main"><span class="r-cite">§ 2-201(2)</span><span class="r-title">Merchant's confirmation</span></span><span class="hint hint-all" title="all required">5 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Satisfies (1) against the recipient if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an oral agreement between merchants;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">one party sends a written confirmation within a reasonable time;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the writing is sufficient against the sender;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the other party receives it and has reason to know its contents; <span class="conn">and</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the recipient gives no written objection within 10 days after receipt.</span></li></ol></div>
+</details>
+<details class="rule" id="2-201-3-exceptions-to-the-record-requirement">
+<summary><span class="r-main"><span class="r-cite">§ 2-201(3)</span><span class="r-title">Exceptions to the record requirement</span></span><span class="hint hint-any" title="any one suffices">3 exceptions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract valid in other respects is enforceable <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx"><strong>specially manufactured goods:</strong> made for the buyer, not suitable for sale to others in the seller's ordinary course, and the seller, before notice of repudiation, made a substantial beginning of manufacture or commitments for procurement;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx"><strong>admission:</strong> the party admits in a pleading, testimony, or otherwise in court that a contract was made — but not beyond the quantity admitted; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx"><strong>part performance:</strong> goods paid for and the payment accepted, or goods received and accepted — only as to those goods.</span></li></ol></div>
+</details>
+<details class="rule" id="2-302-unconscionability">
+<summary><span class="r-main"><span class="r-cite">§ 2-302</span><span class="r-title">Unconscionability</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>If the court, <strong>as a matter of law</strong>, finds the contract or a clause unconscionable <strong>when made</strong>, it may refuse to enforce the contract, strike the clause, or limit its application. The parties get a reasonable chance to present evidence of its commercial setting, purpose, and effect.</p>
+<dl class="defs"><div><dt>Procedural</dt><dd>Unfair surprise or lack of meaningful choice: fine print, unequal bargaining power.</dd></div><div><dt>Substantive</dt><dd>Oppressive, one-sided terms.</dd></div></dl>
+<p class="note">Most courts want both (some use a sliding scale). Can't be contracted away.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="course-of-dealing-good-faith-modification-and-waiver">
+<div class="subject-head">
+<h2 id="course-of-dealing-good-faith-modification-and-waiver"><span class="num">IV</span><span class="st">Course of Dealing, Good Faith, Modification, and Waiver</span></h2>
+<p class="cites">§§ 1-302 to 1-304, 2-209 · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="course-of-dealing-good-faith-modification-and-waiver" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="1-303-course-of-performance-course-of-dealing-usage-of-trade">
+<summary><span class="r-main"><span class="r-cite">§ 1-303</span><span class="r-title">Course of performance, course of dealing, usage of trade</span></span><span class="hint" title="parts of the rule">4 ranks</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Course of performance</dt><dd>Repeated occasions for performance under <strong>this</strong> contract, accepted or acquiesced in with knowledge and opportunity to object (one occasion isn't enough).</dd></div><div><dt>Course of dealing</dt><dd>A sequence of conduct in <strong>prior</strong> transactions between the parties establishing a common basis of understanding.</dd></div><div><dt>Usage of trade</dt><dd>A practice regularly observed in a place, vocation, or trade so as to justify an expectation it will be observed here. Proved as fact.</dd></div></dl>
+<p class="lead">If they can't be read consistently, the priority is (§ 1-303(e))</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">express terms;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">course of performance;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">course of dealing;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">usage of trade.</span></li></ol></div>
+</details>
+<details class="rule" id="1-304-1-201-b-20-good-faith">
+<summary><span class="r-main"><span class="r-cite">§§ 1-304, 1-201(b)(20)</span><span class="r-title">Good faith</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Every contract imposes an obligation of good faith in its <strong>performance and enforcement</strong>.</p>
+<p class="lead">Good faith means <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">honesty in fact (subjective); <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">observance of reasonable commercial standards of fair dealing (objective).</span></li></ol>
+<p class="note">Not a stand-alone claim; can't override express terms; doesn't govern negotiation. Can't be disclaimed, but parties may set standards that aren't manifestly unreasonable (§ 1-302(b)).</p></div>
+</details>
+<details class="rule" id="2-209-modification-rescission-and-waiver">
+<summary><span class="r-main"><span class="r-cite">§ 2-209</span><span class="r-title">Modification, rescission, and waiver</span></span><span class="hint" title="parts of the rule">5 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a modification needs <strong>no consideration</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a signed no-oral-modification clause is enforceable, but on a merchant's form a non-merchant must separately sign it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the statute of frauds applies if the contract <strong>as modified</strong> is within § 2-201;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">an attempted modification that fails (2) or (3) can operate as a <strong>waiver</strong>;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">a waiver of an executory term may be retracted by reasonable notice that strict performance is required, unless unjust because of a material change of position in reliance.</span></li></ol>
+<p class="note">Slides' questions: (1) did the parties agree to modify (formation rules §§ 2-204 to 2-207 apply)? (2) is the agreement enforceable — no consideration needed, but made in good faith and not barred by the SOF or a no-oral-modification clause?</p></div>
+</details>
+<details class="rule" id="roth-steel-good-faith-in-seeking-a-modification">
+<summary><span class="r-main"><span class="r-cite">Roth Steel</span><span class="r-title">Good faith in seeking a modification</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A modification must be sought in good faith <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">objective: a legitimate commercial reason an ordinary merchant would act on (a market shift making performance a loss counts); <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">honesty in fact: the reason is real, and the change isn't extracted by threatening to breach.</span></li></ol>
+<p class="note">Sharon's threat to stop selling steel made the price increase unenforceable (§ 2-209 cmt. 2).</p></div>
+</details>
+<details class="rule" id="modification-waiver-cop-estoppel-four-doctrines-that-can-bar-a-claim">
+<summary><span class="r-main"><span class="r-cite">Modification · waiver · CoP · estoppel</span><span class="r-title">Four doctrines that can bar a claim</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Modification (§ 2-209)</dt><dd>Mutual assent, no consideration, good faith, subject to the SOF and a NOM clause. Reaches past and future.</dd></div><div><dt>Waiver (§ 2-209(4)–(5))</dt><dd>Voluntary relinquishment of a known right; retractable going forward.</dd></div><div><dt>Course of performance (§ 1-303)</dt><dd>Repeated performance with knowledge and opportunity to object; yields to an inconsistent express term.</dd></div><div><dt>Estoppel (§ 1-103(b))</dt><dd>Reasonable, detrimental reliance; a NOM clause undercuts reasonableness.</dd></div></dl>
+<p class="note">Accepting a late delivery doesn't waive damages (§ 2-607(2)), but the buyer must still give § 2-607(3)(a) notice.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="warranties-and-title">
+<div class="subject-head">
+<h2 id="warranties-and-title"><span class="num">V</span><span class="st">Warranties and Title</span></h2>
+<p class="cites">§§ 2-312 to 2-318, 2-403 · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="warranties-and-title" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-313-express-warranty">
+<summary><span class="r-main"><span class="r-cite">§ 2-313</span><span class="r-title">Express warranty</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Created by any of these that becomes <strong>part of the basis of the bargain</strong> <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">an affirmation of fact or promise relating to the goods;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a description of the goods; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">a sample or model.</span></li></ol>
+<p>No formal words (“warrant,” “guarantee”) or intent to warrant needed. <strong>Not</strong> a warranty: an affirmation of the goods' value, or the seller's opinion or commendation (puffing).</p>
+<p class="note">Toward warranty: specific, measurable, unequivocal, in answer to a question. Toward puffing: general, hedged, freely volunteered.</p></div>
+</details>
+<details class="rule" id="rogath-2-313-cmt-3-basis-of-the-bargain">
+<summary><span class="r-main"><span class="r-cite">Rogath · § 2-313 cmt. 3</span><span class="r-title">Basis of the bargain</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>No particular reliance need be shown; the question is whether the buyer <strong>bought the seller's promise</strong>. A buyer who closes knowing facts <strong>the seller disclosed</strong> that make the warranty false waives the breach unless it preserves its rights. Knowledge from a third party, or common knowledge, doesn't bar recovery — the warranty may be bought as insurance.</p></div>
+</details>
+<details class="rule" id="week-2-slides-basis-of-the-bargain-factors">
+<summary><span class="r-main"><span class="r-cite">Week 2 slides</span><span class="r-title">Basis-of-the-bargain factors</span></span><span class="hint hint-weigh" title="weighed together">9 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Factors that may show a statement was part of the basis of the bargain <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the seller's statement was plain and unambiguous;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it concerned a matter of objective importance to the buyer;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the buyer couldn't easily ascertain the attribute on its own;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the seller was more expert than the buyer;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the buyer based the decision to buy in part on it;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">nothing indicated the seller shouldn't be taken seriously;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">the seller said nothing that should have put the buyer &quot;on guard&quot;;</span></li><li class="el el-2"><span class="lbl">(8)</span> <span class="tx">the remedy sought is especially appropriate and not unduly harsh on the seller;</span></li><li class="el el-3"><span class="lbl">(9)</span> <span class="tx">the price tends to support the buyer's claim.</span></li></ol></div>
+</details>
+<details class="rule" id="week-3-slides-the-implied-warranties">
+<summary><span class="r-main"><span class="r-cite">Week 3 slides</span><span class="r-title">The implied warranties</span></span><span class="hint hint-any" title="any one suffices">5 warranties</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Unless properly disclaimed, the UCC implies <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">merchantability (§ 2-314(1));</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">fitness for a particular purpose (§ 2-315);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">title (§ 2-312(1));</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">against infringement (§ 2-312(3)); <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">warranties from course of dealing or usage of trade (§ 2-314(3)).</span></li></ol>
+<p class="note">Implied warranties aren't bargained for or stated in the contract; express warranties are part of the bargain (§ 2-313).</p></div>
+</details>
+<details class="rule" id="2-314-implied-warranty-of-merchantability">
+<summary><span class="r-main"><span class="r-cite">§ 2-314</span><span class="r-title">Implied warranty of merchantability</span></span><span class="hint hint-all" title="all required">6 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Implied in a sale if the <strong>seller is a merchant with respect to goods of that kind</strong> (including food or drink served for value).</p>
+<p class="lead">Goods must at least <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">pass without objection in the trade under the contract description;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">if fungible, be of fair average quality within the description;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">be fit for the <strong>ordinary purposes</strong> for which such goods are used;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">run, within permitted variations, of even kind, quality, and quantity;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">be adequately contained, packaged, and labeled; <span class="conn">and</span></span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">conform to the promises or affirmations on the container or label.</span></li></ol>
+<p class="note">Strict liability: a defect at tender is enough. Used goods must meet the standard for used goods.</p></div>
+</details>
+<details class="rule" id="2-315-implied-warranty-of-fitness-for-a-particular-purpose">
+<summary><span class="r-main"><span class="r-cite">§ 2-315</span><span class="r-title">Implied warranty of fitness for a particular purpose</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Arises when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the buyer has a particular purpose, not the ordinary one;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the seller, at contracting, has reason to know that purpose;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the seller has reason to know the buyer is relying on the seller's skill or judgment; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the buyer actually relies.</span></li></ol>
+<p class="note">Any seller, merchant or not. The use need only differ from the customary one. No reliance if the buyer gives precise specs or insists on a brand.</p></div>
+</details>
+<details class="rule" id="2-312-warranty-of-title-and-against-infringement">
+<summary><span class="r-main"><span class="r-cite">§ 2-312</span><span class="r-title">Warranty of title and against infringement</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">every seller warrants that:</span> <span class="tag tag-all">all required</span><ol class="els nested" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the title conveyed is good and its transfer rightful; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the goods are free of any security interest or lien the buyer didn't know of at contracting.</span></li></ol></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">excluded only by <strong>specific language or circumstances</strong> giving the buyer reason to know the seller claims no title or only limited title — “as is” doesn't do it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a merchant regularly dealing in goods of the kind warrants against rightful infringement claims, unless the buyer furnished the specifications.</span></li></ol>
+<p class="note">A colorable third-party claim breaches even if title proves good (cmt. 1).</p>
+<p class="note">Infringement claims: the third party's claim must cast a &quot;substantial shadow&quot; on the buyer's use of the goods; the buyer needn't prove the claim valid, only that it is substantial and reasonably likely to subject the buyer to litigation.</p></div>
+</details>
+<details class="rule" id="2-403-power-to-transfer-title">
+<summary><span class="r-main"><span class="r-cite">§ 2-403</span><span class="r-title">Power to transfer title</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A purchaser gets the title its transferor had or had power to transfer. A <strong>thief</strong> has void title and passes nothing.</p>
+<p class="lead">A transferor with <strong>voidable title</strong> can pass good title to a good-faith purchaser for value, even though <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the transferor was deceived as to the purchaser's identity;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">delivery was for a check later dishonored;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">it was agreed the transaction was a “cash sale”; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">delivery was procured through fraud punishable as larcenous.</span></li></ol>
+<p><strong>Entrustment (§ 2-403(2)):</strong> entrusting goods to a merchant who deals in goods of that kind gives it power to transfer all the entruster's rights to a <strong>buyer in ordinary course</strong>.</p></div>
+</details>
+<details class="rule" id="2-317-cumulation-and-conflict-of-warranties">
+<summary><span class="r-main"><span class="r-cite">§ 2-317</span><span class="r-title">Cumulation and conflict of warranties</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Read warranties as consistent if reasonable; otherwise</p><ol class="els"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">exact or technical specifications displace an inconsistent sample or model or general description;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a sample from an existing bulk displaces inconsistent general description;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">express warranties displace inconsistent implied warranties <strong>except fitness</strong>.</span></li></ol></div>
+</details>
+<details class="rule" id="2-318-third-party-beneficiaries">
+<summary><span class="r-main"><span class="r-cite">§ 2-318</span><span class="r-title">Third-party beneficiaries</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Alt. A (majority)</dt><dd>The buyer's family, household, or home guests, if injured <strong>in person</strong>. Silent on vertical privity.</dd></div><div><dt>Alt. B</dt><dd>Any <strong>natural person</strong> reasonably expected to use, consume, or be affected, if injured in person.</dd></div><div><dt>Alt. C</dt><dd>Any <strong>person</strong> reasonably expected to use, consume, or be affected, and injured (property or economic loss in some states).</dd></div></dl>
+<p class="note">The seller can't exclude these beneficiaries, but disclaimers and remedy limits binding the buyer bind them. Many courts require no vertical privity for a consumer's merchantability claim against the manufacturer.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="disclaimers-remedy-limits-and-parol-evidence">
+<div class="subject-head">
+<h2 id="disclaimers-remedy-limits-and-parol-evidence"><span class="num">VI</span><span class="st">Disclaimers, Remedy Limits, and Parol Evidence</span></h2>
+<p class="cites">§§ 1-302, 2-202, 2-316, 2-718(1), 2-719 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="disclaimers-remedy-limits-and-parol-evidence" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="1-302-varying-the-code-by-agreement">
+<summary><span class="r-main"><span class="r-cite">§ 1-302</span><span class="r-title">Varying the Code by agreement</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Parties may vary the effect of UCC provisions <strong>except</strong> that the obligations of good faith, diligence, reasonableness, and care can't be disclaimed — though the parties may set standards, and fix a time for a “reasonable time,” that aren't manifestly unreasonable.</p>
+<p class="note">Not variable: § 2-302 unconscionability, § 2-102 scope, §§ 2-204 to 2-207 formation, § 2-403, § 2-201.</p></div>
+</details>
+<details class="rule" id="2-316-1-disclaiming-express-warranties">
+<summary><span class="r-main"><span class="r-cite">§ 2-316(1)</span><span class="r-title">Disclaiming express warranties</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Words creating a warranty and words limiting it are read as consistent if reasonable, but a disclaimer is <strong>inoperative</strong> to the extent that reading is unreasonable — <strong>subject to the parol evidence rule</strong> (§ 2-202), the seller's real defense.</p></div>
+</details>
+<details class="rule" id="2-316-2-disclaiming-implied-warranties-by-language">
+<summary><span class="r-main"><span class="r-cite">§ 2-316(2)</span><span class="r-title">Disclaiming implied warranties by language</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Merchantability</dt><dd>Must <strong>mention “merchantability”</strong>; if written, must be <strong>conspicuous</strong>. Oral is OK.</dd></div><div><dt>Fitness</dt><dd>Must be <strong>in writing and conspicuous</strong>; needn't say “fitness” — “There are no warranties which extend beyond the description on the face hereof” works.</dd></div></dl>
+<p class="note">Conspicuous (§ 1-201(b)(10)): a reasonable person ought to have noticed it — a question for the court. First ask whether the disclaimer is even part of the contract (a later form → § 2-207).</p></div>
+</details>
+<details class="rule" id="2-316-3-other-ways-to-exclude-implied-warranties">
+<summary><span class="r-main"><span class="r-cite">§ 2-316(3)</span><span class="r-title">Other ways to exclude implied warranties</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Notwithstanding (2), implied warranties are excluded by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">“as is,” “with all faults,” or similar language that plainly calls attention to the exclusion, unless circumstances indicate otherwise;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the buyer's examination before contracting (or refusal to examine) — as to defects an examination ought to have revealed; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">course of dealing, course of performance, or usage of trade.</span></li></ol></div>
+</details>
+<details class="rule" id="2-718-1-liquidated-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-718(1)</span><span class="r-title">Liquidated damages</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Valid only at an amount reasonable in light of <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the anticipated <strong>or actual</strong> harm caused by the breach;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the difficulty of proving loss;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the inconvenience or nonfeasibility of otherwise obtaining an adequate remedy.</span></li></ol>
+<p>An unreasonably large amount is <strong>void as a penalty</strong>.</p>
+<p class="note">Article 2A tests only the then-anticipated harm (§ 2A-504(1)).</p>
+<p class="note">A clause may state an amount or a formula, and needn't be conspicuous. Forfeitures of down payments are frequently enforced.</p></div>
+</details>
+<details class="rule" id="2-719-limited-remedies-and-consequential-exclusions">
+<summary><span class="r-main"><span class="r-cite">§ 2-719</span><span class="r-title">Limited remedies and consequential exclusions</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the parties may substitute or limit remedies (repair or replace, return and refund); an agreed remedy is optional unless <strong>expressly exclusive</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if an exclusive remedy <strong>fails of its essential purpose</strong>, the general UCC remedies return;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">consequential damages may be excluded <strong>unless unconscionable</strong> — prima facie unconscionable for personal injury from consumer goods; excluding commercial loss is not.</span></li></ol>
+<p class="note">Razor (independent approach): a failed repair remedy doesn't automatically void the consequential exclusion — it falls only if unconscionable. Limitations are never implied and needn't be conspicuous.</p>
+<p class="note">Two kinds of limits: liquidated damages and limits on the types of remedies. Limits are never implied. Ask: (1) is the limit part of the agreement? (2) is it enforceable?</p></div>
+</details>
+<details class="rule" id="2-202-parol-evidence-rule">
+<summary><span class="r-main"><span class="r-cite">§ 2-202</span><span class="r-title">Parol evidence rule</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Terms in a record intended as a <strong>final expression</strong> of the parties' agreement can't be <strong>contradicted</strong> by evidence of a prior agreement or a contemporaneous oral agreement.</p>
+<p class="lead">But they may be explained or supplemented by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">course of performance, course of dealing, or usage of trade; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">evidence of consistent additional terms — unless the court finds the record was also intended as a <strong>complete and exclusive</strong> statement of the terms.</span></li></ol>
+<p class="note">The rule never bars later agreements, interpretation, fraud, mistake, duress, or a condition precedent. A merger clause is evidence of complete integration, not proof.</p></div>
+</details>
+<details class="rule" id="weeks-6-8-slides-parol-evidence-analysis">
+<summary><span class="r-main"><span class="r-cite">Weeks 6–8 slides</span><span class="r-title">Parol evidence analysis</span></span><span class="hint" title="parts of the rule">3 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">what extrinsic evidence is offered, and for what purpose? The rule applies only to evidence of a term of the agreement — not a separate agreement, interpretation, a modification, a formation defect, or a condition precedent;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">classify the writing: <strong>unfinished</strong> (not excluded) · <strong>final</strong> (partial integration: no contradiction, but consistent terms may supplement) · <strong>complete and exclusive</strong> (no contradiction or supplementation);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">classify the evidence: explanatory, supplemental, or contradictory (some courts require ambiguity before explanatory evidence).</span></li></ol>
+<dl class="defs"><div><dt>SOF vs. PER</dt><dd>The statute of frauds governs enforcement; the parol evidence rule governs terms.</dd></div><div><dt>NOM vs. merger clause</dt><dd>A no-oral-modification clause governs future agreements; a merger clause, prior and contemporaneous ones (and is evidence of full integration).</dd></div></dl></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="gap-fillers-quantity-price-delivery-and-payment">
+<div class="subject-head">
+<h2 id="gap-fillers-quantity-price-delivery-and-payment"><span class="num">VII</span><span class="st">Gap Fillers: Quantity, Price, Delivery, and Payment</span></h2>
+<p class="cites">§§ 2-305 to 2-310, 2-503, 2-504, 2-507, 2-511, 2-513 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="gap-fillers-quantity-price-delivery-and-payment" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-306-output-and-requirements">
+<summary><span class="r-main"><span class="r-cite">§ 2-306</span><span class="r-title">Output and requirements</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The quantity is the actual output or requirements, limited by <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">good faith; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">no quantity unreasonably disproportionate to a stated estimate (or, with none, to normal or comparable prior output or requirements).</span></li></ol>
+<p>An exclusive-dealing agreement imposes <strong>best efforts</strong> on both sides.</p>
+<p class="note">Disproportion is a separate limit from good faith (Orange &amp; Rockland). A buyer can't use a requirements contract to speculate on a rising market.</p></div>
+</details>
+<details class="rule" id="orange-and-rockland-disproportion-factors">
+<summary><span class="r-main"><span class="r-cite">Orange &amp; Rockland</span><span class="r-title">Disproportion factors</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the size of the increase over the estimate;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the seller's ability to foresee it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the gap between market and contract price;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">whether the market rise was fortuitous;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the reason for the increase.</span></li></ol></div>
+</details>
+<details class="rule" id="2-305-open-price">
+<summary><span class="r-main"><span class="r-cite">§ 2-305</span><span class="r-title">Open price</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">If the parties intend to contract without a settled price, the price is a reasonable price at the time for delivery if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">nothing is said about price;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the price is left to be agreed and they fail to agree; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the price is to be set by an agreed market or third-party standard that isn't set.</span></li></ol>
+<dl class="defs"><div><dt>(2) One party sets it</dt><dd>Must be set in <strong>good faith</strong>.</dd></div><div><dt>(3) Fault</dt><dd>If the price isn't fixed through one party's fault, the other may cancel or fix a reasonable price.</dd></div><div><dt>(4) No intent</dt><dd>If they intended not to be bound without agreeing on price, there's no contract.</dd></div></dl>
+<p class="note">Mathis: the posted-price safe harbor (cmt. 3) covers only the “normal case”; an intent to drive dealers out is bad faith. The majority: a commercially reasonable, non-discriminatory price is good faith.</p></div>
+</details>
+<details class="rule" id="2-307-to-2-310-delivery-and-payment-defaults">
+<summary><span class="r-main"><span class="r-cite">§§ 2-307 to 2-310</span><span class="r-title">Delivery and payment defaults</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>§ 2-307 Lot</dt><dd>All goods in a single delivery; payment due on that tender.</dd></div><div><dt>§ 2-308 Place</dt><dd>The seller's place of business (or residence); if identified goods are known to both at contracting to be elsewhere, that place.</dd></div><div><dt>§ 2-309 Time</dt><dd>A reasonable time.</dd></div><div><dt>§ 2-310(a) Payment</dt><dd>Due at the time and place the buyer receives the goods; no credit presumed.</dd></div><div><dt>§ 2-301 Basic duties</dt><dd>The seller must transfer and deliver conforming goods; the buyer must accept and pay.</dd></div><div><dt>§ 2-304 Price in kind</dt><dd>The price may be payable in money or otherwise; a party giving goods as the price is a seller of them.</dd></div><div><dt>§ 2-311 Cooperation</dt><dd>Where one party must specify assortment or cooperate, failing to do so seasonably excuses the other's resulting delay, and the other may proceed reasonably or treat it as a breach.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-503-1-2-507-2-511-tender-and-concurrent-conditions">
+<summary><span class="r-main"><span class="r-cite">§§ 2-503(1), 2-507, 2-511</span><span class="r-title">Tender and concurrent conditions</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Tender (§ 2-503(1)):</strong> the seller must put and hold conforming goods at the buyer's disposition and give any notice reasonably necessary to take delivery, at a reasonable hour, keeping them available for the period reasonably necessary.</p>
+<p><strong>Conditions:</strong> the seller's tender is a condition of the buyer's duty to accept and pay (§ 2-507(1)); the buyer's tender of payment is a condition of the seller's duty to deliver (§ 2-511). Payment by check is conditional — defeated by dishonor.</p></div>
+</details>
+<details class="rule" id="2-504-seller-s-shipment-duties">
+<summary><span class="r-main"><span class="r-cite">§ 2-504</span><span class="r-title">Seller's shipment duties</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">In a shipment contract the seller must <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">put the goods in a carrier's possession and make a reasonable contract for their transport;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">obtain and promptly deliver any document the buyer needs to get possession; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">promptly notify the buyer of the shipment.</span></li></ol>
+<p>Failing (a) or (c) is a ground for rejection <strong>only if material delay or loss ensues</strong>.</p></div>
+</details>
+<details class="rule" id="2-513-buyer-s-right-to-inspect">
+<summary><span class="r-main"><span class="r-cite">§ 2-513</span><span class="r-title">Buyer's right to inspect</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Unless otherwise agreed, the buyer may inspect <strong>before payment or acceptance</strong>, at any reasonable place, time, and manner (after arrival if shipped). The buyer bears the cost but recovers it if the goods are nonconforming and rejected. No inspection before payment on C.O.D. or payment-against-documents terms.</p>
+<p class="note">Payment is not acceptance (§ 2-512(2)), and taking possession to inspect isn't either.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="risk-of-loss">
+<div class="subject-head">
+<h2 id="risk-of-loss"><span class="num">VIII</span><span class="st">Risk of Loss</span></h2>
+<p class="cites">§§ 2-509, 2-510, 2-327 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="risk-of-loss" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-509-2-510-risk-of-loss-decision-steps">
+<summary><span class="r-main"><span class="r-cite">§§ 2-509, 2-510</span><span class="r-title">Risk-of-loss decision steps</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Ask in order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an agreement on risk? Follow it (§ 2-509(4)); sale on approval: seller's until acceptance (§ 2-327);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">seller in breach? Risk stays on seller (§ 2-510(1)–(2));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">buyer in breach as to identified conforming goods? Risk on buyer to the extent of seller's insurance gap (§ 2-510(3));</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">carrier, shipment contract: passes on due delivery to the carrier (§ 2-509(1)(a));</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">carrier, destination contract: passes on due tender at the destination (§ 2-509(1)(b));</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">bailee, goods not moved: § 2-509(2);</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">everything else: merchant seller → on buyer's <strong>receipt</strong>; non-merchant → on <strong>tender</strong> (§ 2-509(3)).</span></li></ol>
+<p class="note">Three principles (§ 2-509 cmt. 3, § 2-510): risk should fall on (1) the party who controls the goods, (2) the party most likely insured, and (3) the party in breach. Risk of loss isn't the same question as performance or breach.</p></div>
+</details>
+<details class="rule" id="2-509-1-shipment-vs-destination-contracts">
+<summary><span class="r-main"><span class="r-cite">§ 2-509(1)</span><span class="r-title">Shipment vs. destination contracts</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Shipment (presumed)</dt><dd>Risk passes when the goods are <strong>duly delivered to the carrier</strong>. Signals: F.O.B. seller's city, “ship to,” C.I.F., C.&amp;F.</dd></div><div><dt>Destination</dt><dd>Risk passes when the goods are <strong>duly tendered at the destination</strong>. Signals: F.O.B. buyer's city, seller expressly agrees to deliver at a place, ex-ship.</dd></div></dl>
+<p class="note">Naming a destination or paying freight doesn't make it a destination contract (“delivered to” the site is still a shipment contract). The seller's own truck is not a carrier.</p></div>
+</details>
+<details class="rule" id="2-509-2-goods-held-by-a-bailee">
+<summary><span class="r-main"><span class="r-cite">§ 2-509(2)</span><span class="r-title">Goods held by a bailee</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Risk passes to the buyer <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">on the buyer's receipt of a negotiable document of title covering the goods;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">on the bailee's acknowledgment of the buyer's right to possession; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">after the buyer's receipt of a non-negotiable document or a direction to deliver in a record, as provided in § 2-503(4)(b) (a reasonable time to present it).</span></li></ol></div>
+</details>
+<details class="rule" id="2-510-effect-of-breach-on-risk">
+<summary><span class="r-main"><span class="r-cite">§ 2-510</span><span class="r-title">Effect of breach on risk</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a tender so nonconforming that it gives a right to reject leaves risk on the seller until cure or acceptance;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a buyer who rightfully revokes may treat risk as the seller's from the beginning, to the extent of the buyer's insurance shortfall;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">if the buyer repudiates or breaches as to conforming goods already identified, the seller may treat risk as the buyer's for a commercially reasonable time, to the extent of the seller's insurance shortfall.</span></li></ol>
+<p class="note">Packaging that breaches § 2-504 shifts risk only if it caused the loss.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="insecurity-repudiation-and-excuse">
+<div class="subject-head">
+<h2 id="insecurity-repudiation-and-excuse"><span class="num">IX</span><span class="st">Insecurity, Repudiation, and Excuse</span></h2>
+<p class="cites">§§ 2-609 to 2-616 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="insecurity-repudiation-and-excuse" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-609-adequate-assurance">
+<summary><span class="r-main"><span class="r-cite">§ 2-609</span><span class="r-title">Adequate assurance</span></span><span class="hint hint-all" title="all required">4 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">reasonable grounds for insecurity arise about the other party's performance;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">demand adequate assurance of due performance <strong>in a record</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">until it arrives, suspend performance if commercially reasonable; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">failure to give adequate assurance within a reasonable time, <strong>not over 30 days</strong>, after a justified demand is a repudiation.</span></li></ol>
+<p class="note">Between merchants, grounds and adequacy follow commercial standards. Grounds are objective and needn't come from this contract (Top of Iowa). Demanding more than adequate assurance can itself be a repudiation.</p>
+<p class="note">The slides' three questions: (1) reasonable grounds for insecurity? (2) are the assurances requested reasonable? (3) is the response adequate?</p></div>
+</details>
+<details class="rule" id="2-610-anticipatory-repudiation">
+<summary><span class="r-main"><span class="r-cite">§ 2-610</span><span class="r-title">Anticipatory repudiation</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When a party repudiates a performance not yet due whose loss will <strong>substantially impair</strong> the contract's value, the aggrieved party may</p>
+<p class="lead">Options <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">await performance for a commercially reasonable time; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">resort to any remedy for breach, even after urging retraction.</span></li></ol>
+<p>and in either case <strong>suspend</strong> its own performance.</p>
+<p class="note">Demanding more than the contract gives is not a repudiation unless performance is conditioned on it (cmt. 2).</p></div>
+</details>
+<details class="rule" id="2-611-retraction">
+<summary><span class="r-main"><span class="r-cite">§ 2-611</span><span class="r-title">Retraction</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The repudiating party may retract until its next performance is due, unless the aggrieved party has <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">cancelled;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">materially changed position; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">otherwise indicated it considers the repudiation final.</span></li></ol>
+<p>A retraction must include any assurance justifiably demanded under § 2-609, and it reinstates the contract.</p></div>
+</details>
+<details class="rule" id="week-8-slides-excuse-doctrines">
+<summary><span class="r-main"><span class="r-cite">Week 8 slides</span><span class="r-title">Excuse doctrines</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Existing at formation</dt><dd>Incapacity, fraud, mistake, duress, illegality and public policy, unconscionability, statute of frauds.</dd></div><div><dt>Arising after formation</dt><dd>Death of a party, impracticability or impossibility, frustration of purpose, intervening illegality, failure of a condition.</dd></div></dl>
+<p class="note">UCC versions: casualty to identified goods (§ 2-613), substituted performance (§ 2-614), impracticability (§§ 2-615, 2-616). All yield to contrary agreement.</p></div>
+</details>
+<details class="rule" id="2-613-casualty-to-identified-goods">
+<summary><span class="r-main"><span class="r-cite">§ 2-613</span><span class="r-title">Casualty to identified goods</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Excuse applies when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the contract requires goods identified when it was made;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the goods suffer casualty without fault of either party (negligence is fault); <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">before risk of loss passes to the buyer.</span></li></ol>
+<dl class="defs"><div><dt>(a) Total loss</dt><dd>The contract is avoided.</dd></div><div><dt>(b) Partial loss</dt><dd>The buyer may inspect and either avoid the contract or accept with an allowance from the price, with no further claim.</dd></div></dl>
+<p class="note">Fungible goods: no excuse — the seller must still tender. A title failure (stolen goods) isn't a casualty.</p></div>
+</details>
+<details class="rule" id="2-614-substituted-performance">
+<summary><span class="r-main"><span class="r-cite">§ 2-614</span><span class="r-title">Substituted performance</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>If the agreed loading facilities, carrier, or manner of delivery becomes commercially impracticable without fault, a <strong>commercially reasonable substitute</strong> must be tendered and accepted. If the agreed means of payment fails because of governmental regulation, the seller may withhold delivery unless the buyer provides a <strong>substantially equivalent</strong> means.</p></div>
+</details>
+<details class="rule" id="2-615-2-616-impracticability">
+<summary><span class="r-main"><span class="r-cite">§§ 2-615, 2-616</span><span class="r-title">Impracticability</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A seller's delay or non-delivery is not a breach if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">performance as agreed has been made impracticable;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">by a contingency whose non-occurrence was a basic assumption of the contract, or by good-faith compliance with a governmental regulation;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the seller allocates fairly among customers when only part of its capacity is affected; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the seller seasonably notifies the buyer of the delay or quota.</span></li></ol>
+<p><strong>§ 2-616:</strong> the buyer may terminate or take its quota; silence for 30 days lapses the contract as to the affected deliveries.</p>
+<p class="note">Increased cost or a market swing alone doesn't excuse (cmt. 4); war, embargo, crop failure, or loss of a major supply source can. Buyers use common-law frustration (a fixed price allocates market risk).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="assignment-delegation-and-termination">
+<div class="subject-head">
+<h2 id="assignment-delegation-and-termination"><span class="num">X</span><span class="st">Assignment, Delegation, and Termination</span></h2>
+<p class="cites">§§ 2-210, 2-309, 9-406 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="assignment-delegation-and-termination" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-210-1-6-delegation-of-duties">
+<summary><span class="r-main"><span class="r-cite">§ 2-210(1), (6)</span><span class="r-title">Delegation of duties</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A party may perform through a delegate <strong>unless otherwise agreed</strong> or the other party has a <strong>substantial interest</strong> in having the original promisor perform. Delegation <strong>never relieves</strong> the delegator of its duty or liability. The other party may treat a delegation as grounds for insecurity and demand assurances from the assignee.</p></div>
+</details>
+<details class="rule" id="2-210-2-assignment-of-rights">
+<summary><span class="r-main"><span class="r-cite">§ 2-210(2)</span><span class="r-title">Assignment of rights</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">All rights are assignable unless the assignment would materially <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">change the other party's duty;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">increase the burden or risk imposed on it; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">impair its chance of obtaining return performance.</span></li></ol>
+<p>A right to damages for breach of the whole contract, or a right arising from the assignor's full performance, is assignable despite a contrary agreement.</p></div>
+</details>
+<details class="rule" id="2-210-4-5-9-406-d-anti-assignment-clauses-and-the-contract">
+<summary><span class="r-main"><span class="r-cite">§§ 2-210(4)–(5), 9-406(d)</span><span class="r-title">Anti-assignment clauses and “the contract”</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>“May not assign the contract”</dt><dd>Bars only delegation of performance, not assignment of rights (§ 2-210(4)).</dd></div><div><dt>Assigning “the contract”</dt><dd>Assignment of rights plus delegation; the assignee's acceptance is a promise to perform, enforceable by either party (§ 2-210(5)).</dd></div><div><dt>Right to payment</dt><dd>A ban on assigning it is ineffective, and assigning it isn't a breach (§ 9-406(d)).</dd></div></dl></div>
+</details>
+<details class="rule" id="2-106-3-4-2-309-2-3-termination-vs-cancellation">
+<summary><span class="r-main"><span class="r-cite">§§ 2-106(3)–(4), 2-309(2)–(3)</span><span class="r-title">Termination vs. cancellation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Termination</dt><dd>Ending the contract under a power from the agreement or law, not for breach; executory duties end, rights from prior breach survive.</dd></div><div><dt>Cancellation</dt><dd>Ending it for the other party's breach; the cancelling party keeps its remedies.</dd></div></dl>
+<p>An indefinite contract for successive performances lasts a reasonable time but may be terminated at any time — with <strong>reasonable notification</strong> (enough time to find a substitute), unless on an agreed event; waiving notice is invalid if unconscionable.</p>
+<p class="note">Good faith doesn't require a reason to terminate an at-will deal.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="buyer-s-remedies-the-goods-and-damages">
+<div class="subject-head">
+<h2 id="buyer-s-remedies-the-goods-and-damages"><span class="num">XI</span><span class="st">Buyer's Remedies: The Goods and Damages</span></h2>
+<p class="cites">§§ 2-502, 2-711 to 2-716, 1-305 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="buyer-s-remedies-the-goods-and-damages" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-711-buyer-s-remedies-roadmap">
+<summary><span class="r-main"><span class="r-cite">§ 2-711</span><span class="r-title">Buyer's remedies roadmap</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When the seller fails to deliver or repudiates, or the buyer rightfully rejects or justifiably revokes, the buyer may <strong>cancel</strong>, <strong>recover the price paid</strong>, and</p>
+<p class="lead">Then <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">cover and recover damages under § 2-712;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">recover market damages under § 2-713; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">where allowed, get the goods (§§ 2-502, 2-716).</span></li></ol>
+<p><strong>§ 2-711(3):</strong> after rightful rejection or justified revocation, the buyer has a security interest in goods it holds for payments made and expenses incurred, and may resell them like a seller.</p>
+<p class="note">Every remedy aims at the expectation interest, not more (§ 1-305(a)); no punitive damages.</p></div>
+</details>
+<details class="rule" id="2-711-2-714-2-608-buyer-s-options-by-how-the-seller-breached">
+<summary><span class="r-main"><span class="r-cite">§§ 2-711, 2-714, 2-608</span><span class="r-title">Buyer's options, by how the seller breached</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Repudiates or never tenders</dt><dd>Get the goods by court order and pay the price (§§ 2-502, 2-716), or cancel, recover the price paid, and take cover or market damages (§§ 2-711 to 2-713), plus § 2-715.</dd></div><div><dt>Nonconforming tender</dt><dd>Reject, cancel, recover the price, and take cover or market damages — or accept and take value-difference damages (§§ 2-601, 2-711, 2-714).</dd></div><div><dt>Hidden defect found after acceptance</dt><dd>Revoke acceptance if § 2-608's limits are met, then proceed as if rejected; otherwise § 2-714 damages after § 2-607(3)(a) notice.</dd></div><div><dt>Goods fine, ancillary services missing or poor</dt><dd>Damages for that harm under the common law (§ 1-103).</dd></div></dl></div>
+</details>
+<details class="rule" id="2-716-specific-performance-and-replevin">
+<summary><span class="r-main"><span class="r-cite">§ 2-716</span><span class="r-title">Specific performance and replevin</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Specific performance (1)</dt><dd>May be decreed where the goods are <strong>unique or in other proper circumstances</strong> (inability to cover is the usual sign). Discretionary; goods needn't be identified.</dd></div><div><dt>Replevin (3)</dt><dd>A legal right for <strong>identified</strong> goods if, after reasonable effort, the buyer <strong>can't cover</strong> (or effort would be unavailing), or the goods were shipped under reservation and the security interest is satisfied or tendered.</dd></div></dl>
+<p class="note">No self-help: both need a court order.</p></div>
+</details>
+<details class="rule" id="2-502-recovering-identified-goods">
+<summary><span class="r-main"><span class="r-cite">§ 2-502</span><span class="r-title">Recovering identified goods</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A buyer who has paid part or all of the price of goods in which it has a special property may, on tendering the balance, recover them if</p>
+<p class="lead">Grounds <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the goods were bought for personal, family, or household purposes and the seller repudiates or fails to deliver; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">in all cases, the seller becomes insolvent within 10 days after receiving the first installment.</span></li></ol>
+<p class="note">Identification (§ 2-501): existing goods when the contract is made; future goods when shipped, marked, or designated by the seller.</p></div>
+</details>
+<details class="rule" id="2-712-cover">
+<summary><span class="r-main"><span class="r-cite">§ 2-712</span><span class="r-title">Cover</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Cover is a purchase of substitute goods made <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">in good faith;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">without unreasonable delay; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">as a reasonable purchase in substitution for the goods due.</span></li></ol>
+<p><strong>Damages = cover price − contract price + incidental + consequential − expenses saved.</strong> Failing to cover doesn't bar other remedies.</p>
+<p class="note">No upgrades at the seller's expense; a purchase that isn't a reasonable substitute isn't cover, so § 2-713 applies.</p></div>
+</details>
+<details class="rule" id="2-713-market-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-713</span><span class="r-title">Market damages</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Damages = market price − contract price + incidental + consequential − expenses saved.</strong> Only if the buyer hasn't covered.</p>
+<dl class="defs"><div><dt>Time</dt><dd>When the buyer <strong>learned of the breach</strong> (after repudiation, courts split: learned of repudiation, a commercially reasonable time after, or the time for performance).</dd></div><div><dt>Place</dt><dd>The place for tender — or the place of arrival after rejection or revocation on arrival.</dd></div></dl>
+<p class="note">Direction: substitute minus contract, never the reverse. § 2-723(1): if a repudiation case is tried before the time for performance, use the price when the party learned of the repudiation.</p></div>
+</details>
+<details class="rule" id="2-715-incidental-and-consequential-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-715</span><span class="r-title">Incidental and consequential damages</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Incidental (1):</strong> expenses reasonably incurred in inspecting, receiving, transporting, and caring for rightfully rejected goods; commercially reasonable cover costs; other reasonable expenses from the delay or breach.</p>
+<p class="lead"><strong>Consequential (2)(a):</strong> loss from the buyer's general or particular needs, if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">caused by the breach;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the seller had reason to know of the needs at contracting;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the loss couldn't reasonably be prevented by cover or otherwise; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">it is proved with reasonable certainty.</span></li></ol>
+<p><strong>(2)(b):</strong> injury to person or property proximately resulting from a breach of warranty.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="rejection-cure-acceptance-and-revocation">
+<div class="subject-head">
+<h2 id="rejection-cure-acceptance-and-revocation"><span class="num">XII</span><span class="st">Rejection, Cure, Acceptance, and Revocation</span></h2>
+<p class="cites">§§ 2-508, 2-601 to 2-608, 2-612, 2-714, 2-717 · 11 rules</p>
+<button type="button" class="btn btn-sub" data-sub="rejection-cure-acceptance-and-revocation" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-601-perfect-tender">
+<summary><span class="r-main"><span class="r-cite">§ 2-601</span><span class="r-title">Perfect tender</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">If the goods or the tender fail <strong>in any respect</strong> to conform, the buyer may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">reject the whole;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">accept the whole; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">accept any commercial units and reject the rest.</span></li></ol>
+<p class="note">Limits: § 2-612 installments, agreed limits (§§ 2-718, 2-719), trade usage and good faith, § 2-504's materiality rule, and commercial units (§ 2-105(6)).</p></div>
+</details>
+<details class="rule" id="2-612-installment-contracts">
+<summary><span class="r-main"><span class="r-cite">§ 2-612</span><span class="r-title">Installment contracts</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An installment contract requires or authorizes delivery in <strong>separate lots</strong> to be separately accepted.</p>
+<dl class="defs"><div><dt>Reject an installment</dt><dd>Only if the nonconformity <strong>substantially impairs that installment</strong> and can't be cured. With adequate assurance of cure, the buyer must accept.</dd></div><div><dt>Cancel the whole</dt><dd>Only if nonconformity in one or more installments <strong>substantially impairs the value of the whole</strong> contract.</dd></div><div><dt>Reinstatement</dt><dd>Accepting a nonconforming installment without seasonably notifying cancellation, suing only on past installments, or demanding future performance reinstates the contract.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-602-2-605-making-a-rejection-effective">
+<summary><span class="r-main"><span class="r-cite">§§ 2-602, 2-605</span><span class="r-title">Making a rejection effective</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An effective rejection is <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">made within a reasonable time after delivery or tender; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">with seasonable notice to the seller.</span></li></ol>
+<p class="lead"><strong>§ 2-605:</strong> failing to state a defect ascertainable by reasonable inspection bars relying on it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">where the seller could have cured it if stated seasonably; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">between merchants, after the seller's written request for a full and final written statement of defects.</span></li></ol></div>
+</details>
+<details class="rule" id="problem-7-13-matrix-rightful-vs-effective-rejection">
+<summary><span class="r-main"><span class="r-cite">Problem 7-13 matrix</span><span class="r-title">Rightful vs. effective rejection</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Right to reject + timely notice</dt><dd>Rightful and effective. Seller breached; buyer has § 2-711 remedies.</dd></div><div><dt>Right to reject + late notice</dt><dd>Ineffective, so accepted. Buyer owes the price but has § 2-714 damages with § 2-607(3)(a) notice.</dd></div><div><dt>No right + timely notice</dt><dd>Wrongful but effective. Not an acceptance, but the buyer breached; seller has § 2-703 remedies.</dd></div><div><dt>No right + late notice</dt><dd>Accepted. No seller breach; buyer owes the price.</dd></div></dl></div>
+</details>
+<details class="rule" id="2-508-seller-s-cure">
+<summary><span class="r-main"><span class="r-cite">§ 2-508</span><span class="r-title">Seller's cure</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">After a rejected nonconforming tender, the seller may cure <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">if the time for performance hasn't expired: on seasonable notice, by a conforming delivery within the contract time; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if it had reasonable grounds to believe the tender would be acceptable: on seasonable notice, within a further reasonable time.</span></li></ol>
+<p class="note">A right, not a duty — the buyer can't force cure. Late delivery can't be cured. A cure that doesn't conform isn't a cure.</p></div>
+</details>
+<details class="rule" id="2-602-2-2-603-2-604-buyer-s-duties-for-rejected-goods">
+<summary><span class="r-main"><span class="r-cite">§§ 2-602(2), 2-603, 2-604</span><span class="r-title">Buyer's duties for rejected goods</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>§ 2-602(2)</dt><dd>Don't exercise ownership; hold goods in your possession with reasonable care long enough for the seller to remove them.</dd></div><div><dt>§ 2-603</dt><dd>A merchant buyer, where the seller has no agent at the market, must follow reasonable instructions and try to sell perishables.</dd></div><div><dt>§ 2-604</dt><dd>With no instructions, the buyer may store, reship, or resell for the seller's account.</dd></div></dl>
+<p class="note">Reasonable, necessary use after rejection isn't acceptance (Johannsen factors: seller's instructions, buyer's hardship, mitigation, prejudice to seller, seller's bad faith).</p></div>
+</details>
+<details class="rule" id="2-606-acceptance">
+<summary><span class="r-main"><span class="r-cite">§ 2-606</span><span class="r-title">Acceptance</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The buyer accepts when it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">after a reasonable opportunity to inspect, signifies the goods conform or that it will keep them despite nonconformity;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">fails to make an effective rejection (but not before a reasonable opportunity to inspect); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">does any act inconsistent with the seller's ownership.</span></li></ol>
+<p>Accepting part of a commercial unit accepts the whole unit.</p></div>
+</details>
+<details class="rule" id="2-607-effects-of-acceptance">
+<summary><span class="r-main"><span class="r-cite">§ 2-607</span><span class="r-title">Effects of acceptance</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Once it accepts, the buyer <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">must pay at the contract rate;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">can't reject the goods;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">must notify the seller of breach within a reasonable time after discovering it, <strong>or be barred from any remedy</strong>; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">bears the burden of proving the breach.</span></li></ol>
+<p class="note">§ 2-607(3)(a) applies only to accepted goods; § 2-605 to rejected goods. Courts are lenient on content, but most require some pre-suit notice.</p></div>
+</details>
+<details class="rule" id="2-714-2-717-damages-for-accepted-goods">
+<summary><span class="r-main"><span class="r-cite">§§ 2-714, 2-717</span><span class="r-title">Damages for accepted goods</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Measures</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">any nonconforming tender: the loss resulting in the ordinary course, determined in any reasonable manner;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">breach of warranty: <strong>value as warranted − value as accepted</strong>, at the time and place of acceptance, unless special circumstances show a different amount;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">plus incidental and consequential damages in a proper case.</span></li></ol>
+<p><strong>§ 2-717:</strong> on notifying the seller, the buyer may deduct its damages from any price still due under the same contract.</p>
+<p class="note">The contract price plays no part in (2). Repair cost is a proxy, not the test.</p></div>
+</details>
+<details class="rule" id="2-608-revocation-of-acceptance">
+<summary><span class="r-main"><span class="r-cite">§ 2-608</span><span class="r-title">Revocation of acceptance</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The buyer may revoke acceptance of a lot or commercial unit if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the nonconformity <strong>substantially impairs its value to the buyer</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the buyer accepted it:</span> <span class="tag tag-any">any one suffices</span><ol class="els nested" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">on the reasonable assumption the nonconformity would be cured, and it hasn't been seasonably cured; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">without discovering it, because of the difficulty of discovery or the seller's assurances.</span></li></ol></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">revocation comes within a reasonable time after the buyer discovers or should have discovered the ground, and before any substantial change in the goods not caused by their own defects; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the buyer notifies the seller.</span></li></ol>
+<p class="note">No “wrongful but effective” revocation exists. After revoking, the buyer has the same rights and duties as if it had rejected.</p></div>
+</details>
+<details class="rule" id="2-601-2-605-2-608-rejection-vs-revocation">
+<summary><span class="r-main"><span class="r-cite">§§ 2-601, 2-605, 2-608</span><span class="r-title">Rejection vs. revocation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Standard</dt><dd>Rejection: <strong>any</strong> nonconformity (§ 2-601). Revocation: <strong>substantial impairment</strong> of value <strong>to the buyer</strong>.</dd></div><div><dt>Timing</dt><dd>Rejection: a reasonable time after tender (shorter). Revocation: a reasonable time after discovery (longer).</dd></div><div><dt>Notice content</dt><dd>Rejection: § 2-605 can bar unstated defects. Revocation: no specific content required.</dd></div><div><dt>Wrongful but effective?</dt><dd>Rejection: yes. Revocation: <strong>no such thing</strong> — it works only if justified and properly notified.</dd></div><div><dt>Effect</dt><dd>Rejection: no acceptance occurred. Revocation: undoes the acceptance, then the buyer proceeds as if it had rejected.</dd></div></dl></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="seller-s-remedies">
+<div class="subject-head">
+<h2 id="seller-s-remedies"><span class="num">XIII</span><span class="st">Seller's Remedies</span></h2>
+<p class="cites">§§ 2-507, 2-702 to 2-710, 2-718(2), 2-725 · 11 rules</p>
+<button type="button" class="btn btn-sub" data-sub="seller-s-remedies" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2-703-seller-s-remedies-catalog">
+<summary><span class="r-main"><span class="r-cite">§ 2-703</span><span class="r-title">Seller's remedies catalog</span></span><span class="hint hint-any" title="any one suffices">6 remedies</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">When the buyer wrongfully rejects or revokes, fails to pay when due on or before delivery, or repudiates, the seller may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">withhold delivery;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">stop delivery by a bailee (§ 2-705);</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">identify goods or salvage unfinished goods (§ 2-704);</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">resell and recover damages (§ 2-706);</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">recover market or lost-profit damages (§ 2-708), or in a proper case the price (§ 2-709); <span class="conn">or</span></span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">cancel.</span></li></ol>
+<p class="note">If the seller discovers the buyer is insolvent, it may refuse delivery except for cash, including payment for goods already delivered (§ 2-702(1)). Cancelling an installment contract needs substantial impairment of the whole.</p></div>
+</details>
+<details class="rule" id="2-709-action-for-the-price">
+<summary><span class="r-main"><span class="r-cite">§ 2-709</span><span class="r-title">Action for the price</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">When the buyer fails to pay as due, the seller may recover the price of <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">goods <strong>accepted</strong>, or conforming goods lost or damaged within a commercially reasonable time after risk passed to the buyer; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">goods identified to the contract that the seller <strong>can't resell</strong> at a reasonable price after reasonable effort (or effort would be unavailing).</span></li></ol>
+<p>The seller holds the goods for the buyer and credits any later resale proceeds; if not entitled to the price, it still gets § 2-708 damages.</p>
+<p class="note">The goods needn't be worthless — reasonable effort at a reasonable price is the test.</p></div>
+</details>
+<details class="rule" id="2-507-2-2-702-2-reclaiming-goods-from-the-buyer">
+<summary><span class="r-main"><span class="r-cite">§§ 2-507(2), 2-702(2)</span><span class="r-title">Reclaiming goods from the buyer</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>§ 2-507 Failed payment</dt><dd>Cash sale where payment is due on delivery and the payment fails (a bounced check). Within a reasonable time.</dd></div><div><dt>§ 2-702(2) Insolvent buyer</dt><dd>Credit sale; buyer received goods while insolvent. Demand <strong>within 10 days</strong> after receipt — unless the buyer misrepresented solvency to this seller in a record within 3 months before delivery. Excludes all other remedies as to those goods.</dd></div></dl>
+<p class="note">Otherwise an unpaid seller can't get the goods back. Take an Article 9 security interest; a retained-title clause is only a security interest.</p></div>
+</details>
+<details class="rule" id="2-705-stopping-delivery-in-transit">
+<summary><span class="r-main"><span class="r-cite">§ 2-705</span><span class="r-title">Stopping delivery in transit</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>(1)</strong> Any size of shipment on discovering the buyer's <strong>insolvency</strong>; for repudiation, failure to pay before delivery, or another right to withhold, <strong>only carload, truckload, planeload, or larger</strong> shipments.</p>
+<p class="lead"><strong>(2)</strong> The right ends on <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the buyer's receipt of the goods;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">acknowledgment to the buyer by a non-carrier bailee that it holds for the buyer;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">such acknowledgment by a carrier by reshipment or as a warehouse; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">negotiation to the buyer of a negotiable document of title.</span></li></ol>
+<p class="note">A carrier needn't obey until a negotiable document is surrendered, and under a non-negotiable bill need obey only the consignor. Shipment under reservation (§ 2-505): the seller keeps the document of title until paid, in effect a security interest — without taking away the buyer's right to inspect before paying.</p></div>
+</details>
+<details class="rule" id="2-706-resale-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-706</span><span class="r-title">Resale damages</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Damages = contract price − resale price + incidental − expenses saved.</strong></p>
+<p class="lead">Requirements <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">resale in good faith;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">commercially reasonable in every aspect — method, manner, time, place, and terms;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">reasonably identified as referring to the broken contract; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">for a private sale, reasonable notification to the buyer of the intent to resell.</span></li></ol>
+<p class="note">Public sale: identified goods only (unless a futures market), a usual place, notice of time and place (except perishables), goods available to inspect; seller may buy. A bad resale only loses this measure. A good-faith purchaser takes free of the buyer; seller keeps any profit.</p></div>
+</details>
+<details class="rule" id="2-708-1-market-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-708(1)</span><span class="r-title">Market damages</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Damages = contract price − market price at the time and place for tender + incidental − expenses saved.</strong></p>
+<p class="note">The seller's time is the time for tender, not when it learned of the breach. Some courts let a seller claim market damages even after reselling for more. If the market price at the right time or place isn't readily available, use a reasonable substitute with transport adjustments (§ 2-723(2)); published market quotations are admissible (§ 2-724).</p></div>
+</details>
+<details class="rule" id="2-708-2-lost-profit">
+<summary><span class="r-main"><span class="r-cite">§ 2-708(2)</span><span class="r-title">Lost profit</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>If § 2-708(1) is inadequate to put the seller where performance would have: <strong>the profit (including reasonable overhead) + incidental + costs reasonably incurred</strong>, with credit for payments.</p>
+<p class="lead">Lost-volume seller (R.E. Davis) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the capacity to make the breached sale in addition to the resale; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">that the extra sale would have been profitable.</span></li></ol>
+<p class="note">Recovery = price − variable costs + unreimbursed reliance costs. Lost profit is direct, not consequential, and no ceiling on other measures.</p></div>
+</details>
+<details class="rule" id="2-704-2-unfinished-goods">
+<summary><span class="r-main"><span class="r-cite">§ 2-704(2)</span><span class="r-title">Unfinished goods</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>In reasonable commercial judgment to avoid loss, the seller may complete manufacture and identify the goods, stop and resell for scrap or salvage, or proceed in any other reasonable manner.</p></div>
+</details>
+<details class="rule" id="2-710-seller-s-incidental-damages">
+<summary><span class="r-main"><span class="r-cite">§ 2-710</span><span class="r-title">Seller's incidental damages</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Commercially reasonable charges, expenses, or commissions in stopping delivery, transporting and caring for goods after breach, returning or reselling them, or otherwise resulting from the breach.</p>
+<p class="note"><strong>No consequential damages for sellers</strong> (§ 1-305(a)).</p></div>
+</details>
+<details class="rule" id="2-718-2-3-restitution-to-a-breaching-buyer">
+<summary><span class="r-main"><span class="r-cite">§ 2-718(2)–(3)</span><span class="r-title">Restitution to a breaching buyer</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">If the seller justifiably withholds delivery, the buyer recovers payments exceeding <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the amount under an enforceable liquidated-damages term; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">with none, <strong>20% of the value of the buyer's total performance or $500, whichever is smaller</strong>.</span></li></ol>
+<p>Subject to offset for damages the seller proves under Article 2 and benefits the buyer received.</p></div>
+</details>
+<details class="rule" id="2-725-statute-of-limitations">
+<summary><span class="r-main"><span class="r-cite">§ 2-725</span><span class="r-title">Statute of limitations</span></span><span class="hint" title="parts of the rule">2 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">four years from accrual; the parties may shorten it to <strong>not less than one year</strong> but may not extend it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a claim accrues when the breach occurs, regardless of knowledge; a warranty is breached on <strong>tender</strong>, unless it explicitly extends to future performance (then on discovery).</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="leases-lease-vs-sale-and-finance-leases">
+<div class="subject-head">
+<h2 id="leases-lease-vs-sale-and-finance-leases"><span class="num">XIV</span><span class="st">Leases: Lease vs. Sale and Finance Leases</span></h2>
+<p class="cites">§§ 1-203, 2A-103, 2A-201, 2A-209, 2A-219, 2A-407 · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="leases-lease-vs-sale-and-finance-leases" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2a-103-1-j-lease-defined">
+<summary><span class="r-main"><span class="r-cite">§ 2A-103(1)(j)</span><span class="r-title">Lease defined</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A transfer of the <strong>right to possession and use</strong> of goods for a term in return for consideration. A sale, a retained security interest, and similar transactions are not leases.</p>
+<p class="note">The lessor keeps a residual interest. Economic substance, not form or intent, decides (§ 1-203(a)).</p></div>
+</details>
+<details class="rule" id="1-203-why-lease-vs-sale-matters">
+<summary><span class="r-main"><span class="r-cite">§ 1-203</span><span class="r-title">Why lease vs. sale matters</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Governing law</dt><dd>True lease: Article 2A. Disguised sale: Articles 2 <strong>and 9</strong>.</dd></div><div><dt>Third parties</dt><dd>A lessor needs no filing. A seller with a security interest must <strong>perfect</strong>, usually by filing.</dd></div><div><dt>Bankruptcy</dt><dd>A lessee keeps the goods only by performing the lease. A buyer may keep them paying the lesser of the amounts due or the goods' value.</dd></div><div><dt>Tax</dt><dd>The lessor owns the goods for tax and takes depreciation; under a disguised sale, the buyer does.</dd></div></dl>
+<p class="note">The real question under § 1-203(a): is there a reasonable chance the lessor gets the goods back while they still have meaningful economic value?</p></div>
+</details>
+<details class="rule" id="1-203-b-bright-line-test-for-a-disguised-sale">
+<summary><span class="r-main"><span class="r-cite">§ 1-203(b)</span><span class="r-title">Bright-line test for a disguised sale</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A lease-form transaction is a security interest if the lessee's payment obligation runs for the term and <strong>can't be terminated by the lessee</strong>, and <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the original term is equal to or greater than the remaining economic life of the goods;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the lessee is bound to renew for the remaining economic life or to become owner;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the lessee may renew for the remaining economic life for no or nominal additional consideration; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the lessee may become owner for no or nominal additional consideration.</span></li></ol>
+<p class="note">If the test isn't met, decide on the facts (§ 1-203(a)): will the lessor likely get the goods back with meaningful value? Nominal (§ 1-203(d)) = less than the lessee's predictable cost of performing if it doesn't exercise; a fair-market-value option is never nominal.</p></div>
+</details>
+<details class="rule" id="1-203-c-not-a-security-interest-merely-because">
+<summary><span class="r-main"><span class="r-cite">§ 1-203(c)</span><span class="r-title">Not a security interest merely because</span></span><span class="hint" title="parts of the rule">6 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">None of these alone creates a security interest</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the present value of the rent equals or exceeds the goods' value at signing;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the lessee takes the risk of loss;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the lessee pays taxes, insurance, fees, or maintenance;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the lessee has an option to renew or buy;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">a renewal option at or above predictable fair market rent;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">a purchase option at or above predictable fair market value.</span></li></ol></div>
+</details>
+<details class="rule" id="2a-103-1-g-finance-lease">
+<summary><span class="r-main"><span class="r-cite">§ 2A-103(1)(g)</span><span class="r-title">Finance lease</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A finance lease requires <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(i)</span> <span class="tx">the lessor doesn't select, manufacture, or supply the goods;</span></li><li class="el el-2"><span class="lbl">(ii)</span> <span class="tx">the lessor acquires the goods or the right to them in connection with the lease; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(iii)</span> <span class="tx">one of these:</span> <span class="tag tag-any">any one suffices</span><ol class="els nested" data-kind="any"><li class="el el-1"><span class="lbl">(A)</span> <span class="tx">the lessee receives a copy of the supply contract before signing the lease;</span></li><li class="el el-2"><span class="lbl">(B)</span> <span class="tx">the lessee's approval of the supply contract is a condition of the lease's effectiveness;</span></li><li class="el el-3"><span class="lbl">(C)</span> <span class="tx">before signing, the lessee receives an accurate and complete statement of the supplier's promises, warranties, disclaimers, and remedy limits; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(D)</span> <span class="tx">in a non-consumer lease, the lessor informs the lessee in writing of the supplier's identity and the lessee's rights to the supplier's promises and warranties.</span></li></ol></li></ol></div>
+</details>
+<details class="rule" id="2a-209-2a-211-to-2a-213-2a-219-2a-516-2a-517-what-changes-in-a-finance">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-209, 2A-211 to 2A-213, 2A-219, 2A-516, 2A-517</span><span class="r-title">What changes in a finance lease</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Implied warranties</dt><dd>The finance lessor makes no merchantability or fitness warranty, and no infringement warranty — only against interference from its own acts.</dd></div><div><dt>Supplier's warranties</dt><dd>Flow to the lessee to the extent of its leasehold, subject to the supply contract's terms and defenses (§ 2A-209(1)).</dd></div><div><dt>Risk of loss</dt><dd>Passes to the lessee (§ 2A-219); in an ordinary lease it stays with the lessor.</dd></div><div><dt>Revocation</dt><dd>Non-consumer: only for the lessor's assurances; acceptance with knowledge bars it.</dd></div></dl></div>
+</details>
+<details class="rule" id="2a-407-hell-or-high-water">
+<summary><span class="r-main"><span class="r-cite">§ 2A-407</span><span class="r-title">Hell or high water</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>In a <strong>non-consumer finance lease</strong>, the lessee's promises become <strong>irrevocable and independent upon acceptance</strong> of the goods. They bind assignees and can't be cancelled, terminated, modified, repudiated, excused, or substituted without the consent of the party to whom they run.</p>
+<p class="note">Valid rejection before acceptance avoids it. Express hell-or-high-water clauses (§ 2A-407(3)) cover consumer leases; fraud in the inducement may still defeat one.</p></div>
+</details>
+<details class="rule" id="2a-201-vs-2-201-lease-statute-of-frauds">
+<summary><span class="r-main"><span class="r-cite">§ 2A-201 vs. § 2-201</span><span class="r-title">Lease statute of frauds</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Threshold</dt><dd>Total payments of <strong>$1,000 or more</strong>, excluding option payments (sale: $500 price).</dd></div><div><dt>The record</dt><dd>Must show a lease contract, <strong>describe the goods, and state the lease term</strong>.</dd></div><div><dt>Exceptions</dt><dd>No merchant's confirmation. Specially made goods and admission apply. Part performance only for goods <strong>received and accepted</strong>.</dd></div><div><dt>Term</dt><dd>When an exception applies: the term in a signed record, the admitted term, or a reasonable lease term.</dd></div></dl></div>
+</details>
+<details class="rule" id="2a-219-lease-risk-of-loss">
+<summary><span class="r-main"><span class="r-cite">§ 2A-219</span><span class="r-title">Lease risk of loss</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Ordinary lease: risk <strong>stays with the lessor</strong>. Finance lease: risk passes to the lessee.</p>
+<p class="lead">When it passes and no time is agreed <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">shipment by carrier: on due delivery to the carrier, or on due tender at a named destination;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">goods held by a bailee: on the bailee's acknowledgment of the lessee's right to possession; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">otherwise: on the lessee's receipt if the lessor (or, in a finance lease, the supplier) is a merchant; if not, on tender.</span></li></ol></div>
+</details>
+<details class="rule" id="2a-108-2a-214-2a-504-other-article-2a-differences">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-108, 2A-214, 2A-504</span><span class="r-title">Other Article 2A differences</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Merchantability disclaimer (§ 2A-214)</dt><dd>Must mention merchantability <strong>and be in writing and conspicuous</strong>.</dd></div><div><dt>Liquidated damages (§ 2A-504(1))</dt><dd>Amount or formula reasonable in light of the <strong>then anticipated</strong> harm only.</dd></div><div><dt>Unconscionability (§ 2A-108)</dt><dd>Consumer leases: relief for unconscionable inducement or collection alone, plus attorney's fees.</dd></div><div><dt>Formation</dt><dd>No § 2-207 battle of the forms and no prompt-shipment rule.</dd></div><div><dt>Parol evidence and modification (§§ 2A-202, 2A-208)</dt><dd>Same as §§ 2-202 and 2-209, but there is no analog to § 2-209(3) (the statute of frauds for a modified contract).</dd></div><div><dt>Remedy limits (§ 2A-503)</dt><dd>An unconscionable limitation is expressly unenforceable, and consequential damages may be liquidated or limited.</dd></div><div><dt>Gap fillers</dt><dd>Few: nothing like §§ 2-304 to 2-311 or 2-503 to 2-505. The common law fills gaps (§ 1-103).</dd></div><div><dt>Insecurity, excuse, casualty (§§ 2A-401 to 2A-406, 2A-221)</dt><dd>Track §§ 2-609 to 2-616 and 2-613 — but a non-consumer finance lessee who takes damaged goods or part of a quota pays <strong>full rent</strong> (§ 2A-407).</dd></div></dl></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="lease-remedies-and-property-rights">
+<div class="subject-head">
+<h2 id="lease-remedies-and-property-rights"><span class="num">XV</span><span class="st">Lease Remedies and Property Rights</span></h2>
+<p class="cites">§§ 2A-303 to 2A-308, 2A-506 to 2A-532 · Week 13 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="lease-remedies-and-property-rights" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="2a-508-2a-510-2a-517-2a-521-2a-522-lessee-s-remedies">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-508, 2A-510, 2A-517, 2A-521, 2A-522</span><span class="r-title">Lessee's remedies</span></span><span class="hint hint-any" title="any one suffices">7 remedies</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">On the lessor's default, the lessee may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>cancel</strong> — on any default in a non-installment lease; in an installment lease only if the default substantially impairs the value of the whole (§§ 2A-508(1)(a), 2A-510(2));</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">recover rent and security paid, but only <strong>so much as is just</strong> under the circumstances, since the lessee may have had use of the goods (§ 2A-508(1)(b));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>cover</strong> or recover <strong>market-rent</strong> damages (§§ 2A-518, 2A-519);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">get the goods by <strong>specific performance or replevin</strong>, on the same standard as § 2-716 (§ 2A-521);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">recover <strong>prepaid, identified goods</strong> if the lessor becomes insolvent within 10 days after the first payment — no consumer analog to § 2-502(1)(a) (§ 2A-522);</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>deduct</strong> damages from rent still due — except in a finance lease under § 2A-407 (§ 2A-508(6)); <span class="conn">or</span></span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx"><strong>revoke</strong> acceptance as under § 2-608, or for a lessor default that substantially impairs the goods' value (§ 2A-517), except as limited in a finance lease.</span></li></ol></div>
+</details>
+<details class="rule" id="2a-508-2a-518-2a-519-lessee-s-damages">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-508, 2A-518, 2A-519</span><span class="r-title">Lessee's damages</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Cover (§ 2A-518(2))</dt><dd>By a <strong>substantially similar</strong> new lease: PV of new rent for the comparable period − PV of old rent + incidental + consequential − saved.</dd></div><div><dt>Market rent (§ 2A-519(1))</dt><dd>Purchase, dissimilar lease, or no cover: PV of market rent − PV of original rent for the remaining term, as of default.</dd></div><div><dt>Accepted goods (§ 2A-519(3)–(4))</dt><dd>Loss in the ordinary course; for warranty, PV of the difference in the value of the use as warranted and as accepted.</dd></div><div><dt>Rent paid back (§ 2A-508(1)(b))</dt><dd>Only so much as is just, since the lessee may have had use of the goods.</dd></div><div><dt>Deduct from rent (§ 2A-508(6))</dt><dd>Allowed — except under § 2A-407 in a finance lease.</dd></div></dl>
+<p class="note">A lessee's purchase of replacements can't be measured as cover.</p></div>
+</details>
+<details class="rule" id="2a-523-2a-525-2a-530-lessor-s-remedies">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-523, 2A-525, 2A-530</span><span class="r-title">Lessor's remedies</span></span><span class="hint hint-any" title="any one suffices">5 remedies</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The lessor's main aim is usually to <strong>recover the goods, then damages</strong>: its residual interest gives it a stronger claim to the goods than a seller has, but no duty to take them back.</p>
+<p class="lead">On the lessee's default, the lessor may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>cancel</strong> the lease;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>withhold or stop</strong> delivery;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>take possession</strong> of the goods (§ 2A-525);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>dispose</strong> of the goods and recover damages, or <strong>retain</strong> them and recover damages (§§ 2A-527, 2A-528); <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">in a proper case, recover <strong>rent</strong> (§ 2A-529).</span></li></ol>
+<p class="note">Incidental damages under § 2A-530. The agreement may add remedies.</p></div>
+</details>
+<details class="rule" id="2a-527-to-2a-530-2a-532-lessor-s-damages">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-527 to 2A-530, 2A-532</span><span class="r-title">Lessor's damages</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>New similar lease (§ 2A-527(2))</dt><dd>Accrued unpaid rent + (PV of remaining old rent − PV of comparable new rent) + incidental − saved.</dd></div><div><dt>Market rent (§ 2A-528(1))</dt><dd>Accrued unpaid rent + (PV of remaining rent − PV of market rent where the goods are located) + incidental − saved.</dd></div><div><dt>Lost profit (§ 2A-528(2))</dt><dd>PV of the profit, including reasonable overhead, + incidental + costs reasonably incurred.</dd></div><div><dt>Rent (§ 2A-529)</dt><dd>Accrued unpaid rent + PV of remaining rent + incidental − saved, for goods accepted and not repossessed, lost after risk passed, or not disposable at a reasonable price.</dd></div><div><dt>Residual (§ 2A-532)</dt><dd>Loss of or damage to the lessor's residual interest caused by the default.</dd></div></dl>
+<p class="note">No consequential damages for lessors. If the lessee tenders the goods back, the lessor can't get rent — only damages. No notice of disposition is required.</p></div>
+</details>
+<details class="rule" id="2a-525-2-3-repossession">
+<summary><span class="r-main"><span class="r-cite">§ 2A-525(2)–(3)</span><span class="r-title">Repossession</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>After default the lessor may take possession <strong>without judicial process if it can be done without breach of the peace</strong>, or by action. It may require the lessee to assemble the goods if the lease says so, and may render business goods unusable.</p></div>
+</details>
+<details class="rule" id="2a-506-lease-statute-of-limitations">
+<summary><span class="r-main"><span class="r-cite">§ 2A-506</span><span class="r-title">Lease statute of limitations</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Four years, reducible by agreement to not less than one. Accrues when the default <strong>is or should have been discovered</strong>, or when it occurs, whichever is later — more generous than § 2-725.</p></div>
+</details>
+<details class="rule" id="2a-304-to-2a-307-property-rights-in-leased-goods">
+<summary><span class="r-main"><span class="r-cite">§§ 2A-304 to 2A-307</span><span class="r-title">Property rights in leased goods</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Voidable title (§ 2A-304(1))</dt><dd>A transferor with voidable title can make a good lease to a good-faith lessee for value.</dd></div><div><dt>Lessee entrusts back to its lessor (§ 2A-304(2))</dt><dd>If the first lessee entrusts the goods back to a merchant lessor that deals in goods of the kind, a later lessee in ordinary course takes free of the first lease.</dd></div><div><dt>Owner entrusts to a merchant (§ 2A-307(2); § 2A-304 cmt. 3)</dt><dd>A lessee in ordinary course from the merchant is protected, but the owner keeps the residual: it only loses the goods for the lease term.</dd></div><div><dt>Merchant lessee sells or subleases (§ 2A-305(2))</dt><dd>A buyer or sublessee in ordinary course takes free of the lessor — the residual is lost.</dd></div><div><dt>Lessor's creditors (§ 2A-307)</dt><dd>A lessee takes subject to a creditor's lien that arose before the lease, and free of one that arose after (except a statutory lien or a fraudulent transfer).</dd></div><div><dt>Statutory liens (§ 2A-306)</dt><dd>A lessee takes <strong>subject to</strong> a creditor's possessory lien for services or materials, whenever it arose, unless the lien law says otherwise.</dd></div><div><dt>Lessee's creditors (§ 2A-307(1))</dt><dd>Don't defeat the lessor's rights, except a § 2A-306 possessory lien.</dd></div></dl></div>
+</details>
+<details class="rule" id="2a-303-transfers-of-lease-interests">
+<summary><span class="r-main"><span class="r-cite">§ 2A-303</span><span class="r-title">Transfers of lease interests</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a lessor's assignment of the right to payment (with or without the residual) is an Article 9 transaction, and an anti-assignment clause generally doesn't stop it or create a default;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a lessee's transfer of possession: if the lease makes it a default, the lessor has default remedies; if the lease merely prohibits it, the transfer is effective unless damages would be inadequate;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>delegation doesn't release</strong> the delegating party's duty to pay rent.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="final-review-remedies-side-by-side">
+<div class="subject-head">
+<h2 id="final-review-remedies-side-by-side"><span class="num">XVI</span><span class="st">Final Review: Remedies Side by Side</span></h2>
+<p class="cites">Week 14 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="final-review-remedies-side-by-side" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="week-14-buyer-seller-and-lease-remedies-compared">
+<summary><span class="r-main"><span class="r-cite">Week 14</span><span class="r-title">Buyer, seller, and lease remedies compared</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Roadmap</dt><dd>Buyer § 2-711 · Seller § 2-703 · Lease §§ 2A-508, 2A-523.</dd></div><div><dt>Substitute transaction</dt><dd>Cover § 2-712 (cover − contract) · Resale § 2-706 (contract − resale) · New similar lease: PV of the rent difference (§§ 2A-518, 2A-527).</dd></div><div><dt>Market</dt><dd>Buyer § 2-713: when the buyer <strong>learned of the breach</strong>, place for tender · Seller § 2-708(1): <strong>time and place for tender</strong> · Lease: PV of market rent (§§ 2A-519, 2A-528).</dd></div><div><dt>The goods or the money</dt><dd>Buyer §§ 2-502, 2-716 · Seller: the price, § 2-709 · Lease §§ 2A-521, 2A-522; rent § 2A-529.</dd></div><div><dt>Consequential damages</dt><dd>Buyer yes (§ 2-715(2)) · Seller <strong>no</strong> · Lessee yes, lessor <strong>no</strong>.</dd></div><div><dt>Incidental damages</dt><dd>Buyer § 2-715(1) · Seller § 2-710 · Lease §§ 2A-520(1), 2A-530.</dd></div><div><dt>Limitations</dt><dd>Four years from breach (§ 2-725) · Lease: four years with a <strong>discovery</strong> rule (§ 2A-506).</dd></div><div><dt>Liquidated damages</dt><dd>Anticipated or actual harm (§ 2-718(1)) · Lease: <strong>then anticipated</strong> harm only (§ 2A-504).</dd></div></dl></div>
+</details>
+<details class="rule" id="week-14-buyer-s-remedy-decision-steps">
+<summary><span class="r-main"><span class="r-cite">Week 14</span><span class="r-title">Buyer's remedy decision steps</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Ask, in order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">did the seller breach — is that excused, and are remedies limited;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">who has the goods;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>not delivered or repudiated:</strong> get the goods (§§ 2-502, 2-716), or cancel and take the refund plus cover or market damages;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>delivered:</strong> was it accepted (§ 2-606);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>not accepted:</strong> was the rejection rightful (§ 2-601 or § 2-612) and effective (§§ 2-602, 2-605), and can the seller cure (§ 2-508);</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>accepted:</strong> give § 2-607(3)(a) notice, then § 2-714 and § 2-717 damages — or revoke under § 2-608;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">add § 2-715, subtract expenses saved, and test the total against § 1-305.</span></li></ol></div>
+</details>
+<details class="rule" id="week-14-seller-s-remedy-decision-steps">
+<summary><span class="r-main"><span class="r-cite">Week 14</span><span class="r-title">Seller's remedy decision steps</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Ask, in order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">did the buyer breach — is that excused, and are remedies limited;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>buyer has the goods:</strong> the price (§ 2-709), reclamation (§§ 2-507, 2-702), or Article 9;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>seller or carrier has them:</strong> withhold or stop (§§ 2-702, 2-703, 2-705), and cancel;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">pick a measure: resale properly done, market provable, lost volume with capacity and profitability, or the price if it can't resell;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">add § 2-710 incidental damages — never consequential;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">subtract expenses saved;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">account for the buyer's prepayments under § 2-718(2)–(3).</span></li></ol></div>
+</details>
+<details class="rule" id="week-14-lease-spot-check-and-traps">
+<summary><span class="r-main"><span class="r-cite">Week 14</span><span class="r-title">Lease spot-check and traps</span></span><span class="hint" title="parts of the rule">6 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Lease spot-check</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is it a true lease (§ 1-203);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">is it a finance lease (§ 2A-103(1)(g));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">is it a consumer lease;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">if a non-consumer finance lease: did the lessee accept (§ 2A-407);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">who bears the risk (§ 2A-219);</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">apply the present-value formulas, and spot which Article 2A difference the facts turn on.</span></li></ol>
+<p class="note">Traps: formula direction (cover − contract; contract − resale). A purchase that isn't a reasonable substitute isn't cover, so § 2-713 applies. § 2-607(3)(a) notice applies only to accepted goods. There is no wrongful-but-effective revocation. A seller gets no consequential damages. Nonpayment alone doesn't let a seller stop a parcel in transit. A retained-title clause is only a security interest. A $100 purchase option on a non-terminable lease makes it a sale. A lessee's purchase can't serve as cover under § 2A-518.</p></div>
+</details>
+</div>
+</section>
+</main>
+<footer class="foot"><p>116 rules in 16 subjects. Tip: say each rule out loud before you open its box.</p></footer>
+</div>
+<script>
+(() => {
+  const boxes = [...document.querySelectorAll('details.rule')];
+  const allBtn = document.getElementById('toggle-all');
+  const count = document.getElementById('open-count');
+  const sections = [...document.querySelectorAll('.btn-sub')].map((btn) => ({
+    btn,
+    boxes: boxes.filter((d) => d.closest('.subject').dataset.subject === btn.dataset.sub),
+  }));
+  const allOpen = (set) => set.every((d) => d.open);
+  const label = (btn, open, what) => {
+    btn.textContent = `${open ? 'Hide' : 'Show'} ${what}`;
+    btn.setAttribute('aria-pressed', String(open));
+  };
+  let queued = false;
+  const sync = () => {
+    queued = false;
+    const open = boxes.filter((d) => d.open).length;
+    label(allBtn, open === boxes.length, 'all');
+    count.textContent = `${open} of ${boxes.length} open`;
+    for (const s of sections) label(s.btn, allOpen(s.boxes), 'section');
+  };
+  const later = () => { if (!queued) { queued = true; requestAnimationFrame(sync); } };
+  const setOpen = (set, open) => { for (const d of set) d.open = open; sync(); };
+
+  allBtn.addEventListener('click', () => setOpen(boxes, !allOpen(boxes)));
+  for (const s of sections) s.btn.addEventListener('click', () => setOpen(s.boxes, !allOpen(s.boxes)));
+  // "toggle" doesn't bubble, so listen in the capture phase.
+  document.addEventListener('toggle', later, true);
+
+  // A link to a rule (#fre-403-excluding-relevant-evidence) opens its box.
+  const openHash = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  addEventListener('hashchange', openHash);
+  openHash();
+
+  // Print every rule, then put the boxes back as they were.
+  let before = null;
+  addEventListener('beforeprint', () => { before = boxes.map((d) => d.open); for (const d of boxes) d.open = true; });
+  addEventListener('afterprint', () => { if (before) boxes.forEach((d, i) => { d.open = before[i]; }); before = null; });
+
+  sync();
+})();
+</script>
+</body>
+</html>
