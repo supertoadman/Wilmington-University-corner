@@ -5277,7 +5277,7 @@
    "exam": 8,
    "area": "Opposing Party and Prior Statements",
    "tag": "Rule 613(b): \"unless the court orders otherwise\"",
-   "q": "In a 2026 product-liability trial, the defense's engineer testified and was excused. She then left for a two-month assignment overseas. The next day, the plaintiff discovers an email in which the engineer told a colleague that the product's design was \"an accident waiting to happen.\" The plaintiff offers the email to impeach her. The defense objects that she was never given a chance to explain or deny it.\n\nWhat is the most accurate statement?",
+   "q": "In a product-liability trial, the defense calls an independent engineering consultant it retained for the case. She testifies that the design was safe, is excused, and leaves for a two-month assignment overseas. The next day, the plaintiff discovers an email the consultant wrote to a colleague at her own firm two years earlier, before the defense retained her, calling the product's design \"an accident waiting to happen.\" The plaintiff offers the email to impeach her. The defense objects that she was never given a chance to explain or deny it.\n\nWhat is the most accurate statement?",
    "o": [
     "It must be excluded, because the 2024 amendment requires the chance to explain first.",
     "It is admissible, because the foundation requirement doesn't apply to experts.",
@@ -5289,9 +5289,9 @@
    "oe": [
     "The 2024 amendment made a prior opportunity the default, but the rule begins \"unless the court orders otherwise.\" The ACN anticipates cases like a witness who is no longer available.",
     "Rule 613(b) applies to all witnesses. Only an opposing party's statement under Rule 801(d)(2) is exempt.",
-    "Under the version of Rule 801(d)(1)(A) in effect for this 2026 trial, an unsworn email isn't substantive. It impeaches only.",
+    "Rule 801(d)(1)(A) makes a prior inconsistent statement substantive only if the declarant testifies and is subject to cross-examination about it, and the consultant left before anyone asked her about the email. (Before December 1, 2026, an unsworn email couldn't qualify at all.) It impeaches only.",
     "The engineer's view of the design's safety goes to the heart of her testimony. It isn't collateral.",
-    "Correct. The default rule is sound but not absolute. Since 2024, extrinsic evidence ordinarily may come in only after the witness has had a chance to explain or deny. But the court has discretion to order otherwise, for example when the statement was discovered only after the witness left. The engineer isn't a party, so Rule 801(d)(2) doesn't remove the requirement."
+    "Correct. The default rule is sound but not absolute. Since 2024, extrinsic evidence ordinarily may come in only after the witness has had a chance to explain or deny. But the court has discretion to order otherwise, for example when the statement was discovered only after the witness left. The consultant isn't the defendant's agent, and she wrote the email before the defense retained her, so it isn't an opposing party's statement, the one kind Rule 613(b) exempts."
    ],
    "e": "Rule 613(b) (2024): unless the court orders otherwise, extrinsic evidence of a prior inconsistent statement comes in only after the witness has had an opportunity to explain or deny it. The court keeps discretion, and the rule doesn't apply to opposing parties' statements."
   },
@@ -5397,18 +5397,18 @@
     "It is admissible, because trustworthiness and necessity are both satisfied.",
     "It is inadmissible, because Rule 807 doesn't apply to near misses.",
     "It is inadmissible, because Rule 807 notice must always come before trial.",
-    "It may come in for good cause, but the notice must be given in writing.",
-    "It is inadmissible, because only public officials' statements qualify."
+    "It may come in if the court finds good cause, even though the notice was oral.",
+    "It is inadmissible, because Rule 807 notice must be in writing, and oral notice doesn't count."
    ],
    "a": 3,
    "oe": [
-    "The substantive tests of Rule 807(a) are met, which makes this the tempting answer. But Rule 807(b) also requires reasonable written notice.",
+    "The substantive tests of Rule 807(a) are met, which makes this the tempting answer. But Rule 807(b) also requires reasonable notice, and notice first given at trial works only if the court, for good cause, excuses the lack of earlier notice.",
     "Since 2019, a statement that narrowly misses another exception may still be considered.",
     "Rule 807(b) allows notice \"during the trial or hearing if the court, for good cause, excuses a lack of earlier notice.\"",
-    "Correct. Learning of the witness's death during trial is good cause for notice during trial. But Rule 807(b) still requires the notice to be \"in writing,\" including the statement's substance and the declarant's name. The plaintiff should put its oral notice in writing. The admissibility answer depends on that procedure.",
-    "Rule 807 has no such limit."
+    "Correct. Learning of the witness's death during trial is good cause for the late notice. Rule 807(b) requires written notice only before trial. During trial, notice may be given \"in any form\" if the court, for good cause, excuses a lack of earlier notice, and the plaintiff's oral notice in court gave the letter's substance and the writer's name.",
+    "Writing is required only for notice given before trial. During trial, Rule 807(b) allows notice \"in any form\" when the court, for good cause, excuses a lack of earlier notice."
    ],
-   "e": "Rule 807 requires (a) trustworthiness and comparative necessity, and (b) reasonable notice in writing, stating the substance and the declarant's name, before trial or during trial if the court excuses the delay for good cause."
+   "e": "Rule 807 requires (a) trustworthiness and comparative necessity, and (b) reasonable notice of the statement's substance and the declarant's name, in writing before trial, or in any form during trial if the court, for good cause, excuses a lack of earlier notice."
   },
   {
    "id": "8.22",
@@ -6100,7 +6100,7 @@
     "Rule 807 has no such limit.",
     "Rule 807(a) has two requirements, and courts use it rarely. General reliability isn't enough."
    ],
-   "e": "Rule 807(a) requires trustworthiness, considering the totality of circumstances and corroboration, and comparative necessity. Rule 807(b) requires reasonable written notice. A near miss may still be considered."
+   "e": "Rule 807(a) requires trustworthiness, considering the totality of circumstances and corroboration, and comparative necessity. Rule 807(b) requires reasonable notice of the statement's substance and the declarant's name, in writing before trial, or in any form during trial if the court, for good cause, excuses a lack of earlier notice. A near miss may still be considered."
   },
   {
    "id": "9.22",
@@ -9489,7 +9489,7 @@
     "Correct. This tracks the current text of Rule 807.",
     "Rule 807 requires reasonable notice in writing before trial, or during trial if the court excuses the lack of earlier notice for good cause. There is no fixed 30-day period."
    ],
-   "e": "A hearsay statement not admissible under Rule 803 or 804 may be admitted if (1) it is supported by sufficient guarantees of trustworthiness, after considering the totality of circumstances under which it was made and any evidence corroborating it; and (2) it is more probative on the point for which it is offered than any other evidence the proponent can obtain through reasonable efforts. The proponent must give reasonable notice in writing before trial, including the substance of the statement and the declarant’s name. FRE 807 (as amended 2019)."
+   "e": "A hearsay statement not admissible under Rule 803 or 804 may be admitted if (1) it is supported by sufficient guarantees of trustworthiness, after considering the totality of circumstances under which it was made and any evidence corroborating it; and (2) it is more probative on the point for which it is offered than any other evidence the proponent can obtain through reasonable efforts. The proponent must give reasonable notice, including the substance of the statement and the declarant’s name, in writing before trial, or in any form during trial if the court, for good cause, excuses a lack of earlier notice. FRE 807 (as amended 2019)."
   },
   {
    "id": "14.19",
@@ -9725,7 +9725,7 @@
    "id": "14.29",
    "exam": 14,
    "area": "Privileges",
-   "tag": "Fisher and Doe: preexisting documents in the lawyer's hands",
+   "tag": "Preexisting documents in the lawyer's hands",
    "q": "Facing an IRS investigation, a business owner gave his lawyer the company's general ledgers and invoices from 2022, prepared in the ordinary course of business, so the lawyer could advise him. The government subpoenas the lawyer for the documents. The owner argues that they are protected by the lawyer-client privilege because he gave them to his lawyer in confidence, and by his Fifth Amendment privilege.\n\nWhat is the most accurate statement?",
    "o": [
     "They are privileged, because he gave them to his lawyer in confidence.",
@@ -9736,13 +9736,13 @@
    ],
    "a": 2,
    "oe": [
-    "Giving documents to a lawyer in confidence protects them only if they would have been privileged in the client's hands (Fisher). Preexisting records aren't communications.",
-    "The client isn't compelled when a subpoena goes to his lawyer, so his Fifth Amendment privilege isn't implicated (Fisher).",
-    "Correct, though the owner gave the documents to his lawyer to get advice. Under the Fisher case, the lawyer-client privilege protects communications, not preexisting documents. The Fifth Amendment doesn't protect documents in the lawyer's hands, since the client isn't compelled. Transfer to a lawyer protects them only if they would have been protected in the client's hands. Ordinary business records generally wouldn't be.",
+    "Giving documents to a lawyer in confidence protects them only if they would have been privileged in the client's hands. Preexisting records aren't communications.",
+    "The client isn't compelled when a subpoena goes to his lawyer, so his Fifth Amendment privilege isn't implicated.",
+    "Correct, though the owner gave the documents to his lawyer to get advice. The lawyer-client privilege protects communications, not preexisting documents. The Fifth Amendment doesn't protect documents in the lawyer's hands, since the client isn't compelled. Transfer to a lawyer protects them only if they would have been protected in the client's hands. Ordinary business records generally wouldn't be.",
     "Lawyers can be subpoenaed for unprivileged materials.",
     "The ethical duty of confidentiality isn't an evidentiary privilege."
    ],
-   "e": "Fisher and Doe: (1) the privilege covers communications, not preexisting documents; (2) the client's Fifth Amendment privilege doesn't reach documents held by the lawyer; (3) documents transferred for advice are protected only if they would have been protected in the client's hands; (4) the Fifth protects only compelled testimonial self-incrimination. Rule 501 leaves these questions to federal common law."
+   "e": "Preexisting documents: (1) the privilege covers communications, not preexisting documents; (2) the client's Fifth Amendment privilege doesn't reach documents held by the lawyer; (3) documents transferred for advice are protected only if they would have been protected in the client's hands; (4) the Fifth protects only compelled testimonial self-incrimination. Rule 501 leaves these questions to federal common law."
   },
   {
    "id": "14.30",
