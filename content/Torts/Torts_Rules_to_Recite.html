@@ -1,0 +1,1141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torts Rules to Recite</title>
+<meta name="description" content="Just the rules to know cold for the Torts final, Weeks 1–15: the elements of each intentional tort, the privileges, the negligence standard and duty rules, causation, the defenses, damages, multiple defendants, vicarious and strict liability, and nuisance, each in its own box to open after reciting it, with a Show all button.">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --text: #1c2430; --muted: #5d6673; --line: #dde0e6; --line-strong: #c7ccd4;
+  --accent: #2f6f8f; --accent-ink: #1f5470; --accent-bg: #e6f0f5; --hover: #f3f6f8;
+  --t-all: #1d4ed8; --t-all-bg: #e8effe; --t-any: #a15c07; --t-any-bg: #fdf1d6; --t-weigh: #7e22ce; --t-weigh-bg: #f3e8ff;
+  --el-1: #b91c1c; --el-1-edge: #ef4444; --rb-1: #fef4f4;
+  --el-2: #c2410c; --el-2-edge: #f97316; --rb-2: #fff7ef;
+  --el-3: #854d0e; --el-3-edge: #eab308; --rb-3: #fefce9;
+  --el-4: #15803d; --el-4-edge: #22c55e; --rb-4: #f1fcf4;
+  --el-5: #1d4ed8; --el-5-edge: #3b82f6; --rb-5: #f1f6ff;
+  --el-6: #7e22ce; --el-6-edge: #a855f7; --rb-6: #f9f4ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+  --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+  --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+  --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+  --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+  --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+  --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+  --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+  --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+    --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+    --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+    --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+    --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+    --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+    --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+    --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+    --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+.page { max-width: 880px; margin: 0 auto; padding: 28px 18px 72px; }
+strong { font-weight: 650; }
+
+/* Masthead */
+.mast { padding-bottom: 18px; border-bottom: 2px solid var(--accent); }
+.kicker { margin: 0 0 6px; font: 700 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.mast h1 { margin: 0; font: 600 clamp(28px, 5vw, 38px)/1.12 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
+.mast .sub { margin: 8px 0 0; font: 500 18px/1.45 var(--serif); }
+.mast .meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.legend { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Contents */
+.toc { margin: 22px 0 6px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2px 18px; }
+.toc a { display: flex; align-items: baseline; gap: 10px; padding: 5px 4px; border-radius: 6px; color: var(--text); text-decoration: none; font-size: 14.5px; line-height: 1.35; }
+.toc a:hover { background: var(--hover); }
+.toc .num { flex: none; min-width: 2.2em; font: 700 12px var(--sans); color: var(--accent); }
+.toc .st { flex: 1; }
+.toc .n { flex: none; font-size: 12px; color: var(--muted); }
+
+/* Toolbar */
+.bar {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin: 14px -18px 0; padding: 10px 18px; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
+}
+.count { font-size: 13.5px; color: var(--muted); }
+.btn {
+  appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 6px 16px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text);
+  font: 600 14px/1.2 var(--sans); cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible, summary:focus-visible, .toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn-all { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 104px; }
+:root[data-theme="dark"] .btn-all { color: #0f151b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-all { color: #0f151b; } }
+.btn-all:hover { color: #fff; filter: brightness(1.08); }
+:root[data-theme="dark"] .btn-all:hover { color: #0f151b; }
+.btn-sub { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+
+/* Subjects */
+.subject { margin-top: 34px; }
+.subject-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 12px; margin-bottom: 10px; }
+.subject h2 { grid-column: 1; margin: 0; display: flex; align-items: baseline; gap: 12px; font: 600 clamp(22px, 3.4vw, 26px)/1.2 var(--serif); scroll-margin-top: 70px; text-wrap: balance; }
+.subject h2 .num {
+  flex: none; align-self: center; display: inline-grid; place-items: center; min-width: 34px; height: 28px; padding: 0 8px;
+  border-radius: 8px; background: var(--accent-bg); color: var(--accent-ink); font: 700 13px/1 var(--sans); letter-spacing: .04em;
+}
+.cites { grid-column: 1; margin: 0; font-size: 13.5px; color: var(--muted); }
+.btn-sub { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+
+/* Rule boxes */
+.rules { display: grid; gap: 8px; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 70px; }
+.rule[open] { border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
+summary { display: flex; align-items: center; gap: 10px; padding: 11px 14px; min-height: 52px; cursor: pointer; list-style: none; border-radius: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--hover); }
+.rule[open] > summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.r-main { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; }
+.r-cite { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--accent-bg); color: var(--accent-ink); font: 650 12.5px/1.6 var(--sans); }
+.r-title { font: 600 17.5px/1.35 var(--serif); }
+.hint { flex: none; padding: 1px 9px; border: 1px solid var(--line-strong); border-radius: 999px; font: 600 12px/1.6 var(--sans); color: var(--muted); white-space: nowrap; }
+.hint-all { color: var(--t-all); border-color: currentColor; }
+.hint-any { color: var(--t-any); border-color: currentColor; }
+.hint-weigh { color: var(--t-weigh); border-color: currentColor; }
+.chev { flex: none; width: 9px; height: 9px; margin: 0 2px 3px 2px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+.rule[open] .chev { transform: rotate(225deg); margin-bottom: -3px; }
+.r-body { padding: 6px 16px 14px; }
+.r-body > p { margin: 10px 0; }
+.r-body > :first-child { margin-top: 8px; }
+.r-body > :last-child { margin-bottom: 0; }
+.lead { font-weight: 600; }
+.lead + .els { margin-top: -4px; }
+
+/* Lead-in tags */
+.tag { display: inline-block; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font: 600 11.5px/1.6 var(--sans); white-space: nowrap; vertical-align: 1px; }
+.tag-all { color: var(--t-all); background: var(--t-all-bg); }
+.tag-any { color: var(--t-any); background: var(--t-any-bg); }
+.tag-weigh { color: var(--t-weigh); background: var(--t-weigh-bg); }
+
+/* Elements, in the site's rainbow order */
+.els { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 5px; }
+.el { padding: 6px 12px; border-left: 3px solid var(--edge); border-radius: 0 9px 9px 0; background: var(--rb); }
+.el-1 { --ink: var(--el-1); --edge: var(--el-1-edge); --rb: var(--rb-1); }
+.el-2 { --ink: var(--el-2); --edge: var(--el-2-edge); --rb: var(--rb-2); }
+.el-3 { --ink: var(--el-3); --edge: var(--el-3-edge); --rb: var(--rb-3); }
+.el-4 { --ink: var(--el-4); --edge: var(--el-4-edge); --rb: var(--rb-4); }
+.el-5 { --ink: var(--el-5); --edge: var(--el-5-edge); --rb: var(--rb-5); }
+.el-6 { --ink: var(--el-6); --edge: var(--el-6-edge); --rb: var(--rb-6); }
+.lbl { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.conn { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: var(--ink); font: 600 .78em/1.5 var(--sans); opacity: .9; }
+.conn-after { display: table; margin: 6px 0 0; }
+.el > .tag { margin: 6px 0 0; }
+.els.nested { margin: 6px 0 2px; gap: 3px; }
+.els.nested .el { padding: 2px 0 2px 10px; background: none; border-left: 2px solid var(--line-strong); border-radius: 0; }
+.els.nested .lbl, .els.nested .conn { color: var(--muted); }
+
+/* Notes and definitions */
+.note { margin: 12px 0 2px; padding: 2px 0 2px 11px; border-left: 2px solid var(--line-strong); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.note strong { color: var(--text); }
+/* Case facts and reasoning (case boxes only) */
+.cf { margin: 8px 0; font-size: 14.5px; line-height: 1.55; }
+.cf-facts { color: var(--muted); }
+.cf-lab { display: inline-block; margin-right: 4px; padding: 0 6px; border-radius: 5px; background: var(--case-bg, var(--accent-bg)); color: var(--case-ink, var(--accent-ink)); font: 650 11px/1.6 var(--sans); letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
+.defs { margin: 8px 0; }
+.defs > div { display: grid; grid-template-columns: minmax(120px, 28%) 1fr; gap: 2px 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+.defs > div:first-child { border-top: 0; padding-top: 4px; }
+.defs dt { font-weight: 650; color: var(--accent-ink); }
+.defs dd { margin: 0; }
+
+.foot { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+
+@media (max-width: 600px) {
+  .page { padding: 20px 14px 60px; }
+  .bar { margin: 12px -14px 0; padding: 8px 14px; }
+  .subject-head { grid-template-columns: 1fr; }
+  .btn-sub { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  summary { padding: 10px 12px; gap: 8px; }
+  .r-title { font-size: 17px; }
+  .r-body { padding: 4px 12px 12px; }
+  .defs > div { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .toc, .bar, .btn-sub, .chev, .hint { display: none; }
+  .rule { break-inside: avoid; border-color: #bbb; }
+  .subject h2 { break-after: avoid; }
+}
+
+/* Course accent */
+:root { --accent: #9a4a2a; --accent-ink: #7a3a20; --accent-bg: #f6ebe5; }
+:root[data-theme="dark"] { --accent: #e0a587; --accent-ink: #efc4ad; --accent-bg: rgba(224, 165, 135, .13); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #e0a587; --accent-ink: #efc4ad; --accent-bg: rgba(224, 165, 135, .13); } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="mast">
+<p class="kicker">Torts · Rules outline</p>
+<h1>Torts Rules to Recite</h1>
+<p class="sub">The elements, privileges, and tests to know for the final · Weeks 1–15</p>
+<p class="meta">Torts (40018 / 40041) · Prof. Johnson · Fall 2026 · Prosser, Wade &amp; Schwartz (the syllabus assigns the 15th ed.; the course outline keys each reading to the 13th) · R2d = Restatement (Second) of Torts; R3d = Restatement (Third)</p>
+<p class="meta">Each box is one rule. Say it from memory, then open the box to check.</p>
+<p class="legend"><span class="tag tag-all">all required</span> <span class="tag tag-any">any one suffices</span> <span class="tag tag-weigh">weighed together</span></p>
+</header>
+<nav class="toc" aria-label="Subjects">
+<ol>
+<li><a href="#liability-based-on-fault-and-intent"><span class="num">I</span><span class="st">Liability Based on Fault, and Intent</span><span class="n">6</span></a></li>
+<li><a href="#battery-assault-and-false-imprisonment"><span class="num">II</span><span class="st">Battery, Assault, and False Imprisonment</span><span class="n">4</span></a></li>
+<li><a href="#intentional-infliction-of-emotional-distress"><span class="num">III</span><span class="st">Intentional Infliction of Emotional Distress</span><span class="n">3</span></a></li>
+<li><a href="#trespass-to-land-and-to-chattels"><span class="num">IV</span><span class="st">Trespass to Land and to Chattels</span><span class="n">3</span></a></li>
+<li><a href="#consent-self-defense-and-defense-of-others"><span class="num">V</span><span class="st">Consent, Self-Defense, and Defense of Others</span><span class="n">6</span></a></li>
+<li><a href="#defense-of-property-recapture-necessity-and-discipline"><span class="num">VI</span><span class="st">Defense of Property, Recapture, Necessity, and Discipline</span><span class="n">8</span></a></li>
+<li><a href="#negligence-the-prima-facie-case-and-unreasonable-risk"><span class="num">VII</span><span class="st">Negligence: The Prima Facie Case and Unreasonable Risk</span><span class="n">4</span></a></li>
+<li><a href="#the-standard-of-care-the-reasonable-person-and-professionals"><span class="num">VIII</span><span class="st">The Standard of Care: The Reasonable Person and Professionals</span><span class="n">11</span></a></li>
+<li><a href="#negligence-per-se"><span class="num">IX</span><span class="st">Negligence Per Se</span><span class="n">4</span></a></li>
+<li><a href="#proof-of-negligence-and-res-ipsa-loquitur"><span class="num">X</span><span class="st">Proof of Negligence and Res Ipsa Loquitur</span><span class="n">6</span></a></li>
+<li><a href="#cause-in-fact"><span class="num">XI</span><span class="st">Cause in Fact</span><span class="n">7</span></a></li>
+<li><a href="#proximate-cause"><span class="num">XII</span><span class="st">Proximate Cause</span><span class="n">9</span></a></li>
+<li><a href="#duty-and-the-failure-to-act"><span class="num">XIII</span><span class="st">Duty and the Failure to Act</span><span class="n">6</span></a></li>
+<li><a href="#defenses-comparative-fault-and-assumption-of-risk"><span class="num">XIV</span><span class="st">Defenses: Comparative Fault and Assumption of Risk</span><span class="n">6</span></a></li>
+<li><a href="#statutes-of-limitation-and-immunities"><span class="num">XV</span><span class="st">Statutes of Limitation and Immunities</span><span class="n">8</span></a></li>
+<li><a href="#premises-liability"><span class="num">XVI</span><span class="st">Premises Liability</span><span class="n">6</span></a></li>
+<li><a href="#damages"><span class="num">XVII</span><span class="st">Damages</span><span class="n">8</span></a></li>
+<li><a href="#multiple-defendants-joint-and-several-liability-contribution-and-indem"><span class="num">XVIII</span><span class="st">Multiple Defendants: Joint and Several Liability, Contribution, and Indemnity</span><span class="n">9</span></a></li>
+<li><a href="#vicarious-liability"><span class="num">XIX</span><span class="st">Vicarious Liability</span><span class="n">7</span></a></li>
+<li><a href="#strict-liability"><span class="num">XX</span><span class="st">Strict Liability</span><span class="n">6</span></a></li>
+<li><a href="#private-and-public-nuisance"><span class="num">XXI</span><span class="st">Private and Public Nuisance</span><span class="n">5</span></a></li>
+</ol>
+</nav>
+<div class="bar" role="toolbar" aria-label="Show or hide the rules">
+<button type="button" class="btn btn-all" id="toggle-all" aria-pressed="false">Show all</button>
+<span class="count" id="open-count" aria-live="polite">0 of 132 open</span>
+</div>
+<main>
+<section class="subject" data-subject="liability-based-on-fault-and-intent">
+<div class="subject-head">
+<h2 id="liability-based-on-fault-and-intent"><span class="num">I</span><span class="st">Liability Based on Fault, and Intent</span></h2>
+<p class="cites">R2d §§ 8A, 16, 20, 32; R3d § 1 · Week 1 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="liability-based-on-fault-and-intent" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="the-three-bases-of-liability">
+<summary><span class="r-main"><span class="r-title">The three bases of liability</span></span><span class="hint hint-any" title="any one suffices">3 bases</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Liability rests on <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>intent</strong>: purpose, or knowledge with substantial certainty, of the consequence (battery, assault, false imprisonment, IIED, trespass);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>negligence</strong>: no intent, but conduct that creates an unreasonable risk of harm; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>strict liability</strong>: neither intent nor fault; liability follows from the activity itself (abnormally dangerous activities, wild animals, trespassing livestock).</span></li></ol>
+<p class="note">History: the writ of trespass (direct, forcible injury) was effectively strict (Case of Thorns); trespass on the case (indirect injury) came to require fault. Weaver v. Ward let a defendant escape only by proving the injury was “utterly without his fault.”</p></div>
+</details>
+<details class="rule" id="brown-v-kendall-fault-and-who-must-prove-it">
+<summary><span class="r-main"><span class="r-cite">Brown v. Kendall</span><span class="r-title">Fault, and who must prove it</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>There is no liability for an unintended injury caused while doing a lawful act with ordinary care. The <strong>plaintiff</strong> must prove the defendant's lack of ordinary care; the defendant need not prove it was blameless.</p>
+<p class="note">Shaw, C.J.: Kendall's stick hit Brown in the eye while he separated fighting dogs. Fault did not take over everything: blasting stayed strict (Spano).</p></div>
+</details>
+<details class="rule" id="r2d-8a-garratt-v-dailey-intent">
+<summary><span class="r-main"><span class="r-cite">R2d § 8A; Garratt v. Dailey</span><span class="r-title">Intent</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An actor intends a consequence when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the actor acts with the purpose (desire) of causing it; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the actor knows the consequence is substantially certain to result.</span></li></ol>
+<p class="note">Substantial certainty is actual, subjective knowledge, not what a reasonable person would have known (that is negligence); a known risk is not enough. Intent goes to the consequence, not the act. Motive, a joke, or good faith doesn't negate it, and a five-year-old can form it (Garratt). Recklessness is not intent, except for IIED.</p></div>
+</details>
+<details class="rule" id="wagner-v-state-single-intent">
+<summary><span class="r-main"><span class="r-cite">Wagner v. State</span><span class="r-title">Single intent</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Battery requires only intent to make the contact. Whether the contact is harmful or offensive is judged by the law; the actor need not intend or understand that it is harmful or offensive.</p>
+<p class="note">Dual intent (the minority) also requires intent that the contact harm or offend. Most courts and the R3d use single intent; the difference matters most for young children and people with mental illness.</p></div>
+</details>
+<details class="rule" id="ranson-mcguire-v-almy-mistake-youth-and-mental-illness">
+<summary><span class="r-main"><span class="r-cite">Ranson; McGuire v. Almy</span><span class="r-title">Mistake, youth, and mental illness</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Mistake</strong> about identity or ownership is no defense to an intentional tort: hunters who honestly took a dog for a wolf are liable for it (Ranson v. Kitner). A mistake can still matter to a privilege.</p>
+<p><strong>Children and people with mental illness</strong> are liable if they formed the intent, even an irrational one (McGuire: the patient who struck her nurse). The intent required is to do the act, not to harm.</p>
+<p class="note">Parents aren't vicariously liable for a child's torts at common law (statutes may impose capped liability), but they can be liable for their own negligent supervision. R3d Misc. Prov. Immunities §§ 6–7: neither minors nor adults with a mental or emotional disability are immune.</p></div>
+</details>
+<details class="rule" id="r2d-16-20-32-transferred-intent">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 16, 20, 32</span><span class="r-title">Transferred intent</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Intent transfers when the actor <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">intends a tort against one person but commits it against another (Talmage v. Smith: the stick thrown at one boy hit another); <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">intends one of the five trespass-based torts but commits a different one.</span></li></ol>
+<p class="note">The five: battery, assault, false imprisonment, trespass to land, and trespass to chattels. Intent does <strong>not</strong> transfer into IIED or conversion.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="battery-assault-and-false-imprisonment">
+<div class="subject-head">
+<h2 id="battery-assault-and-false-imprisonment"><span class="num">II</span><span class="st">Battery, Assault, and False Imprisonment</span></h2>
+<p class="cites">R2d §§ 13, 18, 21, 35 · Week 2 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="battery-assault-and-false-imprisonment" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-13-18-battery">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 13, 18</span><span class="r-title">Battery</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The actor is liable if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">he acts intending to cause a harmful or offensive contact with the person of the other or a third person, or an imminent apprehension of such a contact; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a harmful (§ 13) or offensive (§ 18) contact with the person of the other directly or indirectly results.</span></li></ol>
+<dl class="defs"><div><dt>Harmful</dt><dd>Bodily harm: physical impairment, pain, or illness.</dd></div><div><dt>Offensive</dt><dd>Offends a reasonable sense of personal dignity (§ 19), judged by social norms. The plaintiff's unusual sensitivity counts only if the defendant knew of it. The least touching in anger is a battery; the ordinary contacts of social life are not (Cole v. Turner; Wallace v. Rosen).</dd></div><div><dt>Contact</dt><dd>Direct or indirect (a thrown object, poison), and with anything closely identified with the body (Fisher: the plate snatched from his hand).</dd></div></dl>
+<p class="note">The plaintiff need not be aware of the contact at the time, and no actual damage is needed: nominal damages, full damages for all resulting harm, and punitive damages for malice.</p></div>
+</details>
+<details class="rule" id="r2d-21-assault">
+<summary><span class="r-main"><span class="r-cite">R2d § 21</span><span class="r-title">Assault</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The actor is liable if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">he acts intending to cause a harmful or offensive contact with the person of the other or a third person, or an imminent apprehension of such a contact; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the other is thereby put in such imminent apprehension.</span></li></ol>
+<dl class="defs"><div><dt>Apprehension</dt><dd>Expectation, not fear. The plaintiff must be aware of the threat at the time.</dd></div><div><dt>Imminent</dt><dd>A threat of future harm (“I'll get you tomorrow”) is not enough (§ 29).</dd></div><div><dt>Apparent ability</dt><dd>Enough: an unloaded gun counts if the plaintiff doesn't know. A threat plainly impossible to carry out is not (Western Union v. Hill: could Sapp reach across the counter?).</dd></div><div><dt>Words alone</dt><dd>Not an assault unless acts or circumstances make the threat imminent (§ 31). Words can also negate one. A conditional threat is an assault when the defendant has no right to impose the condition.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-35-false-imprisonment">
+<summary><span class="r-main"><span class="r-cite">R2d § 35</span><span class="r-title">False imprisonment</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The actor is liable if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">he acts intending to confine the other or a third person within boundaries fixed by the actor;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">his act directly or indirectly results in such a confinement of the other; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the other is conscious of the confinement or is harmed by it.</span></li></ol>
+<p class="note">Consciousness: awareness at the time, not a present memory of it (Parvi). No confinement if there is a reasonable, safe, known exit. Duration goes to damages only. Moral pressure or staying to clear one's name is not confinement (Hardy); neither is being shut out of a place. Willful disregard of the plaintiff's rights supports punitive damages (Big Town Nursing Home).</p></div>
+</details>
+<details class="rule" id="means-of-confinement">
+<summary><span class="r-main"><span class="r-title">Means of confinement</span></span><span class="hint hint-any" title="any one suffices">6 means</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Confinement may be by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">physical barriers;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">physical force;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">threats of immediate force against the plaintiff, the plaintiff's family, or the plaintiff's property;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">asserted legal authority (false arrest);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">duress, such as keeping the plaintiff's valuable property; <span class="conn">or</span></span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">refusing to release the plaintiff when under a duty to provide a means of release (Whittaker v. Sandford: the yacht; R2d § 45).</span></li></ol>
+<p class="note">False arrest (Enright v. Groves): probable cause, or a conviction for the offense, defeats the claim, but the justification must fit the offense for which the person was actually arrested.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="intentional-infliction-of-emotional-distress">
+<div class="subject-head">
+<h2 id="intentional-infliction-of-emotional-distress"><span class="num">III</span><span class="st">Intentional Infliction of Emotional Distress</span></h2>
+<p class="cites">R2d § 46 · Week 2 · 3 rules</p>
+<button type="button" class="btn btn-sub" data-sub="intentional-infliction-of-emotional-distress" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-46-1-harris-v-jones-iied">
+<summary><span class="r-main"><span class="r-cite">R2d § 46(1); Harris v. Jones</span><span class="r-title">IIED</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The plaintiff must prove <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the conduct is intentional or reckless;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the conduct is extreme and outrageous;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a causal connection between the conduct and the emotional distress; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the emotional distress is severe.</span></li></ol>
+<dl class="defs"><div><dt>Reckless</dt><dd>Deliberate disregard of a high probability that distress will follow.</dd></div><div><dt>Severe</dt><dd>Distress no reasonable person could be expected to endure; intensity and duration count. Physical symptoms help but aren't required. Harris lost on severity.</dd></div></dl>
+<p class="note">No physical injury is needed, and threats of future harm that aren't an assault can qualify (State Rubbish Collectors v. Siliznoff, recognizing the tort).</p></div>
+</details>
+<details class="rule" id="r2d-46-cmt-d-extreme-and-outrageous-conduct">
+<summary><span class="r-main"><span class="r-cite">R2d § 46 cmt. d</span><span class="r-title">Extreme and outrageous conduct</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Conduct “so outrageous in character, and so extreme in degree, as to go beyond all possible bounds of decency,” so that the community would call it atrocious. Mere insults, indignities, threats, annoyances, and petty oppressions are not enough (Slocum: “you stink to me”).</p>
+<p class="lead">Factors pointing to outrageousness <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">abuse of a position of power or authority (employer, police, landlord, collector);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">knowledge of the plaintiff's special susceptibility;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">repeated conduct or a campaign of harassment;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">threats of violence;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">public humiliation, or racial or other identity-based abuse.</span></li></ol>
+<p class="note">Common carriers and innkeepers are liable for gross insults to passengers and guests even without outrageousness.</p></div>
+</details>
+<details class="rule" id="r2d-46-2-conduct-aimed-at-a-third-person">
+<summary><span class="r-main"><span class="r-cite">R2d § 46(2)</span><span class="r-title">Conduct aimed at a third person</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">When the conduct is directed at a third person, the actor is liable if he intentionally or recklessly causes severe emotional distress <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">to a member of that person's immediate family who is present at the time, whether or not the distress results in bodily harm; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">to any other person who is present at the time, if the distress results in bodily harm.</span></li></ol>
+<p class="note">Most courts also require that the defendant knew the plaintiff was present (Taylor v. Vallelunga). Intent doesn't transfer into IIED.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="trespass-to-land-and-to-chattels">
+<div class="subject-head">
+<h2 id="trespass-to-land-and-to-chattels"><span class="num">IV</span><span class="st">Trespass to Land and to Chattels</span></h2>
+<p class="cites">R2d §§ 158, 217–218 · Week 3 · 3 rules</p>
+<button type="button" class="btn btn-sub" data-sub="trespass-to-land-and-to-chattels" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-158-trespass-to-land">
+<summary><span class="r-main"><span class="r-cite">R2d § 158</span><span class="r-title">Trespass to land</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">One who intentionally does any of these is liable, whether or not harm results <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">enters land in the possession of the other, or causes a thing or a third person to do so;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">remains on the land; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">fails to remove from the land a thing which he is under a duty to remove.</span></li></ol>
+<p class="note">Intent means intent to enter, not to trespass: a good-faith belief that the land is yours is no defense, but an involuntary entry is no trespass. No damage is needed (Dougherty v. Stepp), and the trespasser is liable for all harm the intrusion causes. The right reaches the airspace within reasonable use (Herrin: shooting over the land). Staying, or leaving a thing, after permission ends is a continuing trespass (Rogers: the snow-fence post). Negligent or reckless intrusions need actual harm (§ 165). The possessor sues.</p></div>
+</details>
+<details class="rule" id="bradley-borland-trespass-by-airborne-particles">
+<summary><span class="r-main"><span class="r-cite">Bradley; Borland</span><span class="r-title">Trespass by airborne particles</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An invasion by microscopic particles is a trespass only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it is an invasion affecting an interest in the exclusive possession of property;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the defendant intentionally did the act that resulted in the invasion;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it was reasonably foreseeable that the act could result in an invasion of the plaintiff's possessory interest; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the property suffered substantial damage.</span></li></ol>
+<p class="note">Without damage to the land itself the claim is in nuisance, which needs a substantial interference with use and enjoyment. Worry about a health risk the evidence shows doesn't exist is not enough.</p></div>
+</details>
+<details class="rule" id="r2d-217-218-trespass-to-chattels">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 217–218</span><span class="r-title">Trespass to chattels</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead"><strong>§ 217:</strong> committed by intentionally <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">dispossessing another of the chattel; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">using or intermeddling with a chattel in the possession of another.</span></li></ol>
+<p class="lead"><strong>§ 218:</strong> liable to the possessor if, but only if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">he dispossesses the other of the chattel;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the chattel is impaired as to its condition, quality, or value;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the possessor is deprived of the use of the chattel for a substantial time; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">bodily harm is caused to the possessor, or harm is caused to some person or thing in which the possessor has a legally protected interest.</span></li></ol>
+<p class="note">Harmless intermeddling isn't actionable (Glidden v. Szybiak: pulling the dog's ears). Mass email that burdened the servers and cost goodwill was enough (CompuServe).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="consent-self-defense-and-defense-of-others">
+<div class="subject-head">
+<h2 id="consent-self-defense-and-defense-of-others"><span class="num">V</span><span class="st">Consent, Self-Defense, and Defense of Others</span></h2>
+<p class="cites">R2d §§ 63–76, 892–892D · Week 3 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="consent-self-defense-and-defense-of-others" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-892-consent-as-a-defense">
+<summary><span class="r-main"><span class="r-cite">R2d § 892</span><span class="r-title">Consent as a defense</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Consent bars the claim when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the plaintiff had capacity to consent;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the plaintiff consented, actually or apparently, to the defendant's conduct or to substantially the same conduct;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the consent was not procured by fraud about an essential matter or by duress; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the defendant stayed within the scope of the consent.</span></li></ol>
+<p class="note">Consent to a crime (an illegal fight): the majority treats it as ineffective; R2d § 892C makes it effective unless the statute protects a class from its own poor judgment (statutory rape, child labor). Consent is usually an affirmative defense.</p></div>
+</details>
+<details class="rule" id="o-brien-v-cunard-forms-of-consent">
+<summary><span class="r-main"><span class="r-cite">O'Brien v. Cunard</span><span class="r-title">Forms of consent</span></span><span class="hint hint-any" title="any one suffices">4 forms</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Consent may be <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">express, in words or writing;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">implied in fact (apparent): conduct that reasonably appears to show consent, judged objectively (O'Brien: she held up her arm in the vaccination line);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">implied by custom: the ordinary contacts of social life and the rules of a game; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">implied by law: in an emergency, when the person can't consent, a reasonable person would, and the actor has no reason to think this person would refuse (R2d § 892D).</span></li></ol>
+<p class="note">Silence counts where a reasonable person would object if unwilling.</p></div>
+</details>
+<details class="rule" id="mohr-hackbart-scope-of-consent">
+<summary><span class="r-main"><span class="r-cite">Mohr; Hackbart</span><span class="r-title">Scope of consent</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Surgery (Mohr v. Williams):</strong> operating on a different part of the body is a battery, however skillful, unless during the authorized operation the surgeon finds a condition that endangers life or health and requires immediate action.</p>
+<p><strong>Sports (Hackbart):</strong> players consent to contact within the rules and customs of the game, not to an intentional blow the rules forbid, struck in anger after the play; liability can rest on intentional or reckless conduct.</p>
+<p class="note">Medical claims: no consent, or a substantially different procedure → battery; consent given but material risks undisclosed → negligence (informed consent); a lie about who will operate → battery.</p></div>
+</details>
+<details class="rule" id="de-may-v-roberts-fraud-vitiates-consent">
+<summary><span class="r-main"><span class="r-cite">De May v. Roberts</span><span class="r-title">Fraud vitiates consent</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Consent procured by fraud about the essential character of the act, or of the actor, is no consent (R2d § 892B(2)): Mrs. Roberts allowed Scattergood at the birth only because she took him for a medical assistant. A lie about a collateral matter, such as payment, does not vitiate consent.</p></div>
+</details>
+<details class="rule" id="r2d-63-65-self-defense">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 63–65</span><span class="r-title">Self-defense</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The actor may use force when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">he reasonably believes another is about to inflict a harmful or offensive contact or confinement on him;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the threat is imminent, not past or future; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the force is reasonably necessary and proportionate to the threat.</span></li></ol>
+<p><strong>Deadly force</strong> (likely to cause death or serious bodily harm) only if he reasonably believes he faces death or serious bodily harm.</p>
+<p class="note">A reasonable mistake keeps the privilege. Retreat: before deadly force, if it can be done in complete safety, except in one's dwelling (§ 65); many states impose no duty; never before non-deadly force. Words alone never justify force, nor does revenge for a completed attack. The defender is liable for excessive force, and the original aggressor may defend himself against the excess. A bystander hurt by privileged self-defense recovers only for negligence (§ 75); intent doesn't transfer.</p></div>
+</details>
+<details class="rule" id="r2d-76-defense-of-others">
+<summary><span class="r-main"><span class="r-cite">R2d § 76</span><span class="r-title">Defense of others</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The actor may use the force he could use to defend himself when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">he reasonably believes the third person would be privileged to defend himself; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">he reasonably believes his intervention is necessary to protect the third person.</span></li></ol>
+<p class="note">The modern majority and the R2d protect a reasonable mistake. The older rule put the intervenor “in the shoes” of the person defended, so he was liable if that person was the aggressor.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="defense-of-property-recapture-necessity-and-discipline">
+<div class="subject-head">
+<h2 id="defense-of-property-recapture-necessity-and-discipline"><span class="num">VI</span><span class="st">Defense of Property, Recapture, Necessity, and Discipline</span></h2>
+<p class="cites">R2d §§ 77–106, 120A, 147–155, 196–197 · Week 4 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="defense-of-property-recapture-necessity-and-discipline" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-77-79-defense-of-property">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 77, 79</span><span class="r-title">Defense of property</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A possessor may use force to prevent or end an intrusion on land or chattels when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the intrusion is not privileged;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the possessor reasonably believes force is necessary to prevent or end it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the possessor first asks the intruder to desist, unless asking would be futile or dangerous; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the force is reasonable.</span></li></ol>
+<p>Force intended or likely to cause death or serious bodily harm is <strong>never</strong> privileged to protect property alone.</p>
+<p class="note">Unlike self-defense, a mistaken belief that the intruder isn't privileged generally doesn't protect the defender, unless the intruder caused the mistake. A threat to the occupants is governed by self-defense.</p></div>
+</details>
+<details class="rule" id="katko-v-briney-r2d-85-spring-guns-and-other-devices">
+<summary><span class="r-main"><span class="r-cite">Katko v. Briney; R2d § 85</span><span class="r-title">Spring guns and other devices</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A possessor may not use, to protect property alone, force or a device intended to kill or seriously injure an intruder, even a thief. Such force is justified only when the intruder is committing a violent felony or endangering human life. A device is privileged only to the extent the possessor could have used the same force in person.</p>
+<p class="note">Human life and limb outweigh property. Katko upheld punitive damages for the burglar shot by the unmarked spring gun.</p></div>
+</details>
+<details class="rule" id="hodgeden-v-hubbard-recapture-of-chattels">
+<summary><span class="r-main"><span class="r-cite">Hodgeden v. Hubbard</span><span class="r-title">Recapture of chattels</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An owner may use reasonable force to recover a chattel when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the owner was wrongfully dispossessed, by force, fraud, or theft, not merely by a debtor's failure to return it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the owner acts in fresh pursuit, promptly after discovering the taking;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the owner first demands its return, unless a demand would be futile or dangerous; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the force is reasonable and not likely to cause serious bodily harm.</span></li></ol>
+<p class="note">R2d §§ 100–106. The wrongdoer has no privilege to resist. Once fresh pursuit ends, the owner must go to court.</p></div>
+</details>
+<details class="rule" id="r2d-120a-bonkowski-shopkeeper-s-privilege">
+<summary><span class="r-main"><span class="r-cite">R2d § 120A; Bonkowski</span><span class="r-title">Shopkeeper's privilege</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A merchant may detain a person when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the merchant reasonably believes the person has taken, or is taking, goods without paying;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the detention is on the premises or in their immediate vicinity;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it lasts a reasonable time and is only to investigate; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">it is carried out in a reasonable manner, with no more force than reasonably necessary.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-196-surocco-v-geary-public-necessity">
+<summary><span class="r-main"><span class="r-cite">R2d § 196; Surocco v. Geary</span><span class="r-title">Public necessity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who reasonably believes it necessary to avert an imminent public disaster (fire, flood, epidemic) may enter or destroy another's property. The privilege is <strong>complete</strong>: no liability, even if the property would have been saved, and the owner may not resist.</p>
+<p class="note">Judged by the circumstances at the time: good faith under apparent necessity (the house blown up in the 1849 San Francisco fire).</p></div>
+</details>
+<details class="rule" id="r2d-197-vincent-private-necessity">
+<summary><span class="r-main"><span class="r-cite">R2d § 197; Vincent</span><span class="r-title">Private necessity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who reasonably believes it necessary to protect his own or a third person's person or property from serious harm may enter and use another's property, and the owner may not resist or expel him. The privilege is <strong>incomplete</strong>: the actor must pay for the actual damage he causes.</p>
+<p class="note">Vincent v. Lake Erie: keeping the ship moored to the dock in the storm was prudent, but the owner paid for the $500 of damage to the dock.</p></div>
+</details>
+<details class="rule" id="r2d-147-155-discipline">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 147–155</span><span class="r-title">Discipline</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A parent, a person in loco parentis, or a teacher may use reasonable force, or confinement, reasonably believed necessary to control, train, or educate a child.</p>
+<p class="lead">Reasonableness <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the child's age, sex, and condition;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the nature of the offense and the child's motive;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the influence of the child's example on others;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">whether the force is necessary and appropriate to compel obedience;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">whether it is disproportionate or likely to cause serious harm.</span></li></ol></div>
+</details>
+<details class="rule" id="sindle-restraint-to-protect-people-or-property">
+<summary><span class="r-main"><span class="r-cite">Sindle</span><span class="r-title">Restraint to protect people or property</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A detention reasonable in time and manner, imposed to prevent injury to persons or damage to property in one's lawful custody, is justified. The defendant must plead and prove it, and its reasonableness is for the jury.</p>
+<p class="note">The bus driver entrusted with students and the bus stood like a teacher in loco parentis.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="negligence-the-prima-facie-case-and-unreasonable-risk">
+<div class="subject-head">
+<h2 id="negligence-the-prima-facie-case-and-unreasonable-risk"><span class="num">VII</span><span class="st">Negligence: The Prima Facie Case and Unreasonable Risk</span></h2>
+<p class="cites">R2d §§ 282, 291–293; R3d § 3 · Weeks 4–5 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="negligence-the-prima-facie-case-and-unreasonable-risk" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="the-prima-facie-case">
+<summary><span class="r-main"><span class="r-title">The prima facie case</span></span><span class="hint hint-all" title="all required">5 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The plaintiff must prove <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>duty</strong>: an obligation to conform to a standard of conduct for the protection of others against unreasonable risks;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>breach</strong>: conduct that falls below that standard;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>cause in fact</strong>: the conduct was a but-for or substantial-factor cause of the harm;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>proximate cause</strong>: the harm is within the scope of the risk that made the conduct negligent; <span class="conn">and</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>damages</strong>: actual harm to person or property.</span></li></ol>
+<p class="note">Nominal damages aren't available in negligence. Negligence is conduct, not a state of mind: the creation of an unreasonable risk of harm to others (R2d § 282). Blyth: “the omission to do something which a reasonable man … would do, or doing something which a prudent and reasonable man would not do.”</p></div>
+</details>
+<details class="rule" id="unreasonable-risk">
+<summary><span class="r-main"><span class="r-title">Unreasonable risk</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A risk is unreasonable when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it is foreseeable; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a reasonable person would have taken a precaution against it, given its likelihood and severity and the burden of avoiding it.</span></li></ol>
+<p class="note">No foreseeable risk, no negligence (Lubitz v. Wells: a golf club left in the yard). Foreseeability is measured by ordinary experience (Blyth: not the extraordinary frost) and can arise as events unfold (Pipher v. Parsell: after the passenger's first grab at the wheel).</p></div>
+</details>
+<details class="rule" id="r2d-291-293-r3d-3-risk-utility-balancing">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 291–293; R3d § 3</span><span class="r-title">Risk-utility balancing</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An act is negligent if its risk outweighs its utility.</p>
+<p class="lead">Factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the foreseeable likelihood that the conduct will cause harm;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the foreseeable severity of any harm;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the burden of precautions that would eliminate or reduce the risk, including the social value of the conduct.</span></li></ol>
+<p class="note">Krayenbuhl: a cheap lock on a turntable children played on. Davison: guardrails that could stop cars on every elevated road would cost too much.</p></div>
+</details>
+<details class="rule" id="carroll-towing-the-hand-formula">
+<summary><span class="r-main"><span class="r-cite">Carroll Towing</span><span class="r-title">The Hand formula</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Liability follows if <strong>B &lt; P × L</strong>.</p>
+<dl class="defs"><div><dt>B</dt><dd>The burden of adequate precautions.</dd></div><div><dt>P</dt><dd>The probability that the harm will occur.</dd></div><div><dt>L</dt><dd>The gravity of the resulting injury.</dd></div></dl>
+<p class="note">Compare the marginal precaution with the marginal reduction in risk. Keeping a bargee aboard during daylight working hours in a crowded wartime harbor was a small burden. Critics: values are hard to quantify, and market measures can undervalue harm to lower-income people.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="the-standard-of-care-the-reasonable-person-and-professionals">
+<div class="subject-head">
+<h2 id="the-standard-of-care-the-reasonable-person-and-professionals"><span class="num">VIII</span><span class="st">The Standard of Care: The Reasonable Person and Professionals</span></h2>
+<p class="cites">R2d §§ 283–283C, 296 · Weeks 5–6 · 11 rules</p>
+<button type="button" class="btn btn-sub" data-sub="the-standard-of-care-the-reasonable-person-and-professionals" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-283-vaughan-v-menlove-the-objective-standard">
+<summary><span class="r-main"><span class="r-cite">R2d § 283; Vaughan v. Menlove</span><span class="r-title">The objective standard</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A reasonable person of ordinary prudence under the same or similar circumstances. The actor's good faith or best judgment doesn't count, and low intelligence is no excuse.</p>
+<p class="note">A standard based on each person's judgment would be “as variable as the length of the foot of each individual.”</p></div>
+</details>
+<details class="rule" id="delair-v-mcadoo-knowledge">
+<summary><span class="r-main"><span class="r-cite">Delair v. McAdoo</span><span class="r-title">Knowledge</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Every adult is charged with knowledge of facts common to the community (gravity, fire, the danger of worn tires) and with what a reasonable inspection of things in his charge would reveal. Superior knowledge counts against him.</p></div>
+</details>
+<details class="rule" id="trimarco-v-klein-custom">
+<summary><span class="r-main"><span class="r-cite">Trimarco v. Klein</span><span class="r-title">Custom</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Evidence that others in the business follow a custom is admissible to show what is reasonable, but it is not conclusive either way: “What usually is done may be evidence of what ought to be done, but what ought to be done is fixed by a standard of reasonable prudence, whether it usually is complied with or not.”</p>
+<p class="note">A whole industry can lag behind reasonable care (The T.J. Hooper). Professionals differ: their custom sets the standard.</p></div>
+</details>
+<details class="rule" id="cordas-r2d-296-sudden-emergency">
+<summary><span class="r-main"><span class="r-cite">Cordas; R2d § 296</span><span class="r-title">Sudden emergency</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A person facing a sudden emergency not of his own making is judged by what a reasonable person would do in that emergency, not by the judgment he could exercise with time to reflect. The emergency is a circumstance, not a separate standard, and the law doesn't require heroism.</p></div>
+</details>
+<details class="rule" id="roberts-r2d-283c-physical-disability">
+<summary><span class="r-main"><span class="r-cite">Roberts; R2d § 283C</span><span class="r-title">Physical disability</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A person with a physical disability must take the precautions a reasonable person with the same disability would take: a blind man moving through a familiar building without his cane was not negligent.</p></div>
+</details>
+<details class="rule" id="robinson-v-lindsay-children">
+<summary><span class="r-main"><span class="r-cite">Robinson v. Lindsay</span><span class="r-title">Children</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A child is held to the standard of a reasonable child of like age, intelligence, and experience (R2d § 283A), <strong>except</strong> a child engaged in an inherently dangerous activity normally pursued only by adults (a snowmobile, a car), who is held to the adult standard.</p></div>
+</details>
+<details class="rule" id="breunig-mental-illness-and-sudden-incapacity">
+<summary><span class="r-main"><span class="r-cite">Breunig</span><span class="r-title">Mental illness and sudden incapacity</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Mental illness is generally no defense to negligence. <strong>Exception:</strong> a sudden mental incapacity that strikes without warning, like a heart attack or epileptic seizure.</p>
+<p class="lead">Policies for the general rule <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">between two innocent people, the one who caused the loss should bear it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">liability gives those interested in the person's estate a reason to restrain him;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it prevents false claims of insanity.</span></li></ol>
+<p class="note">Veith had forewarning of her delusions, so she was liable. A sudden physical illness without warning is not negligence (Cohen v. Petty: the driver who fainted). The intoxicated are held to a sober person's standard (R2d § 283C cmt. d).</p></div>
+</details>
+<details class="rule" id="hodges-v-carter-the-professional-standard">
+<summary><span class="r-main"><span class="r-cite">Hodges v. Carter</span><span class="r-title">The professional standard</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A professional must use <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the knowledge and skill ordinarily possessed by members of the profession in good standing;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">reasonable care and diligence in applying that knowledge and skill; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">his best judgment.</span></li></ol>
+<p class="note">Objective: a reasonably prudent member of the profession, not one with the defendant's own training (Heath v. Swift Wings). A lawyer who follows settled practice isn't liable for a point of law later decided against him (Hodges). A method accepted by a respectable minority isn't negligence. Professional custom sets the standard, not just evidence of it.</p></div>
+</details>
+<details class="rule" id="boyce-morrison-expert-testimony-and-the-national-standard">
+<summary><span class="r-main"><span class="r-cite">Boyce; Morrison</span><span class="r-title">Expert testimony and the national standard</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Experts (Boyce v. Brown):</strong> the standard and its breach must be proved by expert testimony that the professional departed from accepted practice, unless the negligence is so obvious a layperson would recognize it (a sponge left in the patient, the wrong limb). A different method is not negligence.</p>
+<p><strong>National standard (Morrison v. MacNamara):</strong> board-certified physicians, hospitals, labs, and other accredited providers are held to a national standard; the locality rule is giving way (some states use “same or similar locality”).</p></div>
+</details>
+<details class="rule" id="scott-v-bradford-informed-consent">
+<summary><span class="r-main"><span class="r-cite">Scott v. Bradford</span><span class="r-title">Informed consent</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The patient must prove <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the physician failed to disclose a material risk of, or alternative to, the treatment;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">had it been disclosed, the patient would have declined the treatment; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the undisclosed risk materialized and injured the patient.</span></li></ol>
+<p class="lead">Exceptions <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an emergency;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the risk was known to the patient or is common knowledge;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">disclosure would seriously harm the patient (therapeutic privilege); <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the patient waived disclosure.</span></li></ol>
+<p class="note">What to disclose: what a reasonable patient would find material (Scott; Canterbury), not what a reasonable physician would disclose (the traditional, expert-proved rule). Causation: Scott asks whether this patient would have refused (subjective, the minority); most courts ask about a reasonable patient. A negligence claim, not battery.</p></div>
+</details>
+<details class="rule" id="moore-v-regents-disclosing-the-physician-s-own-interests">
+<summary><span class="r-main"><span class="r-cite">Moore v. Regents</span><span class="r-title">Disclosing the physician's own interests</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A physician must disclose personal interests unrelated to the patient's health, research or economic, that may affect his medical judgment. Failing to states a claim for breach of fiduciary duty or lack of informed consent, but not for conversion of the patient's cells.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="negligence-per-se">
+<div class="subject-head">
+<h2 id="negligence-per-se"><span class="num">IX</span><span class="st">Negligence Per Se</span></h2>
+<p class="cites">R2d §§ 286, 288A; R3d § 14 · Week 6 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="negligence-per-se" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-286-288a-r3d-14-negligence-per-se">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 286, 288A; R3d § 14</span><span class="r-title">Negligence per se</span></span><span class="hint hint-all" title="all required">5 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An unexcused violation of a statute is negligence when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the statute prescribes specific conduct for the safety of others;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the defendant violated it without excuse;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the plaintiff is within the class of persons it was designed to protect;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the harm is of the type it was designed to prevent; <span class="conn">and</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the violation caused the harm (cause in fact and proximate cause).</span></li></ol>
+<p class="note">Osborne v. McMasters: the unlabeled poison. Stachniewicz: the rule against permitting disorderly conduct in a bar protected patrons from fights. Ney v. Yellow Cab: the key-in-ignition statute was a safety measure. Judges decide duty, juries apply the standard, and courts rarely fix standards of conduct as rules of law (Pokora confined Goodman's “get out and look” rule).</p></div>
+</details>
+<details class="rule" id="martin-v-herzog-zeni-effect-of-a-violation">
+<summary><span class="r-main"><span class="r-cite">Martin v. Herzog; Zeni</span><span class="r-title">Effect of a violation</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Jurisdictions treat an unexcused violation as (one approach applies)</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">negligence in itself, leaving causation and damages to the jury (the majority; Martin v. Herzog);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a rebuttable presumption of negligence the violator may overcome with an excuse (Zeni v. Anderson);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">evidence of negligence the jury may weigh (the minority; Ney: prima facie evidence).</span></li></ol>
+<p class="note">Martin: jurors can't relax a statutory duty, but the violation must still be a cause (the unlighted buggy). The rules apply to a plaintiff's own violation too (Martin, Zeni; R3d Misc. Prov. Apportionment § 4 B).</p></div>
+</details>
+<details class="rule" id="r2d-288a-2-excuses">
+<summary><span class="r-main"><span class="r-cite">R2d § 288A(2)</span><span class="r-title">Excuses</span></span><span class="hint hint-any" title="any one suffices">5 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A violation is excused when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the violation is reasonable because of the actor's incapacity;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">he neither knows nor should know of the occasion for compliance;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">he is unable after reasonable diligence or care to comply;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">he is confronted by an emergency not due to his own misconduct; <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">compliance would involve a greater risk of harm to the actor or to others.</span></li></ol>
+<p class="note">Zeni: walking in the street because the sidewalk was snowed over.</p></div>
+</details>
+<details class="rule" id="perry-v-s-n-when-courts-decline-to-adopt-a-statute">
+<summary><span class="r-main"><span class="r-cite">Perry v. S.N.</span><span class="r-title">When courts decline to adopt a statute</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Factors against adopting a statute as the standard of care <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">there is no common-law duty, so the statute would be the only source of the duty;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the statute doesn't clearly define when its duty arises;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">liability would be imposed without regard to fault;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the injury results only indirectly from the violation;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the liability would be ruinous, out of proportion to the conduct, and fall on a broad class.</span></li></ol>
+<p class="note">Perry: failing to report child abuse under the Family Code was not negligence per se. Compliance with a statute is evidence of care, not conclusive (R2d § 288C). Licensing statutes usually don't support per se liability.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="proof-of-negligence-and-res-ipsa-loquitur">
+<div class="subject-head">
+<h2 id="proof-of-negligence-and-res-ipsa-loquitur"><span class="num">X</span><span class="st">Proof of Negligence and Res Ipsa Loquitur</span></h2>
+<p class="cites">R2d § 328D · Week 7 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="proof-of-negligence-and-res-ipsa-loquitur" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="notice-of-a-dangerous-condition">
+<summary><span class="r-main"><span class="r-title">Notice of a dangerous condition</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">For a premises condition, the plaintiff must show <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the defendant created the condition;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the defendant had actual notice of it; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the defendant had constructive notice: it existed long enough that reasonable inspection would have discovered and remedied it.</span></li></ol>
+<p class="note">No evidence of how long, no constructive notice (Goddard: the fresh banana skin; Joye: “thirty seconds or three days”). The object's condition can show time (Anjou: the dry, gritty, trampled peel). So can a failure to inspect within a reasonable time (Ortega v. Kmart).</p></div>
+</details>
+<details class="rule" id="jasko-v-woolworth-mode-of-operation">
+<summary><span class="r-main"><span class="r-cite">Jasko v. Woolworth</span><span class="r-title">Mode of operation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When the proprietor's method of operation makes dangerous conditions continuous or easily foreseeable (pizza sold by the slice and eaten standing up), the plaintiff need not prove notice of the particular condition.</p>
+<p class="note">Texas rejects the rule (H.E. Butt v. Resendez): the plaintiff must prove (1) actual or constructive knowledge of a condition, (2) that it posed an unreasonable risk, (3) a failure to use reasonable care to reduce it, and (4) causation. A grape display with mats, a rail, and warning cones posed no unreasonable risk.</p></div>
+</details>
+<details class="rule" id="r2d-328d-res-ipsa-loquitur">
+<summary><span class="r-main"><span class="r-cite">R2d § 328D</span><span class="r-title">Res ipsa loquitur</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The jury may infer negligence when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the event is of a kind which ordinarily does not occur in the absence of negligence;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">other responsible causes, including the conduct of the plaintiff and third persons, are sufficiently eliminated by the evidence; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the indicated negligence is within the scope of the defendant's duty to the plaintiff.</span></li></ol>
+<p class="note">Origin: Byrne v. Boadle (the flour barrel). Element (a) comes from common experience (McDougald: “no one expects the air to be filled with flying hubcaps”) or, in technical cases, experts. Element (b) is the usual weak spot (Cruz: three years in the plaintiff's hands). The plaintiff need only show negligence is more likely than not.</p></div>
+</details>
+<details class="rule" id="res-ipsa-the-traditional-form">
+<summary><span class="r-main"><span class="r-title">Res ipsa: the traditional form</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The plaintiff must show <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the accident is the kind that ordinarily doesn't happen without negligence;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the instrumentality was within the defendant's exclusive control; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the plaintiff didn't voluntarily act or contribute to it.</span></li></ol>
+<p class="note">Exclusive control is flexible today: was the defendant probably responsible? Control shared with strangers defeats it (Larson: the armchair thrown from the hotel on V-J Day). No res ipsa for a deliberate medical judgment, which needs expert proof (James v. Wormuth: the guide wire left in on purpose).</p></div>
+</details>
+<details class="rule" id="ybarra-v-spangard-the-unconscious-patient">
+<summary><span class="r-main"><span class="r-cite">Ybarra v. Spangard</span><span class="r-title">The unconscious patient</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When a plaintiff receives unusual injuries while unconscious in the course of medical treatment, every defendant who had control over his body or the instrumentalities that might have caused them must explain their conduct. The test is the right of control, not actual exclusive control.</p>
+<p class="note">Employers answer for employees, and the surgeon for those who become his temporary servants. Compare Summers v. Tice (burden-shifting on causation).</p></div>
+</details>
+<details class="rule" id="sullivan-v-crabtree-procedural-effect-of-res-ipsa">
+<summary><span class="r-main"><span class="r-cite">Sullivan v. Crabtree</span><span class="r-title">Procedural effect of res ipsa</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Jurisdictions treat res ipsa as (one approach applies)</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a permissible inference: the jury may, but need not, find negligence (the majority; Sullivan);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a presumption that shifts the burden of producing evidence, so the plaintiff gets a directed verdict if the defendant offers none;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a shift of the burden of proof, so the defendant must prove it wasn't negligent (a few states, often for carriers).</span></li></ol>
+<p class="note">Specific evidence of negligence doesn't forfeit res ipsa unless it fully explains how the accident happened.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="cause-in-fact">
+<div class="subject-head">
+<h2 id="cause-in-fact"><span class="num">XI</span><span class="st">Cause in Fact</span></h2>
+<p class="cites">R2d §§ 432–433B; R3d §§ 26–27 · Weeks 7–8 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="cause-in-fact" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-432-1-r3d-26-but-for-causation">
+<summary><span class="r-main"><span class="r-cite">R2d § 432(1); R3d § 26</span><span class="r-title">But-for causation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The defendant's negligence is a cause in fact if the harm would not have occurred without it, shown by a preponderance. Imagine the defendant acting with due care and ask whether the harm would still have happened.</p>
+<p class="note">Perkins: even at the speed limit the train couldn't have stopped. A possibility isn't proof, and the more-likely-than-not threshold applies to each item of harm (Kramer: the cancer at the cut). A suspicion, however particular, isn't evidence (Gentry: no proof the step made him stumble).</p></div>
+</details>
+<details class="rule" id="reynolds-inferring-causation-from-increased-risk">
+<summary><span class="r-main"><span class="r-cite">Reynolds</span><span class="r-title">Inferring causation from increased risk</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When negligence greatly multiplies the chances of an accident and is of a kind that naturally leads to it, the mere possibility that the accident would have happened anyway doesn't break the causal connection (the unlit stairs).</p></div>
+</details>
+<details class="rule" id="herskovits-lost-chance">
+<summary><span class="r-main"><span class="r-cite">Herskovits</span><span class="r-title">Lost chance</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Three approaches (one applies)</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">traditional, all or nothing: the patient more likely than not (over 50%) would have survived; full damages or none;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">relaxed causation (the Herskovits plurality): a substantial reduction in the chance lets the jury find causation, for the damages the lost chance caused;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the lost chance as the injury (the concurrence; now most courts that allow recovery): proportional damages, the percentage of chance lost times full damages.</span></li></ol>
+<p class="note">Herskovits: the delayed diagnosis cut his chance of five-year survival from 39% to 25%, so 14% of full damages under (3).</p></div>
+</details>
+<details class="rule" id="hill-v-edmonds-concurrent-causes">
+<summary><span class="r-main"><span class="r-cite">Hill v. Edmonds</span><span class="r-title">Concurrent causes</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When separate acts of negligence combine to produce a single, indivisible injury, each actor is a cause and is liable for the whole, even though his act alone might not have caused it (the unlighted truck and the swerving driver).</p></div>
+</details>
+<details class="rule" id="anderson-r2d-432-2-substantial-factor">
+<summary><span class="r-main"><span class="r-cite">Anderson; R2d § 432(2)</span><span class="r-title">Substantial factor</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When two forces, each sufficient alone, combine (merged fires), each is a cause in fact if it was a material or substantial factor, though neither is a but-for cause. It doesn't matter that the other fire's origin is unknown.</p>
+<p class="note">R3d § 27. Use it only for multiple sufficient causes, never to rescue a weak but-for case.</p></div>
+</details>
+<details class="rule" id="summers-v-tice-r2d-433b-3-alternative-liability">
+<summary><span class="r-main"><span class="r-cite">Summers v. Tice; R2d § 433B(3)</span><span class="r-title">Alternative liability</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The burden shifts to each defendant to prove it didn't cause the harm when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">every defendant acted tortiously;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the harm was caused by one of them;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the plaintiff, through no fault of her own, can't prove which; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">all the possible wrongdoers are before the court.</span></li></ol>
+<p class="note">A defendant who doesn't exculpate itself is jointly and severally liable (both hunters fired toward Summers).</p></div>
+</details>
+<details class="rule" id="sindell-market-share-liability">
+<summary><span class="r-main"><span class="r-cite">Sindell</span><span class="r-title">Market share liability</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A plaintiff may recover when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the defendants made a product of identical formula (fungible);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the product injured the plaintiff;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">she can't identify the maker through no fault of her own; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">she joins makers of a substantial share of the market.</span></li></ol>
+<p>Each defendant is <strong>severally</strong> liable for its share of the market, unless it proves it couldn't have made the product that injured her.</p>
+<p class="note">Mostly limited to DES. Summers couldn't apply directly because the actual maker might not be before the court.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="proximate-cause">
+<div class="subject-head">
+<h2 id="proximate-cause"><span class="num">XII</span><span class="st">Proximate Cause</span></h2>
+<p class="cites">R2d §§ 440–453; R3d §§ 29, 34 · Weeks 8–9 · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="proximate-cause" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r3d-29-scope-of-liability-the-risk-rule">
+<summary><span class="r-main"><span class="r-cite">R3d § 29</span><span class="r-title">Scope of liability: the risk rule</span></span><span class="hint hint-all" title="all required">3 questions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Liability is limited to the harms that result from the risks that made the actor's conduct tortious.</p>
+<p class="lead">Ask <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">what risks made the conduct negligent;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">whether the plaintiff was within the class of persons put at risk; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">whether the harm was of the type that was risked.</span></li></ol>
+<p class="note">The extent of the harm and the precise manner in which it happened need not be foreseeable. Proximate cause is a practical, policy line (Atlantic Coast Line v. Daniels); Ryan's rule limiting fire liability to the first house is abandoned.</p></div>
+</details>
+<details class="rule" id="wagon-mound-no-1-foreseeable-type-of-harm">
+<summary><span class="r-main"><span class="r-cite">Wagon Mound No. 1</span><span class="r-title">Foreseeable type of harm</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Liability is limited to damage of the kind a reasonable person would have foreseen: fouling of the wharf was foreseeable, fire was not. This rejected <strong>Polemis</strong>, which made a negligent actor liable for all direct consequences, foreseeable or not, absent an independent cause.</p>
+<p class="note">Wagon Mound No. 2: on findings that fire was a real though small risk, easily avoided and run for no good reason, the shipowner was liable. Foreseeability is a finding of fact, and it ties back to the Hand formula.</p></div>
+</details>
+<details class="rule" id="bartolone-v-jeckovich-the-eggshell-plaintiff">
+<summary><span class="r-main"><span class="r-cite">Bartolone v. Jeckovich</span><span class="r-title">The eggshell plaintiff</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The defendant takes the plaintiff as he finds him and is liable for the full extent of the harm, including psychological harm, even if a pre-existing condition makes it far greater than expected.</p>
+<p class="note">Type of harm: must be foreseeable. Extent: need not be. Manner: need not be, if the type was.</p></div>
+</details>
+<details class="rule" id="palsgraf-the-unforeseeable-plaintiff">
+<summary><span class="r-main"><span class="r-cite">Palsgraf</span><span class="r-title">The unforeseeable plaintiff</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Cardozo (majority):</strong> “The risk reasonably to be perceived defines the duty to be obeyed.” Negligence is a wrong only to those within the range of apparent danger; this is a duty question, usually for the court.</p>
+<p class="lead"><strong>Andrews (dissent):</strong> everyone owes the world a duty, and proximate cause is a practical line drawn by policy, usually for the jury, considering <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a natural and continuous sequence;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a direct connection without too many intervening causes;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">whether the cause was a substantial factor;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">foreseeability;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">remoteness in time and space.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-442-r3d-34-superseding-cause">
+<summary><span class="r-main"><span class="r-cite">R2d § 442; R3d § 34</span><span class="r-title">Superseding cause</span></span><span class="hint hint-weigh" title="weighed together">6 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An intervening act breaks the chain only if it is a superseding cause. It is <strong>not</strong> superseding when it is foreseeable, or within the very risk that made the conduct negligent (Derdiarian: the car that crashed into the unbarricaded work site).</p>
+<p class="lead">Factors, R2d § 442 <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the intervention brings about harm different in kind from that which would otherwise have resulted;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">its operation or consequences appear extraordinary rather than normal;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">it operates independently of any situation created by the actor, or is not a normal result of that situation;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">it is due to a third person's act or failure to act;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">it is a third person's wrongful act toward the other;</span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">the degree of culpability of the third person's wrongful act.</span></li></ol></div>
+</details>
+<details class="rule" id="watson-fuller-intervening-acts-the-usual-results">
+<summary><span class="r-main"><span class="r-cite">Watson; Fuller</span><span class="r-title">Intervening acts: the usual results</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Usually not superseding:</strong> negligent medical treatment of the injury; rescue efforts; ordinary negligence of others; the victim's reasonable reactions; and suicide from an irresistible impulse the injury caused (Fuller v. Preis).</p>
+<p><strong>Usually superseding:</strong> a third person's intentional crime or tort (Watson: a match struck deliberately to ignite the gasoline, unlike one struck to light a cigar), unless the defendant's negligence created the very opportunity or it had a duty to protect against it (R2d §§ 448–449); and an extraordinary act of nature.</p>
+<p class="note">A plaintiff's own extraordinary response can cut off liability (Yun: crossing the Parkway at night for the spare tire); many courts leave it to the jury as comparative fault.</p></div>
+</details>
+<details class="rule" id="mccoy-v-suzuki-the-rescue-doctrine">
+<summary><span class="r-main"><span class="r-cite">McCoy v. Suzuki</span><span class="r-title">The rescue doctrine</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>“Danger invites rescue”: a rescuer is a foreseeable plaintiff, and isn't presumed to assume the risk unless he acted rashly.</p>
+<p class="lead">The rescuer shows <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the defendant's negligence (or defect) caused the peril;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the peril was imminent;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a reasonably prudent person would have concluded the peril existed; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the rescuer acted with reasonable care in the rescue.</span></li></ol>
+<p class="note">He must still prove the defendant proximately caused his own injuries. Professional rescuers: under the firefighter's rule (R3d Misc. Prov., T.D. 3, draft), one who innocently or negligently creates a peril owes no duty to a professional rescuer injured by that very peril while (1) on duty, (2) acting within the scope of employment, and (3) engaged in the performance of emergency activities.</p></div>
+</details>
+<details class="rule" id="kelly-v-gwinnell-social-host-liability">
+<summary><span class="r-main"><span class="r-cite">Kelly v. Gwinnell</span><span class="r-title">Social host liability</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A social host who directly serves liquor to an adult guest, knowing the guest is intoxicated and will soon drive, is liable to third parties the guest injures; the drunk driving is not a superseding cause. This is the minority rule, applied prospectively.</p>
+<p class="note">R3d Misc. Prov. (T.D. 3, draft) rejects it for adult guests: absent a statute, a commercial server is liable for negligently serving underage or visibly intoxicated patrons, and a social host only for recklessly serving underage guests.</p></div>
+</details>
+<details class="rule" id="enright-v-eli-lilly-limits-for-policy">
+<summary><span class="r-main"><span class="r-cite">Enright v. Eli Lilly</span><span class="r-title">Limits for policy</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Courts may cut off liability for policy reasons even where the harm is foreseeable and causation is clear: a granddaughter injured through DES's effect on her mother, before she was conceived, has no claim against the maker.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="duty-and-the-failure-to-act">
+<div class="subject-head">
+<h2 id="duty-and-the-failure-to-act"><span class="num">XIII</span><span class="st">Duty and the Failure to Act</span></h2>
+<p class="cites">R2d §§ 314–324; R3d §§ 7, 37 · Week 9 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="duty-and-the-failure-to-act" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="rowland-tarasoff-duty-factors">
+<summary><span class="r-main"><span class="r-cite">Rowland; Tarasoff</span><span class="r-title">Duty factors</span></span><span class="hint hint-weigh" title="weighed together">7 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Duty is a question of law. The default is reasonable care to avoid creating risks of physical harm (R3d § 7); courts limit or modify it only for principle or policy.</p>
+<p class="lead">Factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the foreseeability of harm to the plaintiff;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the degree of certainty that the plaintiff suffered injury;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the closeness of the connection between the defendant's conduct and the injury;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the moral blame attached to the defendant's conduct;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the policy of preventing future harm;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">the extent of the burden to the defendant and the consequences to the community of imposing a duty of care with resulting liability for breach;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">the availability, cost, and prevalence of insurance for the risk involved.</span></li></ol></div>
+</details>
+<details class="rule" id="h-r-moch-misfeasance-and-nonfeasance">
+<summary><span class="r-main"><span class="r-cite">H.R. Moch</span><span class="r-title">Misfeasance and nonfeasance</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Acting carelessly (misfeasance) carries a duty of care; merely failing to confer a benefit (nonfeasance) generally doesn't. Cardozo's test: has the defendant “launched a force or instrument of harm,” or only withheld a benefit?</p>
+<p class="note">The water company that failed to supply hydrant pressure owed no tort duty to the citizen whose warehouse burned; citizens were only incidental beneficiaries, and liability would run to an indefinite number.</p></div>
+</details>
+<details class="rule" id="macpherson-clagett-privity">
+<summary><span class="r-main"><span class="r-cite">MacPherson; Clagett</span><span class="r-title">Privity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>MacPherson v. Buick:</strong> the maker of a product reasonably certain to place life and limb in peril when negligently made, who knows it will be used by others without new tests, owes those users a duty of care regardless of privity (rejecting Winterbottom v. Wright).</p>
+<p><strong>Clagett v. Dacy:</strong> privity still limits professional duties for economic loss. A lawyer owes no duty to a non-client unless the non-client is an intended beneficiary of the representation (a will beneficiary), not an adversary such as a foreclosure bidder.</p></div>
+</details>
+<details class="rule" id="r2d-314-r3d-37-no-duty-to-rescue-and-its-exceptions">
+<summary><span class="r-main"><span class="r-cite">R2d § 314; R3d § 37</span><span class="r-title">No duty to rescue, and its exceptions</span></span><span class="hint hint-any" title="any one suffices">6 sources</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who hasn't created the risk has no duty to act to protect or rescue another, even when rescue would be easy and safe.</p>
+<p class="lead">A duty to act arises from <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a special relationship with the plaintiff: carrier-passenger, innkeeper-guest, possessor-invitee, custodian-ward, employer-employee, school-student (R2d § 314A);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">creating the peril, even innocently (R2d §§ 321–322);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">undertaking to help, then leaving the plaintiff worse off or inducing reliance (R2d §§ 323–324);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">a special relationship with the person who poses the danger: therapist-patient, parent-child, custodian of a dangerous person (R2d §§ 315, 319);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">a statute; <span class="conn">or</span></span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">a contract.</span></li></ol>
+<p class="note">If the defendant did something (drove, served drinks, released a patient), ask whether the claim is really misfeasance.</p></div>
+</details>
+<details class="rule" id="l-s-ayres-v-hicks-duty-to-aid-an-invitee">
+<summary><span class="r-main"><span class="r-cite">L.S. Ayres v. Hicks</span><span class="r-title">Duty to aid an invitee</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who invites customers and controls the instrumentality that injured one must use reasonable care to aid the injured invitee, even if it didn't cause the original injury and the invitee was careless. Liability covers only the aggravation the failure to act caused (the boy's fingers in the escalator).</p></div>
+</details>
+<details class="rule" id="tarasoff-duty-to-protect-from-a-dangerous-person">
+<summary><span class="r-main"><span class="r-cite">Tarasoff</span><span class="r-title">Duty to protect from a dangerous person</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>When a therapist determines, or under the standards of the profession should determine, that a patient presents a serious danger of violence to another, the therapist must use reasonable care to protect the intended victim: warning her, notifying the police, or other reasonable steps. “The protective privilege ends where the public peril begins.”</p>
+<p class="note">J.S. v. R.T.H.: a spouse with actual knowledge or special reason to know that her spouse is likely to abuse a particular child must take reasonable steps to prevent or warn. Commonwealth v. Peterson: even with a special relationship, no duty to warn students of third-party crime that isn't known or reasonably foreseeable. Hegel v. Langsam: a university has no duty to supervise adult students' private lives.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="defenses-comparative-fault-and-assumption-of-risk">
+<div class="subject-head">
+<h2 id="defenses-comparative-fault-and-assumption-of-risk"><span class="num">XIV</span><span class="st">Defenses: Comparative Fault and Assumption of Risk</span></h2>
+<p class="cites">Week 10 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="defenses-comparative-fault-and-assumption-of-risk" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="butterfield-v-forrester-contributory-negligence">
+<summary><span class="r-main"><span class="r-cite">Butterfield v. Forrester</span><span class="r-title">Contributory negligence</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The defendant must prove <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the plaintiff failed to use reasonable care for her own safety; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">that failure was a cause in fact and a proximate cause of her harm.</span></li></ol>
+<p>At common law it is a <strong>complete bar</strong>.</p></div>
+</details>
+<details class="rule" id="davies-v-mann-escapes-from-the-contributory-negligence-bar">
+<summary><span class="r-main"><span class="r-cite">Davies v. Mann</span><span class="r-title">Escapes from the contributory negligence bar</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The bar doesn't apply when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">last clear chance: the defendant had the last opportunity to avoid the harm (the fettered donkey);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the defendant acted intentionally, willfully, wantonly, or recklessly;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the defendant violated a statute meant to protect the plaintiff from her own carelessness (child-labor laws); <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the plaintiff was a rescuer acting reasonably.</span></li></ol></div>
+</details>
+<details class="rule" id="mcintyre-v-balentine-comparative-fault-systems">
+<summary><span class="r-main"><span class="r-cite">McIntyre v. Balentine</span><span class="r-title">Comparative fault systems</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Damages are reduced by the plaintiff's share of fault under one of three systems</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">pure: she recovers at any share below 100%;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">modified, 49% bar (“not as great as”; McIntyre): she recovers only if her fault is less than the defendants';</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">modified, 50% bar (“not greater than”): she recovers if her fault is no greater than the defendants'.</span></li></ol>
+<p class="note">$100,000, plaintiff 50% at fault: pure $50,000; 49% bar $0; 50% bar $50,000. Most modified states compare her fault with the defendants' combined fault. Comparative fault absorbs last clear chance and implied secondary assumption of risk. Against an intentional tortfeasor, courts split; R3d Misc. Prov. Apportionment § 30 (economic harm) doesn't reduce her recovery.</p></div>
+</details>
+<details class="rule" id="blackburn-v-dorta-types-of-assumption-of-risk">
+<summary><span class="r-main"><span class="r-cite">Blackburn v. Dorta</span><span class="r-title">Types of assumption of risk</span></span><span class="hint" title="parts of the rule">4 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Sort the defense into one of four types</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">express: an advance agreement releasing the defendant; a complete bar if valid;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">implied primary: no duty, or no breach, as to risks inherent in an activity (sports, spectators); no liability;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">implied secondary, reasonable: knowingly and reasonably encountering a negligently created risk; no defense;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">implied secondary, unreasonable: merged into comparative fault; reduces damages.</span></li></ol>
+<p class="note">Blackburn merged implied secondary assumption of risk into comparative negligence; express and primary assumption of risk are unaffected.</p></div>
+</details>
+<details class="rule" id="seigneur-exculpatory-agreements">
+<summary><span class="r-main"><span class="r-cite">Seigneur</span><span class="r-title">Exculpatory agreements</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A release is enforceable when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it clearly and unambiguously releases the defendant from liability for its own negligence;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the injury is within its scope; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">no exception applies.</span></li></ol>
+<p class="lead">Exceptions <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the conduct was intentional, reckless, wanton, or grossly negligent;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the bargaining power was grossly unequal; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the transaction affects the public interest.</span></li></ol>
+<p class="note">An adhesion contract for a non-essential service (a gym) isn't grossly unequal. Releases for essential services, such as medical care and utilities, usually fail.</p></div>
+</details>
+<details class="rule" id="implied-assumption-of-risk">
+<summary><span class="r-main"><span class="r-title">Implied assumption of risk</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The defendant must show <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the plaintiff actually knew of the specific risk;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">she appreciated its nature and magnitude; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">she voluntarily chose to encounter it.</span></li></ol>
+<p class="note">Knowledge is subjective. A choice the defendant forces isn't voluntary (Rush: the only toilet the landlord provided).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="statutes-of-limitation-and-immunities">
+<div class="subject-head">
+<h2 id="statutes-of-limitation-and-immunities"><span class="num">XV</span><span class="st">Statutes of Limitation and Immunities</span></h2>
+<p class="cites">R3d Misc. Prov. Limitations §§ 2–15, Immunities §§ 1–10A · Week 11 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="statutes-of-limitation-and-immunities" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="teeters-v-currey-accrual-and-the-discovery-rule">
+<summary><span class="r-main"><span class="r-cite">Teeters v. Currey</span><span class="r-title">Accrual and the discovery rule</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A claim must be filed within a set period after it accrues, traditionally at the time of injury. Under the <strong>discovery rule</strong>, the period doesn't start until the plaintiff discovers, or with reasonable diligence should have discovered, the injury and its cause (Teeters: the failed tubal ligation).</p>
+<p class="note">R3d Misc. Prov. Limitations § 2 (all-elements rule) and § 3 (discovery of all the factual elements of the claim against the defendant). Many legislatures answered with medical-malpractice statutes of repose.</p>
+<p class="note">The statute of limitations is an affirmative defense, typically one to three years for personal injury. A statute of repose can bar a claim before the injury occurs.</p></div>
+</details>
+<details class="rule" id="tolling">
+<summary><span class="r-main"><span class="r-title">Tolling</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The period is tolled or suspended by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">minority;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">mental incapacity;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the defendant's fraudulent concealment of the claim; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">a continuing tort or a continuous course of treatment.</span></li></ol>
+<p class="note">R3d Misc. Prov. Limitations (T.D. 3, draft): continuous representation (§ 6), continuous treatment (§ 7), equitable tolling (§ 8), equitable estoppel (§ 9), and fraudulent concealment (§ 10); statutory tolling such as minority is left to the statutes (§ 5).</p></div>
+</details>
+<details class="rule" id="r3d-misc-prov-limitations-12-15-statutes-of-repose">
+<summary><span class="r-main"><span class="r-cite">R3d Misc. Prov. Limitations §§ 12–15</span><span class="r-title">Statutes of repose</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A fixed outer limit running from a specified event (the tortious act, the sale of a product, the completion of a building), whether or not the plaintiff could yet sue; it can bar a claim before the injury occurs. Common-law tolling doesn't suspend it (§ 14), but equitable estoppel and fraudulent concealment do (§ 15).</p></div>
+</details>
+<details class="rule" id="freehe-zellmer-family-immunities">
+<summary><span class="r-main"><span class="r-cite">Freehe; Zellmer</span><span class="r-title">Family immunities</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Interspousal immunity</strong> is abolished nearly everywhere (Freehe: spouses aren't one person, a suit won't disrupt a harmonious marriage, and the trial process polices collusion).</p>
+<p class="lead"><strong>Parental immunity:</strong> states take one of three approaches</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">abolished, with a reasonable-parent standard;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">abolished except for the exercise of parental authority or discretion over the child's care;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">retained for negligence, but not for willful, wanton, or intentional harm.</span></li></ol>
+<p class="note">Zellmer: Washington's immunity for negligent supervision doesn't reach a stepparent in loco parentis. R3d Misc. Prov. Immunities: no family immunity (§§ 1–4); a parent whose conduct involves a minor child's discipline, supervision, or care is liable to the child only for recklessness (§ 10A).</p></div>
+</details>
+<details class="rule" id="abernathy-charitable-immunity">
+<summary><span class="r-main"><span class="r-cite">Abernathy</span><span class="r-title">Charitable immunity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Abolished: a charity is liable for its own negligence and its employees' negligence within the scope of employment. Immunity “fosters neglect and breeds irresponsibility, while liability promotes care and caution.”</p>
+<p class="note">R3d Misc. Prov. Immunities § 5: no charitable immunity, subject to contrary statutes.</p></div>
+</details>
+<details class="rule" id="28-u-s-c-1346-b-2680-federal-tort-claims-act">
+<summary><span class="r-main"><span class="r-cite">28 U.S.C. §§ 1346(b), 2680</span><span class="r-title">Federal Tort Claims Act</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The United States is liable for the negligent or wrongful acts of federal employees within the scope of their employment, as a private person would be under the law of the place where the act occurred. No jury and no punitive damages.</p>
+<p class="lead">Exceptions <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">discretionary functions (§ 2680(a)); <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">most intentional torts (§ 2680(h)), except assault, battery, false imprisonment, and similar torts by law enforcement officers.</span></li></ol></div>
+</details>
+<details class="rule" id="deuser-v-vecera-the-discretionary-function-test">
+<summary><span class="r-main"><span class="r-cite">Deuser v. Vecera</span><span class="r-title">The discretionary function test</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The government is immune when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the conduct involves an element of judgment or choice, because no statute, regulation, or policy prescribes a specific course; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the judgment is of the kind the exception was designed to shield, grounded in social, economic, or political policy.</span></li></ol>
+<p class="note">It reached park rangers' on-the-spot choices about a drunk, disorderly visitor. State law (R3d Misc. Prov. Immunities §§ 9–10): a state that consents to suit, and every local government, stays immune for acts that are specifically immunized by statute, judicial or legislative, or the discretionary determination of important governmental policy.</p></div>
+</details>
+<details class="rule" id="riss-delong-public-duty-doctrine">
+<summary><span class="r-main"><span class="r-cite">Riss; DeLong</span><span class="r-title">Public duty doctrine</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A government isn't liable for failing to provide police protection to a member of the public, even one specifically threatened (Riss: the lye attack). <strong>Exception:</strong> a special duty to an individual, as when the government promises help and the person relies on it (DeLong: the 911 call sent to the wrong address).</p>
+<p class="note">Most states have waived immunity in whole or in part through tort claims acts, which often keep a discretionary function exception, cap damages, and require prompt notice of claims. The governmental-proprietary line survives in some states. A state constitution's remedy clause can limit legislated immunity and caps (Clarke v. Oregon Health Sciences Univ.).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="premises-liability">
+<div class="subject-head">
+<h2 id="premises-liability"><span class="num">XVI</span><span class="st">Premises Liability</span></h2>
+<p class="cites">R2d §§ 332–343A · Week 11 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="premises-liability" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="salevan-taylor-v-olsen-people-outside-the-land">
+<summary><span class="r-main"><span class="r-cite">Salevan; Taylor v. Olsen</span><span class="r-title">People outside the land</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Artificial conditions and activities:</strong> the possessor must use reasonable care to protect people on adjacent public ways (Salevan: foul balls into the street).</p>
+<p><strong>Natural conditions:</strong> traditionally no duty, but many courts require reasonable care for trees near highways; liability turns on what a reasonable inspection would show (Taylor: decay invisible from outside).</p></div>
+</details>
+<details class="rule" id="sheehan-trespassers">
+<summary><span class="r-main"><span class="r-cite">Sheehan</span><span class="r-title">Trespassers</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Undiscovered:</strong> the possessor need only refrain from willful or wanton injury; no duty to anticipate trespassers.</p>
+<p><strong>Discovered, or frequent on a limited area:</strong> reasonable care in activities, and a warning of known, dangerous artificial conditions the trespasser is unlikely to discover (R2d §§ 334–337).</p>
+<p class="note">Sheehan: the railroad's duty arose only when the crew saw him caught in the rails.</p></div>
+</details>
+<details class="rule" id="r2d-339-attractive-nuisance">
+<summary><span class="r-main"><span class="r-cite">R2d § 339</span><span class="r-title">Attractive nuisance</span></span><span class="hint hint-all" title="all required">5 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A possessor is liable for physical harm to trespassing children caused by an artificial condition on the land when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the possessor knows or has reason to know that children are likely to trespass where the condition exists;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the possessor knows or has reason to know of the condition and realizes or should realize that it involves an unreasonable risk of death or serious bodily harm to such children;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the children, because of their youth, do not discover the condition or realize the risk;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the utility to the possessor of maintaining the condition and the burden of eliminating the danger are slight compared with the risk to children; <span class="conn">and</span></span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">the possessor fails to exercise reasonable care to eliminate the danger or otherwise protect the children.</span></li></ol></div>
+</details>
+<details class="rule" id="barmore-v-elmore-licensees">
+<summary><span class="r-main"><span class="r-cite">Barmore v. Elmore</span><span class="r-title">Licensees</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A licensee enters with permission for her own purposes; social guests are licensees. The possessor must warn of, or make safe, known dangerous conditions she is unlikely to discover. No duty to inspect.</p>
+<p class="note">Barmore: no evidence the host knew his son was likely to attack that night.</p></div>
+</details>
+<details class="rule" id="r2d-332-campbell-invitees">
+<summary><span class="r-main"><span class="r-cite">R2d § 332; Campbell</span><span class="r-title">Invitees</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An invitee is <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a public invitee: invited to enter as a member of the public for a purpose for which the land is held open to the public; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a business visitor: invited to enter for a purpose connected with business dealings with the possessor.</span></li></ol>
+<p>The possessor owes reasonable care, including reasonable inspection to discover dangers and making them safe or warning of them.</p>
+<p class="note">A regular or prospective customer is an invitee even without buying that day (Campbell v. Weathers). Status ends at the edge of the invitation (Whelan v. Van Natta: the back room). Open and obvious dangers: liable if the possessor should anticipate the harm anyway, as with a distracted invitee (§ 343A).</p></div>
+</details>
+<details class="rule" id="rowland-v-christian-rejecting-the-categories">
+<summary><span class="r-main"><span class="r-cite">Rowland v. Christian</span><span class="r-title">Rejecting the categories</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The entrant's status doesn't determine the duty. The test is whether the possessor acted as a reasonable person in managing the property, in view of the probability of injury to others, weighing the duty factors (Duty and the Failure to Act). Status may bear on what is reasonable.</p>
+<p class="note">A minority follow Rowland; a larger group merge licensees and invitees but keep the trespasser rule; many keep all three categories.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="damages">
+<div class="subject-head">
+<h2 id="damages"><span class="num">XVII</span><span class="st">Damages</span></h2>
+<p class="cites">R2d § 909; R3d Misc. Prov. §§ 48 A–48 C · Week 12 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="damages" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="anderson-v-sears-compensatory-damages">
+<summary><span class="r-main"><span class="r-cite">Anderson v. Sears</span><span class="r-title">Compensatory damages</span></span><span class="hint" title="parts of the rule">5 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A serious personal-injury award adds up these elements, each valued separately</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">past physical and mental pain;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">future physical and mental pain;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">future medical expenses;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">loss of earning capacity;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">permanent disability and disfigurement.</span></li></ol>
+<p class="note">Economic (special) damages: medical expenses, lost earnings and earning capacity, property. Non-economic (general): pain and suffering, mental anguish, disfigurement, loss of enjoyment. Future losses are reduced to present value, and everything is awarded at once (single recovery). Loss of consortium (R3d Misc. Prov. §§ 48 A–48 C): a spouse, the parent of a minor child, or a minor child of the injured parent.</p>
+<p class="note">Property: diminution in market value, or the reasonable cost of repair, plus loss of use. Attorney's fees aren't recoverable (the American rule); a contingent fee comes out of the award.</p></div>
+</details>
+<details class="rule" id="richardson-v-chapman-excessive-verdicts">
+<summary><span class="r-main"><span class="r-cite">Richardson v. Chapman</span><span class="r-title">Excessive verdicts</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An award is excessive if it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">falls outside the range of fair and reasonable compensation;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">results from passion or prejudice; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">shocks the conscience.</span></li></ol>
+<p class="note">Remittitur: a new trial unless the plaintiff accepts less. Additur, raising an inadequate verdict, isn't allowed in federal court. Future economic damages must rest on evidence ($1 million remitted); non-economic damages get more deference.</p></div>
+</details>
+<details class="rule" id="montgomery-ward-v-anderson-the-collateral-source-rule">
+<summary><span class="r-main"><span class="r-cite">Montgomery Ward v. Anderson</span><span class="r-title">The collateral source rule</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Benefits from a source independent of the defendant don't reduce the damages it must pay.</p>
+<p class="lead">Collateral sources include <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the plaintiff's own insurance;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">employment benefits, such as sick pay and pensions;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">gratuitous or discounted services and payments, including a negotiated discount on medical bills; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">government benefits.</span></li></ol>
+<p class="note">The wrongdoer shouldn't benefit from the plaintiff's foresight or others' generosity, and many sources are reimbursed by subrogation. Evidence of the benefit may come in for another purpose, such as impeachment.</p></div>
+</details>
+<details class="rule" id="zimmerman-v-ausland-avoidable-consequences">
+<summary><span class="r-main"><span class="r-cite">Zimmerman v. Ausland</span><span class="r-title">Avoidable consequences</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The plaintiff can't recover for harm she could have avoided with reasonable effort after the injury, including treatment or surgery a reasonable person would accept.</p>
+<p class="lead">The defendant must prove <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a reasonable course of action was available to the plaintiff;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">she unreasonably failed to take it; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it would have reduced the harm, and by how much.</span></li></ol>
+<p class="lead">Whether a reasonable person would submit to surgery <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the risk involved;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the probability of success;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the money or effort required.</span></li></ol>
+<p class="note">Mitigation concerns conduct after the injury; comparative fault concerns conduct before it. Zimmerman: no evidence of the operation's risk or that any doctor advised it, so permanence went to the jury.</p></div>
+</details>
+<details class="rule" id="when-punitive-damages-are-available">
+<summary><span class="r-main"><span class="r-title">When punitive damages are available</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The plaintiff must show <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a tort that supports compensatory damages; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">aggravated conduct: malice, fraud, oppression, or willful, wanton, or reckless disregard of others' rights.</span></li></ol>
+<p class="note">Many states require clear and convincing evidence, and the defendant's wealth is admissible.</p></div>
+</details>
+<details class="rule" id="r2d-909-punitive-damages-for-an-agent-s-act">
+<summary><span class="r-main"><span class="r-cite">R2d § 909</span><span class="r-title">Punitive damages for an agent's act</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The principal is liable for punitive damages for an agent's act if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the principal or a managerial agent authorized the doing and the manner of the act;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the agent was unfit and the principal or a managerial agent was reckless in employing or retaining him;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the agent was employed in a managerial capacity and was acting in the scope of employment; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the principal or a managerial agent ratified or approved the act.</span></li></ol>
+<p class="note">Fisher v. Carrousel: the club manager acted in a managerial capacity.</p></div>
+</details>
+<details class="rule" id="state-farm-v-campbell-due-process-limits">
+<summary><span class="r-main"><span class="r-cite">State Farm v. Campbell</span><span class="r-title">Due process limits</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Three guideposts (BMW v. Gore) <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the degree of reprehensibility of the defendant's misconduct;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the disparity between the actual or potential harm and the punitive award (the ratio);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the difference between the award and the civil penalties authorized or imposed in comparable cases.</span></li></ol>
+<p class="lead">Reprehensibility <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the harm was physical rather than economic;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the conduct showed indifference to or reckless disregard of others' health or safety;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the target was financially vulnerable;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the conduct was repeated rather than isolated;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the harm resulted from intentional malice, trickery, or deceit rather than accident.</span></li></ol>
+<p class="note">Few awards above a single-digit ratio satisfy due process, and with substantial compensatory damages 1:1 may be the limit (145:1 struck). A state may not punish lawful out-of-state conduct or conduct unrelated to the plaintiff's harm.</p></div>
+</details>
+<details class="rule" id="exxon-cheatham-maritime-cap-and-split-recovery">
+<summary><span class="r-main"><span class="r-cite">Exxon; Cheatham</span><span class="r-title">Maritime cap and split recovery</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Exxon Shipping v. Baker:</strong> under federal maritime common law, punitive damages for reckless conduct, without intentional or malicious wrongdoing or a profit motive, are capped at a 1:1 ratio to compensatory damages. Not a constitutional limit on the states.</p>
+<p><strong>Cheatham v. Pohle:</strong> punitive damages are quasi-criminal and the plaintiff has no vested right to them, so a statute may send most of the award to the state without a taking.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="multiple-defendants-joint-and-several-liability-contribution-and-indem">
+<div class="subject-head">
+<h2 id="multiple-defendants-joint-and-several-liability-contribution-and-indem"><span class="num">XVIII</span><span class="st">Multiple Defendants: Joint and Several Liability, Contribution, and Indemnity</span></h2>
+<p class="cites">R2d § 876; R3d Misc. Prov. Apportionment §§ 34–36 · Weeks 12–13 · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="multiple-defendants-joint-and-several-liability-contribution-and-indem" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="joint-and-several-liability">
+<summary><span class="r-main"><span class="r-title">Joint and several liability</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Each defendant is liable for the plaintiff's entire damages, collectible only once, when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the defendants acted in concert (R2d § 876);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">independent tortfeasors caused a single, indivisible injury;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">one is vicariously liable for another; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">they breached a common duty.</span></li></ol>
+<p class="note">Divisible injuries are apportioned, and the plaintiff must prove the division. When harm can't reasonably be divided, many courts shift the burden of apportionment to the defendants.</p></div>
+</details>
+<details class="rule" id="bierczynski-v-rogers-concert-of-action">
+<summary><span class="r-main"><span class="r-cite">Bierczynski v. Rogers</span><span class="r-title">Concert of action</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Participants in a race on a public highway act in concert, so each is liable for harm caused by any of them, even the racer whose car never touched the plaintiffs'.</p>
+<p class="note">R3d Misc. Prov. (T.D. 3, draft) adds liability for agreements to engage in negligent or reckless conduct, and for aiding and abetting negligence (knowingly giving substantial assistance or encouragement that increases the risk).</p></div>
+</details>
+<details class="rule" id="coney-bartlett-comparative-fault-and-joint-and-several-liability">
+<summary><span class="r-main"><span class="r-cite">Coney; Bartlett</span><span class="r-title">Comparative fault and joint and several liability</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Jurisdictions take one of these approaches</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">keep joint and several liability (Coney): the solvent defendant pays all and seeks contribution, so defendants bear the risk of an insolvent co-defendant;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">several liability only (Bartlett): each pays its own percentage, so the plaintiff bears that risk;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a hybrid: joint and several for economic damages only, or reallocation of an uncollectible share among the solvent parties by their percentages.</span></li></ol>
+<p class="note">D1 60% (solvent), D2 40% (insolvent), $100,000, plaintiff not at fault: joint and several → $100,000 from D1; several → $60,000.</p></div>
+</details>
+<details class="rule" id="bundt-cox-one-satisfaction-and-release">
+<summary><span class="r-main"><span class="r-cite">Bundt; Cox</span><span class="r-title">One satisfaction, and release</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>One satisfaction:</strong> a plaintiff may get judgments against several tortfeasors but collect full compensation only once; full payment by one, even the state in another court, discharges the rest (Bundt v. Embro).</p>
+<p><strong>Release:</strong> at common law, releasing one joint tortfeasor released all. Today a release discharges only the person released unless it says otherwise (Cox: an express reservation of rights). A covenant not to sue never discharged the others.</p></div>
+</details>
+<details class="rule" id="credit-for-a-settlement">
+<summary><span class="r-main"><span class="r-title">Credit for a settlement</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Non-settling defendants get credit by one of three methods</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">pro tanto: a dollar-for-dollar reduction;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">pro rata: the settling defendant's per-capita share;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">proportionate share: the settling defendant's percentage of fault (R3d Misc. Prov. Apportionment § 34).</span></li></ol>
+<p class="note">Under § 34 neither the settling nor the non-settling person may seek contribution from the other.</p></div>
+</details>
+<details class="rule" id="elbaor-v-smith-mary-carter-agreements">
+<summary><span class="r-main"><span class="r-cite">Elbaor v. Smith</span><span class="r-title">Mary Carter agreements</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A Mary Carter agreement has <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a settling defendant who stays in the case;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">whose liability is reduced in proportion to the plaintiff's recovery from the non-settling defendants; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">terms that are often kept secret.</span></li></ol>
+<p>Texas voids them: they don't promote settlement, since they nearly guarantee a trial, and they distort the trial by aligning supposed adversaries. Most states allow them with disclosure.</p></div>
+</details>
+<details class="rule" id="knell-dreslin-slocum-contribution">
+<summary><span class="r-main"><span class="r-cite">Knell; Dreslin; Slocum</span><span class="r-title">Contribution</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A tortfeasor who paid more than its share recovers the excess from another when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">there is common liability: the other was also liable to the plaintiff (Dreslin: none from a husband immune from his wife's suit);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the payer paid more than its fair share; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the other wasn't discharged, as by a good-faith settlement (Slocum v. Donahue).</span></li></ol>
+<p class="note">No joint judgment is needed (Knell v. Feltman). Shares are pro rata under the older Uniform Act, or by comparative fault in most comparative-fault states (R3d Misc. Prov. Apportionment § 36).</p></div>
+</details>
+<details class="rule" id="indemnity">
+<summary><span class="r-main"><span class="r-title">Indemnity</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Indemnity shifts the entire loss when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a contract provides for it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the payer was only vicariously liable for the other's tort (R3d Misc. Prov. Apportionment § 35);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the payer's fault was passive or secondary to the other's active or primary fault (the traditional rule); <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">a retailer who passed on a defective product seeks it from the manufacturer.</span></li></ol>
+<p class="note">A payer who isn't free of fault can't get indemnity (Slocum). Many comparative-fault states replace active-passive indemnity with comparative contribution.</p></div>
+</details>
+<details class="rule" id="bruckman-v-pena-successive-injuries">
+<summary><span class="r-main"><span class="r-cite">Bruckman v. Pena</span><span class="r-title">Successive injuries</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The plaintiff must prove the damages each defendant caused. A first tortfeasor isn't liable for injuries from a later, independent accident just because apportionment is hard; it is liable for later aggravation only if that was a foreseeable result of the first injury, such as negligent medical treatment.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="vicarious-liability">
+<div class="subject-head">
+<h2 id="vicarious-liability"><span class="num">XIX</span><span class="st">Vicarious Liability</span></h2>
+<p class="cites">Restatement (Second) of Agency §§ 220, 228 · Week 13 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="vicarious-liability" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="respondeat-superior">
+<summary><span class="r-main"><span class="r-title">Respondeat superior</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An employer is liable for an employee's tort when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the tortfeasor is an employee (a servant): the employer controls or has the right to control the physical conduct of the work; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the tort was committed within the scope of employment.</span></li></ol>
+<p class="lead"><strong>Scope of employment, Agency § 228(1):</strong> conduct is within it if, but only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">it is of the kind he is employed to perform;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">it occurs substantially within the authorized time and space limits;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">it is actuated, at least in part, by a purpose to serve the master; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">if force is intentionally used by the servant against another, the use of force is not unexpectable by the master.</span></li></ol>
+<p class="note">Rationales: the enterprise should bear the costs it creates, and the employer can spread the loss and prevent it. The employee stays liable. Intentional torts are within the scope if done to further the business or a characteristic risk of the enterprise; a personal advance is not (Western Union v. Hill).</p></div>
+</details>
+<details class="rule" id="bussard-v-minimed-going-and-coming">
+<summary><span class="r-main"><span class="r-cite">Bussard v. Minimed</span><span class="r-title">Going and coming</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Commuting is generally outside the scope of employment. Exceptions include special errands, travel the job requires, and risks created at work: an employee sickened by workplace pesticide fumes who crashed on the drive home was within it. The test is whether the conduct is so startling or unusual that it would be unfair to charge it to the business.</p></div>
+</details>
+<details class="rule" id="o-shea-v-welch-frolic-and-detour">
+<summary><span class="r-main"><span class="r-cite">O'Shea v. Welch</span><span class="r-title">Frolic and detour</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A slight deviation from the employer's business (detour) stays within the scope; a substantial departure for the employee's own purposes (frolic) doesn't, until he returns to the employer's business. It is a question of degree, usually for the jury (a stop for a car estimate on a work errand).</p></div>
+</details>
+<details class="rule" id="agency-220-2-employee-or-independent-contractor">
+<summary><span class="r-main"><span class="r-cite">Agency § 220(2)</span><span class="r-title">Employee or independent contractor</span></span><span class="hint hint-weigh" title="weighed together">10 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Turns on the right to control the details of the work, considering <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the extent of control which, by the agreement, the master may exercise over the details of the work;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">whether or not the one employed is engaged in a distinct occupation or business;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the kind of occupation, and whether it is usually done under direction or by a specialist without supervision;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the skill required in the particular occupation;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">whether the employer or the workman supplies the instrumentalities, tools, and the place of work;</span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">the length of time for which the person is employed;</span></li><li class="el el-1"><span class="lbl">(g)</span> <span class="tx">the method of payment, whether by the time or by the job;</span></li><li class="el el-2"><span class="lbl">(h)</span> <span class="tx">whether or not the work is a part of the regular business of the employer;</span></li><li class="el el-3"><span class="lbl">(i)</span> <span class="tx">whether or not the parties believe they are creating the relation of master and servant;</span></li><li class="el el-4"><span class="lbl">(j)</span> <span class="tx">whether the principal is or is not in business.</span></li></ol>
+<p class="note">General guidelines about results aren't control (Murrell v. Goertz: the newspaper carrier). The hirer isn't vicariously liable for an independent contractor's torts unless an exception applies.</p></div>
+</details>
+<details class="rule" id="maloney-v-rath-liability-for-an-independent-contractor">
+<summary><span class="r-main"><span class="r-cite">Maloney v. Rath</span><span class="r-title">Liability for an independent contractor</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The hirer is liable for the contractor's negligence when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the duty is nondelegable: statutory safety duties (keeping brakes in repair), a possessor's duty to invitees, a landlord's duty to tenants;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the work is inherently dangerous (R2d §§ 416, 427);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the hirer was itself negligent in selecting, instructing, or supervising the contractor (direct, not vicarious, liability); <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the contractor appeared to be the hirer's employee and the plaintiff relied on that appearance (apparent agency).</span></li></ol>
+<p class="note">Maloney: the owner who had her brakes overhauled is liable for the mechanic's negligence, with indemnity against him. A nondelegable duty puts the loss on the one who benefits and can insure.</p></div>
+</details>
+<details class="rule" id="popejoy-skim-joint-enterprise">
+<summary><span class="r-main"><span class="r-cite">Popejoy (skim)</span><span class="r-title">Joint enterprise</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Each member is vicariously liable for the others' negligence in furthering a joint enterprise, which requires <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an express or implied agreement among the members;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a common purpose to be carried out by the group;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a community of pecuniary interest in that purpose; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">an equal right to a voice in the direction of the enterprise, giving an equal right of control.</span></li></ol>
+<p class="note">The pecuniary interest must be commercial: driving a daughter to buy a pet calf wasn't a joint enterprise.</p></div>
+</details>
+<details class="rule" id="malchose-smalich-skim-family-cars-and-imputed-negligence">
+<summary><span class="r-main"><span class="r-cite">Malchose; Smalich (skim)</span><span class="r-title">Family cars and imputed negligence</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Family purpose doctrine:</strong> a head of household who furnishes a car for family members' use is liable for their negligent driving; title isn't required (Malchose). <strong>Owner-consent statutes</strong> make a car's owner liable for anyone driving with permission, often up to a cap. <strong>Negligent entrustment</strong> is the owner's own negligence, not vicarious liability.</p>
+<p><strong>Imputed contributory negligence (the “both ways” rule):</strong> a driver's negligence is imputed to a plaintiff only if the plaintiff would be vicariously liable for the driver as a defendant (Smalich: the owner riding as a passenger).</p>
+<p class="note">Parents aren't vicariously liable for their children's torts at common law.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="strict-liability">
+<div class="subject-head">
+<h2 id="strict-liability"><span class="num">XX</span><span class="st">Strict Liability</span></h2>
+<p class="cites">R2d §§ 507–520; R3d § 20 · Weeks 13–14 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="strict-liability" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="animals">
+<summary><span class="r-main"><span class="r-title">Animals</span></span><span class="hint" title="parts of the rule">4 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The keeper's liability depends on the kind of animal (one category applies)</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">trespassing livestock: strict liability for their damage, except in fencing-out states;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">wild animals: strict liability for harm from their dangerous propensities, despite the utmost care (R2d § 507);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">domestic animals with a known dangerous propensity: strict liability once the keeper knows or has reason to know of it (scienter; R2d § 509);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">other domestic animals: negligence only.</span></li></ol></div>
+</details>
+<details class="rule" id="rylands-rylands-v-fletcher">
+<summary><span class="r-main"><span class="r-cite">Rylands</span><span class="r-title">Rylands v. Fletcher</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who brings onto his land and keeps there anything likely to do mischief if it escapes is strictly liable for the damage its escape naturally causes (Blackburn, J.), limited to a <strong>non-natural use</strong> of the land (Lord Cairns): an unusual use for the place, not just an artificial one.</p></div>
+</details>
+<details class="rule" id="r2d-519-520-abnormally-dangerous-activities">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 519–520</span><span class="r-title">Abnormally dangerous activities</span></span><span class="hint hint-weigh" title="weighed together">6 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>One who carries on an abnormally dangerous activity is strictly liable for harm to the person, land, or chattels of another resulting from it, though he exercised the utmost care (§ 519).</p>
+<p class="lead">Factors, § 520 <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">existence of a high degree of risk of some harm to the person, land or chattels of others;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">likelihood that the harm that results from it will be great;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">inability to eliminate the risk by the exercise of reasonable care;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">extent to which the activity is not a matter of common usage;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">inappropriateness of the activity to the place where it is carried on;</span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">extent to which its value to the community is outweighed by its dangerous attributes.</span></li></ol>
+<p class="note">Yes: blasting (Spano), explosives, fumigation. No: firearms practice (Miller v. Civil Constructors: care can make it safe), driving, shipping chemicals by rail. Factor (c) often decides the case.</p></div>
+</details>
+<details class="rule" id="r3d-20-indiana-harbor-belt-the-r3d-test-and-why-strict-liability">
+<summary><span class="r-main"><span class="r-cite">R3d § 20; Indiana Harbor Belt</span><span class="r-title">The R3d test, and why strict liability</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An activity is abnormally dangerous if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it creates a foreseeable and highly significant risk of physical harm even when reasonable care is exercised by all actors; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it is not one of common usage.</span></li></ol>
+<p class="note">Posner: strict liability is for risks care can't eliminate, so the only cure is changing the activity's level or location. A spill caused by carelessness belongs in negligence, and the relevant activity is the shipping, not the chemical.</p></div>
+</details>
+<details class="rule" id="foster-v-preston-mill-scope-of-strict-liability">
+<summary><span class="r-main"><span class="r-cite">Foster v. Preston Mill</span><span class="r-title">Scope of strict liability</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Strict liability covers only harm from the risk that makes the activity abnormally dangerous (debris, concussion), not mink that killed their young because blasting noise frightened them.</p></div>
+</details>
+<details class="rule" id="sandy-golden-defenses-to-strict-liability">
+<summary><span class="r-main"><span class="r-cite">Sandy; Golden</span><span class="r-title">Defenses to strict liability</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Defenses <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">assumption of risk: knowing, voluntary exposure to the danger, or provoking the animal (R2d § 515);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the plaintiff's abnormally sensitive activity (Foster); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">an unforeseeable act of God (Golden v. Amory: the unprecedented hurricane flood).</span></li></ol>
+<p class="note">Ordinary contributory negligence is no defense (Sandy v. Bushey: feeding his mare in the pasture), though most comparative-fault states now compare it.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="private-and-public-nuisance">
+<div class="subject-head">
+<h2 id="private-and-public-nuisance"><span class="num">XXI</span><span class="st">Private and Public Nuisance</span></h2>
+<p class="cites">R2d §§ 821B–828 · Week 15 (the module readings are on Canvas, not on file) · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="private-and-public-nuisance" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-821d-822-private-nuisance">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 821D, 822</span><span class="r-title">Private nuisance</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The defendant is liable when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">its conduct is a legal cause of the invasion;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the invasion is a substantial one of the plaintiff's interest in the private use and enjoyment of land; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the invasion is either:</span> <span class="tag tag-any">any one suffices</span><ol class="els nested" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">intentional and unreasonable; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">unintentional and otherwise actionable under the rules for negligent or reckless conduct, or for abnormally dangerous conditions or activities.</span></li></ol></li></ol>
+<p class="note">Substantial: definite offensiveness or inconvenience to a normal person in the community. The plaintiff needs a possessory or property interest; a buyer can't sue the seller. Nuisance protects use and enjoyment, trespass exclusive possession; the same conduct can be both.</p></div>
+</details>
+<details class="rule" id="r2d-825-morgan-intentional-invasion">
+<summary><span class="r-main"><span class="r-cite">R2d § 825; Morgan</span><span class="r-title">Intentional invasion</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An invasion is intentional if the actor acts for the purpose of causing it, or knows it is resulting or substantially certain to result; continuing after notice makes it intentional. Due care is no defense to an intentional nuisance (Morgan v. High Penn Oil: the refinery's fumes).</p></div>
+</details>
+<details class="rule" id="r2d-826-828-unreasonableness">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 826–828</span><span class="r-title">Unreasonableness</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead"><strong>§ 826:</strong> an intentional invasion is unreasonable if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the gravity of the harm outweighs the utility of the actor's conduct; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the harm caused by the conduct is serious and the financial burden of compensating for this and similar harm to others would not make the continuation of the conduct not feasible.</span></li></ol>
+<p class="lead"><strong>§ 827:</strong> gravity of the harm <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the extent of the harm involved;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the character of the harm involved;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the social value that the law attaches to the type of use or enjoyment invaded;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the suitability of the particular use or enjoyment invaded to the character of the locality;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">the burden on the person harmed of avoiding the harm.</span></li></ol>
+<p class="lead"><strong>§ 828:</strong> utility of the conduct <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the social value that the law attaches to the primary purpose of the conduct;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the suitability of the conduct to the character of the locality;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the impracticability of preventing or avoiding the invasion.</span></li></ol>
+<p class="note">Courts split on § 826(b). Carpenter v. Double R Cattle (Idaho) rejected it: no nuisance where the feedlot's utility outweighs the harm.</p></div>
+</details>
+<details class="rule" id="r2d-821b-821c-public-nuisance">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 821B–821C</span><span class="r-title">Public nuisance</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An unreasonable interference with a right common to the general public.</p>
+<p class="lead"><strong>§ 821B(2):</strong> circumstances that may make it unreasonable <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the conduct involves a significant interference with the public health, the public safety, the public peace, the public comfort or the public convenience;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the conduct is proscribed by a statute, ordinance or administrative regulation; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the conduct is of a continuing nature or has produced a permanent or long-lasting effect, and, as the actor knows or has reason to know, has a significant effect upon the public right.</span></li></ol>
+<p class="note">Who sues (§ 821C): a public official, or a private person who suffered harm different in kind from the public's (special injury). Personal injury, property damage, or a distinct business loss usually qualifies; more inconvenience of the same kind doesn't.</p></div>
+</details>
+<details class="rule" id="boomer-spur-nuisance-remedies-the-four-rules">
+<summary><span class="r-main"><span class="r-cite">Boomer; Spur</span><span class="r-title">Nuisance remedies: the four rules</span></span><span class="hint" title="parts of the rule">4 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A court chooses one of four outcomes</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the plaintiff wins an injunction: the defendant must stop (the traditional rule; Morgan);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the plaintiff wins damages only: the defendant pays permanent damages and continues (Boomer: the cement plant);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the defendant wins: no nuisance, so the plaintiff tolerates the harm or buys the defendant out (Carpenter);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the plaintiff wins an injunction but must compensate the defendant (Spur: the developer who brought homes to the feedlot).</span></li></ol>
+<p class="note">Coming to the nuisance doesn't bar a plaintiff, but priority of use counts in reasonableness and remedy.</p></div>
+</details>
+</div>
+</section>
+</main>
+<footer class="foot"><p>132 rules in 21 subjects. Tip: say each rule out loud before you open its box.</p></footer>
+</div>
+<script>
+(() => {
+  const boxes = [...document.querySelectorAll('details.rule')];
+  const allBtn = document.getElementById('toggle-all');
+  const count = document.getElementById('open-count');
+  const sections = [...document.querySelectorAll('.btn-sub')].map((btn) => ({
+    btn,
+    boxes: boxes.filter((d) => d.closest('.subject').dataset.subject === btn.dataset.sub),
+  }));
+  const allOpen = (set) => set.every((d) => d.open);
+  const label = (btn, open, what) => {
+    btn.textContent = `${open ? 'Hide' : 'Show'} ${what}`;
+    btn.setAttribute('aria-pressed', String(open));
+  };
+  let queued = false;
+  const sync = () => {
+    queued = false;
+    const open = boxes.filter((d) => d.open).length;
+    label(allBtn, open === boxes.length, 'all');
+    count.textContent = `${open} of ${boxes.length} open`;
+    for (const s of sections) label(s.btn, allOpen(s.boxes), 'section');
+  };
+  const later = () => { if (!queued) { queued = true; requestAnimationFrame(sync); } };
+  const setOpen = (set, open) => { for (const d of set) d.open = open; sync(); };
+
+  allBtn.addEventListener('click', () => setOpen(boxes, !allOpen(boxes)));
+  for (const s of sections) s.btn.addEventListener('click', () => setOpen(s.boxes, !allOpen(s.boxes)));
+  // "toggle" doesn't bubble, so listen in the capture phase.
+  document.addEventListener('toggle', later, true);
+
+  // A link to a rule (#fre-403-excluding-relevant-evidence) opens its box.
+  const openHash = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  addEventListener('hashchange', openHash);
+  openHash();
+
+  // Print every rule, then put the boxes back as they were.
+  let before = null;
+  addEventListener('beforeprint', () => { before = boxes.map((d) => d.open); for (const d of boxes) d.open = true; });
+  addEventListener('afterprint', () => { if (before) boxes.forEach((d, i) => { d.open = before[i]; }); before = null; });
+
+  sync();
+})();
+</script>
+</body>
+</html>
