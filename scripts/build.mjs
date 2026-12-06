@@ -23,6 +23,7 @@ import { mp3Duration } from './lib/audio.mjs';
 import { refIndex, injectRefs, outlineSections } from './lib/refs.mjs';
 import { readMcq, normalizeMcq, hasMcqBlock, mcqText } from './lib/mcq.mjs';
 import { renderPracticeShell, injectAnswerLog } from './lib/practice-shell.mjs';
+import { narratedInfo, injectNarratedMix } from './lib/narrated.mjs';
 import { readCards, normalizeCards, hasCardsBlock, cardsText } from './lib/cards.mjs';
 import { renderCardsShell } from './lib/cards-shell.mjs';
 import { hasTopicPicker, inlineTopicPicker } from './lib/topic-picker.mjs';
@@ -440,9 +441,16 @@ const refsVersion = refsHash.digest('hex').slice(0, 10);
 // for Your stats (/stats/). Like the reference popup, only the served copy gets it.
 const logVersion = createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'src', 'assets', 'answer-log.js')))
   .update(fs.readFileSync(path.join(ROOT, 'src', 'assets', 'practice-log.js'))).digest('hex').slice(0, 10);
+// Narrated outlines (scripts/lib/narrated.mjs): the served copy of each lists them all, in library order, so its
+// "Build my audio" can play picks from any of them, one after another.
+const narrated = subjects.flatMap((s) => s.documents).filter((d) => !d.archived && d.zipped && /\.html?$/i.test(d.filename))
+  .map((d) => ({ d, info: narratedInfo(d.raw.toString('utf8')) })).filter((x) => x.info);
+const narratedFor = (d) => narrated.map(({ d: o, info }) => ({ key: info.key, title: info.title, course: o.subject.title, url: path.posix.relative(path.posix.dirname(P.file(d)), P.file(o)) }));
+const narratedPages = new Set(narrated.map((x) => x.d));
 const withRefs = (d) => {
-  if (!refPages.has(d) && !d.practiceShell) return d.raw;
+  if (!refPages.has(d) && !d.practiceShell && !narratedPages.has(d)) return d.raw;
   let html = d.raw.toString('utf8');
+  if (narratedPages.has(d)) html = injectNarratedMix(html, narratedFor(d));
   if (d.practiceShell) html = injectAnswerLog(html, { set: d.id, version: logVersion });
   if (refPages.has(d)) html = injectRefs(html, { slug: d.subject.slug, version: refsVersion });
   return Buffer.from(html, 'utf8');
