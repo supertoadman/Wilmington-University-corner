@@ -1,0 +1,1183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contracts I Rules to Recite</title>
+<meta name="description" content="Just the rules to know cold for the Contracts I final, Weeks 1–14: each Restatement and UCC test, element, and factor list in its own box to open after reciting it, with a Show all button.">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --text: #1c2430; --muted: #5d6673; --line: #dde0e6; --line-strong: #c7ccd4;
+  --accent: #2f6f8f; --accent-ink: #1f5470; --accent-bg: #e6f0f5; --hover: #f3f6f8;
+  --t-all: #1d4ed8; --t-all-bg: #e8effe; --t-any: #a15c07; --t-any-bg: #fdf1d6; --t-weigh: #7e22ce; --t-weigh-bg: #f3e8ff;
+  --el-1: #b91c1c; --el-1-edge: #ef4444; --rb-1: #fef4f4;
+  --el-2: #c2410c; --el-2-edge: #f97316; --rb-2: #fff7ef;
+  --el-3: #854d0e; --el-3-edge: #eab308; --rb-3: #fefce9;
+  --el-4: #15803d; --el-4-edge: #22c55e; --rb-4: #f1fcf4;
+  --el-5: #1d4ed8; --el-5-edge: #3b82f6; --rb-5: #f1f6ff;
+  --el-6: #7e22ce; --el-6-edge: #a855f7; --rb-6: #f9f4ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+  --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+  --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+  --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+  --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+  --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+  --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+  --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+  --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+    --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+    --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+    --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+    --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+    --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+    --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+    --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+    --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+.page { max-width: 880px; margin: 0 auto; padding: 28px 18px 72px; }
+strong { font-weight: 650; }
+
+/* Masthead */
+.mast { padding-bottom: 18px; border-bottom: 2px solid var(--accent); }
+.kicker { margin: 0 0 6px; font: 700 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.mast h1 { margin: 0; font: 600 clamp(28px, 5vw, 38px)/1.12 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
+.mast .sub { margin: 8px 0 0; font: 500 18px/1.45 var(--serif); }
+.mast .meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.legend { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Contents */
+.toc { margin: 22px 0 6px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2px 18px; }
+.toc a { display: flex; align-items: baseline; gap: 10px; padding: 5px 4px; border-radius: 6px; color: var(--text); text-decoration: none; font-size: 14.5px; line-height: 1.35; }
+.toc a:hover { background: var(--hover); }
+.toc .num { flex: none; min-width: 2.2em; font: 700 12px var(--sans); color: var(--accent); }
+.toc .st { flex: 1; }
+.toc .n { flex: none; font-size: 12px; color: var(--muted); }
+
+/* Toolbar */
+.bar {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin: 14px -18px 0; padding: 10px 18px; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
+}
+.count { font-size: 13.5px; color: var(--muted); }
+.btn {
+  appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 6px 16px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text);
+  font: 600 14px/1.2 var(--sans); cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible, summary:focus-visible, .toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn-all { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 104px; }
+:root[data-theme="dark"] .btn-all { color: #0f151b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-all { color: #0f151b; } }
+.btn-all:hover { color: #fff; filter: brightness(1.08); }
+:root[data-theme="dark"] .btn-all:hover { color: #0f151b; }
+.btn-sub { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+
+/* Subjects */
+.subject { margin-top: 34px; }
+.subject-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 12px; margin-bottom: 10px; }
+.subject h2 { grid-column: 1; margin: 0; display: flex; align-items: baseline; gap: 12px; font: 600 clamp(22px, 3.4vw, 26px)/1.2 var(--serif); scroll-margin-top: 70px; text-wrap: balance; }
+.subject h2 .num {
+  flex: none; align-self: center; display: inline-grid; place-items: center; min-width: 34px; height: 28px; padding: 0 8px;
+  border-radius: 8px; background: var(--accent-bg); color: var(--accent-ink); font: 700 13px/1 var(--sans); letter-spacing: .04em;
+}
+.cites { grid-column: 1; margin: 0; font-size: 13.5px; color: var(--muted); }
+.btn-sub { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+
+/* Rule boxes */
+.rules { display: grid; gap: 8px; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 70px; }
+.rule[open] { border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
+summary { display: flex; align-items: center; gap: 10px; padding: 11px 14px; min-height: 52px; cursor: pointer; list-style: none; border-radius: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--hover); }
+.rule[open] > summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.r-main { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; }
+.r-cite { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--accent-bg); color: var(--accent-ink); font: 650 12.5px/1.6 var(--sans); }
+.r-title { font: 600 17.5px/1.35 var(--serif); }
+.hint { flex: none; padding: 1px 9px; border: 1px solid var(--line-strong); border-radius: 999px; font: 600 12px/1.6 var(--sans); color: var(--muted); white-space: nowrap; }
+.hint-all { color: var(--t-all); border-color: currentColor; }
+.hint-any { color: var(--t-any); border-color: currentColor; }
+.hint-weigh { color: var(--t-weigh); border-color: currentColor; }
+.chev { flex: none; width: 9px; height: 9px; margin: 0 2px 3px 2px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+.rule[open] .chev { transform: rotate(225deg); margin-bottom: -3px; }
+.r-body { padding: 6px 16px 14px; }
+.r-body > p { margin: 10px 0; }
+.r-body > :first-child { margin-top: 8px; }
+.r-body > :last-child { margin-bottom: 0; }
+.lead { font-weight: 600; }
+.lead + .els { margin-top: -4px; }
+
+/* Lead-in tags */
+.tag { display: inline-block; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font: 600 11.5px/1.6 var(--sans); white-space: nowrap; vertical-align: 1px; }
+.tag-all { color: var(--t-all); background: var(--t-all-bg); }
+.tag-any { color: var(--t-any); background: var(--t-any-bg); }
+.tag-weigh { color: var(--t-weigh); background: var(--t-weigh-bg); }
+
+/* Elements, in the site's rainbow order */
+.els { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 5px; }
+.el { padding: 6px 12px; border-left: 3px solid var(--edge); border-radius: 0 9px 9px 0; background: var(--rb); }
+.el-1 { --ink: var(--el-1); --edge: var(--el-1-edge); --rb: var(--rb-1); }
+.el-2 { --ink: var(--el-2); --edge: var(--el-2-edge); --rb: var(--rb-2); }
+.el-3 { --ink: var(--el-3); --edge: var(--el-3-edge); --rb: var(--rb-3); }
+.el-4 { --ink: var(--el-4); --edge: var(--el-4-edge); --rb: var(--rb-4); }
+.el-5 { --ink: var(--el-5); --edge: var(--el-5-edge); --rb: var(--rb-5); }
+.el-6 { --ink: var(--el-6); --edge: var(--el-6-edge); --rb: var(--rb-6); }
+.lbl { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.conn { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: var(--ink); font: 600 .78em/1.5 var(--sans); opacity: .9; }
+.conn-after { display: table; margin: 6px 0 0; }
+.el > .tag { margin: 6px 0 0; }
+.els.nested { margin: 6px 0 2px; gap: 3px; }
+.els.nested .el { padding: 2px 0 2px 10px; background: none; border-left: 2px solid var(--line-strong); border-radius: 0; }
+.els.nested .lbl, .els.nested .conn { color: var(--muted); }
+
+/* Notes and definitions */
+.note { margin: 12px 0 2px; padding: 2px 0 2px 11px; border-left: 2px solid var(--line-strong); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.note strong { color: var(--text); }
+/* Case facts and reasoning (case boxes only) */
+.cf { margin: 8px 0; font-size: 14.5px; line-height: 1.55; }
+.cf-facts { color: var(--muted); }
+.cf-lab { display: inline-block; margin-right: 4px; padding: 0 6px; border-radius: 5px; background: var(--case-bg, var(--accent-bg)); color: var(--case-ink, var(--accent-ink)); font: 650 11px/1.6 var(--sans); letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
+.defs { margin: 8px 0; }
+.defs > div { display: grid; grid-template-columns: minmax(120px, 28%) 1fr; gap: 2px 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+.defs > div:first-child { border-top: 0; padding-top: 4px; }
+.defs dt { font-weight: 650; color: var(--accent-ink); }
+.defs dd { margin: 0; }
+
+.foot { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+
+@media (max-width: 600px) {
+  .page { padding: 20px 14px 60px; }
+  .bar { margin: 12px -14px 0; padding: 8px 14px; }
+  .subject-head { grid-template-columns: 1fr; }
+  .btn-sub { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  summary { padding: 10px 12px; gap: 8px; }
+  .r-title { font-size: 17px; }
+  .r-body { padding: 4px 12px 12px; }
+  .defs > div { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .toc, .bar, .btn-sub, .chev, .hint { display: none; }
+  .rule { break-inside: avoid; border-color: #bbb; }
+  .subject h2 { break-after: avoid; }
+}
+
+/* Course accent */
+:root { --accent: #7a4a1f; --accent-ink: #5e3816; --accent-bg: #f4ece4; }
+:root[data-theme="dark"] { --accent: #d6a878; --accent-ink: #ebcba8; --accent-bg: rgba(214, 168, 120, .13); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #d6a878; --accent-ink: #ebcba8; --accent-bg: rgba(214, 168, 120, .13); } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="mast">
+<p class="kicker">Contracts I · Rules outline</p>
+<h1>Contracts I Rules to Recite</h1>
+<p class="sub">The Restatement and UCC tests, elements, and factors for the final · Weeks 1–14</p>
+<p class="meta">Contracts I (LAW 6020) · Prof. Epstein · Fall 2026 · Restatement (Second) of Contracts (R2d) and UCC Article 2 as assigned on the syllabus, with 6 Del. C. § 2707 · checked against the Class 1–14 and 19–20 slides</p>
+<p class="meta">Each box is one rule. Say it from memory, then open the box to check. A case is named only where it sets the test.</p>
+<p class="legend"><span class="tag tag-all">all required</span> <span class="tag tag-any">any one suffices</span> <span class="tag tag-weigh">weighed together</span></p>
+</header>
+<nav class="toc" aria-label="Subjects">
+<ol>
+<li><a href="#enforceable-agreements-and-which-law-governs"><span class="num">I</span><span class="st">Enforceable Agreements and Which Law Governs</span><span class="n">7</span></a></li>
+<li><a href="#objective-assent-and-implied-in-fact-contracts"><span class="num">II</span><span class="st">Objective Assent and Implied-in-Fact Contracts</span><span class="n">5</span></a></li>
+<li><a href="#the-offer"><span class="num">III</span><span class="st">The Offer</span><span class="n">5</span></a></li>
+<li><a href="#termination-of-the-power-of-acceptance"><span class="num">IV</span><span class="st">Termination of the Power of Acceptance</span><span class="n">8</span></a></li>
+<li><a href="#irrevocable-offers-options-part-performance-reliance-firm-offers"><span class="num">V</span><span class="st">Irrevocable Offers: Options, Part Performance, Reliance, Firm Offers</span><span class="n">6</span></a></li>
+<li><a href="#acceptance-manner-timing-and-silence"><span class="num">VI</span><span class="st">Acceptance: Manner, Timing, and Silence</span><span class="n">8</span></a></li>
+<li><a href="#the-mirror-image-rule-and-ucc-2-207"><span class="num">VII</span><span class="st">The Mirror-Image Rule and UCC § 2-207</span><span class="n">6</span></a></li>
+<li><a href="#misunderstanding"><span class="num">VIII</span><span class="st">Misunderstanding</span><span class="n">2</span></a></li>
+<li><a href="#indefiniteness-missing-terms-and-letters-of-intent"><span class="num">IX</span><span class="st">Indefiniteness, Missing Terms, and Letters of Intent</span><span class="n">6</span></a></li>
+<li><a href="#consideration"><span class="num">X</span><span class="st">Consideration</span><span class="n">10</span></a></li>
+<li><a href="#modification-and-the-pre-existing-duty-rule"><span class="num">XI</span><span class="st">Modification and the Pre-Existing Duty Rule</span><span class="n">4</span></a></li>
+<li><a href="#promissory-estoppel"><span class="num">XII</span><span class="st">Promissory Estoppel</span><span class="n">3</span></a></li>
+<li><a href="#the-statute-of-frauds"><span class="num">XIII</span><span class="st">The Statute of Frauds</span><span class="n">9</span></a></li>
+<li><a href="#duress"><span class="num">XIV</span><span class="st">Duress</span><span class="n">4</span></a></li>
+<li><a href="#misrepresentation-and-nondisclosure"><span class="num">XV</span><span class="st">Misrepresentation and Nondisclosure</span><span class="n">7</span></a></li>
+<li><a href="#public-policy-exculpatory-clauses-and-covenants-not-to-compete"><span class="num">XVI</span><span class="st">Public Policy: Exculpatory Clauses and Covenants Not to Compete</span><span class="n">8</span></a></li>
+<li><a href="#unconscionability"><span class="num">XVII</span><span class="st">Unconscionability</span><span class="n">6</span></a></li>
+<li><a href="#mistake"><span class="num">XVIII</span><span class="st">Mistake</span><span class="n">8</span></a></li>
+<li><a href="#conditions"><span class="num">XIX</span><span class="st">Conditions</span><span class="n">9</span></a></li>
+<li><a href="#impossibility-impracticability-and-frustration"><span class="num">XX</span><span class="st">Impossibility, Impracticability, and Frustration</span><span class="n">9</span></a></li>
+<li><a href="#performance-and-breach"><span class="num">XXI</span><span class="st">Performance and Breach</span><span class="n">5</span></a></li>
+<li><a href="#final-review-working-a-contracts-i-problem"><span class="num">XXII</span><span class="st">Final Review: Working a Contracts I Problem</span><span class="n">1</span></a></li>
+</ol>
+</nav>
+<div class="bar" role="toolbar" aria-label="Show or hide the rules">
+<button type="button" class="btn btn-all" id="toggle-all" aria-pressed="false">Show all</button>
+<span class="count" id="open-count" aria-live="polite">0 of 136 open</span>
+</div>
+<main>
+<section class="subject" data-subject="enforceable-agreements-and-which-law-governs">
+<div class="subject-head">
+<h2 id="enforceable-agreements-and-which-law-governs"><span class="num">I</span><span class="st">Enforceable Agreements and Which Law Governs</span></h2>
+<p class="cites">R2d §§ 1–4, 17 · UCC §§ 2-102, 2-104, 2-105 · Weeks 1, 3 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="enforceable-agreements-and-which-law-governs" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-1-contract">
+<summary><span class="r-main"><span class="r-cite">R2d § 1</span><span class="r-title">Contract</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A contract is a <strong>promise or set of promises</strong> for whose breach the law gives a remedy, or whose performance the law in some way recognizes as a duty.</p></div>
+</details>
+<details class="rule" id="r2d-17-formation-requirements">
+<summary><span class="r-main"><span class="r-cite">R2d § 17</span><span class="r-title">Formation requirements</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Formation requires <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a bargain;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a manifestation of mutual assent to the exchange; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">consideration.</span></li></ol>
+<p class="note">§ 17(2): a contract may also be formed without a bargain under the special rules of §§ 82–94, such as promissory estoppel (§ 90). Assent is necessary but not sufficient: statute or public policy can still deny enforcement (R.R. v. M.H.).</p></div>
+</details>
+<details class="rule" id="r2d-2-4-promise-agreement-bargain">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 2–4</span><span class="r-title">Promise, agreement, bargain</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Promise (§ 2)</dt><dd>A manifestation of intention to act or refrain from acting in a specified way, made so as to justify the promisee in understanding that a <strong>commitment</strong> has been made.</dd></div><div><dt>Agreement (§ 3)</dt><dd>A manifestation of mutual assent by two or more persons.</dd></div><div><dt>Bargain (§ 3)</dt><dd>An agreement to exchange promises, a promise for a performance, or performances.</dd></div><div><dt>Express or implied (§ 4)</dt><dd>A promise may be stated in words, oral or written, or inferred wholly or partly from <strong>conduct</strong>.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-4-express-implied-in-fact-implied-in-law">
+<summary><span class="r-main"><span class="r-cite">R2d § 4</span><span class="r-title">Express, implied-in-fact, implied-in-law</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Express contract</dt><dd>Assent stated in words.</dd></div><div><dt>Implied-in-fact contract</dt><dd>A real contract with every element of an express one, but the promise is <strong>inferred from conduct</strong> and the circumstances: the parties' relationship, correspondence, and actions. Expectation damages.</dd></div><div><dt>Implied-in-law (quasi-contract)</dt><dd><strong>Not a contract</strong>: a restitution remedy imposed to prevent unjust enrichment, measured by the benefit conferred. Pleaded in the alternative; a valid contract covering the issue displaces it.</dd></div></dl></div>
+</details>
+<details class="rule" id="elements-breach-of-contract-claim">
+<summary><span class="r-main"><span class="r-cite">Elements</span><span class="r-title">Breach of contract claim</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A plaintiff suing for breach must show <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a valid contract;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the plaintiff's own performance or tender;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the defendant's breach; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">damages.</span></li></ol>
+<p class="note">The class slides put a contract claim in three parts: formation (offer, acceptance, consideration), breach, and relief.</p></div>
+</details>
+<details class="rule" id="ucc-2-102-2-105-1-article-2-scope-and-goods">
+<summary><span class="r-main"><span class="r-cite">UCC §§ 2-102, 2-105(1)</span><span class="r-title">Article 2 scope and goods</span></span><span class="hint hint-any" title="any one suffices">3 exclusions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Article 2 applies to <strong>transactions in goods</strong>. Land, services, and employment are governed by the common law, with the R2d as persuasive authority.</p>
+<p class="lead">Goods are all things movable at the time of identification to the contract (including specially manufactured goods, the unborn young of animals, and growing crops), except <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the money in which the price is to be paid;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">investment securities; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">things in action.</span></li></ol>
+<p class="note">Mixed goods and services: the predominant-purpose test asks whether the essence of the deal is goods or services (class slides).</p>
+<p class="note">UCC § 1-103(a) (slides): construe the Code liberally to simplify, clarify, and modernize commercial law, permit the expansion of commercial practices through custom, usage, and agreement, and make the law uniform among jurisdictions.</p></div>
+</details>
+<details class="rule" id="ucc-2-104-1-3-merchant">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-104(1), (3)</span><span class="r-title">Merchant</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A merchant is a person who <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">deals in goods of the kind;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">by occupation holds himself out as having knowledge or skill peculiar to the practices or goods involved; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">employs an agent, broker, or other intermediary who by occupation holds himself out as having that knowledge or skill.</span></li></ol>
+<p><strong>Between merchants</strong> (§ 2-104(3)): <strong>both</strong> parties are chargeable with a merchant's knowledge or skill.</p>
+<dl class="defs"><div><dt>§ 2-205</dt><dd>Firm offer: only the offeror must be a merchant.</dd></div><div><dt>§ 2-207(2)</dt><dd>Additional terms become part of the contract only between merchants.</dd></div><div><dt>§ 2-201(2)</dt><dd>Merchant's confirmation: both parties must be merchants.</dd></div></dl></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="objective-assent-and-implied-in-fact-contracts">
+<div class="subject-head">
+<h2 id="objective-assent-and-implied-in-fact-contracts"><span class="num">II</span><span class="st">Objective Assent and Implied-in-Fact Contracts</span></h2>
+<p class="cites">R2d §§ 4, 16, 17–19 · Week 2 · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="objective-assent-and-implied-in-fact-contracts" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-17-19-objective-theory-of-assent">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 17–19</span><span class="r-title">Objective theory of assent</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Assent is judged by <strong>outward manifestations</strong>, as a <strong>reasonable person in the other party's position</strong> would understand them. A party's <strong>undisclosed subjective intent is irrelevant</strong> unless the other party knows of it.</p>
+<p class="lead">Two elements (class slides) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">what a reasonable person in the other party's position would think the party's outward words and conduct meant; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">what the promisee or offeree actually believed.</span></li></ol>
+<p class="lead">Conduct is a manifestation of assent only if the party (§ 19(2)) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">intends to engage in the conduct; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">knows or has reason to know that the other party may infer assent from it.</span></li></ol>
+<p class="note">§ 18: each party must either make a promise or begin or render a performance.</p>
+<p class="note">§ 19(3): conduct may manifest assent even though the party does not in fact assent; the contract may then be voidable for fraud, duress, mistake, or another invalidating cause.</p></div>
+</details>
+<details class="rule" id="lucy-v-zehmer-jest">
+<summary><span class="r-main"><span class="r-cite">Lucy v. Zehmer</span><span class="r-title">Jest</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A secret, unexpressed jest does not prevent formation. There is no contract only if the other party <strong>knew or should have known</strong> the words were not serious.</p>
+<p class="lead">Signs of a serious deal <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a complete written instrument;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">extended discussion of its terms;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">redrafting at the other side's request;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">additional signatures;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">delivery without objection.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-16-intoxication">
+<summary><span class="r-main"><span class="r-cite">R2d § 16</span><span class="r-title">Intoxication</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract is voidable only if the other party has reason to know that, because of intoxication, the person <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">is unable to understand in a reasonable manner the nature and consequences of the transaction; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">is unable to act in a reasonable manner in relation to the transaction.</span></li></ol>
+<p class="note">Being merely “high” is not enough (Lucy).</p></div>
+</details>
+<details class="rule" id="kolodziej-v-mason-hyperbole-or-offer">
+<summary><span class="r-main"><span class="r-cite">Kolodziej v. Mason</span><span class="r-title">Hyperbole or offer?</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Statements no reasonable listener would take as a commitment (boasts, puffing, rhetorical challenges) are not offers.</p>
+<p class="lead">Whether a statement is an offer turns on how a reasonable person would understand <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the words used (jest, hyperbole, exaggerated sums);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the circumstances in which they were said;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the speaker's conduct (confirming seriousness, setting money aside, a commercial or promotional purpose, inviting contact).</span></li></ol>
+<p class="note">Even an offer accepted by performance must state its terms definitely enough to show what performance accepts it.</p></div>
+</details>
+<details class="rule" id="r2d-4-shaffer-implied-in-fact-promise">
+<summary><span class="r-main"><span class="r-cite">R2d § 4 · Shaffer</span><span class="r-title">Implied-in-fact promise</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A university's promise of in-person instruction for tuition may be inferred from <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">catalogs and other materials touting on-campus instruction and facilities;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">its pricing, especially cheaper, separately listed online programs;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">its historical practice of providing on-campus instruction to students who pay on-campus tuition.</span></li></ol>
+<p class="note">A general reservation-of-rights clause silent on emergencies does not, as a matter of law, shift that risk to the students.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="the-offer">
+<div class="subject-head">
+<h2 id="the-offer"><span class="num">III</span><span class="st">The Offer</span></h2>
+<p class="cites">R2d §§ 22, 24, 26, 35 · Weeks 2–3 · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="the-offer" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-24-offer">
+<summary><span class="r-main"><span class="r-cite">R2d § 24</span><span class="r-title">Offer</span></span><span class="hint hint-all" title="all required">5 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An offer is the <strong>manifestation of willingness to enter into a bargain</strong>, made so as to justify another person in understanding that <strong>his assent is invited and will conclude it</strong>.</p>
+<p class="lead">Elements (class slides) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a manifestation;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">of willingness to enter into a bargain;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">made so the recipient understands;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">that his assent is invited; <span class="conn">and</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">and will conclude the bargain.</span></li></ol>
+<p class="note">§ 35(1): an offer gives the offeree a continuing <strong>power of acceptance</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-22-mode-of-assent">
+<summary><span class="r-main"><span class="r-cite">R2d § 22</span><span class="r-title">Mode of assent</span></span><span class="hint" title="parts of the rule">2 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">mutual assent ordinarily takes the form of an offer by one party followed by an acceptance by the other;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">assent may be manifested even though neither offer nor acceptance can be identified and the moment of formation cannot be determined.</span></li></ol>
+<p class="note">Accord UCC § 2-204(2) for goods.</p></div>
+</details>
+<details class="rule" id="r2d-26-preliminary-negotiations">
+<summary><span class="r-main"><span class="r-cite">R2d § 26</span><span class="r-title">Preliminary negotiations</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A manifestation of willingness to bargain is <strong>not an offer</strong> if the person addressed knows or has reason to know that the speaker does not intend to conclude a bargain until he makes a <strong>further manifestation of assent</strong>.</p>
+<p class="lead">Signs of preliminary negotiation (Lonergan v. Scolnick) <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a general advertisement, ordinarily a request for offers;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a form letter sent to all inquirers;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">answers to questions without words of commitment;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">a warning that the seller expects another buyer soon, showing he will sell to the first comer.</span></li></ol></div>
+</details>
+<details class="rule" id="carlill-v-carbolic-smoke-ball-slides-advertisements">
+<summary><span class="r-main"><span class="r-cite">Carlill v. Carbolic Smoke Ball (slides)</span><span class="r-title">Advertisements</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Advertisements, catalogs, and circulars are generally <strong>invitations to deal</strong>. An ad is an offer only if it is clear, definite, and explicit, leaving <strong>nothing open for negotiation</strong>, and the offeree reasonably believes it is intended as an offer.</p>
+<p class="lead">An advertisement is an offer of a unilateral contract if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">its words make a definite promise rather than puffery;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it objectively shows an intent to be bound (the £1,000 bank deposit); <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it seeks a performance rather than a return promise.</span></li></ol>
+<p class="note">Anyone who performs accepts; no notice of acceptance is needed unless the offer asks for it (R2d § 54(1)).</p></div>
+</details>
+<details class="rule" id="eureka-resources-price-quotations">
+<summary><span class="r-main"><span class="r-cite">Eureka Resources</span><span class="r-title">Price quotations</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A quotation is usually an invitation to submit offers; the buyer's <strong>purchase order</strong> is usually the offer.</p>
+<p class="lead">Signs a quotation is NOT an offer <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it lacks specificity;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">its language invites further negotiation;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the seller reserves the right to change essential terms or to approve orders;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">negotiation of essential terms continues afterward.</span></li></ol>
+<p class="lead">Signs a quotation IS an offer <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it responds to a request for a quote;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it contains detailed terms;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it is unconditional;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">assent is all that is needed to conclude the deal.</span></li></ol>
+<p class="note">A <strong>home-office acceptance clause</strong> (“subject to approval by our home office or board”) reserves the final say, so the seller's document is not an offer and the buyer's order becomes the offer.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="termination-of-the-power-of-acceptance">
+<div class="subject-head">
+<h2 id="termination-of-the-power-of-acceptance"><span class="num">IV</span><span class="st">Termination of the Power of Acceptance</span></h2>
+<p class="cites">R2d §§ 36–43, 48, 61 · Week 3 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="termination-of-the-power-of-acceptance" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-36-how-the-power-of-acceptance-ends">
+<summary><span class="r-main"><span class="r-cite">R2d § 36</span><span class="r-title">How the power of acceptance ends</span></span><span class="hint hint-any" title="any one suffices">5 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The offeree's power of acceptance terminates on <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">rejection or counter-offer by the offeree;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">lapse of time;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">revocation by the offeror;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">death or incapacity of the offeror or offeree; <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">non-occurrence of any condition of acceptance under the terms of the offer (§ 36(2)).</span></li></ol>
+<p class="note">Once the power ends, a later “acceptance” is only a counter-offer; a rejected or revoked offer cannot be revived (People v. Robinson).</p></div>
+</details>
+<details class="rule" id="r2d-38-rejection">
+<summary><span class="r-main"><span class="r-cite">R2d § 38</span><span class="r-title">Rejection</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A rejection terminates the power of acceptance <strong>unless</strong> the offeror has said otherwise, or the offeree says he is taking the offer <strong>under further advisement</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-39-61-counter-offer">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 39, 61</span><span class="r-title">Counter-offer</span></span><span class="hint hint-any" title="any one suffices">3 safe replies</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A counter-offer is an offer on the same matter proposing a <strong>substituted bargain</strong>. It <strong>terminates</strong> the original power of acceptance unless the offeror or the offeree indicates otherwise.</p>
+<p class="lead">Not a rejection <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a mere <strong>inquiry</strong> (“Would you take less?”);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">an acceptance with a <strong>request</strong> for a change that does not condition the acceptance (§ 61); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a statement that the offeree is still considering the offer.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-40-timing-of-rejection">
+<summary><span class="r-main"><span class="r-cite">R2d § 40</span><span class="r-title">Timing of rejection</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A mailed rejection or counter-offer is effective only <strong>on receipt</strong>. If the offeree mails a rejection and then an acceptance, the acceptance is only a counter-offer <strong>unless it arrives first</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-41-lapse">
+<summary><span class="r-main"><span class="r-cite">R2d § 41</span><span class="r-title">Lapse</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The power lapses at the time stated in the offer or, if none, at the end of a <strong>reasonable time</strong>.</p>
+<p class="lead">A reasonable time depends on <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the nature of the deal;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">market volatility;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the medium used.</span></li></ol>
+<p class="note">A late “acceptance” is a counter-offer.</p>
+<p class="note">What is a reasonable time is a question of fact, depending on all the circumstances when the offer and attempted acceptance are made (§ 41(2)).</p></div>
+</details>
+<details class="rule" id="r2d-42-direct-revocation">
+<summary><span class="r-main"><span class="r-cite">R2d § 42</span><span class="r-title">Direct revocation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Effective when the offeree <strong>receives</strong> the offeror's manifestation of intention not to enter the contract. An offer is revocable at any time before acceptance, even one that promises to stay open, unless it is irrevocable.</p>
+<p class="note">General offers (§ 46): an offer made to the public by advertisement is revoked by giving the revocation equal publicity, where no better means of notice is reasonably available.</p></div>
+</details>
+<details class="rule" id="r2d-43-dickinson-v-dodds-slides-indirect-revocation">
+<summary><span class="r-main"><span class="r-cite">R2d § 43 · Dickinson v. Dodds (slides)</span><span class="r-title">Indirect revocation</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The power of acceptance ends when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the offeror takes definite action inconsistent with an intention to enter the proposed contract, such as selling the property to another; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the offeree acquires <strong>reliable information</strong> to that effect.</span></li></ol>
+<p class="note">A bare promise to hold an offer open is not binding without consideration (or § 87 or § 2-205).</p></div>
+</details>
+<details class="rule" id="r2d-48-death-or-incapacity">
+<summary><span class="r-main"><span class="r-cite">R2d § 48</span><span class="r-title">Death or incapacity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The death or incapacity of the offeror or offeree terminates the power of acceptance <strong>even without notice</strong> to the offeree. It does <strong>not</strong> end an option contract.</p>
+<p class="note">Supervening mental incapacity (slides): an adjudication of incompetence ends the offer whether or not the offeree knows of it; without one, the incapacity ends the offer only if the offeree knows or should know of it.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="irrevocable-offers-options-part-performance-reliance-firm-offers">
+<div class="subject-head">
+<h2 id="irrevocable-offers-options-part-performance-reliance-firm-offers"><span class="num">V</span><span class="st">Irrevocable Offers: Options, Part Performance, Reliance, Firm Offers</span></h2>
+<p class="cites">R2d §§ 25, 45, 87 · UCC § 2-205 · Weeks 3–4 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="irrevocable-offers-options-part-performance-reliance-firm-offers" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="five-routes-when-an-offer-is-irrevocable">
+<summary><span class="r-main"><span class="r-cite">Five routes</span><span class="r-title">When an offer is irrevocable</span></span><span class="hint hint-any" title="any one suffices">5 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An offer is irrevocable only if it is <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an option contract supported by consideration (§ 25);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a signed writing reciting a purported consideration and proposing a fair exchange within a reasonable time (§ 87(1)(a));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">an offer inviting performance only, once the offeree begins performing (§ 45);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">an offer relied on substantially and foreseeably before acceptance (§ 87(2)); <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">a merchant's signed firm offer for goods (UCC § 2-205).</span></li></ol>
+<p class="note">The slides' shorthand: the common law requires consideration; the R2d (§ 87(1)) needs only a signed recital of consideration; the UCC (§ 2-205) needs only a merchant's signed assurance.</p></div>
+</details>
+<details class="rule" id="r2d-25-burgess-option-contract">
+<summary><span class="r-main"><span class="r-cite">R2d § 25 · Burgess</span><span class="r-title">Option contract</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An option contract is a promise that meets the requirements for a contract and <strong>limits the promisor's power to revoke</strong> an offer. It survives death and incapacity, and acceptance under it is effective only on receipt (§ 63(b)).</p>
+<dl class="defs"><div><dt>Burgess (minority view)</dt><dd>A $1 recital supports an option only if the dollar is actually <strong>paid or tendered</strong>; the recital raises only a rebuttable presumption. Unpaid, the “option” is a revocable offer.</dd></div><div><dt>R2d § 87(1)(a)</dt><dd>A signed writing reciting a purported consideration binds even if the dollar was never paid.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-87-1-option-by-signed-writing-or-statute">
+<summary><span class="r-main"><span class="r-cite">R2d § 87(1)</span><span class="r-title">Option by signed writing or statute</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An offer is binding as an option contract if it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">meets each of these:</span> <span class="tag tag-all">all required</span><ol class="els nested" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it is in writing and signed by the offeror;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it recites a purported consideration for making the offer; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it proposes an exchange on fair terms within a reasonable time.</span></li></ol><span class="conn conn-after">or</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">is made irrevocable by statute.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-45-offer-inviting-performance-only">
+<summary><span class="r-main"><span class="r-cite">R2d § 45</span><span class="r-title">Offer inviting performance only</span></span><span class="hint" title="parts of the rule">2 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an option contract arises when the offeree <strong>tenders or begins</strong> the invited performance or tenders a beginning of it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the offeror's duty remains <strong>conditional on completion</strong> of the performance in accordance with the offer.</span></li></ol>
+<p class="note">Mere <strong>preparation</strong> is not beginning performance (cmt. f). The offeror keeps the power, not the right, to revoke: revoking breaches the option (Marchiondo v. Scheck).</p></div>
+</details>
+<details class="rule" id="r2d-87-2-reliance-before-acceptance">
+<summary><span class="r-main"><span class="r-cite">R2d § 87(2)</span><span class="r-title">Reliance before acceptance</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An offer is binding as an option contract to the extent necessary to avoid injustice if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the offeror should reasonably expect it to induce action or forbearance of a <strong>substantial character</strong> by the offeree <strong>before acceptance</strong>; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it does induce such action or forbearance.</span></li></ol></div>
+</details>
+<details class="rule" id="ucc-2-205-firm-offer">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-205</span><span class="r-title">Firm offer</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Irrevocable without consideration if it is <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an offer by a <strong>merchant</strong> to buy or sell goods;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">in a <strong>signed writing</strong> (a signed record, under the 2022 amendments); <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">that by its terms <strong>gives assurance it will be held open</strong>.</span></li></ol>
+<p>Irrevocable for the time stated, or a reasonable time if none — <strong>never more than 3 months</strong>. An assurance on a form <strong>supplied by the offeree</strong> must be <strong>separately signed</strong> by the offeror.</p>
+<p class="note">Past 3 months the offer becomes an ordinary revocable offer, unless consideration was actually paid (then a common-law option for the full period). A non-merchant's written promise to hold an offer open is revocable unless § 87(1) applies.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="acceptance-manner-timing-and-silence">
+<div class="subject-head">
+<h2 id="acceptance-manner-timing-and-silence"><span class="num">VI</span><span class="st">Acceptance: Manner, Timing, and Silence</span></h2>
+<p class="cites">R2d §§ 30, 32, 50, 54, 56, 63, 64, 69 · UCC §§ 2-204(1), 2-206 · Week 4 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="acceptance-manner-timing-and-silence" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-30-50-acceptance-and-the-manner-invited">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 30, 50</span><span class="r-title">Acceptance and the manner invited</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Acceptance is a manifestation of assent to the terms of the offer, made by the offeree <strong>in a manner invited or required by the offer</strong> (§ 50(1)). The offeror is <strong>master of the offer</strong>.</p>
+<p>Unless otherwise indicated, an offer invites acceptance <strong>in any manner and by any medium reasonable</strong> in the circumstances (§ 30(2); UCC § 2-206(1)(a)).</p>
+<p class="note">Read the form for the mode it invites: Ever-Tite (beginning work was an authorized mode, begun before revocation: contract) vs. Loeb (only an executive's acceptance would do, and the customer revoked first: no contract).</p></div>
+</details>
+<details class="rule" id="r2d-32-davis-v-jacoby-promise-or-performance">
+<summary><span class="r-main"><span class="r-cite">R2d § 32 · Davis v. Jacoby</span><span class="r-title">Promise or performance?</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>In case of doubt</strong>, an offer invites acceptance <strong>by promise or by performance</strong>, as the offeree chooses.</p>
+<p class="lead">Signs the offer seeks a promise <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a request for a prompt reply;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a relationship of trust in which the offeror wants assurance he can rely on;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">performance that would continue after the offeror's death;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the offeror's receipt of a promissory acceptance without objection.</span></li></ol>
+<p class="note">Once accepted by promise, the offer survives the offeror's death.</p></div>
+</details>
+<details class="rule" id="r2d-45-50-2-62-beginning-performance-45-or-62">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 45, 50(2), 62</span><span class="r-title">Beginning performance: § 45 or § 62?</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Acceptance by performance requires that at least part of what the offer requests be <strong>performed or tendered</strong> (§ 50(2)).</p>
+<dl class="defs"><div><dt>Offer invites performance only (§ 45)</dt><dd>Beginning the performance creates an <strong>option contract</strong>: the offeror can't revoke, but the offeree is not bound to finish.</dd></div><div><dt>Offer invites promise or performance (§ 62)</dt><dd>Beginning the performance is an <strong>acceptance</strong>, and it operates as a <strong>promise to render complete performance</strong>: both sides are bound.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-54-notice-of-acceptance-by-performance">
+<summary><span class="r-main"><span class="r-cite">R2d § 54</span><span class="r-title">Notice of acceptance by performance</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>(1) No notice is needed unless the offer requests it.</p>
+<p class="lead">(2) If the offeree has reason to know the offeror will not learn of the performance with reasonable promptness, the offeror's duty is discharged unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the offeree uses reasonable diligence to notify the offeror;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the offeror learns of the performance within a reasonable time; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the offer indicates that notice is not required.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-50-3-56-notice-of-acceptance-by-promise">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 50(3), 56</span><span class="r-title">Notice of acceptance by promise</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Acceptance by promise requires the offeree to complete <strong>every act essential</strong> to making the promise, which includes communicating it (§ 50(3)).</p>
+<p>The offeree must use <strong>reasonable diligence to notify</strong> the offeror, or the offeror must <strong>receive</strong> the acceptance seasonably (unless § 69 applies or the offer says otherwise).</p></div>
+</details>
+<details class="rule" id="ucc-2-204-1-2-206-acceptance-of-an-offer-for-goods">
+<summary><span class="r-main"><span class="r-cite">UCC §§ 2-204(1), 2-206</span><span class="r-title">Acceptance of an offer for goods</span></span><span class="hint" title="parts of the rule">2 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>§ 2-204(1): a contract for goods may be made <strong>in any manner sufficient to show agreement</strong>, including conduct by both parties recognizing a contract.</p>
+<p class="lead">§ 2-206</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">unless the offer unambiguously indicates otherwise:</span><ol class="els nested"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">it invites acceptance in any manner and by any medium reasonable in the circumstances;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">an order for prompt or current shipment invites acceptance by a prompt promise to ship or by prompt shipment of conforming <strong>or non-conforming</strong> goods.</span></li></ol></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">where beginning performance is a reasonable mode of acceptance, an offeror not notified within a reasonable time may treat the offer as <strong>lapsed</strong>.</span></li></ol>
+<p class="note">Shipping non-conforming goods is <strong>both acceptance and breach</strong>, unless the seller seasonably notifies the buyer that the shipment is only an <strong>accommodation</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-63-mailbox-dispatch-rule">
+<summary><span class="r-main"><span class="r-cite">R2d § 63</span><span class="r-title">Mailbox (dispatch) rule</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An acceptance made in the manner and medium invited is effective <strong>when dispatched</strong> (out of the offeree's possession), <strong>even if it never arrives</strong>.</p>
+<p class="lead">Exceptions <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the offer itself requires <strong>receipt</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">an acceptance under an <strong>option contract</strong> is effective only on receipt (§ 63(b));</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>instantaneous</strong> communication (phone, face to face) is treated as if the parties were present together (§ 64); <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>revocations, rejections, and counter-offers</strong> are effective only on receipt (§§ 40, 42).</span></li></ol>
+<p class="note">Acceptance mailed first, rejection arriving first: a contract formed on dispatch, but an offeror who relies on the rejection can estop the offeree (cmt. c).</p>
+<p class="note">An improperly addressed acceptance is effective only if it arrives when a properly addressed one normally would. The rule covers only acceptances sent by an authorized (or more reliable) means; it does not apply after the offeree has sent a rejection, to option contracts, or to instantaneous communication. Its purpose is to allocate risk and protect the offeree (slides).</p></div>
+</details>
+<details class="rule" id="r2d-69-silence-as-acceptance">
+<summary><span class="r-main"><span class="r-cite">R2d § 69</span><span class="r-title">Silence as acceptance</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Silence and inaction are ordinarily <strong>not</strong> acceptance.</p>
+<p class="lead">(1) Silence operates as acceptance only <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">where the offeree <strong>takes the benefit of offered services</strong> with a reasonable opportunity to reject them and reason to know they were offered with the expectation of compensation;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">where the offeror has stated or given reason to understand that assent may be shown by silence, <strong>and</strong> the offeree, in remaining silent, <strong>intends to accept</strong>; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">where, because of <strong>previous dealings</strong> or otherwise, it is reasonable that the offeree should notify the offeror if he does not intend to accept.</span></li></ol>
+<p>(2) <strong>Dominion</strong>: an offeree who exercises dominion over offered property is bound by the offered terms unless they are manifestly unreasonable.</p>
+<p class="note">Laredo National Bank: a party who solicited the fee quote and took the benefit of the services had a duty to speak. Statutes may let a consumer treat unordered merchandise as a gift (slides).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="the-mirror-image-rule-and-ucc-2-207">
+<div class="subject-head">
+<h2 id="the-mirror-image-rule-and-ucc-2-207"><span class="num">VII</span><span class="st">The Mirror-Image Rule and UCC § 2-207</span></h2>
+<p class="cites">R2d §§ 58, 59, 61 · UCC § 2-207 · Week 5 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="the-mirror-image-rule-and-ucc-2-207" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-58-59-61-mirror-image-rule">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 58, 59, 61</span><span class="r-title">Mirror-image rule</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>At common law an acceptance must comply with the offer's terms (§ 58). A reply that purports to accept but is <strong>conditional on assent to additional or different terms</strong> is a <strong>counter-offer</strong> (§ 59). A <strong>request</strong> that does not condition the acceptance does not defeat it (§ 61).</p>
+<p class="note">Last-shot doctrine: when the parties then perform, the last counter-offer is accepted by performance.</p></div>
+</details>
+<details class="rule" id="ucc-2-207-1-is-there-a-contract-by-the-writings">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-207(1)</span><span class="r-title">Is there a contract by the writings?</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A <strong>definite and seasonable expression of acceptance</strong>, or a written confirmation sent within a reasonable time, operates as an acceptance <strong>even though it states additional or different terms</strong>, <strong>unless</strong> acceptance is <strong>expressly made conditional</strong> on assent to them (the proviso).</p>
+<p class="note">The proviso needs clear language showing the offeree will not proceed without the offeror's assent (“expressly subject to Buyer's assent”). A reply diverging on a dickered term (price, quantity, item) is no expression of acceptance at all.</p></div>
+</details>
+<details class="rule" id="ucc-2-207-2-additional-terms">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-207(2)</span><span class="r-title">Additional terms</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Additional terms are <strong>proposals</strong> for addition to the contract. If either party is <strong>not a merchant</strong>, they need the offeror's <strong>express assent</strong>.</p>
+<p class="lead"><strong>Between merchants</strong> they become part of the contract unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the offer expressly limits acceptance to its terms;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">they materially alter the contract; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the offeror has already objected or objects within a reasonable time after notice of them.</span></li></ol>
+<p class="note">Different (conflicting) terms: the majority knock-out rule cancels both and supplies UCC gap-fillers.</p></div>
+</details>
+<details class="rule" id="ucc-2-207-3-sfeg-v-blendtec-contract-by-conduct">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-207(3) · SFEG v. Blendtec</span><span class="r-title">Contract by conduct</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>If the writings form no contract but <strong>conduct by both parties</strong> recognizes one, a contract exists on the terms on which <strong>the writings agree</strong>, plus the UCC's <strong>supplementary terms</strong> (gap-fillers and course of dealing). Neither side's boilerplate wins.</p>
+<p class="lead">The conditional responder's own terms get in only by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the offeror's specific and unequivocal assent to them under § 2-207(1); <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a course of dealing under § 2-207(3) showing conduct about those particular terms.</span></li></ol>
+<p class="note">Silence, failure to object, and repeated ordering and accepting of goods are <strong>not</strong> assent.</p></div>
+</details>
+<details class="rule" id="ucc-2-207-klocek-v-gateway-terms-in-the-box">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-207 · Klocek v. Gateway</span><span class="r-title">Terms in the box</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>§ 2-207 applies <strong>even when only the seller uses a form</strong>. In a consumer sale the buyer's order is ordinarily the <strong>offer</strong>, which the seller accepts by completing the sale, promising to ship, or shipping.</p>
+<p>Terms shipped with the goods are a counter-offer only if acceptance is <strong>expressly conditional</strong> on them. Otherwise they are § 2-207(2) <strong>proposals</strong>, and a non-merchant buyer must expressly agree; <strong>keeping the goods past a return period is not express assent</strong>.</p>
+<p class="note">Rejects the Seventh Circuit view that the vendor is master of the offer and keeping the goods is acceptance. Identifying the offeror decides the case.</p></div>
+</details>
+<details class="rule" id="steps-working-a-2-207-problem">
+<summary><span class="r-main"><span class="r-cite">Steps</span><span class="r-title">Working a § 2-207 problem</span></span><span class="hint" title="parts of the rule">5 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Run every step, in order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is it a sale of goods;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">who is the <strong>offeror</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">was the acceptance <strong>expressly conditional</strong>;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">are <strong>both</strong> parties merchants;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">are the terms additional or different.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="misunderstanding">
+<div class="subject-head">
+<h2 id="misunderstanding"><span class="num">VIII</span><span class="st">Misunderstanding</span></h2>
+<p class="cites">R2d § 20 · Week 5 · 2 rules</p>
+<button type="button" class="btn btn-sub" data-sub="misunderstanding" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-20-1-no-meeting-of-the-minds">
+<summary><span class="r-main"><span class="r-cite">R2d § 20(1)</span><span class="r-title">No meeting of the minds</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">There is no manifestation of mutual assent if the parties attach materially different meanings to their manifestations and <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">neither party knows or has reason to know the meaning attached by the other; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">each party knows or has reason to know the meaning attached by the other.</span></li></ol>
+<p class="note">Raffles v. Wichelhaus: two ships named Peerless, neither party at fault, no contract. A latent ambiguity may be shown by parol evidence.</p></div>
+</details>
+<details class="rule" id="r2d-20-2-the-innocent-party-s-meaning">
+<summary><span class="r-main"><span class="r-cite">R2d § 20(2)</span><span class="r-title">The innocent party's meaning</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The contract is formed on one party's meaning if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">that party does not know of any different meaning attached by the other, and the other knows the meaning attached by the first; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">that party has no reason to know of any different meaning attached by the other, and the other has reason to know the meaning attached by the first.</span></li></ol>
+<p class="note">Misunderstanding means <strong>no contract</strong>; mistake (§§ 151–154) is a defense to a contract that exists.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="indefiniteness-missing-terms-and-letters-of-intent">
+<div class="subject-head">
+<h2 id="indefiniteness-missing-terms-and-letters-of-intent"><span class="num">IX</span><span class="st">Indefiniteness, Missing Terms, and Letters of Intent</span></h2>
+<p class="cites">R2d § 33 · UCC §§ 2-204(3), 2-305 · Week 6 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="indefiniteness-missing-terms-and-letters-of-intent" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-33-reasonable-certainty">
+<summary><span class="r-main"><span class="r-cite">R2d § 33</span><span class="r-title">Reasonable certainty</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An offer cannot be accepted to form a contract unless its terms are <strong>reasonably certain</strong> (§ 33(1)).</p>
+<p class="lead">Terms are reasonably certain if they provide a basis for (§ 33(2)) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">determining the existence of a breach; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">giving an appropriate remedy.</span></li></ol>
+<p>Open or uncertain terms may show that the parties <strong>did not intend</strong> to be bound (§ 33(3)).</p></div>
+</details>
+<details class="rule" id="ucc-2-204-3-open-terms-in-a-sale-of-goods">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-204(3)</span><span class="r-title">Open terms in a sale of goods</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract for sale does not fail for indefiniteness, even with open terms, if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the parties <strong>intended to make a contract</strong>; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">there is a <strong>reasonably certain basis</strong> for giving an appropriate remedy.</span></li></ol>
+<p class="note">There is no gap-filler for quantity.</p></div>
+</details>
+<details class="rule" id="ucc-2-305-open-price">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-305</span><span class="r-title">Open price</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) If the parties intend to contract, the price is a <strong>reasonable price at the time for delivery</strong> if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">nothing is said about price;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the price is left to be agreed and the parties fail to agree; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the price is to be fixed by a market or third party and is not so fixed.</span></li></ol>
+<p>(2) A price to be fixed by <strong>one party</strong> must be fixed in <strong>good faith</strong>.</p>
+<p>(4) If the parties intended <strong>not</strong> to be bound unless the price was fixed or agreed, and it is not, there is <strong>no contract</strong>.</p></div>
+</details>
+<details class="rule" id="walker-v-keith-agreement-to-agree-traditional-rule">
+<summary><span class="r-main"><span class="r-cite">Walker v. Keith</span><span class="r-title">Agreement to agree: traditional rule</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An agreement to agree on a material term is <strong>unenforceable</strong>, and the court will not supply a term the parties tried and failed to fix.</p>
+<p class="lead">Rent (or price) is certain enough if the parties set <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a specific amount; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">an agreed method that yields the amount without further agreement, such as a computation, a formula, or an arbitrator's or appraiser's decision.</span></li></ol>
+<p class="note">Vague criteria (“comparative business conditions”) don't cure it.</p></div>
+</details>
+<details class="rule" id="moolenaar-v-co-build-agreement-to-agree-modern-view">
+<summary><span class="r-main"><span class="r-cite">Moolenaar v. Co-Build</span><span class="r-title">Agreement to agree: modern view</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A renewal option with rent “to be renegotiated” is not void: it implies a <strong>reasonable (fair market) rent</strong>, which the court may fix if the parties can't agree.</p>
+<p class="lead">Reasons to enforce <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it carries out the parties' intent and gives effect to every term;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the tenant often paid for the option in the original rent;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">ambiguities are construed against the landlord or drafter.</span></li></ol>
+<p class="note">Reasonable rent is measured by the use the original parties contemplated, binding a successor landlord with notice. Accord UCC § 2-305(1)(b).</p></div>
+</details>
+<details class="rule" id="weigel-broadcasting-letters-of-intent">
+<summary><span class="r-main"><span class="r-cite">Weigel Broadcasting</span><span class="r-title">Letters of intent</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A letter of intent binds the parties to the deal only if they <strong>objectively intended</strong> to be bound, judged from its terms and all the circumstances.</p>
+<p class="lead">Signs they did not intend to be bound <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">labels such as “non-binding” or “subject to” a definitive agreement;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">future-intent words such as “prepared to”;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">missing terms one would expect in a deal of that size;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">provisions, such as exclusivity, that would be superfluous if the deal were binding;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">the parties' own later documents calling the letter non-binding.</span></li></ol>
+<p class="note">Even a non-binding letter may impose a binding duty to <strong>negotiate exclusively and in good faith</strong> for the period it sets.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="consideration">
+<div class="subject-head">
+<h2 id="consideration"><span class="num">X</span><span class="st">Consideration</span></h2>
+<p class="cites">R2d §§ 71, 74, 77, 79, 81 · Weeks 6–7 · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="consideration" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-71-bargained-for-exchange">
+<summary><span class="r-main"><span class="r-cite">R2d § 71</span><span class="r-title">Bargained-for exchange</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>To be consideration, a performance or return promise must be <strong>bargained for</strong> (§ 71(1)).</p>
+<p class="lead">It is bargained for if it is (§ 71(2)) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>sought by the promisor</strong> in exchange for his promise; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>given by the promisee</strong> in exchange for that promise.</span></li></ol>
+<p class="lead">The performance may be (§ 71(3)) <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">an act other than a promise;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a forbearance; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the creation, modification, or destruction of a legal relation.</span></li></ol>
+<p>It may be given to or by a third person (§ 71(4)).</p>
+<p class="note">A mere <strong>pretense</strong> of bargain, such as a sham or nominal recital, is not consideration (cmt. b; Burgess).</p></div>
+</details>
+<details class="rule" id="hamer-v-sidway-forbearance-as-consideration">
+<summary><span class="r-main"><span class="r-cite">Hamer v. Sidway</span><span class="r-title">Forbearance as consideration</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Consideration needs no benefit to the promisor or actual loss to the promisee: giving up a <strong>legal right</strong> is a detriment.</p>
+<p class="lead">A promisee's forbearance is consideration if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the promisee had a legal right to do what he gave up;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the promisor sought the forbearance in exchange for the promise; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the promisee forbore in exchange for that promise.</span></li></ol>
+<p class="note">A release (a promise not to sue) given for permission to take part in an event is supported by consideration (Reed).</p></div>
+</details>
+<details class="rule" id="r2d-79-81-adequacy-and-motive">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 79, 81</span><span class="r-title">Adequacy and motive</span></span><span class="hint hint-all" title="all required">3 non-requirements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">If the bargain requirement is met, there is no additional requirement of (§ 79) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">a gain or benefit to the promisor, or a loss or detriment to the promisee;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">equivalence in the values exchanged; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">mutuality of obligation.</span></li></ol>
+<p>§ 81: what is bargained for need not be the promisor's <strong>sole or even main</strong> motive.</p></div>
+</details>
+<details class="rule" id="checklist-slides-no-consideration">
+<summary><span class="r-main"><span class="r-cite">Checklist (slides)</span><span class="r-title">No consideration</span></span><span class="hint hint-any" title="any one suffices">6 defects</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Look for <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an <strong>illusory promise</strong>: the promisor may perform or not (§ 77);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a <strong>gift or conditional gift</strong>: the act is a condition of the gift, not its price (Kirksey);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a <strong>pre-existing duty</strong> already owed to the promisor (§ 73);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>sham or nominal</strong> consideration: a recital or pretense of bargain (§ 71 cmt. b);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>past consideration</strong>: given before the promise, so not in exchange for it (Whitmire); <span class="conn">or</span></span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>moral obligation</strong> alone: a past benefit that only morally obliges the promisor.</span></li></ol></div>
+</details>
+<details class="rule" id="kirksey-v-kirksey-gift-or-bargain">
+<summary><span class="r-main"><span class="r-cite">Kirksey v. Kirksey</span><span class="r-title">Gift or bargain?</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A promise to make a gift is unenforceable even if the promisee must do something to receive it. Ask whether the act was <strong>sought as the price</strong> (bargain) or is merely a <strong>condition of receiving a gift</strong>.</p>
+<p class="note">Useful test: would the act benefit the promisor, or did he want it for its own sake? An “if you will …” phrasing does not make a bargain by itself. Today the widow would argue § 90.</p></div>
+</details>
+<details class="rule" id="whitmire-v-watkins-past-consideration">
+<summary><span class="r-main"><span class="r-cite">Whitmire v. Watkins</span><span class="r-title">Past consideration</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Past consideration is no consideration.</strong> A service performed before the promise was not given in exchange for it (§ 71(2)), even if the promise recognizes it.</p>
+<p class="lead">Georgia: an oral gift of land is enforceable only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the donor declares an intention to give the land;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the donee takes possession under the gift; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the donee makes valuable improvements on the faith of that declaration.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-74-forbearance-on-invalid-claims">
+<summary><span class="r-main"><span class="r-cite">R2d § 74</span><span class="r-title">Forbearance on invalid claims</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) Forbearing on a claim or defense that proves invalid is not consideration unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">it is in fact <strong>doubtful</strong> because of uncertainty of fact or law; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the forbearing party <strong>believes in good faith</strong> it may fairly be determined to be valid.</span></li></ol>
+<p>(2) Executing a bargained-for <strong>written release</strong> is consideration even if the releasing party believes no valid claim exists.</p></div>
+</details>
+<details class="rule" id="r2d-77-illusory-promises">
+<summary><span class="r-main"><span class="r-cite">R2d § 77</span><span class="r-title">Illusory promises</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A promise reserving a choice of alternative performances is not consideration unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">each alternative would have been consideration on its own; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">one would have been, and there is a substantial possibility that events will eliminate the alternatives that would not.</span></li></ol>
+<p>An <strong>unfettered right not to perform</strong> means no consideration.</p>
+<p class="lead">Saving devices <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an implied duty of <strong>good faith</strong> or reasonable efforts;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a <strong>notice</strong> requirement before termination or modification; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a modification right that operates <strong>prospectively only</strong>.</span></li></ol></div>
+</details>
+<details class="rule" id="sci-v-ruiz-coleman-reserved-escapes-and-arbitration-clauses">
+<summary><span class="r-main"><span class="r-cite">SCI v. Ruiz · Coleman</span><span class="r-title">Reserved escapes and arbitration clauses</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A one-sided arbitration clause is supported by consideration if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it is part of a larger contract, not a stand-alone agreement to arbitrate;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">that contract rests on binding mutual promises; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">neither party kept an unchecked means of avoiding its promises.</span></li></ol>
+<p class="lead">An at-will employer's power to change terms “at any time” is not illusory if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">any change requires reasonable <strong>notice</strong> to the employee; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the change binds only if the employee accepts it by continuing to work.</span></li></ol>
+<p class="note">A right to cancel only for the other side's material breach is no escape (Ruiz). One-sidedness matters for unconscionability, not consideration.</p></div>
+</details>
+<details class="rule" id="ranger-steel-unilateral-contract-cures-an-illusory-promise">
+<summary><span class="r-main"><span class="r-cite">Ranger Steel</span><span class="r-title">Unilateral contract cures an illusory promise</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A promise of pay for future work becomes enforceable, though illusory when made, if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the employer promises a benefit;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the circumstances show the promise was meant to induce the employee's continued work; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the employee performs by working for the period the promise contemplates.</span></li></ol>
+<p class="note">The performance is the consideration; no “magic words” are needed.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="modification-and-the-pre-existing-duty-rule">
+<div class="subject-head">
+<h2 id="modification-and-the-pre-existing-duty-rule"><span class="num">XI</span><span class="st">Modification and the Pre-Existing Duty Rule</span></h2>
+<p class="cites">R2d §§ 73, 89 · UCC § 2-209 · Week 7 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="modification-and-the-pre-existing-duty-rule" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-73-alaska-packers-pre-existing-duty-rule">
+<summary><span class="r-main"><span class="r-cite">R2d § 73 · Alaska Packers</span><span class="r-title">Pre-existing duty rule</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Performing, or promising to perform, a <strong>legal duty already owed</strong> to the promisor is <strong>not consideration</strong>, unless it differs from what the duty required in a way that reflects more than a pretense of bargain.</p>
+<p class="lead">A modification extracted by a threat not to perform fails unless <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the promisee takes on a new or different duty;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the parties voluntarily rescinded or waived the old contract; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the modification qualifies under R2d § 89 or, for goods, UCC § 2-209.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-89-modification-without-consideration">
+<summary><span class="r-main"><span class="r-cite">R2d § 89</span><span class="r-title">Modification without consideration</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A promise modifying a duty under a contract <strong>not fully performed on either side</strong> is binding <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">if the modification is <strong>fair and equitable</strong> in view of circumstances <strong>not anticipated</strong> when the contract was made;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">to the extent provided by statute; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">to the extent justice requires because of a <strong>material change of position in reliance</strong> on the promise.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-89-a-angel-v-murray-fair-and-equitable-modification">
+<summary><span class="r-main"><span class="r-cite">R2d § 89(a) · Angel v. Murray</span><span class="r-title">Fair and equitable modification</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Binding without new consideration if the parties agree voluntarily, without coercion or duress, and <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the promise is made before the contract is fully performed on either side;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it is prompted by circumstances the parties did not anticipate when they contracted; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it is fair and equitable in view of those circumstances.</span></li></ol>
+<p class="note">Contrast Alaska Packers: a coerced holdup with no unanticipated circumstances.</p></div>
+</details>
+<details class="rule" id="ucc-2-209-modification-of-a-sale-of-goods">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-209</span><span class="r-title">Modification of a sale of goods</span></span><span class="hint" title="parts of the rule">5 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a modification <strong>needs no consideration</strong>, but it must meet the <strong>good-faith</strong> test: extorting a modification without a legitimate commercial reason is unenforceable (cmt. 2);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a signed <strong>no-oral-modification</strong> clause bars other modification; on a merchant's form, a non-merchant must <strong>separately sign</strong> it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the <strong>Statute of Frauds</strong> must be satisfied if the contract as modified is within it;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">an attempted modification that fails under (2) or (3) <strong>can operate as a waiver</strong>;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">a party who waived an <strong>executory</strong> portion may <strong>retract</strong> by reasonable notification, unless retraction would be unjust given a <strong>material change of position</strong> in reliance.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="promissory-estoppel">
+<div class="subject-head">
+<h2 id="promissory-estoppel"><span class="num">XII</span><span class="st">Promissory Estoppel</span></h2>
+<p class="cites">R2d § 90 · Week 8 · 3 rules</p>
+<button type="button" class="btn btn-sub" data-sub="promissory-estoppel" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-90-promissory-estoppel">
+<summary><span class="r-main"><span class="r-cite">R2d § 90</span><span class="r-title">Promissory estoppel</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) A promise is binding without consideration if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the promisor should reasonably expect it to induce action or forbearance by the promisee or a third person;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it does induce such action or forbearance; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">injustice can be avoided only by enforcing the promise.</span></li></ol>
+<p>The <strong>remedy may be limited as justice requires</strong>: reliance damages (restoring the pre-promise position) or expectation.</p>
+<p>(2) A <strong>charitable subscription</strong> or a <strong>marriage settlement</strong> binds without proof of reliance.</p></div>
+</details>
+<details class="rule" id="pettersen-garwood-promissory-estoppel-as-courts-state-it">
+<summary><span class="r-main"><span class="r-cite">Pettersen · Garwood</span><span class="r-title">Promissory estoppel as courts state it</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Elements <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a <strong>clear and definite promise</strong>: a commitment, not an expression of intention, hope, desire, or opinion;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the promisor should reasonably expect it to induce reliance;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>actual, reasonable, and detrimental</strong> reliance; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">injustice can be avoided only by enforcement.</span></li></ol>
+<dl class="defs"><div><dt>No promise (Pettersen)</dt><dd>Agreeing that a raise and partnership track were “reasonable” committed the firm to nothing, so the claim failed without reaching reliance.</dd></div><div><dt>Unreasonable reliance (Garwood)</dt><dd>A sophisticated party who knows the deal still turns on unresolved conditions cannot treat emphatic assurances as a legal commitment.</dd></div></dl></div>
+</details>
+<details class="rule" id="three-functions-what-promissory-estoppel-does">
+<summary><span class="r-main"><span class="r-cite">Three functions</span><span class="r-title">What promissory estoppel does</span></span><span class="hint hint-any" title="any one suffices">3 uses</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Reliance can <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">substitute for consideration (§ 90);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">make an offer irrevocable (§ 87(2)); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">take a promise out of the Statute of Frauds (§ 139).</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="the-statute-of-frauds">
+<div class="subject-head">
+<h2 id="the-statute-of-frauds"><span class="num">XIII</span><span class="st">The Statute of Frauds</span></h2>
+<p class="cites">R2d §§ 110, 129–131, 139 · UCC § 2-201 · Weeks 8–9 · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="the-statute-of-frauds" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="four-questions-working-a-statute-of-frauds-problem">
+<summary><span class="r-main"><span class="r-cite">Four questions</span><span class="r-title">Working a Statute of Frauds problem</span></span><span class="hint" title="parts of the rule">4 questions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">In order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is the contract within the statute;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if so, is there a sufficient writing signed by the party to be charged;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">if not, does an exception apply;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">if it is unenforceable, is restitution available.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-110-contracts-within-the-statute">
+<summary><span class="r-main"><span class="r-cite">R2d § 110</span><span class="r-title">Contracts within the statute</span></span><span class="hint hint-any" title="any one suffices">5 classes</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A writing is required for <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">an executor's or administrator's promise to answer <strong>personally</strong> for a duty of the decedent;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a promise to answer for the duty <strong>of another</strong> (suretyship);</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">an agreement made <strong>upon consideration of marriage</strong> (not mutual promises to marry);</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">a contract for the sale of an <strong>interest in land</strong>; <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">a contract that <strong>cannot be performed within one year</strong> from its making.</span></li></ol>
+<p class="note">Goods for <strong>$500 or more</strong>: UCC § 2-201.</p></div>
+</details>
+<details class="rule" id="r2d-130-one-year-provision">
+<summary><span class="r-main"><span class="r-cite">R2d § 130</span><span class="r-title">One-year provision</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Covered only if performance within a year from the making is <strong>impossible</strong>, not merely unlikely.</p>
+<p>Once one party <strong>completes its performance</strong>, the one-year provision no longer bars enforcing the other's promises (§ 130(2)).</p></div>
+</details>
+<details class="rule" id="r2d-131-radke-v-brenon-sufficient-writing-at-common-law">
+<summary><span class="r-main"><span class="r-cite">R2d § 131 · Radke v. Brenon</span><span class="r-title">Sufficient writing at common law</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A writing signed by or on behalf of the party to be charged that <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">reasonably identifies the subject matter;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">is sufficient to show that a contract has been made, or offered by the signer; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">states with reasonable certainty the essential terms of the unperformed promises.</span></li></ol>
+<p class="note">The memorandum may be informal and in several pieces. A <strong>typed name</strong> is a signature if intended to authenticate, and a signed <strong>offer letter</strong> written before acceptance can serve (Radke).</p></div>
+</details>
+<details class="rule" id="ucc-2-201-1-sufficient-writing-for-goods">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-201(1)</span><span class="r-title">Sufficient writing for goods</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract for goods of <strong>$500 or more</strong> needs <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">some writing <strong>sufficient to indicate that a contract for sale has been made</strong>; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>signed</strong> by the party against whom enforcement is sought (or its agent or broker).</span></li></ol>
+<p>The writing is not insufficient because it omits or misstates a term, but the contract is <strong>not enforceable beyond the quantity</strong> shown.</p></div>
+</details>
+<details class="rule" id="ucc-2-201-2-sierens-v-clausen-merchant-s-confirmation">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-201(2) · Sierens v. Clausen</span><span class="r-title">Merchant's confirmation</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A confirmation satisfies § 2-201(1) against a recipient who signed nothing if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">both parties are <strong>merchants</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a written confirmation <strong>sufficient against the sender</strong> is sent within a reasonable time;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the recipient receives it and has reason to know its contents; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the recipient gives <strong>no written objection within 10 days</strong> of receipt.</span></li></ol>
+<p class="note">A farmer who regularly markets crops through grain-trade channels can be a merchant (Sierens; courts split). Satisfying the statute only removes the defense; the contract must still be proved.</p></div>
+</details>
+<details class="rule" id="ucc-2-201-3-goods-exceptions">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-201(3)</span><span class="r-title">Goods exceptions</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">No writing is needed <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">for <strong>specially manufactured goods</strong> not suitable for sale to others in the ordinary course, if the seller made a <strong>substantial beginning</strong> of manufacture or commitments for procurement <strong>before notice of repudiation</strong>;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">if the party <strong>admits</strong> in pleading, testimony, or otherwise in court that a contract was made, up to the quantity admitted; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">for goods <strong>paid for and accepted</strong> or <strong>received and accepted</strong>, to that extent.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-129-land-part-performance">
+<summary><span class="r-main"><span class="r-cite">R2d § 129</span><span class="r-title">Land: part performance</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A land contract may be <strong>specifically enforced</strong> despite the statute if the party seeking enforcement, in reasonable reliance on the contract and the other's continuing assent, has <strong>so changed position</strong> that injustice can be avoided only by specific enforcement.</p>
+<p class="note">Courts typically look for possession plus payment and/or improvements.</p></div>
+</details>
+<details class="rule" id="r2d-139-mcintosh-v-murphy-promissory-estoppel-and-the-statute">
+<summary><span class="r-main"><span class="r-cite">R2d § 139 · McIntosh v. Murphy</span><span class="r-title">Promissory estoppel and the statute</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) A promise is enforceable notwithstanding the Statute of Frauds if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the promisor should reasonably expect it to induce action or forbearance;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it does induce the action or forbearance; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">injustice can be avoided only by enforcement.</span></li></ol>
+<p class="lead">(2) Factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the availability and adequacy of other remedies, especially cancellation and restitution;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the definite and substantial character of the reliance in relation to the remedy sought;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">how far the reliance <strong>corroborates</strong> the making and terms of the promise;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the reasonableness of the reliance;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">its foreseeability by the promisor.</span></li></ol>
+<p class="note">The remedy may be limited as justice requires.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="duress">
+<div class="subject-head">
+<h2 id="duress"><span class="num">XIV</span><span class="st">Duress</span></h2>
+<p class="cites">R2d §§ 174–176 · Week 9 · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="duress" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-174-physical-compulsion">
+<summary><span class="r-main"><span class="r-cite">R2d § 174</span><span class="r-title">Physical compulsion</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Conduct that appears to be assent but is <strong>physically compelled</strong> is not a manifestation of assent, so the contract is <strong>void</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-175-1-duress-by-improper-threat">
+<summary><span class="r-main"><span class="r-cite">R2d § 175(1)</span><span class="r-title">Duress by improper threat</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The contract is <strong>voidable</strong> by the victim if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the other party makes an <strong>improper threat</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the threat leaves the victim <strong>no reasonable alternative</strong>; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the threat <strong>induces</strong> the victim's assent.</span></li></ol>
+<p class="note">Third-party duress (§ 175(2)): voidable unless the other party, in good faith and without reason to know of the duress, gives value or relies materially. Pressure the victim can work around fails the second element (Okoli).</p></div>
+</details>
+<details class="rule" id="r2d-176-improper-threats">
+<summary><span class="r-main"><span class="r-cite">R2d § 176</span><span class="r-title">Improper threats</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) A threat is improper if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">what is threatened is a <strong>crime or tort</strong>, or the threat itself would be a crime or tort if it resulted in obtaining property;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">what is threatened is a <strong>criminal prosecution</strong>;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">what is threatened is the use of <strong>civil process</strong> and the threat is made in <strong>bad faith</strong>; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the threat is a <strong>breach of the duty of good faith and fair dealing</strong> under a contract with the recipient.</span></li></ol>
+<p class="lead">(2) A threat is also improper if the resulting exchange is <strong>not on fair terms</strong>, and <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the threatened act would harm the recipient and would <strong>not significantly benefit</strong> the threatening party;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the threat's effectiveness is significantly increased by <strong>prior unfair dealing</strong>; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">what is threatened is otherwise a use of power for <strong>illegitimate ends</strong>.</span></li></ol></div>
+</details>
+<details class="rule" id="austin-instrument-v-loral-economic-duress">
+<summary><span class="r-main"><span class="r-cite">Austin Instrument v. Loral</span><span class="r-title">Economic duress</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A contract or modification is voidable for economic duress if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a <strong>wrongful threat</strong>, such as a threat to withhold contracted goods unless new terms are accepted;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the threat induces assent; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">no reasonable alternative, which means:</span> <span class="tag tag-all">all required</span><ol class="els nested" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the goods could not be obtained from another source in time; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">an ordinary suit for breach would be inadequate.</span></li></ol></li></ol>
+<p class="note">The victim must <strong>protest</strong> and seek recovery promptly, but may wait until the risk of further coercion ends. Delay or accepting benefits after the duress ends ratifies the contract.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="misrepresentation-and-nondisclosure">
+<div class="subject-head">
+<h2 id="misrepresentation-and-nondisclosure"><span class="num">XV</span><span class="st">Misrepresentation and Nondisclosure</span></h2>
+<p class="cites">R2d §§ 159–164 · Week 9 · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="misrepresentation-and-nondisclosure" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-164-1-avoidance-for-misrepresentation">
+<summary><span class="r-main"><span class="r-cite">R2d § 164(1)</span><span class="r-title">Avoidance for misrepresentation</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The contract is <strong>voidable</strong> by the recipient if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the other party makes a <strong>misrepresentation</strong>, an assertion not in accord with the facts (§ 159);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it is <strong>fraudulent or material</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it <strong>induces</strong> the recipient's assent; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the recipient is <strong>justified in relying</strong> on it.</span></li></ol>
+<p class="note">Fraud in the factum (§ 163), a misrepresentation of the character or essential terms of the writing itself, means no effective assent: the contract is <strong>void</strong>.</p></div>
+</details>
+<details class="rule" id="r2d-160-concealment">
+<summary><span class="r-main"><span class="r-cite">R2d § 160</span><span class="r-title">Concealment</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Action intended or known to be likely to prevent another from learning a fact (painting over a defect) is <strong>equivalent to an assertion</strong> that the fact does not exist.</p></div>
+</details>
+<details class="rule" id="r2d-161-nondisclosure">
+<summary><span class="r-main"><span class="r-cite">R2d § 161</span><span class="r-title">Nondisclosure</span></span><span class="hint hint-any" title="any one suffices">4 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Non-disclosure of a known fact is equivalent to an assertion that the fact does not exist only where <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">disclosure is necessary to prevent a <strong>previous assertion</strong> from being a misrepresentation or fraudulent or material;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">disclosure would correct the other party's <strong>mistake as to a basic assumption</strong>, and non-disclosure is a failure to act in <strong>good faith</strong> and by reasonable standards of fair dealing;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">disclosure would correct a mistake as to the <strong>contents or effect of a writing</strong>; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the other person is entitled to know because of a <strong>relation of trust and confidence</strong>.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-162-fraudulent-and-material">
+<summary><span class="r-main"><span class="r-cite">R2d § 162</span><span class="r-title">Fraudulent and material</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) Fraudulent: the maker intends the assertion to induce assent and <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">knows or believes it is false;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">lacks the confidence in its truth that he states or implies; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">knows he lacks the basis that he states or implies.</span></li></ol>
+<p>(2) <strong>Material</strong>: the assertion would be likely to induce a <strong>reasonable person</strong> to assent, or the maker knows it would be likely to induce <strong>this recipient</strong> to assent.</p></div>
+</details>
+<details class="rule" id="halpert-v-rosenthal-rescission-or-deceit">
+<summary><span class="r-main"><span class="r-cite">Halpert v. Rosenthal</span><span class="r-title">Rescission or deceit</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Rescission (contract)</dt><dd>Needs a misrepresentation that is fraudulent <strong>or</strong> material: an <strong>innocent</strong> but material misrepresentation suffices.</dd></div><div><dt>Damages for deceit (tort)</dt><dd>Need <strong>scienter</strong>: knowledge of falsity or recklessness, and intent to deceive.</dd></div></dl>
+<p class="note">A merger or “no representations” clause does not bar rescission, and a buyer's skipped inspection rarely defeats justified reliance.</p></div>
+</details>
+<details class="rule" id="swinton-v-whitinsville-seller-s-silence-traditional-rule">
+<summary><span class="r-main"><span class="r-cite">Swinton v. Whitinsville</span><span class="r-title">Seller's silence: traditional rule</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>In an arm's-length sale, bare failure to disclose a known, hidden defect is <strong>not fraud</strong> (caveat emptor).</p>
+<p class="lead">Silence is actionable only with <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a false statement or a half-truth tantamount to a falsehood;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">conduct that prevents the buyer from acquiring information (active concealment); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a fiduciary relationship or a position of confidence or dependence.</span></li></ol></div>
+</details>
+<details class="rule" id="weintraub-v-krobatsch-seller-s-silence-modern-rule">
+<summary><span class="r-main"><span class="r-cite">Weintraub v. Krobatsch</span><span class="r-title">Seller's silence: modern rule</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A buyer may rescind for the seller's silence if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the property has a <strong>latent defect</strong> the buyer could not observe on inspection;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the seller <strong>knew</strong> of it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the seller deliberately concealed or failed to disclose it; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the defect is significant enough to justify rescission.</span></li></ol>
+<p class="note">An “as is,” “fully satisfied,” or “no representations” clause does not bar relief. Compare § 161(b).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="public-policy-exculpatory-clauses-and-covenants-not-to-compete">
+<div class="subject-head">
+<h2 id="public-policy-exculpatory-clauses-and-covenants-not-to-compete"><span class="num">XVI</span><span class="st">Public Policy: Exculpatory Clauses and Covenants Not to Compete</span></h2>
+<p class="cites">R2d §§ 178, 186–188, 195 · 6 Del. C. § 2707 · Week 10 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="public-policy-exculpatory-clauses-and-covenants-not-to-compete" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-178-1-unenforceable-on-grounds-of-public-policy">
+<summary><span class="r-main"><span class="r-cite">R2d § 178(1)</span><span class="r-title">Unenforceable on grounds of public policy</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A promise or other term is unenforceable if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx"><strong>legislation</strong> provides that it is unenforceable; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the interest in its enforcement is <strong>clearly outweighed</strong> in the circumstances by a public policy against enforcing such terms.</span></li></ol>
+<p class="note">A question of law for the court. Public policy usually knocks out the term, not always the deal.</p></div>
+</details>
+<details class="rule" id="r2d-178-2-3-weighing-enforcement-against-policy">
+<summary><span class="r-main"><span class="r-cite">R2d § 178(2)–(3)</span><span class="r-title">Weighing enforcement against policy</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(2) The interest in enforcement <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the parties' justified expectations;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">any forfeiture that would result if enforcement were denied;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">any special public interest in enforcing the particular term.</span></li></ol>
+<p class="lead">(3) The policy against enforcement <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the strength of the policy, as shown by legislation or judicial decisions;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the likelihood that refusing to enforce the term will further that policy;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the seriousness of any misconduct involved and how deliberate it was;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the directness of the connection between that misconduct and the term.</span></li></ol></div>
+</details>
+<details class="rule" id="r2d-195-exculpatory-terms">
+<summary><span class="r-main"><span class="r-cite">R2d § 195</span><span class="r-title">Exculpatory terms</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>(1) A term exempting a party from tort liability for harm caused <strong>intentionally or recklessly</strong> is unenforceable.</p>
+<p class="lead">(2) A term exempting a party from liability for <strong>negligence</strong> is unenforceable if <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">it exempts an <strong>employer</strong> from liability to an employee for injury in the course of employment;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">it exempts one charged with a <strong>duty of public service</strong> from liability to one to whom that duty is owed; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the other party is similarly a member of a <strong>class protected</strong> against the class to which the first party belongs.</span></li></ol>
+<p>(3) A term exempting a seller from its special tort liability for physical harm to a user or consumer is unenforceable unless fairly bargained for and consistent with that policy.</p></div>
+</details>
+<details class="rule" id="hanks-v-powder-ridge-releases-of-future-negligence">
+<summary><span class="r-main"><span class="r-cite">Hanks v. Powder Ridge</span><span class="r-title">Releases of future negligence</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A release of the releasee's own future negligence is enforceable only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">its language <strong>expressly and understandably</strong> covers the releasee's negligence; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it does not affect the <strong>public interest</strong> adversely.</span></li></ol>
+<p class="lead">Tunkl factors for the public interest <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">a business of a type generally thought suitable for public regulation;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">a service of great importance to the public, often a practical necessity;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">offered to any member of the public, or anyone meeting set standards;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">a decisive bargaining advantage, because the service is essential;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">a standardized adhesion contract, with no option to pay more for protection against negligence;</span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">the customer's person or property placed under the releasee's control.</span></li></ol>
+<p class="note">Not all six are needed. Hanks is an avowed minority view for recreational releases; argue both sides.</p></div>
+</details>
+<details class="rule" id="r2d-186-188-restraints-of-trade">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 186–188</span><span class="r-title">Restraints of trade</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A promise is unenforceable if it is <strong>unreasonably in restraint of trade</strong> (§ 186). A <strong>naked</strong> promise not to compete, not ancillary to a valid transaction or relationship, is unreasonable (§ 187).</p>
+<p class="lead">An ancillary promise not to compete is unreasonable if (§ 188(1)) <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the restraint is <strong>greater than needed</strong> to protect the promisee's <strong>legitimate interest</strong>; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the promisee's need is <strong>outweighed</strong> by the hardship to the promisor and the likely injury to the public.</span></li></ol>
+<p class="lead">Ancillary relationships (§ 188(2)) <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">a seller of a business promises not to compete with the buyer so as to injure the value of the business sold;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">an employee or other agent promises not to compete with the employer or principal; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">a partner promises not to compete with the partnership.</span></li></ol></div>
+</details>
+<details class="rule" id="valley-medical-jenkins-is-the-covenant-reasonable">
+<summary><span class="r-main"><span class="r-cite">Valley Medical · Jenkins</span><span class="r-title">Is the covenant reasonable?</span></span><span class="hint" title="parts of the rule">5 questions</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Questions</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>legitimate interest</strong>: goodwill the buyer paid for, trade secrets and confidential information, customer relationships, referral sources, not freedom from competition;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>duration</strong>: no longer than needed to replace the employee and let the replacement prove himself;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>area</strong>: where the business actually operated, ignoring isolated jobs on the periphery;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>activity</strong>: limited to the specialty or line of business at stake;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>hardship and public injury</strong>, such as patients losing their choice of doctor.</span></li></ol>
+<dl class="defs"><div><dt>Sale of a business</dt><dd>Lenient: the buyer paid for the goodwill (Jenkins).</dd></div><div><dt>Employment, partnership</dt><dd>Strict: strictly limited in time and territory; physician covenants strictly construed, and the enforcing party bears the burden (Valley Medical).</dd></div></dl></div>
+</details>
+<details class="rule" id="three-approaches-overbroad-covenants">
+<summary><span class="r-main"><span class="r-cite">Three approaches</span><span class="r-title">Overbroad covenants</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>All-or-nothing</dt><dd>An unreasonable covenant is struck entirely (Georgia, for employee covenants).</dd></div><div><dt>Strict blue pencil (Valley Medical)</dt><dd>Strike grammatically severable words and enforce the rest, but never add or rewrite, even under a reformation clause, because overbroad covenants work in terrorem.</dd></div><div><dt>Reformation (Jenkins)</dt><dd>Enforce the covenant to a reasonable extent even if its words aren't divisible.</dd></div></dl>
+<p class="lead">Jenkins: a sale-of-business covenant covering too much territory is enforced in an area that <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the buyer proves by <strong>clear and convincing evidence</strong> is <strong>essential</strong>, not merely reasonably necessary, to its protection;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">ordinarily is smaller than the parties could validly have negotiated; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">disregards isolated jobs on the periphery.</span></li></ol></div>
+</details>
+<details class="rule" id="6-del-c-2707-delaware-physician-covenants">
+<summary><span class="r-main"><span class="r-cite">6 Del. C. § 2707</span><span class="r-title">Delaware physician covenants</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A covenant is <strong>void</strong> if it is <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a covenant not to compete in an employment, partnership, or corporate agreement;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">between and/or among <strong>physicians</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">restricting a physician's right to practice medicine in a particular locale and/or for a defined period; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">operating upon termination of the principal agreement.</span></li></ol>
+<p><strong>Savings clause</strong>: every other provision stays enforceable, including damages <strong>reasonably related</strong> to the injury from termination, which may include damages related to competition.</p>
+<p class="note">The “legislation provides” route of § 178(1): no § 188 balancing. If the covenant doesn't fit the words (a hospital employer, a non-solicitation clause), fall back on § 188.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="unconscionability">
+<div class="subject-head">
+<h2 id="unconscionability"><span class="num">XVII</span><span class="st">Unconscionability</span></h2>
+<p class="cites">UCC § 2-302 · R2d § 208 · Weeks 10–11 · 6 rules</p>
+<button type="button" class="btn btn-sub" data-sub="unconscionability" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="ucc-2-302-r2d-208-the-court-s-power">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-302 · R2d § 208</span><span class="r-title">The court's power</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(1) If the court as a matter of law finds the contract or any clause unconscionable <strong>at the time it was made</strong>, it may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">refuse to enforce the contract;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">enforce the remainder without the unconscionable clause; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">limit the clause's application to avoid an unconscionable result.</span></li></ol>
+<p>(2) The parties must get a reasonable opportunity to present evidence of the <strong>commercial setting, purpose, and effect</strong>.</p>
+<p class="note">R2d § 208 gives the same rule and remedies outside Article 2. Judged at formation, by the judge, with the burden on the party asserting it. A shield, not a sword.</p></div>
+</details>
+<details class="rule" id="procedural-and-substantive-the-two-part-test">
+<summary><span class="r-main"><span class="r-cite">Procedural and substantive</span><span class="r-title">The two-part test</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Unconscionability requires <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>procedural</strong> unconscionability: an absence of meaningful choice from oppression or surprise in the bargaining; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>substantive</strong> unconscionability: terms unreasonably favorable to the stronger party, so one-sided as to shock the conscience.</span></li></ol>
+<p><strong>Sliding scale</strong>: the more of one, the less of the other is needed (California). Ohio requires both outright (Hines).</p>
+<p class="note">Classic test (cmt. 1): prevention of <strong>oppression and unfair surprise</strong>, not of a bad bargain. Inadequate price alone is not enough; gross inadequacy plus overreaching can be (Ryan v. Weiner).</p></div>
+</details>
+<details class="rule" id="iravanian-fredeen-hines-procedural-unconscionability-factors">
+<summary><span class="r-main"><span class="r-cite">Iravanian · Fredeen · Hines</span><span class="r-title">Procedural unconscionability factors</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">California oppression factors <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the time the party had to consider the contract;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the amount and type of pressure to sign;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the length of the contract and the length and complexity of the challenged clause;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the party's education and experience;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">whether an attorney aided the review.</span></li></ol>
+<p class="lead">Ohio factors (Hines) <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the party's age, education, intelligence, business acumen, and experience;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">whether the terms were explained to the weaker party;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">who drafted the contract.</span></li></ol>
+<p class="note"><strong>Surprise</strong>: a clause buried at the end of 40-plus paragraphs with no marker or separate initials (Iravanian). A capable adult is presumed to know a conspicuous clause she signs (Hines).</p></div>
+</details>
+<details class="rule" id="signs-of-one-sided-terms-substantive-unconscionability">
+<summary><span class="r-main"><span class="r-cite">Signs of one-sided terms</span><span class="r-title">Substantive unconscionability</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Lack of mutuality</dt><dd>Carving out the drafter's likely claims (non-compete, confidentiality) while sending the weaker party's to arbitration, without a business justification (Fredeen).</dd></div><div><dt>Costs and forum</dt><dd>Arbitration costs the worker wouldn't bear in court, or a distant forum she can't reach (Iravanian).</dd></div><div><dt>One-sided secrecy</dt><dd>Confidentiality that blocks the employee's informal discovery (Fredeen).</dd></div><div><dt>Gross disparity with overreaching</dt><dd>Home equity given up for nothing (Ryan).</dd></div><div><dt>Not unconscionable</dt><dd>A mutual promise to arbitrate all claims (Hines); a low price that looks bad only in hindsight (Nelson).</dd></div></dl></div>
+</details>
+<details class="rule" id="faa-2-arbitration-clauses">
+<summary><span class="r-main"><span class="r-cite">FAA § 2</span><span class="r-title">Arbitration clauses</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Arbitration agreements are enforceable “save upon such grounds as exist at law or in equity for the revocation of any contract,” so unconscionability, fraud, and duress apply under state law.</p>
+<dl class="defs"><div><dt>Severability</dt><dd>Only challenges to the arbitration clause itself go to the court; challenges to the whole contract go to the arbitrator, unless they apply equally to the clause (Hines).</dd></div><div><dt>Delegation</dt><dd>Arbitrability goes to the arbitrator only on <strong>clear and unmistakable</strong> evidence; naming the AAA as the forum is not incorporating its rules (Iravanian).</dd></div><div><dt>No cure after suit</dt><dd>An offer, once sued, to arbitrate on fairer terms does not save a one-sided clause (Iravanian).</dd></div></dl></div>
+</details>
+<details class="rule" id="fredeen-severing-or-refusing-the-whole">
+<summary><span class="r-main"><span class="r-cite">Fredeen</span><span class="r-title">Severing or refusing the whole</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Severance is appropriate only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the unconscionability is <strong>collateral</strong> to the agreement's main purpose;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">it can be removed by <strong>striking or restricting</strong> terms, not by adding them; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">severance serves the <strong>interests of justice</strong>.</span></li></ol>
+<p class="note">An agreement with more than one unlawful provision may be <strong>permeated</strong> and refused as a whole.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="mistake">
+<div class="subject-head">
+<h2 id="mistake"><span class="num">XVIII</span><span class="st">Mistake</span></h2>
+<p class="cites">R2d §§ 151–155, 157 · Week 11 · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="mistake" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-151-mistake">
+<summary><span class="r-main"><span class="r-cite">R2d § 151</span><span class="r-title">Mistake</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>A <strong>belief that is not in accord with the facts</strong> existing <strong>when the contract is made</strong>.</p>
+<p class="note">Not a wrong prediction about the future (that is impracticability or frustration), not mere ignorance (Wilde), and not a misjudged bargain. A mistake about value alone rarely justifies relief.</p></div>
+</details>
+<details class="rule" id="r2d-152-mutual-mistake">
+<summary><span class="r-main"><span class="r-cite">R2d § 152</span><span class="r-title">Mutual mistake</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The contract is <strong>voidable by the adversely affected party</strong> if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>both</strong> parties were mistaken at the time the contract was made;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">as to a <strong>basic assumption</strong> on which the contract was made;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the mistake has a <strong>material effect on the agreed exchange</strong> of performances; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the adversely affected party does <strong>not bear the risk</strong> of the mistake under § 154.</span></li></ol>
+<p class="note">§ 152(2): in judging materiality, count any relief by reformation, restitution, or otherwise. Proof by clear and convincing evidence (Nelson).</p></div>
+</details>
+<details class="rule" id="r2d-153-unilateral-mistake">
+<summary><span class="r-main"><span class="r-cite">R2d § 153</span><span class="r-title">Unilateral mistake</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The contract is <strong>voidable by the mistaken party</strong> if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>one</strong> party was mistaken at the time the contract was made as to a basic assumption on which <strong>he</strong> made it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the mistake has a material effect on the agreed exchange that is <strong>adverse to him</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">he does <strong>not bear the risk</strong> under § 154; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">one of these:</span> <span class="tag tag-any">any one suffices</span><ol class="els nested" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the effect of the mistake makes <strong>enforcement unconscionable</strong>; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the other party <strong>had reason to know</strong> of the mistake or <strong>his fault caused</strong> it.</span></li></ol></li></ol></div>
+</details>
+<details class="rule" id="r2d-154-who-bears-the-risk">
+<summary><span class="r-main"><span class="r-cite">R2d § 154</span><span class="r-title">Who bears the risk</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A party bears the risk of a mistake when <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the risk is <strong>allocated to him by agreement</strong> (an “as is” clause, an inspection right);</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">he knows at formation that he has only <strong>limited knowledge</strong> of the facts but <strong>treats it as sufficient</strong> (conscious ignorance); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the <strong>court allocates</strong> the risk to him because it is reasonable in the circumstances.</span></li></ol>
+<p class="note">Most mistake cases are decided here: the estate that sold paintings without a fine-art appraisal (Nelson) and the buyer that skipped its own termite inspection (Wilde) bore the risk.</p></div>
+</details>
+<details class="rule" id="ryan-dale-pang-unilateral-mistake-state-tests">
+<summary><span class="r-main"><span class="r-cite">Ryan · Dale · Pang</span><span class="r-title">Unilateral mistake: state tests</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Delaware (Ryan v. Weiner)</dt><dd>Rescission if (all required) (1) enforcement would be unconscionable, (2) the mistake relates to the substance of the consideration, (3) it occurred regardless of ordinary care (read comparatively), and (4) the other party can be restored to the status quo.</dd></div><div><dt>Florida (Dale v. Schaub)</dt><dd>Rescission unless (any one suffices) (1) the mistake results from an inexcusable lack of due care or (2) the other party so changed position that rescission would be unconscionable. A clerical slip is ordinary negligence.</dd></div><div><dt>California (Pang v. Katz)</dt><dd>Where the other party neither knew of nor caused the mistake (all required): (1) basic assumption, (2) material adverse effect, (3) no risk borne, and (4) unconscionable enforcement. Failure to read puts the risk on the signer.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-157-scion-fault-of-the-mistaken-party">
+<summary><span class="r-main"><span class="r-cite">R2d § 157 · Scion</span><span class="r-title">Fault of the mistaken party</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Fault in failing to know or discover the facts before contracting does <strong>not</strong> bar avoidance or reformation <strong>unless</strong> it amounts to a failure to act in <strong>good faith</strong> and by reasonable standards of <strong>fair dealing</strong>.</p>
+<p class="note">§ 157 forgives carelessness about facts a party thought it knew; § 154(b) puts the risk on a party that knew it did not know.</p></div>
+</details>
+<details class="rule" id="r2d-155-scion-reformation">
+<summary><span class="r-main"><span class="r-cite">R2d § 155 · Scion</span><span class="r-title">Reformation</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>If a writing fails to express the agreement because of a mistake of both parties as to its <strong>contents or effect</strong>, the court may <strong>reform the writing</strong>, except where good-faith purchasers for value or other third parties would be unfairly affected.</p>
+<p class="lead">Elements <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">an actual <strong>prior agreement</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">a writing that <strong>fails to express</strong> it;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a mistake about the writing: mutual, or one party's mistake plus the other's <strong>knowing silence</strong> (Scion); <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">proof by <strong>clear and convincing evidence</strong>.</span></li></ol>
+<p class="note">Reformation fixes the paper, not the deal; rescission undoes the deal. Ratification bars reformation only with <strong>actual</strong> knowledge of the error.</p></div>
+</details>
+<details class="rule" id="misunderstanding-mistake-misrepresentation-sorting-the-formation-error">
+<summary><span class="r-main"><span class="r-cite">Misunderstanding, mistake, misrepresentation</span><span class="r-title">Sorting the formation-error doctrines</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Misunderstanding (§ 20)</dt><dd>Different meanings for the same term: no contract.</dd></div><div><dt>Mutual mistake (§ 152)</dt><dd>Both share the same wrong belief about an existing fact: voidable by the adversely affected party.</dd></div><div><dt>Unilateral mistake (§ 153)</dt><dd>One party's wrong belief, plus unconscionable enforcement or the other's reason to know or fault: voidable by the mistaken party.</dd></div><div><dt>Mistake in expression (§ 155)</dt><dd>The writing misstates an actual agreement: reformation.</dd></div><div><dt>Misrepresentation (§ 164)</dt><dd>The other side's assertion induced assent: voidable by the recipient.</dd></div><div><dt>Impracticability, frustration</dt><dd>An event <strong>after</strong> formation: discharge.</dd></div></dl></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="conditions">
+<div class="subject-head">
+<h2 id="conditions"><span class="num">XIX</span><span class="st">Conditions</span></h2>
+<p class="cites">R2d §§ 224–229 · Week 12 · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="conditions" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-224-condition">
+<summary><span class="r-main"><span class="r-cite">R2d § 224</span><span class="r-title">Condition</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>An <strong>event, not certain to occur</strong>, which must occur, unless its non-occurrence is excused, <strong>before performance under a contract becomes due</strong>.</p>
+<p class="note">The mere lapse of time is not a condition. Words such as “if,” “provided that,” and “subject to” commonly signal one.</p></div>
+</details>
+<details class="rule" id="r2d-225-effect-of-a-condition">
+<summary><span class="r-main"><span class="r-cite">R2d § 225</span><span class="r-title">Effect of a condition</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Rules</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a conditional duty <strong>cannot become due</strong> unless the condition occurs or its non-occurrence is excused;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">unless excused, non-occurrence <strong>discharges the duty</strong> when the condition can no longer occur;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">non-occurrence is <strong>not a breach</strong> unless a party was under a duty that the condition occur.</span></li></ol></div>
+</details>
+<details class="rule" id="express-implied-constructive-kinds-of-conditions">
+<summary><span class="r-main"><span class="r-cite">Express, implied, constructive</span><span class="r-title">Kinds of conditions</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Express condition</dt><dd>Made by the parties' words. <strong>Strict compliance</strong>: a commitment at 8¾% does not satisfy a cap of 8½%, and the other side cannot substitute its own money (Luttinger).</dd></div><div><dt>Implied-in-fact condition</dt><dd>Understood but unstated; treated like an express condition.</dd></div><div><dt>Constructive condition</dt><dd>Imposed by the court “to do justice”; needs only <strong>substantial performance</strong> (§ 237).</dd></div><div><dt>Pure condition</dt><dd>An event no one promised to bring about; if it fails, no one owes damages.</dd></div><div><dt>Promissory condition</dt><dd>A condition of one side's duty that the other side also promised to bring about; its failure excuses one side <strong>and</strong> is a breach by the other.</dd></div><div><dt>Condition subsequent</dt><dd>An event that discharges a duty already due; burden on the party resisting the duty.</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-227-condition-or-promise">
+<summary><span class="r-main"><span class="r-cite">R2d § 227</span><span class="r-title">Condition or promise?</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>(1) In case of doubt, prefer the reading that <strong>reduces the obligee's risk of forfeiture</strong>, unless the event is within the obligee's control or the obligee assumed the risk.</p>
+<dl class="defs"><div><dt>(2) Prefer a promise</dt><dd>If the event is <strong>within the obligee's control</strong> and it is doubtful whether the term puts a <strong>duty</strong> on the obligee that the event occur, makes the event a <strong>condition</strong> of the obligor's duty, or does both, read it as a <strong>promise</strong> only (unless only one party generally undertakes duties under that type of contract).</dd></div></dl>
+<p>(3) In case of doubt, reading an event as a <strong>condition</strong> of a duty is preferred over reading it as a ground for discharging a duty already due.</p></div>
+</details>
+<details class="rule" id="washington-properties-v-chin-clues-a-term-is-only-a-promise">
+<summary><span class="r-main"><span class="r-cite">Washington Properties v. Chin</span><span class="r-title">Clues a term is only a promise</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Signs <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">no conditional language ties the other party's duty to the term;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the other party had to perform part of its duty before the event could occur;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the contract states express conditions, with remedies, elsewhere but not for this term;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">treating it as a condition would let one side keep the benefit without paying.</span></li></ol>
+<p class="note">A court imposes a constructive condition only where justice requires it.</p></div>
+</details>
+<details class="rule" id="five-grounds-excuse-of-a-condition">
+<summary><span class="r-main"><span class="r-cite">Five grounds</span><span class="r-title">Excuse of a condition</span></span><span class="hint hint-any" title="any one suffices">5 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Non-occurrence of a condition is excused by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>waiver</strong> or election;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>estoppel</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>prevention or hindrance</strong> by the party whose duty is conditional;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">that party's <strong>repudiation</strong>; <span class="conn">or</span></span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>disproportionate forfeiture</strong>, unless the condition was a material part of the agreed exchange (§ 229).</span></li></ol>
+<p class="note">When the event is partly in a party's own control (financing, a permit), it must make diligent, good-faith efforts to bring it about (Luttinger).</p></div>
+</details>
+<details class="rule" id="cnx-gas-waiver-retraction-estoppel">
+<summary><span class="r-main"><span class="r-cite">CNX Gas</span><span class="r-title">Waiver, retraction, estoppel</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p><strong>Waiver</strong> is the intentional relinquishment of a known right, express or implied from unequivocal conduct. It binds as to the past; a waiver of a <strong>recurring</strong> right may be <strong>retracted</strong> for the future unless the other party materially changed position in reliance.</p>
+<p class="lead">Estoppel <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a party's conduct induces the other to act contrary to the contract's terms; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the other party justifiably relies on it to its detriment.</span></li></ol>
+<p class="note">A permanent change is a <strong>modification</strong>, which at common law needs consideration. Only the party a condition protects may waive it.</p></div>
+</details>
+<details class="rule" id="r2d-229-j-n-a-realty-disproportionate-forfeiture">
+<summary><span class="r-main"><span class="r-cite">R2d § 229 · J.N.A. Realty</span><span class="r-title">Disproportionate forfeiture</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>To the extent non-occurrence of a condition would cause <strong>disproportionate forfeiture</strong>, a court may excuse it <strong>unless its occurrence was a material part of the agreed exchange</strong>.</p>
+<p class="lead">J.N.A. Realty: equity may relieve a tenant's late renewal notice if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the default came from negligence or inadvertence, not willful or gross neglect;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">strict enforcement would cause a forfeiture, such as loss of substantial improvements or goodwill, out of proportion to the fault; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the landlord was not prejudiced by the delay.</span></li></ol></div>
+</details>
+<details class="rule" id="steps-working-a-conditions-problem">
+<summary><span class="r-main"><span class="r-cite">Steps</span><span class="r-title">Working a conditions problem</span></span><span class="hint" title="parts of the rule">4 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">In order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>condition or promise?</strong> Look for conditional words; if doubtful, § 227;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>has it occurred?</strong> Strictly, for an express condition;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>if not, is it excused?</strong> Waiver, estoppel, prevention, repudiation, forfeiture;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>consequence</strong>: occurred or excused, the duty is due; otherwise it never becomes due (deposits come back), and if the event was also promised, its failure is a breach.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="impossibility-impracticability-and-frustration">
+<div class="subject-head">
+<h2 id="impossibility-impracticability-and-frustration"><span class="num">XX</span><span class="st">Impossibility, Impracticability, and Frustration</span></h2>
+<p class="cites">R2d §§ 261–265 · UCC §§ 2-613, 2-615 · Weeks 12–13 · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="impossibility-impracticability-and-frustration" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-261-impracticability">
+<summary><span class="r-main"><span class="r-cite">R2d § 261</span><span class="r-title">Impracticability</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A party's duty to render a performance is <strong>discharged</strong> if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">after the contract is made, an event makes that performance <strong>impracticable</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the party is <strong>not at fault</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the non-occurrence of the event was a <strong>basic assumption</strong> on which the contract was made; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the language or circumstances do not indicate that the party <strong>assumed the risk</strong> (a greater obligation).</span></li></ol>
+<p class="note">Objective: the impossibility lies in the thing to be done, not in this obligor's finances. <strong>Increased cost alone is not enough.</strong> A foreseeable risk the contract left unaddressed points to the promisor.</p></div>
+</details>
+<details class="rule" id="r2d-262-264-basic-assumption-events">
+<summary><span class="r-main"><span class="r-cite">R2d §§ 262–264</span><span class="r-title">Basic-assumption events</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">These events count <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the <strong>death or incapacity</strong> of a person whose existence is necessary for performance (§ 262);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the <strong>destruction or deterioration</strong> of, or failure to come into existence of, a <strong>specific thing</strong> necessary for performance (§ 263); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">a <strong>governmental regulation or order</strong> with which compliance makes performance impracticable (§ 264).</span></li></ol>
+<p class="note">The order must hit the obligation in suit: COVID closure orders didn't make paying rent impossible (Edgewater; A/R Retail).</p></div>
+</details>
+<details class="rule" id="taylor-v-caldwell-destruction-of-a-specific-thing">
+<summary><span class="r-main"><span class="r-cite">Taylor v. Caldwell</span><span class="r-title">Destruction of a specific thing</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">An implied condition excuses both parties if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">after formation, the specific thing (or person) necessary for performance perishes or becomes unavailable;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">without the fault of the party seeking excuse;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the parties contracted on the basis of its continued existence; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">neither party warranted its existence or otherwise assumed the risk.</span></li></ol>
+<p class="note">The thing must be <strong>specific and necessary</strong>: if any hall would do, losing this one is no excuse. Both walk away; wasted expenses stay where they fell.</p></div>
+</details>
+<details class="rule" id="r2d-265-frustration-of-purpose">
+<summary><span class="r-main"><span class="r-cite">R2d § 265</span><span class="r-title">Frustration of purpose</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">A party's <strong>remaining duties</strong> are discharged if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">after the contract is made, the party's <strong>principal purpose</strong> is <strong>substantially frustrated</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the party is <strong>not at fault</strong>;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the non-occurrence of the frustrating event was a <strong>basic assumption</strong> on which the contract was made; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the language or circumstances do not indicate the contrary.</span></li></ol>
+<p class="note">Performance is still possible, but its value is gone. Usually invoked by the party who pays.</p></div>
+</details>
+<details class="rule" id="krell-v-henry-a-shared-purpose-not-a-private-motive">
+<summary><span class="r-main"><span class="r-cite">Krell v. Henry</span><span class="r-title">A shared purpose, not a private motive</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Remaining duties are discharged when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a purpose recognized by <strong>both</strong> parties, which may be inferred from the circumstances, was the <strong>foundation</strong> of the contract;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">an event after formation destroys that purpose, though performance remains possible;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the event was not within the parties' contemplation, so neither assumed the risk; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the party seeking discharge was not at fault.</span></li></ol>
+<p class="note">The Derby-Day cab: any cab would do, so the race was the hirer's motive, not the foundation. Duties that already accrued survive.</p></div>
+</details>
+<details class="rule" id="a-r-retail-edgewater-covid-era-leases">
+<summary><span class="r-main"><span class="r-cite">A/R Retail · Edgewater</span><span class="r-title">COVID-era leases</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Frustration excuses rent only if (A/R Retail) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the purpose was so completely the basis of the lease that, as both understood, the deal would make little sense without it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the event destroyed that purpose <strong>entirely</strong>, not merely making the lease less profitable or limiting use for a time; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the event was <strong>wholly unforeseeable</strong>.</span></li></ol>
+<p class="lead">Impracticability excuses an obligation only if (Edgewater) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the <strong>obligation in suit</strong> (paying rent), not the contract's purpose, has become impracticable;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the impracticability is <strong>objective</strong>, not this obligor's finances; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the obligor has not kept the benefit of the other side's performance, as a tenant in possession has.</span></li></ol>
+<p class="note">A force majeure clause naming government orders shows the risk was foreseen; relief exists only as the clause provides.</p></div>
+</details>
+<details class="rule" id="ucc-2-615-seller-s-excuse-for-goods">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-615</span><span class="r-title">Seller's excuse for goods</span></span><span class="hint hint-any" title="any one suffices">2 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">(a) Unless the seller assumed a greater obligation, delay or non-delivery is <strong>not a breach</strong> if performance as agreed has been made impracticable by <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a contingency whose non-occurrence was a <strong>basic assumption</strong> on which the contract was made; <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">good-faith compliance with a <strong>governmental regulation or order</strong>.</span></li></ol>
+<p>(b) If only part of the seller's capacity is affected, it must <strong>allocate</strong> production and deliveries among customers in a fair and reasonable manner.</p>
+<p>(c) It must <strong>seasonably notify</strong> the buyer of the delay or non-delivery and, when allocating, of the buyer's estimated quota.</p>
+<p class="note">Increased cost alone does not excuse unless an unforeseen contingency alters the essential nature of the performance (cmt. 4).</p></div>
+</details>
+<details class="rule" id="ucc-2-613-casualty-to-identified-goods">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-613</span><span class="r-title">Casualty to identified goods</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Applies when <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the contract requires goods <strong>identified when the contract is made</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the goods suffer casualty <strong>without fault</strong> of either party; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the casualty occurs <strong>before risk of loss passes</strong> to the buyer.</span></li></ol>
+<dl class="defs"><div><dt>(a) Total loss</dt><dd>The contract is avoided.</dd></div><div><dt>(b) Partial loss</dt><dd>The buyer may treat the contract as avoided or accept the goods with an allowance from the price, but has no further right against the seller.</dd></div></dl></div>
+</details>
+<details class="rule" id="steps-working-an-excuse-problem">
+<summary><span class="r-main"><span class="r-cite">Steps</span><span class="r-title">Working an excuse problem</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">In order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>read the contract</strong>: force majeure, casualty, abatement, or hell-or-high-water clauses come first;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>fix the timing</strong>: at formation is mistake; after formation is excuse;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>goods?</strong> § 2-613 for identified goods; § 2-615 for a seller's delay or non-delivery;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>choose the doctrine</strong>: is the obligation impracticable (§§ 261–264), or possible but worthless (§ 265);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>run the elements</strong>: later event, no fault, basic assumption, no assumption of the risk;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>measure the scope</strong>: temporary or permanent, partial or total;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx"><strong>consequences</strong>: remaining duties discharged; accrued duties survive; restitution for what was done.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="performance-and-breach">
+<div class="subject-head">
+<h2 id="performance-and-breach"><span class="num">XXI</span><span class="st">Performance and Breach</span></h2>
+<p class="cites">R2d §§ 237, 241 · UCC § 2-601 · Weeks 13–14 · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="performance-and-breach" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="r2d-237-constructive-conditions-of-exchange">
+<summary><span class="r-main"><span class="r-cite">R2d § 237</span><span class="r-title">Constructive conditions of exchange</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>It is a condition of each party's remaining duties under an exchange of promises that there be <strong>no uncured material failure</strong> by the other party to render any performance due at an earlier time.</p>
+<dl class="defs"><div><dt>Material failure</dt><dd>The injured party may <strong>suspend</strong> its own performance and, if the failure is not cured in time, treat its remaining duties as <strong>discharged</strong> and sue for total breach.</dd></div><div><dt>Non-material failure (substantial performance)</dt><dd>The injured party must keep performing and gets <strong>damages</strong> for the shortfall. Terminating anyway is itself a breach (Varano).</dd></div></dl></div>
+</details>
+<details class="rule" id="r2d-241-material-breach">
+<summary><span class="r-main"><span class="r-cite">R2d § 241</span><span class="r-title">Material breach</span></span><span class="hint hint-weigh" title="weighed together">5 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Whether a failure is material turns on <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the extent to which the injured party will be <strong>deprived of the benefit</strong> it reasonably expected;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">the extent to which the injured party can be <strong>adequately compensated</strong> for that lost benefit;</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the extent to which the party failing to perform will suffer <strong>forfeiture</strong>;</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">the <strong>likelihood of cure</strong>, taking account of all the circumstances, including any reasonable assurances;</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">the extent to which the failing party's behavior comports with <strong>good faith and fair dealing</strong>.</span></li></ol>
+<p class="note">Ordinarily a fact question. Massachusetts asks whether the breach involves “an essential and inducing feature of the contract” (Varano).</p></div>
+</details>
+<details class="rule" id="jacob-and-youngs-v-kent-substantial-performance">
+<summary><span class="r-main"><span class="r-cite">Jacob &amp; Youngs v. Kent</span><span class="r-title">Substantial performance</span></span><span class="hint hint-weigh" title="weighed together">4 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Unless the parties make exact performance an express condition, a party who has substantially performed recovers the <strong>contract price less damages</strong> for its deviations.</p>
+<p class="lead">Whether a deviation defeats substantial performance <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the purpose to be served;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the desire to be gratified;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the excuse for the deviation;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">the cruelty of enforced adherence.</span></li></ol>
+<p class="note">A <strong>willful</strong> deviation forfeits the protection. The allowance is the cost of completion, or the <strong>difference in value</strong> when that cost is grossly out of proportion to the good to be attained.</p></div>
+</details>
+<details class="rule" id="ucc-2-601-perfect-tender">
+<summary><span class="r-main"><span class="r-cite">UCC § 2-601</span><span class="r-title">Perfect tender</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Unless otherwise agreed, if the goods or the tender of delivery <strong>fail in any respect</strong> to conform to the contract, the buyer may <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">reject the whole;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">accept the whole; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">accept any commercial unit or units and reject the rest.</span></li></ol>
+<p class="note">No materiality threshold. Subject to installment contracts (§ 2-612) and agreed remedy limits (§§ 2-718, 2-719). Goods can be returned; a house can't, which is why the common law tolerates substantial performance.</p></div>
+</details>
+<details class="rule" id="steps-working-a-breach-problem">
+<summary><span class="r-main"><span class="r-cite">Steps</span><span class="r-title">Working a breach problem</span></span><span class="hint" title="parts of the rule">6 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">In order</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>goods or not?</strong> A single-delivery sale of goods: perfect tender; otherwise the common law;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>express condition?</strong> Strict compliance, subject to excuse;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>constructive condition</strong>: whose performance was due first;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>was the failure material?</strong> Weigh § 241(a)–(e); flag willfulness and forfeiture;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>consequence</strong>: material and uncured, suspend then terminate and sue; not material, keep performing and recover damages;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>wrongful termination?</strong> A party that terminates for an immaterial breach is itself in breach.</span></li></ol></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="final-review-working-a-contracts-i-problem">
+<div class="subject-head">
+<h2 id="final-review-working-a-contracts-i-problem"><span class="num">XXII</span><span class="st">Final Review: Working a Contracts I Problem</span></h2>
+<p class="cites">Week 14 · 1 rule</p>
+<button type="button" class="btn btn-sub" data-sub="final-review-working-a-contracts-i-problem" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="roadmap-working-a-contracts-i-problem">
+<summary><span class="r-main"><span class="r-cite">Roadmap</span><span class="r-title">Working a Contracts I problem</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Take the steps in order, then keep going in the alternative</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>which law governs</strong>: goods (Article 2) or land, services, and employment (common law); merchants?;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>was a contract formed</strong>: objective assent, a valid offer not terminated or made irrevocable, an effective acceptance (manner, timing, silence), the mirror-image rule or § 2-207, no § 20 misunderstanding, terms definite enough;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx"><strong>is the promise enforceable</strong>: consideration; for a modification, § 73, § 89, or § 2-209; otherwise § 90;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx"><strong>is there a defense</strong>: Statute of Frauds, duress, misrepresentation, public policy, unconscionability, mistake;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx"><strong>is a duty conditional or excused</strong>: conditions and their excuse; impracticability and frustration;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx"><strong>did someone breach, and how badly</strong>: § 237, § 241, substantial performance, perfect tender;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx"><strong>state the consequence</strong>: no contract, void, voidable, unenforceable, reformed, discharged, or breached.</span></li></ol></div>
+</details>
+</div>
+</section>
+</main>
+<footer class="foot"><p>136 rules in 22 subjects. Tip: say each rule out loud before you open its box.</p></footer>
+</div>
+<script>
+(() => {
+  const boxes = [...document.querySelectorAll('details.rule')];
+  const allBtn = document.getElementById('toggle-all');
+  const count = document.getElementById('open-count');
+  const sections = [...document.querySelectorAll('.btn-sub')].map((btn) => ({
+    btn,
+    boxes: boxes.filter((d) => d.closest('.subject').dataset.subject === btn.dataset.sub),
+  }));
+  const allOpen = (set) => set.every((d) => d.open);
+  const label = (btn, open, what) => {
+    btn.textContent = `${open ? 'Hide' : 'Show'} ${what}`;
+    btn.setAttribute('aria-pressed', String(open));
+  };
+  let queued = false;
+  const sync = () => {
+    queued = false;
+    const open = boxes.filter((d) => d.open).length;
+    label(allBtn, open === boxes.length, 'all');
+    count.textContent = `${open} of ${boxes.length} open`;
+    for (const s of sections) label(s.btn, allOpen(s.boxes), 'section');
+  };
+  const later = () => { if (!queued) { queued = true; requestAnimationFrame(sync); } };
+  const setOpen = (set, open) => { for (const d of set) d.open = open; sync(); };
+
+  allBtn.addEventListener('click', () => setOpen(boxes, !allOpen(boxes)));
+  for (const s of sections) s.btn.addEventListener('click', () => setOpen(s.boxes, !allOpen(s.boxes)));
+  // "toggle" doesn't bubble, so listen in the capture phase.
+  document.addEventListener('toggle', later, true);
+
+  // A link to a rule (#fre-403-excluding-relevant-evidence) opens its box.
+  const openHash = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  addEventListener('hashchange', openHash);
+  openHash();
+
+  // Print every rule, then put the boxes back as they were.
+  let before = null;
+  addEventListener('beforeprint', () => { before = boxes.map((d) => d.open); for (const d of boxes) d.open = true; });
+  addEventListener('afterprint', () => { if (before) boxes.forEach((d, i) => { d.open = before[i]; }); before = null; });
+
+  sync();
+})();
+</script>
+</body>
+</html>
