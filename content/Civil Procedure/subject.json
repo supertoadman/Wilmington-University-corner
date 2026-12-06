@@ -16,6 +16,38 @@
       "tags": ["civil procedure", "FRCP", "personal jurisdiction", "subject-matter jurisdiction", "Erie", "pleading", "joinder", "discovery", "summary judgment", "preclusion", "outline", "Weeks 1–15"],
       "order": 1
     },
+    "Civil_Procedure_Rules_to_Recite.html": {
+      "slug": "civil-procedure-rules-to-recite",
+      "title": "Civil Procedure Rules to Recite",
+      "type": "outline",
+      "description": "The rules outline cut down to what you need to be able to recite on the final, Weeks 1–15, in syllabus order: 159 tests, elements, factor lists, and Federal Rules in 23 subjects, from the court systems and personal jurisdiction (Pennoyer through Ford, general, consent, and tag jurisdiction) through notice and service, federal question, diversity, supplemental and removal jurisdiction, venue and forum non conveniens, Erie, pleading and Rule 11, Rules 8, 12, and 55, amendment and relation back, joinder of claims and parties, discovery and sanctions, summary judgment, the jury right, post-trial motions, appeals, and claim and issue preclusion, closing with the issue-spotting order and the deadlines to memorize. Each rule is a box you open after saying it from memory, with its elements labeled to match the rule and marked all required, any one suffices, or weighed together. Show all opens every box, and each subject has its own Show section button.",
+      "tags": ["civil procedure", "FRCP", "outline", "rules", "black letter", "recite", "elements", "Weeks 1–15"],
+      "order": 0.4
+    },
+    "Civil_Procedure_Rules_to_Recite_Print.pdf": {
+      "slug": "civil-procedure-rules-to-recite-print",
+      "title": "Civil Procedure Rules to Recite (Print Version)",
+      "type": "outline",
+      "description": "Civil Procedure Rules to Recite with every card open, laid out two columns a page for printing: all 159 rules in 23 subjects on 32 letter-size pages, with the same labeled elements and the all required, any one suffices, and weighed together tags.",
+      "tags": ["civil procedure", "FRCP", "outline", "rules", "recite", "print", "Weeks 1–15"],
+      "order": 0.42
+    },
+    "Civil_Procedure_Cases_to_Recite.html": {
+      "slug": "civil-procedure-cases-to-recite",
+      "title": "Civil Procedure Cases to Recite",
+      "type": "outline",
+      "description": "The companion to Civil Procedure Rules to Recite, for cases: all 34 main cases named on the Fall 2026 syllabus, Weeks 1–15, plus 10 note cases that set a test the course covers (Burger King, Calder, Walden, Burnham, Mallory, Hertz, Klaxon, Guaranty Trust v. York, Byrd, and Hickman). 44 cases in 18 subjects in syllabus order, from Pennoyer, International Shoe, and the stream-of-commerce, relatedness, effects, and internet cases through Daimler and Burnham, Mullane, Mottley and Gunn, Mas and Hertz, Gibbs, Atlantic Marine and Piper, Swift through Shady Grove, Conley, Twombly, and Iqbal, Zielinski, Heyward-Robinson, Hickman, Celotex, Beacon Theatres and Dairy Queen, and Parklane. Each case is a box you open after reciting it: its base facts, its holding with any test's elements labeled and marked all required, any one suffices, or weighed together, and why the court ruled as it did. Show all opens every box, and each subject has its own Show section button.",
+      "tags": ["civil procedure", "outline", "cases", "recite", "holdings", "tests", "Weeks 1–15"],
+      "order": 0.43
+    },
+    "Civil_Procedure_Cases_to_Recite_Print.pdf": {
+      "slug": "civil-procedure-cases-to-recite-print",
+      "title": "Civil Procedure Cases to Recite (Print Version)",
+      "type": "outline",
+      "description": "Civil Procedure Cases to Recite with every card open, laid out two columns a page for printing: all 44 cases in 18 subjects on 15 letter-size pages, each with its facts, holding and test, and why the court ruled as it did.",
+      "tags": ["civil procedure", "outline", "cases", "recite", "print", "Weeks 1–15"],
+      "order": 0.44
+    },
     "Civil_Procedure_Practice_Finals.mcq.json": {
       "slug": "civil-procedure-practice-finals",
       "tags": ["MCQ", "practice finals", "exam mode", "bar prep", "personal jurisdiction", "subject-matter jurisdiction", "Erie", "pleading", "joinder", "discovery", "summary judgment", "preclusion", "Weeks 1–15"],
