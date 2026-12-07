@@ -4,6 +4,10 @@
 // gets #nr-mix: the list of them all, with links relative to the page. Downloads and ZIPs stay as written (a
 // downloaded page builds from its own outline only). The data is read with JSON.parse only, never run.
 
+import { matcher } from './outline.mjs';
+import { decodeEntities } from './text.mjs';
+import { splitTopic } from '../../src/assets/answer-log.js';
+
 const DATA = /<script type="application\/json" id="nr-data">([\s\S]*?)<\/script>/;
 
 /** A narrated page's key and title from its nr-data block, or null when the page isn't one. */
@@ -24,4 +28,154 @@ export function injectNarratedMix(html, outlines) {
   if (!m) return html;
   const json = JSON.stringify({ outlines }).replace(/</g, '\\u003c');
   return `${html.slice(0, m.index)}<script type="application/json" id="nr-mix">${json}</script>\n${html.slice(m.index)}`;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Practice: the course's questions that go with each card, so the page can offer "Practice this" for a rule, a case
+// or a whole part. The site's copy gets the list as #nr-practice: { shuffle, back, course, sets: [set slugs],
+// cards: { rid: [[set index, n], ...] } }, where shuffle is Shuffle mode's address from the page and back is the
+// page's own document page from Shuffle mode. A question joins:
+//   1. the card for each rule number its topic names ("Rule 404(b)(2): ...", "§ 2-723(1)"), the closest one
+//      (404(b) over 404, § 2-207 over § 2-207(1) for a question on § 2-207 as a whole), and the card for each
+//      case its topic names ("... · Mahmoud", "Huddleston: ...");
+//   2. else the one card whose text (what it shows and what the narration says) it is most like, if any is close:
+//      among the cards for the rule numbers its topic area names ("Buyer's damages (§§ 2-712, 2-713, 2-715)"),
+//      unless a card outside them is far more alike.
+// ---------------------------------------------------------------------------------------------------------------
+
+const MIN_SCORE = 0.08; // the least text likeness that places a question with no rule number or case name
+
+const YEAR = /^(1[7-9]|20)\d\d$/;
+const RANGE_GAP = /^\s*(?:–|—|to|through)\s*(?:§+\s*)?$/;
+
+/**
+ * The rule numbers in a cite or a topic, each as its parts ("404(b)(2)" -> ["404", "b", "2"]): FRE-style numbers
+ * of three or four digits, UCC sections ("2-207", "2A-103(1)(g)"), dotted rules ("1.6"), and ranges between them
+ * ("601–603", "§§ 2-704 to 2-710"). Years and short numbers ("Week 3", "Ch. 11", "6–3") are left out.
+ */
+export function ruleRefs(text) {
+  const re = /(?<![\w.\-])(\d+[A-Z]?-\d+[A-Z]?|\d+\.\d+|\d{3,4})(?![\w-])((?:\([A-Za-z0-9]{1,4}\))*)/g;
+  const found = [];
+  for (const m of String(text).matchAll(re)) {
+    const subs = [...m[2].matchAll(/\(([^)]+)\)/g)].map((x) => x[1].toLowerCase());
+    found.push({ base: m[1].toLowerCase(), subs, at: m.index, end: m.index + m[0].length });
+  }
+  const out = [];
+  const seen = new Set();
+  const add = (parts) => { const k = parts.join('|'); if (!seen.has(k)) { seen.add(k); out.push(parts); } };
+  const span = (a, b, make) => { if (b > a && b - a <= 40) for (let n = a; n <= b; n++) add([make(n)]); };
+  for (let i = 0; i < found.length; i++) {
+    const f = found[i];
+    // "413-415" written with a hyphen is a range of rules, not a UCC section (those start with an article number).
+    const hy = /^(\d{3,4})-(\d{3,4})$/.exec(f.base);
+    if (hy) { span(+hy[1], +hy[2], String); continue; }
+    if (YEAR.test(f.base)) continue;
+    const next = found[i + 1];
+    if (next && RANGE_GAP.test(String(text).slice(f.end, next.at))) {
+      const a = /^(\d+a?-)?(\d+)$/.exec(f.base), b = /^(\d+a?-)?(\d+)$/.exec(next.base);
+      if (a && b && (a[1] || '') === (b[1] || '') && !YEAR.test(next.base)) { span(+a[2], +b[2], (n) => `${a[1] || ''}${n}`); i++; continue; }
+    }
+    add([f.base, ...f.subs]);
+  }
+  return out;
+}
+
+/** How closely a question's rule number fits a card's: 0 when they differ; more for more parts in common, plus one when equal. */
+export function refFit(q, c) {
+  if (q[0] !== c[0]) return 0;
+  const n = Math.min(q.length, c.length);
+  let k = 1;
+  while (k < n && q[k] === c[k]) k++;
+  return k < n ? 0 : 2 * k + (q.length === c.length ? 1 : 0);
+}
+
+const stripTags = (h) => decodeEntities(h.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+// A cite segment that reads as a name: no digits, every word capitalized ("Old Chief", "Peña-Rodriguez", "Roth
+// Steel"). It names a case only if the outline never writes it in lowercase, which leaves out headings such as
+// "Modification" or "Checklist".
+const NAMEISH = /^\p{Lu}[\p{L}'’.-]*(?: (?:v\. )?\p{Lu}[\p{L}'’.-]*){0,3}$/u;
+const nameRe = (x) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(x)}(?![\\p{L}\\p{N}])`, 'u');
+
+/** The page's cards (rules and cases), each with its rule numbers, case names and text, for matching questions. */
+export function narratedCards(html) {
+  const m = DATA.exec(html);
+  if (!m) return [];
+  const D = JSON.parse(m[1]);
+  const cards = D.boxes.filter((b) => b.k === 'r' && b.rid).map((b) => {
+    const card = new RegExp(`<article\\b[^>]*\\sid="${escapeRe(b.id)}"[^>]*>([\\s\\S]*?)</article>`).exec(html);
+    const said = (D.caps || []).filter(([t]) => t >= b.t - 0.1 && t < b.end).map(([, x]) => x).join(' ');
+    const head = `${b.cite || ''} ${b.title || ''}`;
+    // A case card's short name ("Mahmoud"; "Davis · Hammon" for a pair), and any case its cite names.
+    const names = new Set(b.case ? String(b.short || '').split(/\s+·\s+/) : []);
+    for (const seg of String(b.cite || '').replace(/\([^)]*\)/g, ' ').split(/\s+·\s+/)) if (!/\d/.test(seg) && NAMEISH.test(seg.trim())) names.add(seg.trim());
+    return { rid: b.rid, s: b.s, refs: ruleRefs(b.cite || ''), names: [...names].filter((x) => x.length >= 3), text: `${head} ${head} ${card ? stripTags(card[1]) : ''} ${said}` };
+  });
+  const all = cards.map((c) => c.text).join(' ');
+  for (const c of cards) c.names = c.names.filter((x) => !all.includes(x.toLowerCase())).map(nameRe);
+  return cards;
+}
+
+/**
+ * Which of a course's questions go with each card of a narrated page. sets: [{ slug, questions }] in the
+ * play/data shape (q, o, a, e, oe, topic, n). Returns { sets, cards, placed, total }, where cards maps each
+ * card's rid to [[set index, n], ...] and only sets with a placed question are listed.
+ */
+export function practiceFor(html, sets) {
+  const cards = narratedCards(html);
+  const out = { sets: [], cards: {}, placed: 0, total: 0 };
+  if (!cards.length) return out;
+  const match = matcher(cards.map((c) => ({ text: c.text })));
+  const setIndex = new Map();
+  const put = (ci, slug, n) => {
+    if (!setIndex.has(slug)) { setIndex.set(slug, out.sets.length); out.sets.push(slug); }
+    (out.cards[cards[ci].rid] ||= []).push([setIndex.get(slug), String(n)]);
+  };
+  // The best card for one rule number: the most parts in common, then the card with fewer numbers of its own (one
+  // on FRE 412(a) over one comparing 403, 609, 412 and 703), then the exact number, then the more alike in text.
+  const bestFor = (ref, scores) => {
+    let best = -1, key = null;
+    cards.forEach((c, i) => {
+      const fit = Math.max(0, ...c.refs.map((r) => refFit(ref, r)));
+      if (!fit) return;
+      const k = [fit >> 1, -c.refs.length, fit & 1, scores[i]];
+      const j = key ? k.findIndex((x, n) => x !== key[n]) : 0;
+      if (!key || (j >= 0 && k[j] > key[j])) { key = k; best = i; }
+    });
+    return best;
+  };
+  for (const { slug, questions } of sets) {
+    for (const q of questions) {
+      out.total++;
+      const [area, tag] = splitTopic(q.topic);
+      const scores = match.scores([q.q, q.o?.[q.a], q.e, q.oe?.[q.a]].filter(Boolean).join(' '), q.topic || '');
+      const chosen = new Set();
+      const tagText = tag || area;
+      for (const ref of ruleRefs(tagText)) { const i = bestFor(ref, scores); if (i >= 0) chosen.add(i); }
+      cards.forEach((c, i) => { if (c.names.some((re) => re.test(tagText))) chosen.add(i); });
+      if (!chosen.size) {
+        let best = -1, inArea = -1;
+        const refs = tag ? ruleRefs(area) : [];
+        scores.forEach((s, i) => {
+          if (best < 0 || s > scores[best]) best = i;
+          if (refs.some((r) => cards[i].refs.some((x) => refFit(r, x))) && (inArea < 0 || s > scores[inArea])) inArea = i;
+        });
+        // The area's own rules win unless another card is far more alike ("Relevance and Rule 403 — Old Chief: ...").
+        if (inArea >= 0 && scores[best] < 1.5 * scores[inArea]) best = inArea;
+        if (best >= 0 && scores[best] >= MIN_SCORE) chosen.add(best);
+      }
+      if (chosen.size) out.placed++;
+      for (const i of [...chosen].sort((a, b) => a - b)) put(i, slug, q.n);
+    }
+  }
+  return out;
+}
+
+/** Adds the #nr-practice list just before the page's nr-data block (the site's copy only, like #nr-mix). */
+export function injectNarratedPractice(html, practice) {
+  const m = DATA.exec(html);
+  if (!m) return html;
+  const json = JSON.stringify(practice).replace(/</g, '\\u003c');
+  return `${html.slice(0, m.index)}<script type="application/json" id="nr-practice">${json}</script>\n${html.slice(m.index)}`;
 }

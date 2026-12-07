@@ -23,7 +23,8 @@ import { mp3Duration } from './lib/audio.mjs';
 import { refIndex, injectRefs, outlineSections } from './lib/refs.mjs';
 import { readMcq, normalizeMcq, hasMcqBlock, mcqText } from './lib/mcq.mjs';
 import { renderPracticeShell, injectAnswerLog } from './lib/practice-shell.mjs';
-import { narratedInfo, injectNarratedMix } from './lib/narrated.mjs';
+import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice } from './lib/narrated.mjs';
+import { extractQuestions } from './lib/quiz.mjs';
 import { readCards, normalizeCards, hasCardsBlock, cardsText } from './lib/cards.mjs';
 import { renderCardsShell } from './lib/cards-shell.mjs';
 import { hasTopicPicker, inlineTopicPicker } from './lib/topic-picker.mjs';
@@ -447,10 +448,35 @@ const narrated = subjects.flatMap((s) => s.documents).filter((d) => !d.archived 
   .map((d) => ({ d, info: narratedInfo(d.raw.toString('utf8')) })).filter((x) => x.info);
 const narratedFor = (d) => narrated.map(({ d: o, info }) => ({ key: info.key, title: info.title, course: o.subject.title, url: path.posix.relative(path.posix.dirname(P.file(d)), P.file(o)) }));
 const narratedPages = new Set(narrated.map((x) => x.d));
+// Each practice set's questions, read once for the narrated pages here and for play/data/ (scripts/game.mjs).
+const questionCache = new Map();
+const questionsOf = (d) => {
+  if (!questionCache.has(d)) questionCache.set(d, extractQuestions(d.raw.toString('utf8')));
+  return questionCache.get(d);
+};
+// A narrated page's "Practice this" drills its course's questions on one card or one part in Shuffle mode, so its
+// served copy also gets the questions that go with each card (#nr-practice), with Shuffle mode's address from the
+// page and the way back to the page's document page from Shuffle mode.
+function narratedPractice(d) {
+  const sets = d.subject.documents.filter((x) => x.type === 'practice' && x.format.mime === 'text/html' && !x.archived)
+    .map((x) => ({ slug: x.slug, questions: questionsOf(x) })).filter((x) => x.questions.length);
+  const p = practiceFor(d.raw.toString('utf8'), sets);
+  if (!p.sets.length) return null;
+  console.log(`  narrated practice: ${d.id}: ${p.placed} of ${p.total} questions on ${Object.keys(p.cards).length} cards`);
+  return {
+    shuffle: `${path.posix.relative(path.posix.dirname(P.file(d)), 'shuffle')}/`,
+    back: `${path.posix.relative('shuffle', P.doc(d))}/`,
+    course: d.subject.slug, sets: p.sets, cards: p.cards,
+  };
+}
 const withRefs = (d) => {
   if (!refPages.has(d) && !d.practiceShell && !narratedPages.has(d)) return d.raw;
   let html = d.raw.toString('utf8');
-  if (narratedPages.has(d)) html = injectNarratedMix(html, narratedFor(d));
+  if (narratedPages.has(d)) {
+    html = injectNarratedMix(html, narratedFor(d));
+    const practice = narratedPractice(d);
+    if (practice) html = injectNarratedPractice(html, practice);
+  }
   if (d.practiceShell) html = injectAnswerLog(html, { set: d.id, version: logVersion });
   if (refPages.has(d)) html = injectRefs(html, { slug: d.subject.slug, version: refsVersion });
   return Buffer.from(html, 'utf8');
@@ -629,7 +655,7 @@ write('llms-full.txt', docs.map((d) =>
 // builds them for play on this computer. The question data in play/data/ is always built, because
 // Shuffle mode and Your stats read it too.
 const GAMES = process.argv.includes('--games');
-const game = await buildGame({ subjects, P, write, root: ROOT, dist: DIST, withGame: GAMES });
+const game = await buildGame({ subjects, P, write, root: ROOT, dist: DIST, withGame: GAMES, questionsOf });
 // Crypt Survivors: its code and sprite pack (its questions are the game's play/data/).
 const survivorsPack = GAMES && game.total ? buildSurvivors({ root: ROOT, dist: DIST, write }) : null;
 

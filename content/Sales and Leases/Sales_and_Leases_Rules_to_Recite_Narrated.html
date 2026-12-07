@@ -206,7 +206,7 @@ summary:hover { background: var(--hover); }
 html, body.nr { height: 100%; overflow: hidden; }
 .nr [hidden] { display: none !important; }
 body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
-.nr-app { position: fixed; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto; overflow: hidden; overflow: clip; }
+.nr-app { position: fixed; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; overflow: hidden; overflow: clip; }
 
 /* Moving light behind everything; its hue drifts from part to part. */
 .nr-bg { position: absolute; inset: -20%; z-index: 0; pointer-events: none; filter: hue-rotate(calc(var(--hue) * 1deg)) saturate(1.1); transition: filter 2.4s var(--ease); }
@@ -434,7 +434,28 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-note::before { content: ""; position: absolute; left: 13px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: var(--accent); animation: note-pulse 1.1s ease-in-out infinite; }
 .nr-note.swap { animation: cap-in .35s var(--ease); }
 @keyframes note-pulse { 50% { opacity: .25; transform: scale(.7); } }
-.nr-player { grid-row: 4; }
+.nr-player { grid-row: 5; }
+
+/* ---------- Practice: paused on a card, the course's questions on it (or its part) in Shuffle mode ---------- */
+.nr-practice { grid-row: 4; position: relative; z-index: 5; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 2px 16px 10px; }
+.nr-practice.swap { animation: cap-in .35s var(--ease); }
+.nr-pq-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 8px 18px 8px 14px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); box-shadow: var(--shadow); font: 650 14.5px/1.2 var(--sans); text-decoration: none; }
+.nr-pq-btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.nr-pq-btn svg, .nr-toc-pq svg { flex: none; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.nr-pq-n { font-weight: 500; opacity: .8; }
+.nr-pq-n::before { content: "· "; }
+.nr-pq-main { background: var(--accent); border-color: var(--accent); color: #fff; }
+.nr-pq-main:hover { color: #fff; filter: brightness(1.08); }
+:root[data-theme="dark"] .nr-pq-main, :root[data-theme="dark"] .nr-pq-main:hover { color: #0f151b; }
+.nr-pq-btn:focus-visible, .nr-toc-pq:focus-visible, .nr-toc-q:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* In Contents: a part's link under its title, and each card's question count at the end of its row. */
+.nr-toc-pq { display: inline-flex; align-items: center; gap: 6px; margin: 1px 0 5px 41px; padding: 3px 12px 3px 9px; border-radius: 999px; background: var(--accent-bg); color: var(--accent-ink); font: 650 12.5px/1.4 var(--sans); text-decoration: none; }
+.nr-toc-pq svg { width: 15px; height: 15px; }
+.nr-toc-pq:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+.nr-toc li.has-q { display: flex; align-items: center; gap: 2px; }
+.nr-toc li.has-q > button { flex: 1 1 auto; min-width: 0; }
+.nr-toc-q { flex: none; margin-right: 2px; padding: 1px 8px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--muted); font: 650 11px/1.6 var(--sans); text-decoration: none; white-space: nowrap; }
+.nr-toc-q:hover { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-ink); }
 
 /* ---------- Player ---------- */
 .nr-player { position: relative; z-index: 5; padding: 8px 18px calc(10px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 80%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); }
@@ -553,7 +574,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-start-err { margin: 14px 0 0; color: var(--el-1); font-weight: 600; }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .nr-where-num:not(:empty), :root:not([data-theme="light"]) .nr-trail .cur button, :root:not([data-theme="light"]) .nr-play, :root:not([data-theme="light"]) .nr-btn-main, :root:not([data-theme="light"]) .nr-btn-main:hover { color: #0f151b; }
+  :root:not([data-theme="light"]) .nr-where-num:not(:empty), :root:not([data-theme="light"]) .nr-trail .cur button, :root:not([data-theme="light"]) .nr-play, :root:not([data-theme="light"]) .nr-btn-main, :root:not([data-theme="light"]) .nr-btn-main:hover, :root:not([data-theme="light"]) .nr-pq-main, :root:not([data-theme="light"]) .nr-pq-main:hover { color: #0f151b; }
   :root:not([data-theme="light"]) .nr-bg i { opacity: .38; }
 }
 
@@ -584,6 +605,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   .nr-ticks i::after { display: none; }
   .nr-cap { font-size: 14px; }
   .nr-note { top: calc(env(safe-area-inset-top) + 92px); }
+  .nr-practice { gap: 6px; padding: 0 10px 8px; }
+  .nr-pq-btn { min-height: 40px; padding: 7px 14px 7px 11px; font-size: 13.5px; }
 }
 @media (max-height: 560px) { .nr-top { display: none; } .nr-note { top: calc(env(safe-area-inset-top) + 12px); } }
 @media (prefers-reduced-motion: reduce) {
@@ -610,6 +633,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <div class="nr-fx" id="nr-fx" aria-hidden="true"></div>
 <p class="nr-cap" id="nr-cap" hidden></p>
 <p class="nr-note" id="nr-note" role="status" hidden></p>
+<nav class="nr-practice" id="nr-practice-bar" aria-label="Practice questions" hidden></nav>
 <footer class="nr-player" id="nr-player">
 <div class="nr-scrub" id="nr-scrub" role="slider" tabindex="0" aria-label="Position in the narration" aria-valuemin="0" aria-valuemax="5683" aria-valuenow="0" aria-valuetext="0:00">
 <canvas class="nr-wave" aria-hidden="true"></canvas><div class="nr-played" aria-hidden="true"><canvas class="nr-wave nr-wave-on"></canvas></div>
@@ -1422,17 +1446,21 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   const listed = (() => { try { return JSON.parse($('#nr-mix').textContent).outlines || []; } catch { return []; } })();
   const outlines = listed.some((o) => o.key === SELF.key) ? listed : [{ key: SELF.key, title: SELF.title, course: '', url: '' }, ...listed];
   const info = (key) => outlines.find((o) => o.key === key);
-  function makeSource(key, D, base, cards, toc) {
+  // The site's copy also carries #nr-practice: the course's practice questions that go with each card (see "Practice").
+  const readPractice = (n) => {
+    try { const p = n && JSON.parse(n.textContent); return p && typeof p.shuffle === 'string' && Array.isArray(p.sets) && p.cards && typeof p.cards === 'object' ? p : null; } catch { return null; }
+  };
+  function makeSource(key, D, base, cards, toc, practice) {
     const starts = D.boxes.map((b) => b.t);
     return {
-      key, D, cards, toc, starts,
+      key, D, cards, toc, starts, base, practice,
       url: (p) => new URL(D.parts[p].src, base).href,
       boxAt(T) { let lo = 0, hi = starts.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (starts[m] <= T + LEAD) lo = m; else hi = m - 1; } return lo; },
       rules: D.boxes.filter((b) => b.k === 'r'),
     };
   }
   const SRC = new Map();
-  const self = makeSource(SELF.key, SELF, location.href, $('#nr-src'), $('.nr-toc').cloneNode(true));
+  const self = makeSource(SELF.key, SELF, location.href, $('#nr-src'), $('.nr-toc').cloneNode(true), readPractice($('#nr-practice')));
   SRC.set(SELF.key, self);
   const loading = new Map();
   function loadSource(key) {
@@ -1444,7 +1472,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const job = fetch(base).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); }).then((text) => {
       const doc = new DOMParser().parseFromString(text, 'text/html');
       const D = JSON.parse(doc.getElementById('nr-data').textContent);
-      const s = makeSource(key, D, base, doc.getElementById('nr-src'), doc.querySelector('.nr-toc'));
+      const s = makeSource(key, D, base, doc.getElementById('nr-src'), doc.querySelector('.nr-toc'), readPractice(doc.getElementById('nr-practice')));
       SRC.set(key, s);
       return s;
     });
@@ -1648,6 +1676,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     b.setAttribute('aria-label', on ? 'Pause' : 'Play'); b.title = on ? 'Pause (Space)' : 'Play (Space)';
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = on ? 'playing' : 'paused';
     if (on) frames();
+    updatePractice();
   }
   function play() {
     wantPlay = true;
@@ -1711,6 +1740,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     if (mode !== 'instant') next.classList.add('in', `in-${mode === 'jump' ? (b.k === 'r' ? 'rise' : 'zoom') : ENTER[pb]}`);
     if (b.k === 's') card.classList.add(`tfx-${TITLE[x.title]}`);
     setWhere(pb);
+    updatePractice();
   }
   function showFinale() {
     const card = $('#nb-end').cloneNode(true);
@@ -1727,6 +1757,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     if (slide) { const old = slide; old.classList.add('out', 'out-dissolve'); setTimeout(() => old.remove(), 800); }
     slide = next; cur = prog.boxes.length; targets = [];
     capEl.hidden = true; capI = -1;
+    updatePractice();
     stage.append(next);
     $('[data-again]', card).addEventListener('click', () => { seek(0); play(); });
     const r = card.getBoundingClientRect();
@@ -2023,6 +2054,87 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   new ResizeObserver(() => drawWave()).observe(scrub);
   new MutationObserver(() => drawWave()).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
+  // ---------- Practice: the course's questions on a card or a part, in the site's Shuffle mode ----------
+  // #nr-practice ({ shuffle, back, course, sets, cards: { rid: [[set index, n], ...] } }) says which questions go with
+  // each card. A link names them for Shuffle mode, with the way back here; it opens in the whole window, since the
+  // site shows this page in a frame. A downloaded copy has no list, so it offers no practice.
+  const PRACTICE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 11 3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>';
+  const qs = (n) => `${n} ${n === 1 ? 'question' : 'questions'}`;
+  const unitOf = (s, b) => (b.case ? 'case' : s.D.unit[0]);
+  const partRules = (s, si) => s.D.boxes.filter((b) => b.k === 'r' && b.s === si);
+  const ruleLabel = (b) => (b.cite && !b.case ? `${b.cite}: ${b.title}` : b.title);
+  function practiceLink(s, rules, label) {
+    const P = s.practice;
+    if (!P) return null;
+    const by = new Map();
+    let n = 0;
+    for (const b of rules) {
+      for (const [i, q] of P.cards[ruleId(b)] || []) {
+        const set = P.sets[i];
+        if (!set) continue;
+        if (!by.has(set)) by.set(set, new Set());
+        const seen = by.get(set);
+        if (!seen.has(q)) { seen.add(q); n++; }
+      }
+    }
+    if (!n) return null;
+    const back = (self.practice || P).back;
+    const list = [...by].map(([set, ns]) => `${encodeURIComponent(set)}:${[...ns].map(encodeURIComponent).join(',')}`).join(';');
+    const u = new URL(P.shuffle, s.base);
+    u.search = `course=${encodeURIComponent(P.course)}&q=${list}&label=${encodeURIComponent(label)}${back ? `&back=${encodeURIComponent(back)}` : ''}`;
+    return { href: u.href, n };
+  }
+  function practiceA(link, cls, text, sub, aria) {
+    const a = el('a', cls);
+    a.href = link.href; a.target = '_top';
+    if (aria) a.setAttribute('aria-label', aria);
+    a.addEventListener('click', save);
+    if (cls !== 'nr-toc-q') a.innerHTML = PRACTICE_ICON;
+    a.append(el('span', 'nr-pq-t', text));
+    if (sub) a.append(el('span', 'nr-pq-n', sub));
+    return a;
+  }
+  // Paused on a card: practice it, or the whole part it's in. On a part's title card: practice the part.
+  const bar = $('#nr-practice-bar');
+  let barKey = '';
+  function updatePractice() {
+    if (!bar) return;
+    const live = prog && !finished && cur >= 0 && cur < prog.boxes.length && !app.classList.contains('is-playing') && $('#nr-start').classList.contains('gone');
+    const x = live ? prog.boxes[cur] : null;
+    const b = x && x.src.D.boxes[x.i];
+    if (!b || b.s == null) { bar.hidden = true; barKey = ''; return; }
+    const key = `${x.src.key}#${x.i}`;
+    if (key !== barKey) {
+      barKey = key;
+      bar.replaceChildren();
+      const s = x.src, subj = s.D.subjects[b.s];
+      const one = b.k === 'r' ? practiceLink(s, [b], ruleLabel(b)) : null;
+      const part = practiceLink(s, partRules(s, b.s), `Part ${subj.num}: ${subj.title}`);
+      if (one) bar.append(practiceA(one, 'nr-pq-btn nr-pq-main', `Practice this ${unitOf(s, b)}`, qs(one.n)));
+      if (part && (!one || part.n > one.n)) bar.append(practiceA(part, `nr-pq-btn${one ? '' : ' nr-pq-main'}`, one ? `All of Part ${subj.num}` : `Practice Part ${subj.num}`, qs(part.n), `Practice Part ${subj.num}, ${subj.title}: ${qs(part.n)}`));
+    }
+    const show = bar.childElementCount > 0;
+    if (show && bar.hidden) { bar.hidden = false; bar.classList.remove('swap'); void bar.offsetWidth; bar.classList.add('swap'); }
+    else if (!show) bar.hidden = true;
+  }
+  // Contents: a part's practice link under its title, and each card's question count beside it.
+  function practiceContents(s, node, si) {
+    if (!s.practice) return;
+    const subj = s.D.subjects[si];
+    const part = practiceLink(s, partRules(s, si), `Part ${subj.num}: ${subj.title}`);
+    if (!part) return;
+    $(':scope > button[data-box]', node).after(practiceA(part, 'nr-toc-pq', `Practice Part ${subj.num}`, qs(part.n), `Practice Part ${subj.num}, ${subj.title}: ${qs(part.n)}`));
+    for (const r of $$('ol > li', node)) {
+      const bt = $('button[data-box]', r), b = bt && s.D.boxes[+bt.dataset.box];
+      const one = b && practiceLink(s, [b], ruleLabel(b));
+      if (!one) continue;
+      r.classList.add('has-q');
+      const a = practiceA(one, 'nr-toc-q', `${one.n} ${one.n === 1 ? 'Q' : 'Qs'}`, '', `Practice ${ruleLabel(b)}: ${qs(one.n)}`);
+      a.title = `Practice: ${qs(one.n)}`;
+      r.append(a);
+    }
+  }
+
   // ---------- Switching programs ----------
   function setProgram(p) {
     prog = p; cur = -1; whereKey = ''; lastPct = -1; prefetched = '';
@@ -2064,6 +2176,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
         if (pb == null) pb = prog.boxes.findIndex((y) => y.src === s && s.D.boxes[y.i].s === subj);
         if (pb < 0) continue;
         sb.dataset.pb = pb; time(sb, pb);
+        practiceContents(s, node, subj);
         toc.append(node);
       }
     }
@@ -2336,7 +2449,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   // ---------- Start ----------
   // The main button picks up what was playing last: this outline's narration, or My audio when there are picks.
   function where(p, V) {
-    const n = p.boxes.findIndex((y, k) => k + 1 === p.boxes.length || p.boxes[k + 1].V > V);
+    // The card that was up: with the same lead as the stage, so a spot saved at a card's very start names that card.
+    const n = p.boxes.findIndex((y, k) => k + 1 === p.boxes.length || p.boxes[k + 1].V > V + LEAD);
     const x = p.boxes[Math.max(0, n)], b = x.src.D.boxes[x.i];
     return b.k === 'r' ? (b.short || b.cite || b.title) : b.s != null ? `Part ${x.src.D.subjects[b.s].num}` : 'the start';
   }

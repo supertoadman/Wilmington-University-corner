@@ -105,9 +105,10 @@ function copyPack(root, dist) {
 
 /**
  * The question data (play/data/, which Shuffle mode and Your stats also read) always; the game's
- * code and art only `withGame` (a local build with --games: the games stay off the published site).
+ * code and art only `withGame` (a local build with --games: the games stay off the published site). questionsOf(d)
+ * reads a practice set's questions (the build passes one that reads each set once).
  */
-export async function buildGame({ subjects, P, write, root, dist, withGame = true }) {
+export async function buildGame({ subjects, P, write, root, dist, withGame = true, questionsOf = (d) => extractQuestions(d.raw.toString('utf8')) }) {
   const courses = [];
   let total = 0;
   for (const s of subjects) {
@@ -117,7 +118,7 @@ export async function buildGame({ subjects, P, write, root, dist, withGame = tru
     const sets = [];
     for (const d of s.documents) {
       if (d.type !== 'practice' || d.format.mime !== 'text/html') continue;
-      const questions = extractQuestions(d.raw.toString('utf8'));
+      const questions = questionsOf(d);
       if (!questions.length) continue;
       for (const q of questions) {
         const section = match([q.q, q.o[q.a], q.e, q.oe?.[q.a]].filter(Boolean).join(' '), q.topic || '');

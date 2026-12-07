@@ -4,6 +4,8 @@
 // Every answer goes into the answer log behind Your stats (answer-log.js). A drill link from that
 // page, ?course=<slug>[&area=<area>][&missed=1], opens straight on that course's questions in one
 // topic area and/or the ones whose latest answer was wrong, without touching the saved set picks.
+// A narrated outline's "Practice this" link names its questions instead:
+// ?course=<slug>&q=<set slug>:<n>,<n>;<set slug>:<n>&label=<what they're on>&back=<the page, relative>.
 // The Topics button (topic-picker.js), before shuffling or above the stack, switches topics off and on.
 
 import { record, loadLog, missedKeys, splitTopic, areaKey } from './answer-log.js';
@@ -127,7 +129,25 @@ if (host) {
   let stack = [];  // the questions on screen, in order
   let st = { picked: {}, out: {}, pre: new Set(), onlyMissed: false };
   const params = new URLSearchParams(location.search);
-  let drill = params.get('course') ? { course: params.get('course'), area: params.get('area') || '', missed: params.get('missed') === '1' } : null;
+  // The questions a drill link names (q=<set>:<n>,<n>;<set>:<n>), as set slug -> question numbers; and the page it
+  // came from, only when that's on this site.
+  const named = (text) => {
+    if (!text) return null;
+    const m = new Map();
+    for (const part of text.split(';')) {
+      const [set, list] = part.split(':');
+      if (set && list) m.set(set, new Set(list.split(',').filter(Boolean)));
+    }
+    return m.size ? m : null;
+  };
+  const backTo = (text) => {
+    if (!text || /^[a-z][\w+.-]*:|^\/\//i.test(text)) return null;
+    try { const u = new URL(text, location.href); return u.origin === location.origin ? u.href : null; } catch { return null; }
+  };
+  let drill = params.get('course') ? {
+    course: params.get('course'), area: params.get('area') || '', missed: params.get('missed') === '1',
+    q: named(params.get('q')), label: (params.get('label') || '').slice(0, 160), back: backTo(params.get('back')),
+  } : null;
 
   async function load(keys) {
     index = index || await getJson('index.json');
@@ -347,14 +367,27 @@ if (host) {
   // Drills from Your stats
   // ---------------------------------------------------------------------------
   const banner = $('[data-shuffle-drill]');
+  const bannerLink = banner.querySelector('a');
+  const statsLink = { href: bannerLink.getAttribute('href'), text: bannerLink.textContent };
+  // Back to a narrated outline: the page it came from, as it was left (paused on the same card) when that's the
+  // page before this one, else a fresh visit.
+  bannerLink.addEventListener('click', (e) => {
+    if (!drill?.back || history.length < 2 || !document.referrer) return;
+    try { if (new URL(document.referrer).origin !== location.origin) return; } catch { return; }
+    e.preventDefault();
+    history.back();
+  });
   function endDrill() {
     if (!drill) return;
     drill = null;
     banner.hidden = true;
+    bannerLink.setAttribute('href', statsLink.href);
+    bannerLink.textContent = statsLink.text;
     history.replaceState(null, '', location.pathname);
   }
   async function startDrill() {
-    const keys = boxes.filter((b) => b.dataset.course === drill.course && (drill.missed || !('archived' in b.dataset))).map((b) => b.value);
+    const keys = boxes.filter((b) => b.dataset.course === drill.course
+      && (drill.q ? drill.q.has(b.value.split('/')[1]) : drill.missed || !('archived' in b.dataset))).map((b) => b.value);
     if (!keys.length) { drill = null; return; }
     const title = setup.querySelector(`[data-course-all="${CSS.escape(drill.course)}"]`)?.closest('fieldset')?.querySelector('.shuffle-course-name')?.textContent || drill.course;
     $('[data-shuffle-picked]').textContent = 'Loading your drill…';
@@ -363,6 +396,7 @@ if (host) {
       const missed = drill.missed ? missedKeys(loadLog(), { course: drill.course, area: drill.area || null }) : null;
       const want = drill.area ? areaKey(drill.area) : null;
       pool = all.filter((q) => (want == null || areaKey(splitTopic(q.topic)[0]) === want)
+        && (!drill.q || drill.q.get(q.set.slug)?.has(String(q.n)))
         && (!missed || missed.has(`${q.course.slug}/${q.set.slug}#${q.n}`)));
     } catch {
       $('[data-shuffle-picked]').textContent = "Couldn't load that drill. Check your connection and try again.";
@@ -375,8 +409,9 @@ if (host) {
       $('[data-shuffle-picked]').textContent = 'Nothing left to drill there: no questions match. Pick sets below instead.';
       return;
     }
-    const what = [title, drill.area].filter(Boolean).join(' · ');
-    banner.querySelector('[data-drill-text]').textContent = `Drill: ${what} · ${pool.length} ${pool.length === 1 ? 'question' : 'questions'}${drill.missed ? ' you missed last time' : ''}`;
+    const what = [title, drill.label || drill.area].filter(Boolean).join(' · ');
+    banner.querySelector('[data-drill-text]').textContent = `${drill.q ? 'Practice' : 'Drill'}: ${what} · ${pool.length} ${pool.length === 1 ? 'question' : 'questions'}${drill.missed ? ' you missed last time' : ''}`;
+    if (drill.back) { bannerLink.href = drill.back; bannerLink.textContent = 'Back to the narration'; }
     banner.hidden = false;
     setup.hidden = true;
     run.hidden = false;

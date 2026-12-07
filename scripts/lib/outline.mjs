@@ -81,7 +81,10 @@ export async function pdfSections(buffer) {
   return out;
 }
 
-/** Index sections for matching; returns match(text, boost) => section index or -1. */
+/**
+ * Index sections for matching; returns match(text, boost) => section index or -1. Its match.scores(text, boost)
+ * gives every section's score instead (the best section is the highest one at or above 0.04).
+ */
 export function matcher(sections) {
   const docs = sections.map((s) => {
     const tf = new Map();
@@ -97,20 +100,24 @@ export function matcher(sections) {
     for (const [t, n] of tf) { const w = (1 + Math.log(n)) * idf(t); v.set(t, w); norm += w * w; }
     return { v, norm: Math.sqrt(norm) || 1 };
   });
-  return (text, boost = '') => {
+  const scores = (text, boost = '') => {
     const q = new Map();
     for (const t of terms(text)) q.set(t, (q.get(t) || 0) + 1);
     for (const t of terms(boost)) q.set(t, (q.get(t) || 0) + 3);
     // Terms no section has can't score, and each term's idf is the same for every section.
     const qs = [...q].filter(([t]) => df.has(t)).map(([t, n]) => [t, n, idf(t)]);
-    let best = -1;
-    let bestScore = 0.04;
-    vecs.forEach(({ v, norm }, i) => {
+    return vecs.map(({ v, norm }) => {
       let dot = 0;
       for (const [t, n, w] of qs) if (v.has(t)) dot += v.get(t) * n * w;
-      const score = dot / norm;
-      if (score > bestScore) { bestScore = score; best = i; }
+      return dot / norm;
     });
+  };
+  const match = (text, boost = '') => {
+    let best = -1;
+    let bestScore = 0.04;
+    scores(text, boost).forEach((score, i) => { if (score > bestScore) { bestScore = score; best = i; } });
     return best;
   };
+  match.scores = scores;
+  return match;
 }
