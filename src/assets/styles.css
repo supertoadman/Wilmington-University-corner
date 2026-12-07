@@ -1419,6 +1419,13 @@ main > .section:last-child { padding-bottom: 24px; }
 .shuffle-drill .icon { width: 18px; height: 18px; color: var(--gold-ink); }
 .shuffle-drill span { margin-right: auto; }
 .shuffle-drill a { color: var(--link); font-weight: 500; font-size: 14px; }
+/* Shuffle mode inside a narrated outline's practice popup (?embed=1, marked in head()): only the questions, since the
+   popup has its own title and its own way back. */
+html.is-embed .site-header, html.is-embed .site-footer, html.is-embed .tabbar, html.is-embed .skip-link, html.is-embed .page-head,
+html.is-embed [data-shuffle-drill], html.is-embed [data-shuffle-change], html.is-embed [data-shuffle-stats] { display: none !important; }
+html.is-embed body { padding-bottom: env(safe-area-inset-bottom); }
+html.is-embed .shuffle { padding-top: 10px; }
+html.is-embed .shuffle-bar { top: 0; }
 
 /* ---------- Topic picker (src/assets/topic-picker.js; the same rules in styles.css and src/practice/shell.css) ---------- */
 .tp-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 6px 0 12px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--surface); color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }

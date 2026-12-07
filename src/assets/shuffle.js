@@ -6,6 +6,8 @@
 // topic area and/or the ones whose latest answer was wrong, without touching the saved set picks.
 // A narrated outline's "Practice this" link names its questions instead:
 // ?course=<slug>&q=<set slug>:<n>,<n>;<set slug>:<n>&label=<what they're on>&back=<the page, relative>.
+// The narrated page shows it in a popup with &embed=1: just the questions (the page's head marks it is-embed and
+// styles.css hides the rest), links that would leave open in a new tab, and Escape asks the popup to close.
 // The Topics button (topic-picker.js), before shuffling or above the stack, switches topics off and on.
 
 import { record, loadLog, missedKeys, splitTopic, areaKey } from './answer-log.js';
@@ -13,6 +15,14 @@ import { pickTopics, showTopics } from './topic-picker.js';
 
 const host = document.querySelector('[data-shuffle]');
 if (host) {
+  const EMBED = document.documentElement.classList.contains('is-embed');
+  if (EMBED && window.parent !== window) {
+    document.addEventListener('keydown', (e) => {
+      // Not while a popup of its own is open (the Look up panel, a sheet, the Topics list).
+      if (e.key !== 'Escape' || e.defaultPrevented || document.documentElement.classList.contains('rx-open') || document.querySelector('dialog[open], .sheet:not([hidden])')) return;
+      window.parent.postMessage({ type: 'narrated:practice-close' }, location.origin);
+    });
+  }
   const ROOT = document.documentElement.dataset.root || './';
   const DATA = new URL(`${ROOT}play/data/`, location.href);
   const KEY = 'shuffle-mode';
@@ -286,6 +296,7 @@ if (host) {
       const src = el('a', '', `Open ${q.set.title}`);
       src.href = ROOT + q.set.url;
       links.append(src);
+      if (EMBED) for (const a of links.children) a.target = '_blank';
       why.append(links);
       li.append(why);
     }

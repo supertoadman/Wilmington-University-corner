@@ -117,7 +117,7 @@ function head(ctx, { root, title, description, canonical = '', extraHead = '', j
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
 <link rel="stylesheet" href="${root}assets/styles.css?v=${CSS_VERSION}">
-<script>(function(){var d=document.documentElement;d.dataset.theme='light';try{var t=localStorage.getItem('theme'),a=localStorage.getItem('ambience')||'off',s=localStorage.getItem('scene');if(t)d.dataset.theme=t;if(a!=='off')d.dataset.ambience=a;if(s)d.dataset.scene=s;}catch(e){}})();</script>
+<script>(function(){var d=document.documentElement,m=/[?&]embed=1(?:&|$)/.test(location.search);d.dataset.theme='light';if(m)d.classList.add('is-embed');try{var t=localStorage.getItem('theme'),a=localStorage.getItem('ambience')||'off',s=localStorage.getItem('scene');if(t)d.dataset.theme=t;if(a!=='off'&&!m)d.dataset.ambience=a;if(s)d.dataset.scene=s;}catch(e){}})();</script>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 ${extraHead}`;
 }
@@ -1199,7 +1199,7 @@ export function shuffle(ctx) {
         <button class="btn btn-ghost" type="button" data-shuffle-missed>Retry missed</button>
         <button class="btn btn-ghost" type="button" data-shuffle-again>${icon('shuffle')} Reshuffle</button>
         <button class="btn btn-ghost" type="button" data-shuffle-change>Change sets</button>
-        <a class="btn btn-ghost" href="${root}stats/">${icon('chart-column')} Your stats</a>
+        <a class="btn btn-ghost" href="${root}stats/" data-shuffle-stats>${icon('chart-column')} Your stats</a>
       </div>
       <div class="shuffle-meter"><i data-shuffle-meter></i></div>
     </div>

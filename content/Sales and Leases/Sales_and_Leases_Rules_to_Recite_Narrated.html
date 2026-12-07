@@ -456,6 +456,23 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-toc li.has-q > button { flex: 1 1 auto; min-width: 0; }
 .nr-toc-q { flex: none; margin-right: 2px; padding: 1px 8px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--muted); font: 650 11px/1.6 var(--sans); text-decoration: none; white-space: nowrap; }
 .nr-toc-q:hover { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-ink); }
+/* The practice popup: the questions over the whole page, with a way back to the narration. */
+.nr-quiz { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; background: var(--bg); }
+.nr-quiz.in { animation: quiz-in .32s var(--ease); }
+@keyframes quiz-in { from { opacity: 0; transform: translateY(28px); } }
+.nr-quiz-head { flex: none; display: flex; align-items: center; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 14px 8px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.nr-quiz-close { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 6px 14px 6px 8px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text); font: 650 14px/1.2 var(--sans); white-space: nowrap; cursor: pointer; }
+.nr-quiz-close:hover { border-color: var(--accent); color: var(--accent-ink); }
+.nr-quiz-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.nr-quiz-close svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.nr-quiz-title { min-width: 0; margin: 0; display: flex; flex-direction: column; }
+.nr-quiz-title small { font: 700 10.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); }
+.nr-quiz-title strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 15px/1.3 var(--serif); }
+.nr-quiz-frame { position: relative; flex: 1; min-height: 0; }
+.nr-quiz-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity .25s; }
+.nr-quiz-frame.ready iframe { opacity: 1; }
+.nr-quiz-wait { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; font: 600 14px var(--sans); color: var(--muted); }
+.nr-quiz-frame.ready .nr-quiz-wait { visibility: hidden; }
 
 /* ---------- Player ---------- */
 .nr-player { position: relative; z-index: 5; padding: 8px 18px calc(10px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 80%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); }
@@ -607,6 +624,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   .nr-note { top: calc(env(safe-area-inset-top) + 92px); }
   .nr-practice { gap: 6px; padding: 0 10px 8px; }
   .nr-pq-btn { min-height: 40px; padding: 7px 14px 7px 11px; font-size: 13.5px; }
+  .nr-quiz-head { gap: 10px; padding-left: 10px; padding-right: 10px; }
+  .nr-quiz-close { padding-right: 12px; font-size: 13.5px; }
 }
 @media (max-height: 560px) { .nr-top { display: none; } .nr-note { top: calc(env(safe-area-inset-top) + 12px); } }
 @media (prefers-reduced-motion: reduce) {
@@ -634,6 +653,10 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <p class="nr-cap" id="nr-cap" hidden></p>
 <p class="nr-note" id="nr-note" role="status" hidden></p>
 <nav class="nr-practice" id="nr-practice-bar" aria-label="Practice questions" hidden></nav>
+<div class="nr-quiz" id="nr-quiz" role="dialog" aria-modal="true" aria-labelledby="nr-quiz-t" hidden>
+<div class="nr-quiz-head"><button type="button" class="nr-quiz-close" data-act="quiz-close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span>Back to the narration</span></button><p class="nr-quiz-title"><small>Practice</small><strong id="nr-quiz-t"></strong></p></div>
+<div class="nr-quiz-frame"><p class="nr-quiz-wait">Loading the questions…</p></div>
+</div>
 <footer class="nr-player" id="nr-player">
 <div class="nr-scrub" id="nr-scrub" role="slider" tabindex="0" aria-label="Position in the narration" aria-valuemin="0" aria-valuemax="5683" aria-valuenow="0" aria-valuetext="0:00">
 <canvas class="nr-wave" aria-hidden="true"></canvas><div class="nr-played" aria-hidden="true"><canvas class="nr-wave nr-wave-on"></canvas></div>
@@ -2056,8 +2079,10 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 
   // ---------- Practice: the course's questions on a card or a part, in the site's Shuffle mode ----------
   // #nr-practice ({ shuffle, back, course, sets, cards: { rid: [[set index, n], ...] } }) says which questions go with
-  // each card. A link names them for Shuffle mode, with the way back here; it opens in the whole window, since the
-  // site shows this page in a frame. A downloaded copy has no list, so it offers no practice.
+  // each card. A link names them for Shuffle mode; a tap opens them in a popup over the narration (Shuffle mode's
+  // embedded view, with its Look up for the outline and the rules), which closes back to the same spot. Opened in a
+  // new tab, the link is the plain Shuffle mode page with a way back here. A downloaded copy has no list, so it
+  // offers no practice.
   const PRACTICE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 11 3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>';
   const qs = (n) => `${n} ${n === 1 ? 'question' : 'questions'}`;
   const unitOf = (s, b) => (b.case ? 'case' : s.D.unit[0]);
@@ -2082,13 +2107,17 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const list = [...by].map(([set, ns]) => `${encodeURIComponent(set)}:${[...ns].map(encodeURIComponent).join(',')}`).join(';');
     const u = new URL(P.shuffle, s.base);
     u.search = `course=${encodeURIComponent(P.course)}&q=${list}&label=${encodeURIComponent(label)}${back ? `&back=${encodeURIComponent(back)}` : ''}`;
-    return { href: u.href, n };
+    return { href: u.href, n, label };
   }
   function practiceA(link, cls, text, sub, aria) {
     const a = el('a', cls);
     a.href = link.href; a.target = '_top';
     if (aria) a.setAttribute('aria-label', aria);
-    a.addEventListener('click', save);
+    a.addEventListener('click', (e) => {
+      if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // a new tab or window: the plain page
+      e.preventDefault();
+      openPractice(link);
+    });
     if (cls !== 'nr-toc-q') a.innerHTML = PRACTICE_ICON;
     a.append(el('span', 'nr-pq-t', text));
     if (sub) a.append(el('span', 'nr-pq-n', sub));
@@ -2117,6 +2146,57 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     if (show && bar.hidden) { bar.hidden = false; bar.classList.remove('swap'); void bar.offsetWidth; bar.classList.add('swap'); }
     else if (!show) bar.hidden = true;
   }
+  // The popup. It keeps the last set of questions loaded, so closing it by mistake and opening the same practice
+  // again picks up where it was. On a phone, Back closes it too (it adds a history entry while it's open).
+  const quiz = $('#nr-quiz'), quizFrame = $('.nr-quiz-frame', quiz);
+  let quizFocus = null, quizEntry = false;
+  function quizTheme() {
+    const f = $('iframe', quizFrame);
+    try {
+      const d = f && f.contentDocument && f.contentDocument.documentElement;
+      if (d) d.dataset.theme = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch { /* not loaded yet */ }
+  }
+  new MutationObserver(quizTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  function openPractice(link) {
+    if (!quiz) { window.top.location.href = link.href; return; }
+    if (wantPlay || !au.paused) pause();
+    setDrawer(false); closeBuild();
+    const src = `${link.href}&embed=1`;
+    let f = $('iframe', quizFrame);
+    if (!f || f.dataset.src !== src) {
+      if (f) f.remove();
+      quizFrame.classList.remove('ready');
+      f = document.createElement('iframe');
+      f.title = `Practice questions: ${link.label}`;
+      f.dataset.src = src;
+      f.addEventListener('load', () => { quizTheme(); quizFrame.classList.add('ready'); });
+      f.src = src; // set before it's in the page, so loading it adds no history entry
+      quizFrame.append(f);
+    }
+    $('#nr-quiz-t').textContent = `${link.label} · ${qs(link.n)}`;
+    quizFocus = document.activeElement;
+    quiz.hidden = false;
+    quiz.classList.remove('in'); void quiz.offsetWidth; quiz.classList.add('in');
+    $('[data-act="quiz-close"]', quiz).focus({ preventScroll: true });
+    if (!quizEntry) { try { history.pushState({ nrPractice: 1 }, ''); quizEntry = true; } catch { /* sandboxed */ } }
+  }
+  function closePractice(fromHistory = false) {
+    if (!quiz || quiz.hidden) return;
+    if (!fromHistory && quizEntry && history.state && history.state.nrPractice) {
+      history.back(); // popstate closes it, or this does if that never comes
+      setTimeout(() => { if (!quiz.hidden) closePractice(true); }, 500);
+      return;
+    }
+    quizEntry = false;
+    quiz.hidden = true;
+    if (quizFocus && quizFocus.isConnected) quizFocus.focus({ preventScroll: true });
+    updatePractice();
+  }
+  addEventListener('popstate', () => closePractice(true));
+  // Escape inside the questions asks to close (Shuffle mode's embedded view posts this).
+  addEventListener('message', (e) => { if (e.origin === location.origin && e.data && e.data.type === 'narrated:practice-close') closePractice(); });
+
   // Contents: a part's practice link under its title, and each card's question count beside it.
   function practiceContents(s, node, si) {
     if (!s.practice) return;
@@ -2419,7 +2499,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     back: () => seek(vnow() - 10), fwd: () => seek(vnow() + 10), prev: prevRule, next: nextRule,
     speed: () => setSpeed(SPEEDS[(SPEEDS.indexOf(speed) + 1) % SPEEDS.length]),
     loop: () => setLoop(!loop),
-    cc: () => setCC(!ccOn), toc: () => setDrawer(drawer.hidden), 'toc-close': () => setDrawer(false),
+    cc: () => setCC(!ccOn), toc: () => setDrawer(drawer.hidden), 'toc-close': () => setDrawer(false), 'quiz-close': () => closePractice(),
     build: () => setBuild(build$.hidden), 'build-close': () => setBuild(false),
   };
   document.addEventListener('click', (e) => {
@@ -2429,6 +2509,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   document.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const k = e.key.toLowerCase();
+    if (quiz && !quiz.hidden) { if (k === 'escape') { e.preventDefault(); closePractice(); } return; } // the popup is up: no player keys
     if (k === 'escape' && !build$.hidden) { setBuild(false); return; }
     if (e.target.closest('input, textarea, #nr-build')) return;
     if (k === 'b') { e.preventDefault(); acts.build(); return; }

@@ -93,7 +93,8 @@ if ($('.viewer-app')) {
   }
 }
 
-const amb = $('[data-amb]');
+// A page shown inside another (?embed=1, such as Shuffle mode in a narrated outline's practice popup) draws no scenery.
+const amb = document.documentElement.classList.contains('is-embed') ? null : $('[data-amb]');
 if (amb) {
   const trigger = $('.amb-trigger', amb);
   const menu = $('.amb-menu', amb);
