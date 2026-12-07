@@ -455,6 +455,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-quiz { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; background: var(--bg); }
 .nr-quiz.in { animation: quiz-in .32s var(--ease); }
 @keyframes quiz-in { from { opacity: 0; transform: translateY(28px); } }
+.nr-quiz.own-back .nr-quiz-head { display: none; }
 .nr-quiz-head { flex: none; display: flex; align-items: center; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 14px 8px; border-bottom: 1px solid var(--line); background: var(--surface); }
 .nr-quiz-close { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 6px 14px 6px 8px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text); font: 650 14px/1.2 var(--sans); white-space: nowrap; cursor: pointer; }
 .nr-quiz-close:hover { border-color: var(--accent); color: var(--accent-ink); }
@@ -2284,6 +2285,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     if (!f || f.dataset.src !== src) {
       if (f) f.remove();
       quizFrame.classList.remove('ready');
+      quiz.classList.remove('own-back');
       f = document.createElement('iframe');
       f.title = `Practice questions: ${link.label}`;
       f.dataset.src = src;
@@ -2311,8 +2313,15 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     updatePractice();
   }
   addEventListener('popstate', () => closePractice(true));
-  // Escape inside the questions asks to close (Shuffle mode's embedded view posts this).
-  addEventListener('message', (e) => { if (e.origin === location.origin && e.data && e.data.type === 'narrated:practice-close') closePractice(); });
+  // Shuffle mode's embedded view says when it's ready (it has its own "Back to the narration" in its sticky bar, so
+  // this header goes), and asks to close from that button or Escape. Until it's ready (or if it never loads), the
+  // header here is the way back.
+  addEventListener('message', (e) => {
+    if (e.origin !== location.origin || !e.data) return;
+    const f = $('iframe', quizFrame);
+    if (e.data.type === 'narrated:practice-close') closePractice();
+    else if (e.data.type === 'narrated:practice-ready' && f && e.source === f.contentWindow) quiz.classList.add('own-back');
+  });
 
   // Contents: a part's practice link under its title, and each card's question count beside it.
   function practiceContents(s, node, si) {

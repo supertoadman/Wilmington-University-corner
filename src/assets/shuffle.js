@@ -7,7 +7,8 @@
 // A narrated outline's "Practice this" link names its questions instead:
 // ?course=<slug>&q=<set slug>:<n>,<n>;<set slug>:<n>&label=<what they're on>&back=<the page, relative>.
 // The narrated page shows it in a popup with &embed=1: just the questions (the page's head marks it is-embed and
-// styles.css hides the rest), links that would leave open in a new tab, and Escape asks the popup to close.
+// styles.css hides the rest), links that would leave open in a new tab, and a "Back to the narration" button in the
+// sticky bar (and Escape) that asks the popup to close. It tells the popup it's ready, so the popup drops its own.
 // The Topics button (topic-picker.js), before shuffling or above the stack, switches topics off and on.
 
 import { record, loadLog, missedKeys, splitTopic, areaKey } from './answer-log.js';
@@ -17,11 +18,20 @@ const host = document.querySelector('[data-shuffle]');
 if (host) {
   const EMBED = document.documentElement.classList.contains('is-embed');
   if (EMBED && window.parent !== window) {
+    const tell = (type) => window.parent.postMessage({ type }, location.origin);
     document.addEventListener('keydown', (e) => {
       // Not while a popup of its own is open (the Look up panel, a sheet, the Topics list).
       if (e.key !== 'Escape' || e.defaultPrevented || document.documentElement.classList.contains('rx-open') || document.querySelector('dialog[open], .sheet:not([hidden])')) return;
-      window.parent.postMessage({ type: 'narrated:practice-close' }, location.origin);
+      tell('narrated:practice-close');
     });
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'btn btn-ghost shuffle-back';
+    back.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span>Back</span><span class="shuffle-back-more"> to the narration</span>';
+    back.setAttribute('aria-label', 'Back to the narration');
+    back.addEventListener('click', () => tell('narrated:practice-close'));
+    host.querySelector('.shuffle-bar-row')?.prepend(back);
+    tell('narrated:practice-ready');
   }
   const ROOT = document.documentElement.dataset.root || './';
   const DATA = new URL(`${ROOT}play/data/`, location.href);
