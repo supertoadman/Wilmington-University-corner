@@ -49,6 +49,7 @@ test('content/ narrated pages carry what a mix needs, and no site list', () => {
       assert.match(html, /data-act="loop"/, `${dir}/${name}: no Loop control`);
       assert.match(html, /id="nr-practice-bar"/, `${dir}/${name}: no Practice this bar`);
       assert.match(html, /id="nr-quiz"[^>]*role="dialog"/, `${dir}/${name}: no practice popup`);
+      assert.match(html, /id="nr-pqd"/, `${dir}/${name}: no Practice menu`);
       assert.doesNotMatch(html, /id="nr-practice"/, `${dir}/${name}: the practice list belongs only in the served copy`);
     }
   }

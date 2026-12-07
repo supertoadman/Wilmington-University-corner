@@ -455,6 +455,19 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-quiz { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; background: var(--bg); }
 .nr-quiz.in { animation: quiz-in .32s var(--ease); }
 @keyframes quiz-in { from { opacity: 0; transform: translateY(28px); } }
+/* The Practice button in the top bar, and the Practice menu (built like Build my audio). */
+.nr-pq-open { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 4px 13px 4px 9px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent-bg); color: var(--accent-ink); font: 650 13px/1.4 var(--sans); cursor: pointer; }
+.nr-pq-open:hover, .nr-pq-open[aria-expanded="true"] { background: var(--accent); color: #fff; }
+:root[data-theme="dark"] .nr-pq-open:hover, :root[data-theme="dark"] .nr-pq-open[aria-expanded="true"] { color: #0f151b; }
+.nr-pq-open:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.nr-pq-open svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.nr-pqd-h { margin: 14px 6px 6px; font: 700 11px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); }
+.nr-pqd-now-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 4px 6px; }
+.nr-pqd-now .nr-pq-btn { box-shadow: none; }
+.nr-pqd-list { padding: 0 4px; border-top: 0; }
+.nr-pqd-list .nr-mp { border-bottom: 1px solid var(--line); }
+.nr-pqd-list .nr-name:disabled { cursor: default; opacity: .6; }
+.nr-pqd-list .nr-name:disabled:hover { background: none; }
 .nr-quiz.own-back .nr-quiz-head { display: none; }
 .nr-quiz-head { flex: none; display: flex; align-items: center; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 14px 8px; border-bottom: 1px solid var(--line); background: var(--surface); }
 .nr-quiz-close { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 6px 14px 6px 8px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text); font: 650 14px/1.2 var(--sans); white-space: nowrap; cursor: pointer; }
@@ -621,6 +634,9 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   .nr-practice { gap: 6px; padding: 0 10px 8px; }
   .nr-pq-btn { min-height: 40px; padding: 7px 14px 7px 11px; font-size: 13.5px; }
   .nr-quiz-head { gap: 10px; padding-left: 10px; padding-right: 10px; }
+  .has-practice .nr-where { max-width: calc(100% - 118px); }
+  .nr-pq-open { order: 1; margin-left: auto; }
+  .nr-trail { order: 2; }
   .nr-quiz-close { padding-right: 12px; font-size: 13.5px; }
 }
 @media (max-height: 560px) { .nr-top { display: none; } .nr-note { top: calc(env(safe-area-inset-top) + 12px); } }
@@ -643,6 +659,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <header class="nr-top">
 <div class="nr-where" id="nr-where"><span class="nr-where-num"></span><span class="nr-where-text"><span class="nr-where-src" hidden></span><span class="nr-where-t">Evidence Rules to Recite</span></span></div>
 <ol class="nr-trail" id="nr-trail" aria-label="Rules in this part"></ol>
+<button type="button" class="nr-pq-open" data-act="practice" title="Practice questions (Q)" aria-expanded="false" aria-controls="nr-pqd" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 11 3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><span>Practice</span></button>
 </header>
 <main class="nr-stage" id="nr-stage" aria-live="off"></main>
 <div class="nr-fx" id="nr-fx" aria-hidden="true"></div>
@@ -724,6 +741,16 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </div>
 <div class="nr-build-foot"><p class="nr-build-sum" id="nr-build-sum" aria-live="polite"></p><button type="button" class="nr-btn nr-btn-main" data-act="mix-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span>Play my audio</span></button></div>
 </aside>
+<aside class="nr-drawer nr-build nr-pqd" id="nr-pqd" aria-labelledby="nr-pqd-h" hidden>
+<div class="nr-drawer-head"><strong id="nr-pqd-h">Practice questions</strong><button type="button" class="nr-ib" data-act="practice-close" aria-label="Close Practice questions"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="nr-build-body">
+<p class="nr-build-lead">The course's practice questions on this outline open over the narration, and Back brings you to the same spot. Start with what's on screen, or check the parts and single rules you want. Your answers count toward Your stats.</p>
+<div class="nr-pqd-now" id="nr-pqd-now" hidden><p class="nr-pqd-h">On screen now</p><div class="nr-pqd-now-btns"></div></div>
+<p class="nr-pqd-h" id="nr-pqd-pick-h">Pick parts and rules</p>
+<ol class="nr-mp-list nr-pqd-list" id="nr-pqd-list" aria-labelledby="nr-pqd-pick-h"></ol>
+</div>
+<div class="nr-build-foot"><p class="nr-build-sum" id="nr-pqd-sum" aria-live="polite"></p><button type="button" class="nr-btn nr-btn-main" data-act="practice-go"><span>Practice</span></button></div>
+</aside>
 <div class="nr-start" id="nr-start">
 <div class="nr-start-card">
 <p class="kicker">Evidence · Rules outline · Narrated</p>
@@ -733,6 +760,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <button type="button" class="nr-btn" data-act="resume" hidden></button>
 <button type="button" class="nr-btn" data-act="mix" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span>Play my audio</span></button>
 <button type="button" class="nr-btn" data-act="build"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h10M4 18h6M17 14v8M13 18h8"/></svg><span>Build my audio</span></button>
+<button type="button" class="nr-btn" data-act="practice" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 11 3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><span>Practice questions</span></button>
 <p class="nr-start-mix" hidden></p>
 <p class="nr-start-keys">Space play or pause · ← → 10 seconds · N / P next or previous rule · S speed · R loop · C captions · B build my audio · T contents</p>
 <p class="nr-start-err" hidden>The audio didn't load. It lives in the <code>Evidence_Rules_to_Recite_Audio</code> folder beside this page.</p>
@@ -2105,7 +2133,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   function openPractice(link) {
     if (!quiz) { window.top.location.href = link.href; return; }
     if (wantPlay || !au.paused) pause();
-    setDrawer(false); closeBuild();
+    setDrawer(false); closeBuild(); closePq();
     const src = `${link.href}&embed=1`;
     let f = $('iframe', quizFrame);
     if (!f || f.dataset.src !== src) {
@@ -2148,6 +2176,132 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     if (e.data.type === 'narrated:practice-close') closePractice();
     else if (e.data.type === 'narrated:practice-ready' && f && e.source === f.contentWindow) quiz.classList.add('own-back');
   });
+
+  // The Practice menu: what's on screen now, and this outline's parts and cards with their question counts, to check
+  // and practice together. The picks stay on this device, per outline.
+  const pqd = $('#nr-pqd'), pqList = $('#nr-pqd-list'), pqNow = $('#nr-pqd-now'), pqSum = $('#nr-pqd-sum');
+  const PQ_KEY = `${SELF.key}:practice`;
+  const pqPicks = new Set((store.get(PQ_KEY, []) || []).filter((x) => typeof x === 'string'));
+  const hasQ = (b) => !!(self.practice && (self.practice.cards[ruleId(b)] || []).length);
+  const qCount = (rules) => { const l = practiceLink(self, rules, ''); return l ? l.n : 0; };
+  const pickedRules = () => self.rules.filter((b) => pqPicks.has(ruleId(b)) && hasQ(b));
+  // What the picks are, for the popup's title: one card, one whole part, or a short list ("Part I, FRE 404(b)").
+  function pickLabel(rules) {
+    if (rules.length === 1) return ruleLabel(rules[0]);
+    const bits = [];
+    let whole = null;
+    self.D.subjects.forEach((subj, si) => {
+      const all = partRules(self, si).filter(hasQ), on = all.filter((b) => pqPicks.has(ruleId(b)));
+      if (!on.length) return;
+      if (on.length === all.length) { bits.push(`Part ${subj.num}`); whole = `Part ${subj.num}: ${subj.title}`; } else bits.push(...on.map((b) => b.short || b.cite || b.title));
+    });
+    if (bits.length === 1 && whole) return whole;
+    const text = bits.join(', ');
+    return text.length <= 80 ? text : `${bits.length} picks from ${self.D.title}`;
+  }
+  function renderPq() {
+    if (!pqd || pqList.childElementCount) return;
+    self.D.subjects.forEach((subj, si) => {
+      const rules = partRules(self, si).filter(hasQ);
+      const li = el('li', 'nr-mp'); li.dataset.s = si;
+      const row = el('div', 'nr-row nr-mp-row');
+      const cb = el('input', 'nr-cb'); cb.type = 'checkbox'; cb.dataset.level = 'p'; cb.setAttribute('aria-label', `Part ${subj.num}, ${subj.title}`);
+      const name = el('button', 'nr-name'); name.type = 'button'; name.innerHTML = CHEV;
+      const txt = el('span', 'nr-name-t');
+      const pt = el('span', 'nr-pt', subj.title);
+      txt.append(el('span', 'nr-num', subj.num), pt);
+      name.append(txt);
+      const n = el('span', 'nr-time-s');
+      row.append(cb, name, n);
+      li.append(row);
+      if (!rules.length) {
+        cb.disabled = true; name.disabled = true; name.firstChild.style.visibility = 'hidden';
+        pt.append(' ', el('small', 'nr-meta', 'No questions yet'));
+        n.textContent = '–'; n.classList.add('off');
+      } else {
+        const total = qCount(rules);
+        pt.append(' ', el('small', 'nr-meta', units(self.D, rules.length)));
+        n.textContent = `${total} Qs`;
+        const ol = el('ol', 'nr-mr-list'); ol.id = `nr-pqd-${si}`; name.setAttribute('aria-controls', ol.id);
+        for (const b of rules) {
+          const r = el('li', `nr-mr${b.case ? ' is-case' : ''}`);
+          const lab = el('label', 'nr-row nr-mr-row');
+          const c = el('input', 'nr-cb'); c.type = 'checkbox'; c.dataset.level = 'r'; c.dataset.rid = ruleId(b);
+          const t = el('span', 'nr-name-t');
+          if (b.cite && !b.case) t.append(el('span', 'nr-cite', b.cite));
+          t.append(el('span', 'nr-rt', b.title));
+          if (b.case && b.cite) t.append(el('span', 'nr-court', b.cite));
+          const k = qCount([b]);
+          lab.append(c, t, el('span', 'nr-time-s', `${k} ${k === 1 ? 'Q' : 'Qs'}`));
+          r.append(lab); ol.append(r);
+        }
+        expander(name, ol, false);
+        li.append(ol);
+      }
+      pqList.append(li);
+    });
+  }
+  function refreshPq() {
+    for (const p of $$('.nr-mp', pqList)) {
+      const rules = partRules(self, +p.dataset.s).filter(hasQ);
+      if (!rules.length) continue;
+      tri($('.nr-mp-row .nr-cb', p), rules.filter((b) => pqPicks.has(ruleId(b))).length, rules.length);
+      for (const c of $$('.nr-mr .nr-cb', p)) c.checked = pqPicks.has(c.dataset.rid);
+    }
+    const rules = pickedRules(), n = rules.length ? qCount(rules) : 0;
+    pqSum.textContent = n ? `${qs(n)} from ${units(self.D, rules.length)}` : 'Nothing picked yet.';
+    const go = $('[data-act="practice-go"]', pqd);
+    go.disabled = !n;
+    $('span', go).textContent = n ? `Practice ${qs(n)}` : 'Practice';
+    store.set(PQ_KEY, [...pqPicks]);
+  }
+  // "On screen now": the card that's up (and its part), as the pause bar offers it.
+  function fillPqNow() {
+    const box = $('.nr-pqd-now-btns', pqNow);
+    box.replaceChildren();
+    const x = prog && !finished && cur > 0 && cur < prog.boxes.length ? prog.boxes[cur] : null;
+    const b = x && x.src.D.boxes[x.i];
+    if (b && b.s != null) {
+      const s = x.src, subj = s.D.subjects[b.s];
+      const one = b.k === 'r' ? practiceLink(s, [b], ruleLabel(b)) : null;
+      const part = practiceLink(s, partRules(s, b.s), `Part ${subj.num}: ${subj.title}`);
+      if (one) box.append(practiceA(one, 'nr-pq-btn nr-pq-main', `This ${unitOf(s, b)}: ${b.short || b.cite || b.title}`, qs(one.n), `Practice ${ruleLabel(b)}: ${qs(one.n)}`));
+      if (part && (!one || part.n > one.n)) box.append(practiceA(part, `nr-pq-btn${one ? '' : ' nr-pq-main'}`, `Part ${subj.num}`, qs(part.n), `Practice Part ${subj.num}, ${subj.title}: ${qs(part.n)}`));
+    }
+    pqNow.hidden = !box.childElementCount;
+  }
+  function closePq() {
+    if (!pqd) return;
+    pqd.hidden = true;
+    for (const b of $$('[data-act="practice"]')) b.setAttribute('aria-expanded', 'false');
+  }
+  function setPq(open) {
+    if (!pqd || !self.practice) return;
+    if (!open) { closePq(); return; }
+    setDrawer(false); closeBuild();
+    renderPq(); refreshPq(); fillPqNow();
+    pqd.hidden = false;
+    for (const b of $$('[data-act="practice"]')) b.setAttribute('aria-expanded', 'true');
+    $('.nr-drawer-head .nr-ib', pqd).focus({ preventScroll: true });
+  }
+  if (pqd) {
+    pqd.addEventListener('change', (e) => {
+      const cb = e.target;
+      if (!cb.classList.contains('nr-cb')) return;
+      const ids = cb.dataset.level === 'p' ? partRules(self, +cb.closest('.nr-mp').dataset.s).filter(hasQ).map(ruleId) : [cb.dataset.rid];
+      for (const id of ids) { if (cb.checked) pqPicks.add(id); else pqPicks.delete(id); }
+      refreshPq();
+    });
+    pqd.addEventListener('click', (e) => {
+      const name = e.target.closest('.nr-name');
+      if (name && !name.disabled) expander(name, document.getElementById(name.getAttribute('aria-controls')), name.getAttribute('aria-expanded') !== 'true');
+    });
+  }
+  function goPq() {
+    const rules = pickedRules();
+    const link = rules.length && practiceLink(self, rules, pickLabel(rules));
+    if (link) openPractice(link);
+  }
 
   // Contents: a part's practice link under its title, and each card's question count beside it.
   function practiceContents(s, node, si) {
@@ -2409,7 +2563,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
       if (dirty) { dirty = false; loadPicked().then(applyMix); }
       return;
     }
-    setDrawer(false);
+    setDrawer(false); closePq();
     renderBuilder();
     build$.hidden = false;
     for (const b of $$('.nr-chip[data-act="build"]')) b.setAttribute('aria-expanded', 'true');
@@ -2439,7 +2593,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   const nextRule = () => goPB(cur + 1);
   const drawer = $('#nr-drawer');
   function setDrawer(open) {
-    if (open) closeBuild();
+    if (open) { closeBuild(); closePq(); }
     drawer.hidden = !open;
     $('[data-act="toc"]').setAttribute('aria-expanded', String(open));
     if (open) { const c = $('.nr-toc button.cur', drawer) || $('.nr-toc button', drawer); if (!c) return; const list = $('.nr-toc', drawer); list.scrollTop = c.offsetTop - list.clientHeight / 2; c.focus({ preventScroll: true }); }
@@ -2453,6 +2607,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     loop: () => setLoop(!loop),
     cc: () => setCC(!ccOn), toc: () => setDrawer(drawer.hidden), 'toc-close': () => setDrawer(false), 'quiz-close': () => closePractice(),
     build: () => setBuild(build$.hidden), 'build-close': () => setBuild(false),
+    practice: () => setPq(pqd.hidden), 'practice-close': () => setPq(false), 'practice-go': () => goPq(),
   };
   document.addEventListener('click', (e) => {
     const a = e.target.closest('[data-act]'); if (a && acts[a.dataset.act]) { if (!a.disabled) acts[a.dataset.act](); return; }
@@ -2463,8 +2618,10 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const k = e.key.toLowerCase();
     if (quiz && !quiz.hidden) { if (k === 'escape') { e.preventDefault(); closePractice(); } return; } // the popup is up: no player keys
     if (k === 'escape' && !build$.hidden) { setBuild(false); return; }
-    if (e.target.closest('input, textarea, #nr-build')) return;
+    if (k === 'escape' && pqd && !pqd.hidden) { setPq(false); return; }
+    if (e.target.closest('input, textarea, #nr-build, #nr-pqd')) return;
     if (k === 'b') { e.preventDefault(); acts.build(); return; }
+    if (k === 'q' && self.practice) { e.preventDefault(); acts.practice(); return; }
     if (!$('#nr-start').classList.contains('gone')) {
       if ((k === ' ' || k === 'enter') && !e.target.closest('button')) { e.preventDefault(); $('.nr-start-card .nr-btn-main').click(); }
       return;
@@ -2505,6 +2662,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     main.classList.add('nr-btn-main');
     card.insertBefore(main, $('.nr-start-card > .nr-btn'));
     card.insertBefore(bld, mixLine);
+    card.insertBefore($('[data-act="practice"]', card), mixLine);
     if (!hasMix) return;
     $('span', m).textContent = 'Play my audio';
     mixLine.textContent = 'My audio: loading your picks…';
@@ -2521,6 +2679,13 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   }
   au.addEventListener('play', () => store.set('narrated:last', prog.kind === 'mix' ? 'mix' : SELF.key));
 
+  // The Practice buttons (top bar, start screen) and Q, on a page that has questions.
+  if (self.practice) {
+    for (const b of $$('[data-act="practice"]')) b.hidden = false;
+    app.classList.add('has-practice');
+    const keys = $('.nr-start-keys');
+    if (keys) keys.textContent += ' · Q practice';
+  }
   setSpeed(speed);
   setLoop(loop);
   setProgram(wholeProgram());
