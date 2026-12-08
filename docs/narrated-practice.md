@@ -31,8 +31,11 @@ content/<Course>/<Page>.html.practice.json
   `narrated practice: … (N audited, M not yet)` counts them.
 - The build reads this file with `JSON.parse` only and skips it as a document (like `.meta.json`).
 
-Placement standard: a question goes on a card only if answering it turns on that card's rule or case, on every such
-card, and nowhere else. A case card takes only questions on that case.
+Placement standard: a question goes on a card only if answering it turns on that card's rule or case, and all its
+cards lie in one part: the part that teaches its topic area. A cross-reference to a rule taught elsewhere (a 403
+balance in a character question, a Rule 105 instruction in a hearsay question) doesn't put it in that rule's part,
+because "Practice Part X" and "Quiz me as I go" would then play it before its topic comes up. A case card takes only
+questions on that case.
 
 ## Tools
 
