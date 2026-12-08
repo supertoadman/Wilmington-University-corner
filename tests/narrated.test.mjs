@@ -50,6 +50,8 @@ test('content/ narrated pages carry what a mix needs, and no site list', () => {
       assert.match(html, /id="nr-practice-bar"/, `${dir}/${name}: no Practice this bar`);
       assert.match(html, /id="nr-quiz"[^>]*role="dialog"/, `${dir}/${name}: no practice popup`);
       assert.match(html, /id="nr-pqd"/, `${dir}/${name}: no Practice menu`);
+      assert.equal((html.match(/<div class="nr-qm" role="group"/g) || []).length, 2, `${dir}/${name}: Quiz me as I go belongs on the start screen and in the Practice menu`);
+      assert.match(html, /data-act="quiz-go"/, `${dir}/${name}: no Continue for a quiz stop`);
       assert.doesNotMatch(html, /id="nr-practice"/, `${dir}/${name}: the practice list belongs only in the served copy`);
     }
   }

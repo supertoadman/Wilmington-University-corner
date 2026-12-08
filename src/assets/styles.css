@@ -1429,6 +1429,17 @@ html.is-embed .shuffle-back svg { width: 20px; height: 20px; fill: none; stroke:
 html.is-embed body { padding-bottom: env(safe-area-inset-bottom); }
 html.is-embed .shuffle { padding-top: 10px; }
 html.is-embed .shuffle-bar { top: 0; }
+/* A quiz stop (&next=): Continue beside Back and under the stack plays the narration on; it glows once all are answered. */
+html.is-embed .shuffle-quiz .shuffle-back .shuffle-back-more { display: none; }
+html.is-embed .shuffle-on { gap: 4px; padding-right: 12px; }
+html.is-embed .shuffle-on svg { width: 15px; height: 15px; margin-left: 2px; fill: currentColor; }
+html.is-embed .shuffle-on-foot { display: flex; justify-content: center; margin: 22px 0 10px; }
+html.is-embed .shuffle-on-end { min-height: 46px; padding: 0 22px; font-size: 15px; }
+html.is-embed .shuffle-on-end .shuffle-back-more { display: inline; }
+@media (max-width: 520px) { html.is-embed .shuffle-quiz .shuffle-score span { display: none; } }
+html.is-embed .shuffle-all-done .shuffle-on { animation: shuffle-on-glow 1.8s ease-in-out 3; }
+@keyframes shuffle-on-glow { 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--gold) 45%, transparent); } }
+@media (prefers-reduced-motion: reduce) { html.is-embed .shuffle-all-done .shuffle-on { animation: none; } }
 
 /* ---------- Topic picker (src/assets/topic-picker.js; the same rules in styles.css and src/practice/shell.css) ---------- */
 .tp-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 6px 0 12px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--surface); color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }

@@ -9,6 +9,9 @@
 // The narrated page shows it in a popup with &embed=1: just the questions (the page's head marks it is-embed and
 // styles.css hides the rest), links that would leave open in a new tab, and a "Back to the narration" button in the
 // sticky bar (and Escape) that asks the popup to close. It tells the popup it's ready, so the popup drops its own.
+// A quiz stop ("Quiz me as I go" on the narrated page) adds &next=<what plays next> (it may be empty) and maybe
+// &max=<n>: the stack is that many of the named questions, and a Continue button beside Back (and one under the
+// stack) asks the popup to close and play on, answered or not.
 // The Topics button (topic-picker.js), before shuffling or above the stack, switches topics off and on.
 
 import { record, loadLog, missedKeys, splitTopic, areaKey } from './answer-log.js';
@@ -31,6 +34,31 @@ if (host) {
     back.setAttribute('aria-label', 'Back to the narration');
     back.addEventListener('click', () => tell('narrated:practice-close'));
     host.querySelector('.shuffle-bar-row')?.prepend(back);
+    const next = new URLSearchParams(location.search).get('next');
+    if (next != null) {
+      host.classList.add('shuffle-quiz');
+      const label = next.slice(0, 60);
+      const onward = (cls) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `btn btn-primary ${cls}`;
+        const t = document.createElement('span');
+        t.textContent = 'Continue';
+        const more = document.createElement('span');
+        more.className = 'shuffle-back-more';
+        if (label) more.textContent = ` to ${label}`;
+        b.append(t, more);
+        b.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>');
+        b.setAttribute('aria-label', label ? `Continue the narration: ${label}` : 'Continue the narration');
+        b.addEventListener('click', () => tell('narrated:practice-continue'));
+        return b;
+      };
+      back.after(onward('shuffle-on'));
+      const foot = document.createElement('p');
+      foot.className = 'shuffle-on-foot';
+      foot.append(onward('shuffle-on shuffle-on-end'));
+      host.querySelector('[data-shuffle-list]')?.after(foot);
+    }
     tell('narrated:practice-ready');
   }
   const ROOT = document.documentElement.dataset.root || './';
@@ -167,6 +195,7 @@ if (host) {
   let drill = params.get('course') ? {
     course: params.get('course'), area: params.get('area') || '', missed: params.get('missed') === '1',
     q: named(params.get('q')), label: (params.get('label') || '').slice(0, 160), back: backTo(params.get('back')),
+    max: Math.min(500, Math.max(0, parseInt(params.get('max'), 10) || 0)),
   } : null;
 
   async function load(keys) {
@@ -191,6 +220,7 @@ if (host) {
   function deal(qs) {
     stack = shuffle(qs.slice());
     if (+limit.value && !drill) stack = stack.slice(0, +limit.value);
+    if (drill?.max) stack = stack.slice(0, drill.max);
     // A question whose choices refer to each other ("B and C") keeps its letters.
     for (const q of stack) q.order = q.fixed ? q.o.map((_, i) => i) : shuffle(q.o.map((_, i) => i));
     st = { picked: {}, out: {}, pre: st.pre, onlyMissed: false };
@@ -358,6 +388,7 @@ if (host) {
     s.textContent = `${right} / ${done.length} correct `;
     s.append(el('span', '', `· ${done.length} of ${vis.length} answered`));
     $('[data-shuffle-meter]').style.width = vis.length ? `${(done.length / vis.length) * 100}%` : '0';
+    host.classList.toggle('shuffle-all-done', vis.length > 0 && done.length === vis.length); // a quiz stop's Continue lights up
   }
 
   $('[data-shuffle-again]').addEventListener('click', () => deal(pool));
@@ -431,7 +462,8 @@ if (host) {
       return;
     }
     const what = [title, drill.label || drill.area].filter(Boolean).join(' · ');
-    banner.querySelector('[data-drill-text]').textContent = `${drill.q ? 'Practice' : 'Drill'}: ${what} · ${pool.length} ${pool.length === 1 ? 'question' : 'questions'}${drill.missed ? ' you missed last time' : ''}`;
+    const count = drill.max && drill.max < pool.length ? `${drill.max} of ${pool.length} questions` : `${pool.length} ${pool.length === 1 ? 'question' : 'questions'}`;
+    banner.querySelector('[data-drill-text]').textContent = `${drill.q ? 'Practice' : 'Drill'}: ${what} · ${count}${drill.missed ? ' you missed last time' : ''}`;
     if (drill.back) { bannerLink.href = drill.back; bannerLink.textContent = 'Back to the narration'; }
     banner.hidden = false;
     setup.hidden = true;
