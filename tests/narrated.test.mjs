@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { narratedInfo, injectNarratedMix, ruleRefs, refFit, practiceFor, injectNarratedPractice } from '../scripts/lib/narrated.mjs';
+import { narratedInfo, injectNarratedMix, ruleRefs, refFit, practiceFor, injectNarratedPractice, questionHash, readPracticePins } from '../scripts/lib/narrated.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -137,6 +137,52 @@ test('practiceFor places questions by rule number, case name, topic area and wor
   assert.deepEqual(on('rhs'), ['set-a#5'], 'a topic with no rule number goes by wording');
   assert.equal(p.placed, 5);
   assert.equal(p.total, 6);
+});
+
+test('audited placements win over the guesses, and lapse when the question changes', () => {
+  const html = narratedPage([
+    { rid: 'r403', cite: 'FRE 403', title: 'Excluding relevant evidence', body: 'unfair prejudice confusing the issues' },
+    { rid: 'r404b', cite: 'FRE 404(b)', title: 'Other acts', body: 'other crimes wrongs acts motive' },
+    { rid: 'rhud', cite: 'Huddleston', title: 'Admitting other-act evidence', body: 'conditional relevance' },
+  ]);
+  const q = (n, topic, text = 'A question.') => ({ n, topic, q: text, o: ['x', 'y'], a: 0, e: '' });
+  const qs = [q('1', 'Relevance — Rule 403: photos'), q('2', 'Character — Rule 404(b): motive'), q('3', 'Character — Rule 404(b): plan'), q('4', 'Character — Rule 404(b): intent'), q('5', 'Character — Huddleston')];
+  const h = (x) => questionHash(x);
+  const pins = readPracticePins(JSON.stringify({ format: 'narrated-practice/v1', questions: {
+    'set-a:1': { h: h(qs[0]), c: ['r404b'] }, // moved
+    'set-a:2': { h: h(qs[1]), c: [] }, // taken off every card
+    'set-a:3': { h: 'stale000', c: [] }, // the question changed since: guessed again
+    'set-a:4': { h: h(qs[3]), c: ['r404b', 'rhud', 'gone'] }, // two cards, one no longer on the page
+  } }));
+  const p = practiceFor(html, [{ slug: 'set-a', questions: qs }], { pins });
+  const on = (rid) => (p.cards[rid] || []).map(([, n]) => n);
+  assert.deepEqual(on('r403'), []);
+  assert.deepEqual(on('r404b'), ['1', '3', '4']);
+  assert.deepEqual(on('rhud'), ['4', '5']);
+  assert.deepEqual([p.audited, p.unaudited, p.placed, p.total], [3, 2, 4, 5]);
+  assert.deepEqual(p.lost, ['set-a:4 → gone']);
+  assert.deepEqual(p.why.map((w) => w.how), ['pin', 'pin', 'rule', 'pin', 'case']);
+  assert.notEqual(h(qs[0]), h({ ...qs[0], a: 1 }), 'a new key changes the fingerprint');
+  assert.equal(h(qs[0]), h({ ...qs[0], q: ' A  question. ' }), 'spacing does not');
+  assert.throws(() => readPracticePins('{"questions":{}}'));
+});
+
+// Questions added since the last audit are only reported (the build log, narrated-audit.mjs check), not failed here,
+// so a new practice set doesn't hold up a deploy.
+test('content/ audited placements name real cards and real questions', async () => {
+  const { courseSets, narratedPages } = await import('../scripts/narrated-audit.mjs');
+  for (const dir of fs.readdirSync(path.join(ROOT, 'content'))) {
+    if (!fs.existsSync(path.join(ROOT, 'content', dir, 'subject.json'))) continue;
+    for (const page of narratedPages(dir)) {
+      const file = `${page.file}.practice.json`;
+      if (!fs.existsSync(file)) continue;
+      const pins = readPracticePins(fs.readFileSync(file, 'utf8'));
+      const sets = courseSets(dir).map((s) => ({ slug: s.slug, questions: s.questions }));
+      for (const [k, v] of Object.entries(pins.questions)) assert.ok(/^[\w-]+:\S+$/.test(k) && /^[0-9a-f]{8}$/.test(v.h) && Array.isArray(v.c), `${dir}/${page.name}: malformed pin ${k}`);
+      const p = practiceFor(page.html, sets, { pins });
+      assert.deepEqual(p.lost, [], `${dir}/${page.name}: pinned to cards the page no longer has (rerun the audit for them: node scripts/narrated-audit.mjs check "${dir}")`);
+    }
+  }
 });
 
 test('injectNarratedPractice adds the list before the page data, escaped', () => {

@@ -1,0 +1,52 @@
+# Narrated practice: audited question placement
+
+A narrated outline (a `*_Narrated.html` page with an `nr-data` block) offers its course's questions per card:
+"Practice this", the Practice menu, the Contents "N Qs" pills, and "Quiz me as I go". The site build decides which
+questions go with which card (`practiceFor()` in `scripts/lib/narrated.mjs`) and puts the list in the served copy
+(`#nr-practice`).
+
+## Guesses and pins
+
+Without help the build guesses: a rule number or case name in the question's topic tag picks the card, and anything
+else goes to the card whose wording it is most like. The wording guess is often wrong, so each narrated page can have
+audited placements beside it:
+
+```
+content/<Course>/<Page>.html.practice.json
+{
+  "format": "narrated-practice/v1",
+  "page": "<Page>.html",
+  "note": "…",
+  "questions": {
+    "<set slug>:<n>": { "h": "1a2b3c4d", "c": ["<rid>", "…"] },
+    "<set slug>:<n>": { "h": "5e6f7a8b", "c": [] }
+  }
+}
+```
+
+- `c` lists the cards (the page's `rid`s) the question belongs on; `[]` means no card.
+- `h` fingerprints the question's stem and keyed answer (`questionHash()`). If either changes, the pin lapses and the
+  build guesses again until the question is re-audited. Topic edits don't affect it.
+- Questions a pin file doesn't list (a new set, new questions) are guessed. The build log line
+  `narrated practice: … (N audited, M not yet)` counts them.
+- The build reads this file with `JSON.parse` only and skips it as a document (like `.meta.json`).
+
+Placement standard: a question goes on a card only if answering it turns on that card's rule or case, on every such
+card, and nowhere else. A case card takes only questions on that case.
+
+## Tools
+
+`node scripts/narrated-audit.mjs` (run from the repo root; reads `content/` directly, no build needed):
+
+| Command | What it does |
+|---|---|
+| `review "<Course>"` | Every active question once, by set and area, with its label and its cards on each narrated page (card lists first). |
+| `dump "<Course>" [--page P] [--how text,area]` | Each card with the questions on it and how they got there. |
+| `show "<Course>" EPF:1.2 …` | One question in full, with choices and rationales. |
+| `cards "<Course>"` | The cards (`rid | label`) by part. |
+| `freeze "<Course>" --page P [--fixes f.json]` | Writes the pin file: every question's current cards, with `{ "<set or alias>:<n>": [rids] }` fixes on top. |
+| `check ["<Course>"]` | Counts audited, not-yet-audited, and lost pins (cards the page no longer has); exits 1 on lost pins. |
+
+After adding or editing questions in a course with a narrated page, run `check`, review the questions it lists, and
+`freeze` with fixes. After regenerating a narrated page, run `check`: a renamed card's `rid` loses its pins, and
+`tests/narrated.test.mjs` fails until they are re-audited.

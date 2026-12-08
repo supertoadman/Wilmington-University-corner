@@ -4,6 +4,7 @@
 // gets #nr-mix: the list of them all, with links relative to the page. Downloads and ZIPs stay as written (a
 // downloaded page builds from its own outline only). The data is read with JSON.parse only, never run.
 
+import { createHash } from 'node:crypto';
 import { matcher } from './outline.mjs';
 import { decodeEntities } from './text.mjs';
 import { splitTopic } from '../../src/assets/answer-log.js';
@@ -41,6 +42,9 @@ export function injectNarratedMix(html, outlines) {
 //   2. else the one card whose text (what it shows and what the narration says) it is most like, if any is close:
 //      among the cards for the rule numbers its topic area names ("Buyer's damages (§§ 2-712, 2-713, 2-715)"),
 //      unless a card outside them is far more alike.
+// Those rules only guess. A page's audited placements (<file>.practice.json beside it, docs/narrated-practice.md,
+// written by scripts/narrated-audit.mjs) override them for every question they list, by set slug, number and a
+// fingerprint of its text, so a question shows up only on the cards someone checked it belongs to.
 // ---------------------------------------------------------------------------------------------------------------
 
 const MIN_SCORE = 0.08; // the least text likeness that places a question with no rule number or case name
@@ -117,15 +121,35 @@ export function narratedCards(html) {
   return cards;
 }
 
+/** A short fingerprint of a question (its stem and keyed answer), so an audited placement lapses when either changes. */
+export function questionHash(q) {
+  const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+  return createHash('sha1').update(`${norm(q.q)}\n${norm(q.o?.[q.a])}`).digest('hex').slice(0, 8);
+}
+
+/** The audited placements beside a narrated page (<file>.practice.json), or null; see docs/narrated-practice.md. */
+export function readPracticePins(text) {
+  const d = JSON.parse(text);
+  if (d?.format !== PINS_FORMAT || !d.questions || typeof d.questions !== 'object') throw new Error(`not a ${PINS_FORMAT} file`);
+  return d;
+}
+export const PINS_FORMAT = 'narrated-practice/v1';
+
 /**
  * Which of a course's questions go with each card of a narrated page. sets: [{ slug, questions }] in the
- * play/data shape (q, o, a, e, oe, topic, n). Returns { sets, cards, placed, total }, where cards maps each
- * card's rid to [[set index, n], ...] and only sets with a placed question are listed.
+ * play/data shape (q, o, a, e, oe, topic, n). pins: the page's audited placements (readPracticePins), which win
+ * for every question they list with a matching fingerprint ("<set>:<n>": { h, c: [rids] }, c may be empty);
+ * the rules above place the rest. Returns { sets, cards, placed, total, audited, unaudited, lost, why }, where
+ * cards maps each card's rid to [[set index, n], ...], only sets with a placed question are listed, lost names
+ * pinned cards the page no longer has, and why lists each question's cards and how they were chosen (pin, rule,
+ * case, area or text, with the text likeness).
  */
-export function practiceFor(html, sets) {
+export function practiceFor(html, sets, { pins = null } = {}) {
   const cards = narratedCards(html);
-  const out = { sets: [], cards: {}, placed: 0, total: 0 };
+  const out = { sets: [], cards: {}, placed: 0, total: 0, audited: 0, unaudited: 0, lost: [], why: [] };
   if (!cards.length) return out;
+  const byRid = new Map(cards.map((c, i) => [c.rid, i]));
+  const pinned = pins?.questions || null;
   const match = matcher(cards.map((c) => ({ text: c.text })));
   const setIndex = new Map();
   const put = (ci, slug, n) => {
@@ -148,12 +172,27 @@ export function practiceFor(html, sets) {
   for (const { slug, questions } of sets) {
     for (const q of questions) {
       out.total++;
+      const key = `${slug}:${q.n}`;
+      const pin = pinned?.[key];
+      if (pin && pin.h === questionHash(q)) {
+        out.audited++;
+        const at = [];
+        for (const rid of pin.c || []) { if (byRid.has(rid)) at.push(byRid.get(rid)); else out.lost.push(`${key} → ${rid}`); }
+        const chosen = [...new Set(at)].sort((a, b) => a - b);
+        if (chosen.length) out.placed++;
+        for (const i of chosen) put(i, slug, q.n);
+        out.why.push({ key, cards: chosen.map((i) => cards[i].rid), how: 'pin' });
+        continue;
+      }
+      if (pinned) out.unaudited++;
       const [area, tag] = splitTopic(q.topic);
       const scores = match.scores([q.q, q.o?.[q.a], q.e, q.oe?.[q.a]].filter(Boolean).join(' '), q.topic || '');
       const chosen = new Set();
       const tagText = tag || area;
-      for (const ref of ruleRefs(tagText)) { const i = bestFor(ref, scores); if (i >= 0) chosen.add(i); }
-      cards.forEach((c, i) => { if (c.names.some((re) => re.test(tagText))) chosen.add(i); });
+      const hows = [];
+      for (const ref of ruleRefs(tagText)) { const i = bestFor(ref, scores); if (i >= 0) { chosen.add(i); hows[0] = 'rule'; } }
+      cards.forEach((c, i) => { if (c.names.some((re) => re.test(tagText))) { chosen.add(i); hows[1] = 'case'; } });
+      let how = hows.filter(Boolean).join('+'), score = null;
       if (!chosen.size) {
         let best = -1, inArea = -1;
         const refs = tag ? ruleRefs(area) : [];
@@ -162,11 +201,15 @@ export function practiceFor(html, sets) {
           if (refs.some((r) => cards[i].refs.some((x) => refFit(r, x))) && (inArea < 0 || s > scores[inArea])) inArea = i;
         });
         // The area's own rules win unless another card is far more alike ("Relevance and Rule 403 — Old Chief: ...").
-        if (inArea >= 0 && scores[best] < 1.5 * scores[inArea]) best = inArea;
-        if (best >= 0 && scores[best] >= MIN_SCORE) chosen.add(best);
+        const byArea = inArea >= 0 && scores[best] < 1.5 * scores[inArea];
+        if (byArea) best = inArea;
+        if (best >= 0) score = Math.round(scores[best] * 1000) / 1000;
+        if (best >= 0 && scores[best] >= MIN_SCORE) { chosen.add(best); how = byArea ? 'area' : 'text'; }
       }
       if (chosen.size) out.placed++;
-      for (const i of [...chosen].sort((a, b) => a - b)) put(i, slug, q.n);
+      const sorted = [...chosen].sort((a, b) => a - b);
+      for (const i of sorted) put(i, slug, q.n);
+      out.why.push({ key, cards: sorted.map((i) => cards[i].rid), how: how || 'none', ...(score != null && { score }) });
     }
   }
   return out;

@@ -23,7 +23,7 @@ import { mp3Duration } from './lib/audio.mjs';
 import { refIndex, injectRefs, outlineSections } from './lib/refs.mjs';
 import { readMcq, normalizeMcq, hasMcqBlock, mcqText } from './lib/mcq.mjs';
 import { renderPracticeShell, injectAnswerLog } from './lib/practice-shell.mjs';
-import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice } from './lib/narrated.mjs';
+import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice, readPracticePins } from './lib/narrated.mjs';
 import { extractQuestions } from './lib/quiz.mjs';
 import { readCards, normalizeCards, hasCardsBlock, cardsText } from './lib/cards.mjs';
 import { renderCardsShell } from './lib/cards-shell.mjs';
@@ -206,7 +206,8 @@ async function loadSubjects() {
     const mediaFolders = new Set(Object.values(meta.documents || {}).map((d) => d.media).filter(Boolean));
     for (const name of fs.readdirSync(dir)) {
       const file = path.join(dir, name);
-      if (IGNORED.has(name) || name.endsWith('.meta.json') || name.startsWith('.') || name.startsWith('~$')) continue;
+      // "<file>.practice.json" holds a narrated page's audited question placements (scripts/lib/narrated.mjs).
+      if (IGNORED.has(name) || name.endsWith('.meta.json') || name.endsWith('.practice.json') || name.startsWith('.') || name.startsWith('~$')) continue;
       if (mediaFolders.has(name)) continue;
       // An audio course is not a document: its checked script goes to the Listen page only.
       if (/\.listen\.json$/i.test(name)) {
@@ -460,9 +461,13 @@ const questionsOf = (d) => {
 function narratedPractice(d) {
   const sets = d.subject.documents.filter((x) => x.type === 'practice' && x.format.mime === 'text/html' && !x.archived)
     .map((x) => ({ slug: x.slug, questions: questionsOf(x) })).filter((x) => x.questions.length);
-  const p = practiceFor(d.raw.toString('utf8'), sets);
+  // Its audited placements, if any (<file>.practice.json, written by scripts/narrated-audit.mjs) win over the guesses.
+  const pinFile = path.join(CONTENT, d.subject.folder, `${d.source}.practice.json`);
+  const pins = fs.existsSync(pinFile) ? readPracticePins(fs.readFileSync(pinFile, 'utf8')) : null;
+  const p = practiceFor(d.raw.toString('utf8'), sets, { pins });
+  if (p.lost.length) console.warn(`  narrated practice: ${d.id}: ${p.lost.length} audited placement(s) name a card the page no longer has (node scripts/narrated-audit.mjs check): ${p.lost.slice(0, 5).join(', ')}`);
   if (!p.sets.length) return null;
-  console.log(`  narrated practice: ${d.id}: ${p.placed} of ${p.total} questions on ${Object.keys(p.cards).length} cards`);
+  console.log(`  narrated practice: ${d.id}: ${p.placed} of ${p.total} questions on ${Object.keys(p.cards).length} cards${pins ? ` (${p.audited} audited, ${p.unaudited} not yet)` : ''}`);
   return {
     shuffle: `${path.posix.relative(path.posix.dirname(P.file(d)), 'shuffle')}/`,
     back: `${path.posix.relative('shuffle', P.doc(d))}/`,
