@@ -764,13 +764,20 @@ export function docPage(ctx, d) {
   }
 
   const recent = { id: d.id, title: d.title, url: P.doc(d), subject: s.title, type: t.label, accent: s.accent, svg: icon(t.icon) };
+  // A Word document whose case names open case cards (scripts/lib/case-links.mjs): the reference popup
+  // (assets/refs.js) with the course's index, plus the cards the document's own file adds (#rx-cases).
+  // The page has no question cards, so data-cards names none and no Look up buttons appear.
+  const caseRefs = d.caseLinks ? `
+<link rel="stylesheet" href="${root}assets/refs.css?v=${ctx.refsVersion}">
+<script type="application/json" id="rx-cases">${JSON.stringify(d.caseLinks.cards).replace(/</g, '\\u003c')}</script>
+<script src="${root}assets/refs.js?v=${ctx.refsVersion}" data-root="${root}" data-index="assets/refs/${s.slug}.json?v=${ctx.refsVersion}" data-cards=".rx-none" defer></script>` : '';
 
   return `<!doctype html>
 <html lang="en" data-root="${root}">
 <head>
 ${head(ctx, {
     root, title: d.title, description: d.description, canonical: P.doc(d),
-    extraHead: `<link rel="alternate" type="application/json" title="Document (JSON)" href="${root}${P.json(d)}">\n<link rel="alternate" type="text/plain" title="Document (plain text)" href="${root}${P.text(d)}">`,
+    extraHead: `<link rel="alternate" type="application/json" title="Document (JSON)" href="${root}${P.json(d)}">\n<link rel="alternate" type="text/plain" title="Document (plain text)" href="${root}${P.text(d)}">${caseRefs}`,
     jsonld: {
       '@context': 'https://schema.org', '@type': 'LearningResource', name: d.title, description: d.description,
       learningResourceType: t.label, about: s.title, url: config.url + P.doc(d), dateModified: d.updated,

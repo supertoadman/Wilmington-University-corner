@@ -199,12 +199,17 @@
     return course && COURSES.has(course) ? new URL(`assets/refs/${course}.json${me.dataset.v ? `?v=${me.dataset.v}` : ''}`, ROOT).href : null;
   }
   const loads = new Map(), ready = new Map();
+  // A document page whose case names open cards (scripts/lib/case-links.mjs) brings cards of its own
+  // for cases the outline has no box for (#rx-cases); they join its course's cases.
+  const pageCases = () => {
+    try { return JSON.parse(document.getElementById('rx-cases')?.textContent || '[]'); } catch (e) { return []; }
+  };
   const load = (url) => {
     if (!loads.has(url)) {
       loads.set(url, fetch(url).then((r) => {
         if (!r.ok) throw new Error(`refs index ${r.status}`);
         return r.json();
-      }).then((data) => { const ix = prepare(data); ready.set(url, ix); return ix; })
+      }).then((data) => { if (!COURSES) data.cases.push(...pageCases()); const ix = prepare(data); ready.set(url, ix); return ix; })
         .catch((e) => { loads.delete(url); throw e; }));
     }
     return loads.get(url);
@@ -390,6 +395,19 @@
     const ix = ready.get(url);
     if (ix) linkify(node, ix); else preload(url);
   }
+  // A case name the build marked on a document page (.rx-case, named by its card's title): once the
+  // index is in, it becomes a cite that opens that card. A name with no card stays as plain text.
+  function nameCase(node) {
+    const url = urlFor(node);
+    if (!url) return;
+    const ix = ready.get(url);
+    if (!ix) { preload(url); return; }
+    const i = ix.cases.findIndex((c) => c.title === node.dataset.case);
+    if (i < 0) return;
+    const was = idx;
+    use(ix);
+    try { node.replaceWith(citeButton(node.textContent, { kind: 'c', i })); } finally { idx = was; CASE_RE = was?.caseRe; }
+  }
   const scan = (root) => {
     // A card that is refilled in place (the PR quiz's #question) only reports its new children.
     const card = root.closest?.(CARD);
@@ -397,6 +415,8 @@
     root.querySelectorAll?.(CARD).forEach(enhance);
     if (root.matches?.(EXTRA)) linkFrom(root);
     root.querySelectorAll?.(EXTRA).forEach((n) => linkFrom(n));
+    if (root.matches?.('.rx-case')) nameCase(root);
+    root.querySelectorAll?.('.rx-case').forEach(nameCase);
   };
 
   // ---------------------------------------------------------------------------
@@ -502,13 +522,17 @@
       const look = from.closest('.rx-look');
       const target = look ? card?.querySelector('.stem, .sq-stem') || card : from;
       if (!target) return;
-      const cover = pinnedTop(), floor = innerHeight - panel.offsetHeight;
+      // In the document viewer the text scrolls inside its own area, which starts below the viewer's bar.
+      const scroller = scrollerOf(target);
+      const cover = Math.max(pinnedTop(), scroller === window ? 0 : scroller.getBoundingClientRect().top), floor = innerHeight - panel.offsetHeight;
       const r = target.getBoundingClientRect();
       // A cite keeps a line or two of what leads up to it above it.
       const lead = look ? 8 : Math.max(8, Math.min(56, (floor - cover) / 4));
-      if (r.top < cover || (look ? r.top : r.bottom) > floor - (look ? 80 : 8)) scrollBy({ top: r.top - cover - lead, behavior: 'smooth' });
+      if (r.top < cover || (look ? r.top : r.bottom) > floor - (look ? 80 : 8)) scroller.scrollBy({ top: r.top - cover - lead, behavior: 'smooth' });
     }
   }
+  // What scrolls the text a node sits in: the window, or the document viewer's own scroll area.
+  const scrollerOf = (node) => node?.closest?.('[data-scroll-root]') || window;
   /**
    * Runs change(), which docks or undocks the panel, then scrolls so `node` is back where it was on
    * screen. A docked panel narrows the page, so the text above the question reflows longer (and
@@ -521,7 +545,8 @@
     if (at == null || !node.isConnected) return;
     const dy = node.getBoundingClientRect().top - at;
     if (Math.abs(dy) < 1) return;
-    try { scrollBy({ top: dy, behavior: 'instant' }); } catch (e) { scrollBy(0, dy); }
+    const scroller = scrollerOf(node);
+    try { scroller.scrollBy({ top: dy, behavior: 'instant' }); } catch (e) { scroller.scrollBy(0, dy); }
   }
   /** What the reader is looking at beside the panel: the button that opened it, if that is on screen, else whatever is a third of the way down. */
   function inView() {
@@ -541,6 +566,8 @@
         const cs = getComputedStyle(n);
         if (cs.position !== 'fixed' && cs.position !== 'sticky') continue;
         const h = n.getBoundingClientRect().height;
+        // A fixed shell that fills the screen (the document viewer) is the page itself, not a bar.
+        if (h > innerHeight / 2) continue;
         bottom = Math.max(bottom, cs.position === 'sticky' && cs.top !== 'auto' ? parseFloat(cs.top) + h : n.getBoundingClientRect().bottom);
         break;
       }
@@ -971,8 +998,11 @@
       // The case's own name doesn't need to link back to itself.
       box.querySelectorAll('.rx-cite').forEach((b) => { if (JSON.parse(b.dataset.ref).i === i) b.replaceWith(b.textContent); });
       const nodes = [box];
-      nodes.push(...group('Outline section', [{ kind: 'o', id: c.section }]));
-      if (idx.links.outline) nodes.push(footer(new URL(`${idx.links.outline}#${sec.id}`, ROOT), 'Open in the outline'));
+      // A page's own card (see pageCases) has no outline section to go to.
+      if (sec) {
+        nodes.push(...group('Outline section', [{ kind: 'o', id: c.section }]));
+        if (idx.links.outline) nodes.push(footer(new URL(`${idx.links.outline}#${sec.id}`, ROOT), 'Open in the outline'));
+      }
       return { title: 'Case', nodes };
     },
     p({ n, sub = '', ctx }) {

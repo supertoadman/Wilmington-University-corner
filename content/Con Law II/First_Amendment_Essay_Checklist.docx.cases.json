@@ -1,0 +1,156 @@
+{
+  "schema": "case-links/v1",
+  "aliases": {
+    "NRA v. Vullo": "National Rifle Association of America v. Vullo (2024)",
+    "NIFLA v. Becerra": "National Institute of Family and Life Advocates v. Becerra (2018)",
+    "NIFLA": "National Institute of Family and Life Advocates v. Becerra (2018)",
+    "Rumsfeld v. FAIR": "Rumsfeld v. Forum for Academic and Institutional Rights (2006)",
+    "FAIR": "Rumsfeld v. Forum for Academic and Institutional Rights (2006)",
+    "AID v. Alliance for Open Society I": "Agency for International Development v. Alliance for Open Society International (2013)",
+    "Alliance for Open Society I": "Agency for International Development v. Alliance for Open Society International (2013)",
+    "Alliance for Open Society II": "Agency for International Development v. Alliance for Open Society International (2020)",
+    "Legal Services Corp. v. Velazquez": "Legal Services Corporation v. Velazquez (2001)",
+    "Walker": "Walker v. Texas Division, Sons of Confederate Veterans, Inc. (2015)",
+    "Roberts v. United States Jaycees": "Roberts v. U.S. Jaycees (1984)"
+  },
+  "cards": [
+    {
+      "name": "Chaplinsky v. New Hampshire",
+      "year": 1942,
+      "court": "9-0, Murphy, J.",
+      "rule": "Fighting words are unprotected: words that by their very utterance inflict injury or tend to incite an immediate breach of the peace. Later cases narrow the category to personal insults, said face to face, that are likely to provoke the listener to immediate violence.",
+      "facts": "A Jehovah's Witness handing out literature on a street in Rochester was being led away after a disturbance when he called the city marshal a “damned racketeer” and a “damned Fascist.” He was convicted under a statute that barred addressing offensive or derisive words to a person in a public place.",
+      "held": "Conviction affirmed.",
+      "note": "The Court has not upheld a conviction on a fighting-words theory since."
+    },
+    {
+      "name": "Cox v. Louisiana",
+      "year": 1965,
+      "court": "Goldberg, J.",
+      "rule": "Peaceful protesters may not be punished for breach of the peace because their message angers onlookers, at least where the police can keep order. A law that lets officials decide which assemblies to allow, with no standards, is unconstitutional.",
+      "facts": "A minister led about 2,000 students in a peaceful march to the Baton Rouge courthouse to protest the arrest of students who had picketed segregated lunch counters. They sang, prayed, and heard a speech urging sit-ins. When white onlookers grew restless, the police ordered the group to leave and used tear gas.",
+      "held": "Convictions for breach of the peace and obstructing public passages reversed."
+    },
+    {
+      "name": "Edwards v. South Carolina",
+      "year": 1963,
+      "court": "8-1, Stewart, J.",
+      "rule": "A state may not make the peaceful expression of unpopular views a crime. Speech that draws a hostile crowd is still protected when there is no violence and no threat of it.",
+      "facts": "187 Black students walked peacefully onto the South Carolina State House grounds with signs protesting segregation. A crowd gathered, the police gave them 15 minutes to leave, and they sang and listened to a speech instead. They were convicted of breach of the peace.",
+      "held": "Convictions reversed. The students exercised their rights “in their most pristine and classic form.”"
+    },
+    {
+      "name": "Miller v. California",
+      "year": 1973,
+      "court": "5-4, Burger, C.J.",
+      "rule": "A work is obscene, and unprotected, only if (all required): (a) the average person, applying contemporary community standards, would find that the work, taken as a whole, appeals to the prurient interest; (b) it depicts or describes, in a patently offensive way, sexual conduct specifically defined by state law; and (c) the work, taken as a whole, lacks serious literary, artistic, political, or scientific value.",
+      "facts": "Miller mailed unsolicited brochures advertising sexually explicit books and a film. A restaurant manager and his mother opened one and complained, and Miller was convicted under California's obscenity statute.",
+      "held": "Vacated and remanded for a new look under this test. Community standards need not be national, and the older “utterly without redeeming social value” standard was dropped."
+    },
+    {
+      "name": "Pickering v. Board of Education",
+      "year": 1968,
+      "court": "Marshall, J.",
+      "rule": "A public employee's speech on a matter of public concern is weighed in a balance: the employee's interest, as a citizen, in commenting on the matter against the government's interest, as an employer, in the efficiency of the public services it performs through its employees.",
+      "facts": "An Illinois high school teacher was fired for sending a local newspaper a letter criticizing how the school board had handled proposals to raise revenue and how it split money between education and athletics. Some of his statements were wrong, but none was knowingly or recklessly false.",
+      "held": "The firing violated the First Amendment. The letter did not disrupt his teaching or the running of the school."
+    },
+    {
+      "name": "Bethel School District No. 403 v. Fraser",
+      "year": 1986,
+      "court": "7-2, Burger, C.J.",
+      "rule": "A public school may discipline a student for lewd, vulgar, or plainly offensive speech at school. Teaching the bounds of appropriate behavior is part of the school's job, and the First Amendment rights of students at school are not the same as those of adults elsewhere.",
+      "facts": "A high school student nominated a classmate for student office in a speech to about 600 students that was built on an extended sexual metaphor. He was suspended and taken off the list of graduation speakers.",
+      "held": "Discipline upheld. Unlike the armbands in Tinker, the penalty had nothing to do with any political viewpoint."
+    },
+    {
+      "name": "Crookshanks v. Elizabeth School District",
+      "year": 2025,
+      "court": "D. Colo., preliminary injunction",
+      "rule": "Removing books from a school library to promote the school board's own views is not reasonably related to legitimate pedagogical concerns. Students have a right to receive information; choosing library books is not government speech, and a library book does not carry the school's imprimatur.",
+      "facts": "A Colorado school board permanently removed 19 books from its school libraries, including The Kite Runner and The Bluest Eye, as contrary to its “conservative values,” targeting viewpoints on race, sexual orientation, and gender identity.",
+      "held": "Preliminary injunction granted, pending trial.",
+      "note": "The district's side: choosing books is curatorial and pedagogical, closer to Hazelwood than to Tinker, and a board that may add books to the curriculum (Mahmoud) may also remove them."
+    },
+    {
+      "name": "Wisconsin v. Yoder",
+      "year": 1972,
+      "court": "Burger, C.J.",
+      "rule": "The Free Exercise Clause, together with parents' right to direct the religious upbringing of their children, can require an exemption even from a neutral, generally applicable law. Mahmoud v. Taylor applies it: a policy that substantially interferes with a child's religious development gets strict scrutiny.",
+      "facts": "Wisconsin required school attendance until age 16. Amish parents refused to send their children to high school after eighth grade, because it would expose them to worldly influences and pull them away from the Amish community during adolescence. The parents were convicted and fined $5 each.",
+      "held": "Applying the law to them violated their free exercise rights. The state's interest in one or two more years of schooling did not outweigh the burden."
+    },
+    {
+      "name": "Lemon v. Kurtzman",
+      "year": 1971,
+      "court": "Burger, C.J.",
+      "rule": "The old Establishment Clause test: a law must (1) have a secular purpose, (2) have a primary effect that neither advances nor inhibits religion, and (3) not foster excessive government entanglement with religion. No longer the law: Kennedy v. Bremerton (2022) says Lemon and the endorsement test have been abandoned in favor of historical practices and understandings.",
+      "facts": "Rhode Island supplemented the salaries of teachers of secular subjects in religious schools, and Pennsylvania reimbursed religious schools for teachers' salaries, textbooks, and materials in secular subjects.",
+      "held": "Both programs struck down for excessive entanglement."
+    },
+    {
+      "name": "Engel v. Vitale",
+      "year": 1962,
+      "court": "6-1, Black, J.",
+      "rule": "Government may not compose an official prayer and sponsor its recitation in public schools. That the prayer is nondenominational and that students may stay silent or leave does not save it.",
+      "facts": "New York's Board of Regents wrote a short prayer, and a school district had each class say it aloud at the start of the school day. Parents of ten students sued.",
+      "held": "The practice violates the Establishment Clause."
+    },
+    {
+      "name": "Abington School District v. Schempp",
+      "year": 1963,
+      "court": "8-1, Clark, J.",
+      "rule": "School-sponsored Bible reading and recitation of the Lord's Prayer as a devotional exercise violate the Establishment Clause, even when students may be excused. Studying the Bible or religion objectively, as part of a secular program of education, is allowed.",
+      "facts": "Pennsylvania required at least ten Bible verses to be read, without comment, at the opening of each public school day, followed by the Lord's Prayer. A student could be excused with a parent's note.",
+      "held": "The exercises are unconstitutional."
+    },
+    {
+      "name": "Zelman v. Simmons-Harris",
+      "year": 2002,
+      "court": "5-4, Rehnquist, C.J.",
+      "rule": "Aid that reaches religious schools only through parents' genuine and independent private choice, under a program that is neutral toward religion, does not violate the Establishment Clause.",
+      "facts": "Ohio gave tuition vouchers to low-income families in Cleveland to use at participating public or private schools. Most participating private schools were religious, and 96 percent of the voucher students attended them.",
+      "held": "The program is constitutional."
+    },
+    {
+      "name": "Trinity Lutheran Church of Columbia, Inc. v. Comer",
+      "year": 2017,
+      "court": "7-2, Roberts, C.J.",
+      "rule": "Excluding an otherwise eligible recipient from a public benefit solely because of its religious character penalizes free exercise and gets the strictest scrutiny.",
+      "facts": "Missouri offered grants to resurface playgrounds with recycled tires. A church-run preschool ranked fifth of 44 applicants but was denied under a policy of giving no grants to churches.",
+      "held": "The exclusion violated the Free Exercise Clause: it is “odious to our Constitution.”"
+    },
+    {
+      "name": "Espinoza v. Montana Department of Revenue",
+      "year": 2020,
+      "court": "5-4, Roberts, C.J.",
+      "rule": "“A State need not subsidize private education. But once a State decides to do so, it cannot disqualify some private schools solely because they are religious.”",
+      "facts": "Montana gave tax credits for donations that funded private-school scholarships. Relying on the state constitution's no-aid provision, the state barred families from using the scholarships at religious schools, and the Montana Supreme Court struck down the whole program.",
+      "held": "Applying the no-aid provision to exclude religious schools violated the Free Exercise Clause."
+    },
+    {
+      "name": "City of Boerne v. Flores",
+      "year": 1997,
+      "court": "6-3, Kennedy, J.",
+      "rule": "RFRA, which requires strict scrutiny of any substantial burden on religious exercise even from a neutral law, exceeds Congress's power to enforce the Fourteenth Amendment as applied to state and local governments. Congress may enforce constitutional rights, not change what they mean. RFRA still binds the federal government.",
+      "facts": "A Catholic archbishop applied for a permit to enlarge a church in Boerne, Texas. The city denied it under a historic-preservation ordinance, and he sued under RFRA.",
+      "held": "RFRA could not be applied to the city."
+    },
+    {
+      "name": "Burwell v. Hobby Lobby Stores, Inc.",
+      "year": 2014,
+      "court": "5-4, Alito, J.",
+      "rule": "RFRA protects closely held for-profit corporations. A federal rule that substantially burdens their owners' religious exercise must be the least restrictive means of serving a compelling interest. This is a statutory holding, not a constitutional one.",
+      "facts": "Federal regulations under the Affordable Care Act required employer health plans to cover contraceptives. The religious owners of three closely held companies objected to covering four methods they believed end a human life.",
+      "held": "The mandate violated RFRA as applied to them. The government had a less restrictive option: the accommodation it already gave religious nonprofits."
+    },
+    {
+      "name": "Cutter v. Wilkinson",
+      "year": 2005,
+      "court": "9-0, Ginsburg, J.",
+      "rule": "Government may accommodate religious exercise beyond what the Free Exercise Clause requires without violating the Establishment Clause: there is “room for play in the joints.” Courts must still take account of the burdens an accommodation puts on others and apply it evenly among faiths.",
+      "facts": "Ohio prisoners who practiced nonmainstream religions, including Wicca and Asatru, sued under RLUIPA, claiming the prisons failed to accommodate their religious exercise. Ohio answered that RLUIPA itself established religion.",
+      "held": "RLUIPA's protection for people in institutions is a permissible accommodation."
+    }
+  ]
+}

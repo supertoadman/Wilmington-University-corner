@@ -21,6 +21,7 @@ import { addHeadingIds as idHeadings } from './lib/outline.mjs';
 import { convertDocx } from './lib/docx.mjs';
 import { mp3Duration } from './lib/audio.mjs';
 import { refIndex, injectRefs, outlineSections } from './lib/refs.mjs';
+import { readCaseLinks, caseCards, linkCaseNames } from './lib/case-links.mjs';
 import { readMcq, normalizeMcq, hasMcqBlock, mcqText } from './lib/mcq.mjs';
 import { renderPracticeShell, injectAnswerLog } from './lib/practice-shell.mjs';
 import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice, readPracticePins } from './lib/narrated.mjs';
@@ -206,8 +207,9 @@ async function loadSubjects() {
     const mediaFolders = new Set(Object.values(meta.documents || {}).map((d) => d.media).filter(Boolean));
     for (const name of fs.readdirSync(dir)) {
       const file = path.join(dir, name);
-      // "<file>.practice.json" holds a narrated page's audited question placements (scripts/lib/narrated.mjs).
-      if (IGNORED.has(name) || name.endsWith('.meta.json') || name.endsWith('.practice.json') || name.startsWith('.') || name.startsWith('~$')) continue;
+      // "<file>.practice.json" holds a narrated page's audited question placements (scripts/lib/narrated.mjs),
+      // and "<file>.cases.json" the case cards behind a Word document's case names (scripts/lib/case-links.mjs).
+      if (IGNORED.has(name) || name.endsWith('.meta.json') || name.endsWith('.practice.json') || name.endsWith('.cases.json') || name.startsWith('.') || name.startsWith('~$')) continue;
       if (mediaFolders.has(name)) continue;
       // An audio course is not a document: its checked script goes to the Listen page only.
       if (/\.listen\.json$/i.test(name)) {
@@ -414,6 +416,7 @@ write('.nojekyll', '');
 // sets included, load src/assets/refs.js to look things up from any question. Only the served copy
 // gets the script tags; downloads and ZIPs stay as written. See docs/supplement-format.md.
 const refPages = new Set();
+const courseCases = new Map();
 // Pages ask for refs.js, its stylesheet, and the indexes with a version taken from their contents,
 // so a browser's cached copy from before a deploy can't pair an old index with new code.
 const refsHash = createHash('sha1');
@@ -436,7 +439,25 @@ for (const s of subjects.filter((x) => x.refs)) {
   const json = JSON.stringify(index);
   refsHash.update(json);
   write(`assets/refs/${s.slug}.json`, json);
+  courseCases.set(s, index.cases);
   for (const d of s.documents) if (d.type === 'practice' && d.format.mime === 'text/html') refPages.add(d);
+}
+// Case names on a document page (scripts/lib/case-links.mjs, docs/case-links.md): a Word document with
+// "<file>.cases.json" beside it gets each italic case name linked to that case's card in the popup, either
+// the course outline's case box or a card the file adds. The page then loads refs.js with the course's index.
+for (const s of subjects) for (const d of s.documents) {
+  const sideFile = path.join(CONTENT, s.folder, `${d.source}.cases.json`);
+  if (d.html == null || !fs.existsSync(sideFile)) continue;
+  if (!courseCases.has(s)) { console.warn(`  case links: ${d.id}: its course has no "refs" in subject.json, so no names were linked`); continue; }
+  let side;
+  try { side = readCaseLinks(fs.readFileSync(sideFile, 'utf8')); } catch (e) { console.warn(`  case links: ${d.id}: ${path.basename(sideFile)}: ${e.message}`); continue; }
+  const own = caseCards(side.cards), base = courseCases.get(s);
+  const out = linkCaseNames(d.html, [...base, ...own], side.aliases);
+  d.html = out.html;
+  d.caseLinks = { cards: own };
+  console.log(`  case links: ${d.id}: ${out.linked} names open ${out.used.length} cases (${out.used.filter((i) => i >= base.length).length} from its own ${own.length} cards)`);
+  if (out.unmatched.length) console.warn(`  case links: ${d.id}: no card for ${out.unmatched.join('; ')}`);
+  if (out.ambiguous.length) console.warn(`  case links: ${d.id}: more than one card fits (add an alias) ${out.ambiguous.join('; ')}`);
 }
 const refsVersion = refsHash.digest('hex').slice(0, 10);
 // Pages built from an mcq/v1 set also load assets/practice-log.js, which records their graded answers

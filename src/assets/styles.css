@@ -1903,6 +1903,8 @@ body.is-viewer { height: 100vh; height: 100dvh; overflow: hidden; background: va
 .prose ul, .prose ol { padding-left: 1.4em; }
 .prose li { margin: .25em 0; }
 .prose em { color: var(--text-2); }
+/* A case name that opens its card in the reference popup (a document with "<file>.cases.json"). */
+.prose .rx-cite { color: var(--link); }
 .prose strong { font-weight: 650; }
 .table-wrap { overflow-x: auto; margin: 1.2em 0; border: 1px solid var(--border); border-radius: 14px; -webkit-overflow-scrolling: touch; background: var(--surface); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
