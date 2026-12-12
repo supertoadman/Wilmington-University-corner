@@ -1,0 +1,1142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Amendment Rules to Recite</title>
+<meta name="description" content="Just the First Amendment doctrines and main cases to know cold for the Con Law II final, Chapters 1–14: each test and each case's rule in its own box to open after reciting it, with a Show all button.">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --text: #1c2430; --muted: #5d6673; --line: #dde0e6; --line-strong: #c7ccd4;
+  --accent: #2f6f8f; --accent-ink: #1f5470; --accent-bg: #e6f0f5; --hover: #f3f6f8;
+  --t-all: #1d4ed8; --t-all-bg: #e8effe; --t-any: #a15c07; --t-any-bg: #fdf1d6; --t-weigh: #7e22ce; --t-weigh-bg: #f3e8ff;
+  --el-1: #b91c1c; --el-1-edge: #ef4444; --rb-1: #fef4f4;
+  --el-2: #c2410c; --el-2-edge: #f97316; --rb-2: #fff7ef;
+  --el-3: #854d0e; --el-3-edge: #eab308; --rb-3: #fefce9;
+  --el-4: #15803d; --el-4-edge: #22c55e; --rb-4: #f1fcf4;
+  --el-5: #1d4ed8; --el-5-edge: #3b82f6; --rb-5: #f1f6ff;
+  --el-6: #7e22ce; --el-6-edge: #a855f7; --rb-6: #f9f4ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+  --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+  --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+  --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+  --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+  --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+  --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+  --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+  --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+    --accent: #7fb6d1; --accent-ink: #a9d0e3; --accent-bg: rgba(127, 182, 209, .13); --hover: #1b2530;
+    --t-all: #93b4fd; --t-all-bg: rgba(96, 165, 250, .14); --t-any: #fcd34d; --t-any-bg: rgba(250, 204, 21, .12); --t-weigh: #d8b4fe; --t-weigh-bg: rgba(192, 132, 252, .14);
+    --el-1: #fca5a5; --el-1-edge: #f87171; --rb-1: rgba(248, 113, 113, .08);
+    --el-2: #fdba74; --el-2-edge: #fb923c; --rb-2: rgba(251, 146, 60, .08);
+    --el-3: #fde047; --el-3-edge: #facc15; --rb-3: rgba(250, 204, 21, .07);
+    --el-4: #86efac; --el-4-edge: #4ade80; --rb-4: rgba(74, 222, 128, .07);
+    --el-5: #93c5fd; --el-5-edge: #60a5fa; --rb-5: rgba(96, 165, 250, .08);
+    --el-6: #d8b4fe; --el-6-edge: #c084fc; --rb-6: rgba(192, 132, 252, .08);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+.page { max-width: 880px; margin: 0 auto; padding: 28px 18px 72px; }
+strong { font-weight: 650; }
+
+/* Masthead */
+.mast { padding-bottom: 18px; border-bottom: 2px solid var(--accent); }
+.kicker { margin: 0 0 6px; font: 700 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.mast h1 { margin: 0; font: 600 clamp(28px, 5vw, 38px)/1.12 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
+.mast .sub { margin: 8px 0 0; font: 500 18px/1.45 var(--serif); }
+.mast .meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.legend { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Contents */
+.toc { margin: 22px 0 6px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2px 18px; }
+.toc a { display: flex; align-items: baseline; gap: 10px; padding: 5px 4px; border-radius: 6px; color: var(--text); text-decoration: none; font-size: 14.5px; line-height: 1.35; }
+.toc a:hover { background: var(--hover); }
+.toc .num { flex: none; min-width: 2.2em; font: 700 12px var(--sans); color: var(--accent); }
+.toc .st { flex: 1; }
+.toc .n { flex: none; font-size: 12px; color: var(--muted); }
+
+/* Toolbar */
+.bar {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin: 14px -18px 0; padding: 10px 18px; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
+}
+.count { font-size: 13.5px; color: var(--muted); }
+.btn {
+  appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 6px 16px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text);
+  font: 600 14px/1.2 var(--sans); cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible, summary:focus-visible, .toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn-all { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 104px; }
+:root[data-theme="dark"] .btn-all { color: #0f151b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-all { color: #0f151b; } }
+.btn-all:hover { color: #fff; filter: brightness(1.08); }
+:root[data-theme="dark"] .btn-all:hover { color: #0f151b; }
+.btn-sub { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+
+/* Subjects */
+.subject { margin-top: 34px; }
+.subject-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 12px; margin-bottom: 10px; }
+.subject h2 { grid-column: 1; margin: 0; display: flex; align-items: baseline; gap: 12px; font: 600 clamp(22px, 3.4vw, 26px)/1.2 var(--serif); scroll-margin-top: 70px; text-wrap: balance; }
+.subject h2 .num {
+  flex: none; align-self: center; display: inline-grid; place-items: center; min-width: 34px; height: 28px; padding: 0 8px;
+  border-radius: 8px; background: var(--accent-bg); color: var(--accent-ink); font: 700 13px/1 var(--sans); letter-spacing: .04em;
+}
+.cites { grid-column: 1; margin: 0; font-size: 13.5px; color: var(--muted); }
+.btn-sub { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+
+/* Rule boxes */
+.rules { display: grid; gap: 8px; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 70px; }
+.rule[open] { border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
+summary { display: flex; align-items: center; gap: 10px; padding: 11px 14px; min-height: 52px; cursor: pointer; list-style: none; border-radius: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--hover); }
+.rule[open] > summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.r-main { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; }
+.r-cite { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--accent-bg); color: var(--accent-ink); font: 650 12.5px/1.6 var(--sans); }
+.r-title { font: 600 17.5px/1.35 var(--serif); }
+.hint { flex: none; padding: 1px 9px; border: 1px solid var(--line-strong); border-radius: 999px; font: 600 12px/1.6 var(--sans); color: var(--muted); white-space: nowrap; }
+.hint-all { color: var(--t-all); border-color: currentColor; }
+.hint-any { color: var(--t-any); border-color: currentColor; }
+.hint-weigh { color: var(--t-weigh); border-color: currentColor; }
+.chev { flex: none; width: 9px; height: 9px; margin: 0 2px 3px 2px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+.rule[open] .chev { transform: rotate(225deg); margin-bottom: -3px; }
+.r-body { padding: 6px 16px 14px; }
+.r-body > p { margin: 10px 0; }
+.r-body > :first-child { margin-top: 8px; }
+.r-body > :last-child { margin-bottom: 0; }
+.lead { font-weight: 600; }
+.lead + .els { margin-top: -4px; }
+
+/* Lead-in tags */
+.tag { display: inline-block; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font: 600 11.5px/1.6 var(--sans); white-space: nowrap; vertical-align: 1px; }
+.tag-all { color: var(--t-all); background: var(--t-all-bg); }
+.tag-any { color: var(--t-any); background: var(--t-any-bg); }
+.tag-weigh { color: var(--t-weigh); background: var(--t-weigh-bg); }
+
+/* Elements, in the site's rainbow order */
+.els { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 5px; }
+.el { padding: 6px 12px; border-left: 3px solid var(--edge); border-radius: 0 9px 9px 0; background: var(--rb); }
+.el-1 { --ink: var(--el-1); --edge: var(--el-1-edge); --rb: var(--rb-1); }
+.el-2 { --ink: var(--el-2); --edge: var(--el-2-edge); --rb: var(--rb-2); }
+.el-3 { --ink: var(--el-3); --edge: var(--el-3-edge); --rb: var(--rb-3); }
+.el-4 { --ink: var(--el-4); --edge: var(--el-4-edge); --rb: var(--rb-4); }
+.el-5 { --ink: var(--el-5); --edge: var(--el-5-edge); --rb: var(--rb-5); }
+.el-6 { --ink: var(--el-6); --edge: var(--el-6-edge); --rb: var(--rb-6); }
+.lbl { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.conn { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: var(--ink); font: 600 .78em/1.5 var(--sans); opacity: .9; }
+.conn-after { display: table; margin: 6px 0 0; }
+.el > .tag { margin: 6px 0 0; }
+.els.nested { margin: 6px 0 2px; gap: 3px; }
+.els.nested .el { padding: 2px 0 2px 10px; background: none; border-left: 2px solid var(--line-strong); border-radius: 0; }
+.els.nested .lbl, .els.nested .conn { color: var(--muted); }
+
+/* Notes and definitions */
+.note { margin: 12px 0 2px; padding: 2px 0 2px 11px; border-left: 2px solid var(--line-strong); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.note strong { color: var(--text); }
+/* Case facts and reasoning (case boxes only) */
+.cf { margin: 8px 0; font-size: 14.5px; line-height: 1.55; }
+.cf-facts { color: var(--muted); }
+.cf-lab { display: inline-block; margin-right: 4px; padding: 0 6px; border-radius: 5px; background: var(--case-bg, var(--accent-bg)); color: var(--case-ink, var(--accent-ink)); font: 650 11px/1.6 var(--sans); letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
+.defs { margin: 8px 0; }
+.defs > div { display: grid; grid-template-columns: minmax(120px, 28%) 1fr; gap: 2px 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+.defs > div:first-child { border-top: 0; padding-top: 4px; }
+.defs dt { font-weight: 650; color: var(--accent-ink); }
+.defs dd { margin: 0; }
+
+.foot { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+
+@media (max-width: 600px) {
+  .page { padding: 20px 14px 60px; }
+  .bar { margin: 12px -14px 0; padding: 8px 14px; }
+  .subject-head { grid-template-columns: 1fr; }
+  .btn-sub { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  summary { padding: 10px 12px; gap: 8px; }
+  .r-title { font-size: 17px; }
+  .r-body { padding: 4px 12px 12px; }
+  .defs > div { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .toc, .bar, .btn-sub, .chev, .hint { display: none; }
+  .rule { break-inside: avoid; border-color: #bbb; }
+  .subject h2 { break-after: avoid; }
+}
+
+/* Course accent */
+:root { --accent: #5b4b8a; --accent-ink: #46386f; --accent-bg: #eeeaf6; }
+:root[data-theme="dark"] { --accent: #b4a7e0; --accent-ink: #cdc3ee; --accent-bg: rgba(180, 167, 224, .14); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #b4a7e0; --accent-ink: #cdc3ee; --accent-bg: rgba(180, 167, 224, .14); } }
+
+/* Case boxes */
+:root { --case-ink: #0f766e; --case-bg: #e2f4f0; }
+:root[data-theme="dark"] { --case-ink: #5eead4; --case-bg: rgba(45, 212, 191, .13); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --case-ink: #5eead4; --case-bg: rgba(45, 212, 191, .13); } }
+.is-case .r-cite, .tag-case { background: var(--case-bg); color: var(--case-ink); }
+.is-case .r-title { font-style: italic; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="mast">
+<p class="kicker">Con Law II · Rules outline</p>
+<h1 id="first-amendment-rules-to-recite">First Amendment Rules to Recite</h1>
+<p class="sub">The doctrines and every main case to know for the final · Chapters 1–14</p>
+<p class="meta">Con Law II · Prof. Klein · Fall 2026 · Weeks 1–16, casebook Chapters 1–14</p>
+<p class="meta">Each box is one rule or one case. Say it from memory, then open the box to check. Case boxes open with the base facts and end with why the Court ruled as it did.</p>
+<p class="legend"><span class="tag tag-all">all required</span> <span class="tag tag-any">any one suffices</span> <span class="tag tag-weigh">weighed together</span> <span class="tag tag-case">case</span></p>
+</header>
+<nav class="toc" aria-label="Subjects">
+<ol>
+<li><a href="#first-amendment-overview"><span class="num">I</span><span class="st">First Amendment Overview</span><span class="n">4</span></a></li>
+<li><a href="#the-religion-clauses"><span class="num">II</span><span class="st">The Religion Clauses</span><span class="n">9</span></a></li>
+<li><a href="#speech-clause-overview"><span class="num">III</span><span class="st">Speech Clause Overview</span><span class="n">10</span></a></li>
+<li><a href="#incitement-fighting-words-and-prior-restraints"><span class="num">IV</span><span class="st">Incitement, Fighting Words, and Prior Restraints</span><span class="n">7</span></a></li>
+<li><a href="#true-threats-and-speech-integral-to-crime"><span class="num">V</span><span class="st">True Threats and Speech Integral to Crime</span><span class="n">5</span></a></li>
+<li><a href="#immoral-speech"><span class="num">VI</span><span class="st">Immoral Speech</span><span class="n">12</span></a></li>
+<li><a href="#torts-involving-speech"><span class="num">VII</span><span class="st">Torts Involving Speech</span><span class="n">10</span></a></li>
+<li><a href="#commercial-speech"><span class="num">VIII</span><span class="st">Commercial Speech</span><span class="n">11</span></a></li>
+<li><a href="#content-neutral-restrictions-and-expressive-conduct"><span class="num">IX</span><span class="st">Content-Neutral Restrictions and Expressive Conduct</span><span class="n">12</span></a></li>
+<li><a href="#government-speech"><span class="num">X</span><span class="st">Government Speech</span><span class="n">5</span></a></li>
+<li><a href="#government-funded-speech-and-speech-on-government-property"><span class="num">XI</span><span class="st">Government-Funded Speech and Speech on Government Property</span><span class="n">10</span></a></li>
+<li><a href="#government-employees-and-public-schools"><span class="num">XII</span><span class="st">Government Employees and Public Schools</span><span class="n">8</span></a></li>
+<li><a href="#social-media-and-elections"><span class="num">XIII</span><span class="st">Social Media and Elections</span><span class="n">7</span></a></li>
+<li><a href="#association-assembly-and-petition"><span class="num">XIV</span><span class="st">Association, Assembly, and Petition</span><span class="n">15</span></a></li>
+</ol>
+</nav>
+<div class="bar" role="toolbar" aria-label="Show or hide the rules">
+<button type="button" class="btn btn-all" id="toggle-all" aria-pressed="false">Show all</button>
+<span class="count" id="open-count" aria-live="polite">0 of 125 open</span>
+</div>
+<main>
+<section class="subject" data-subject="first-amendment-overview">
+<div class="subject-head">
+<h2 id="first-amendment-overview"><span class="num">I</span><span class="st">First Amendment Overview</span></h2>
+<p class="cites">Values, compelled affirmation, Establishment Clause · 4 rules</p>
+<button type="button" class="btn btn-sub" data-sub="first-amendment-overview" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule is-case" id="1927-brandeis-concurring-whitney-v-california">
+<summary><span class="r-main"><span class="r-cite">1927 · Brandeis concurring</span><span class="r-title">Whitney v. California</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Charlotte Anita Whitney was convicted under California's Criminal Syndicalism Act for helping organize the Communist Labor Party, which the state said advocated violent overthrow. <em>(not in casebook)</em></p>
+<p>Read for <strong>values</strong>, not doctrine: liberty is an end and a means to truth; the remedy for evil counsels is <strong>counterspeech, not enforced silence</strong>; public discussion is a political duty; speech and assembly guard against majority tyranny.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Brandeis: the Framers valued liberty as an end and a means, trusted counterspeech over suppression, and saw that repression breeds hate that menaces stable government.</p>
+<p class="note">The majority (states may outlaw advocacy of violent means) was overruled by Brandenburg.</p></div>
+</details>
+<details class="rule is-case" id="1943-6-3-west-virginia-state-board-of-education-v-barnette">
+<summary><span class="r-main"><span class="r-cite">1943 · 6–3</span><span class="r-title">West Virginia State Board of Education v. Barnette</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> West Virginia required public-school students to salute the flag and recite the Pledge. Jehovah's Witness children who refused were expelled, and their parents prosecuted.</p>
+<p>Government may not compel anyone to affirm a belief: “no official, high or petty, can prescribe what shall be orthodox in politics, nationalism, religion, or other matters of opinion or force citizens to confess by word or act their faith therein.” The compelled flag salute and pledge are unconstitutional.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The state may teach civics and what the salute means, but it may not make students declare a belief; the right doesn't depend on religion, and the salute is itself symbolic speech.</p>
+<p class="note">Overruled Gobitis (1940).</p></div>
+</details>
+<details class="rule is-case" id="2022-6-3-kennedy-v-bremerton-school-district">
+<summary><span class="r-main"><span class="r-cite">2022 · 6–3</span><span class="r-title">Kennedy v. Bremerton School District</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A high school football coach knelt and prayed quietly at midfield after games. The district disciplined him, saying it had to avoid an Establishment Clause violation.</p>
+<p>Disciplining a public employee's private prayer <strong>because it is religious</strong> triggers strict scrutiny. The <strong>Establishment Clause</strong> is read by <strong>history and tradition</strong> (Lemon and the endorsement test are abandoned), and it bars <strong>coercion</strong> — which requires more than visible religious exercise.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The district acted because the conduct was religious, so it wasn't neutral; a brief, quiet, personal prayer that no student was pressured to join isn't coercion.</p></div>
+</details>
+<details class="rule is-case" id="2025-6-3-mahmoud-v-taylor">
+<summary><span class="r-main"><span class="r-cite">2025 · 6–3</span><span class="r-title">Mahmoud v. Taylor</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Montgomery County, Maryland, added LGBTQ-inclusive storybooks to K–5 English lessons and then ended notice and opt-outs. Muslim, Catholic, and Orthodox parents sued.</p>
+<p>If a school policy <strong>substantially interferes with the religious development of a child</strong> (a Yoder-type burden), <strong>strict scrutiny</strong> applies even if the policy is neutral and generally applicable. Fact-intensive: the specific beliefs, the curriculum, the children's age, and the context. The parents were entitled to opt-outs.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Directing a child's religious upbringing is protected exercise; normative books taught to young children by trusted teachers pose the same danger as in Yoder.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="the-religion-clauses">
+<div class="subject-head">
+<h2 id="the-religion-clauses"><span class="num">II</span><span class="st">The Religion Clauses</span></h2>
+<p class="cites">Free Exercise and Establishment · 9 rules</p>
+<button type="button" class="btn btn-sub" data-sub="the-religion-clauses" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="checklist-free-exercise-framework">
+<summary><span class="r-main"><span class="r-cite">Checklist</span><span class="r-title">Free Exercise framework</span></span><span class="hint" title="parts of the rule">5 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a <strong>sincerely held</strong> religious belief or practice the government burdens (it needn't be part of an organized religion, and courts can't say a sincere belief isn't a proper religious one);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">is the law neutral and generally applicable? It is <strong>not</strong> if it:</span> <span class="tag tag-any">any one suffices</span><ol class="els nested" data-kind="any"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">targets religion or exempts nonreligious but not religious conduct (Lukumi);</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">is applied in ways that disfavor religion (Masterpiece);</span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">gives the decisionmaker discretion to grant exemptions — a big red flag (Fulton);</span></li><li class="el el-4"><span class="lbl">(d)</span> <span class="tx">treats any comparable secular activity better, judged by risk (Tandon);</span></li><li class="el el-5"><span class="lbl">(e)</span> <span class="tx">was admittedly motivated by the conduct's religious character (Kennedy); <span class="conn">or</span></span></li><li class="el el-6"><span class="lbl">(f)</span> <span class="tx">excludes religious entities from a public benefit (Carson).</span></li></ol></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">if neutral and generally applicable, no exemption (Smith) — unless a special case applies: parents' control of their children's religious education, or the ministerial exemption;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">otherwise <strong>strict scrutiny</strong>: the least restrictive way to achieve a compelling interest, judged as to this exemption — the government almost always loses, and the usual remedy is an exemption;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">government may disfavor religion only where necessary to avoid an Establishment Clause violation.</span></li></ol></div>
+</details>
+<details class="rule" id="yoder-mahmoud-ministerial-exemption-special-cases-requiring-exemptions">
+<summary><span class="r-main"><span class="r-cite">Yoder · Mahmoud · ministerial exemption</span><span class="r-title">Special cases requiring exemptions</span></span><span class="hint hint-any" title="any one suffices">2 cases</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Despite Smith, the Free Exercise Clause requires exemptions from neutral, generally applicable laws in special situations (strict scrutiny applies if the government refuses):</p>
+<p class="lead">Special cases <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx"><strong>religious education:</strong> parents control their children's religious education — an exemption from compulsory public-school attendance (Wisconsin v. Yoder, 1972) and opt-outs from certain lessons, at least for young children (Mahmoud); <span class="conn">or</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>the ministerial exemption:</strong> the government can't interfere with the relationship between a church and its ministers (a church may refuse to hire women as ministers despite a sex-discrimination law); religious schools get it for teachers and administrators, but not for staff with no religious role, such as maintenance or security.</span></li></ol>
+<p class="note">From the Week 2 slides (slides 19–21); the casebook doesn't cover the ministerial exemption. [Beyond casebook: Hosanna-Tabor (2012); Our Lady of Guadalupe (2020).]</p></div>
+</details>
+<details class="rule" id="kennedy-2022-establishment-clause">
+<summary><span class="r-main"><span class="r-cite">Kennedy (2022)</span><span class="r-title">Establishment Clause</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">The test <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">read the Clause by <strong>historical practices</strong>: would the Framers have seen the action as an establishment? (Lemon, which asked about entanglement, is overruled); <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">government may not <strong>establish an official church</strong> or <strong>coerce</strong> people to accept, repudiate, or affirm religious beliefs — which takes more than visible religious exercise by others.</span></li></ol>
+<dl class="defs"><div><dt>Usually OK</dt><dd>Government monuments with religious components (the Ten Commandments); a legislature opening its sessions with prayer.</dd></div><div><dt>Not OK</dt><dd>Teachers leading prayers in public schools (too coercive).</dd></div></dl>
+<p class="lead"><strong>Funding parochial schools</strong> (slide 28)</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the government doesn't have to subsidize private schools;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">but if it does, it can't exclude parochial schools from the program;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the Establishment Clause doesn't require such an exclusion;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">such an exclusion violates the Free Exercise Clause (Carson).</span></li></ol></div>
+</details>
+<details class="rule is-case" id="1990-6-3-employment-division-v-smith">
+<summary><span class="r-main"><span class="r-cite">1990 · 6–3</span><span class="r-title">Employment Division v. Smith</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Oregon's drug laws banned peyote. Two Native American Church members were fired for ritual peyote use and denied unemployment benefits.</p>
+<p>The Free Exercise Clause doesn't require exemptions from <strong>neutral, generally applicable laws</strong> that incidentally burden religion. Belief is absolutely protected; religious <strong>conduct</strong> is protected only from laws that target it because it is religious.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Requiring a compelling interest for every incidental burden would create “a private right to ignore generally applicable laws”; earlier exemptions were hybrid-rights cases.</p></div>
+</details>
+<details class="rule is-case" id="1993-9-0-church-of-the-lukumi-babalu-aye-v-city-of-hialeah">
+<summary><span class="r-main"><span class="r-cite">1993 · 9–0</span><span class="r-title">Church of the Lukumi Babalu Aye v. City of Hialeah</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After a Santeria church leased land, Hialeah banned “unnecessary” animal killing, but exempted hunting, fishing, pest control, euthanasia, and medical research.</p>
+<p>A law that burdens only religiously motivated conduct — shown by exemptions that leave comparable secular conduct untouched — is <strong>not neutral or generally applicable</strong> and fails strict scrutiny.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The exemptions left comparable secular killing untouched, so the ordinances targeted Santeria sacrifice; underinclusive for both animal welfare and public health, they failed strict scrutiny.</p></div>
+</details>
+<details class="rule is-case" id="2018-7-2-masterpiece-cakeshop-v-colorado-civil-rights-commission">
+<summary><span class="r-main"><span class="r-cite">2018 · 7–2</span><span class="r-title">Masterpiece Cakeshop v. Colorado Civil Rights Commission</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Baker Jack Phillips refused, on religious grounds, to make a wedding cake for a same-sex couple. The Colorado Civil Rights Commission found unlawful discrimination.</p>
+<p>Even a neutral law must be <strong>applied neutrally</strong>. Official <strong>hostility</strong> to religion, or treating a religious objection worse than comparable objections, violates the Free Exercise Clause.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Commissioners called his religious justification “despicable,” and the Commission had let three bakers refuse cakes with anti-gay-marriage messages: the law wasn't applied neutrally.</p></div>
+</details>
+<details class="rule is-case" id="2021-9-0-fulton-v-city-of-philadelphia">
+<summary><span class="r-main"><span class="r-cite">2021 · 9–0</span><span class="r-title">Fulton v. City of Philadelphia</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Philadelphia stopped referring foster children to Catholic Social Services because CSS wouldn't certify same-sex couples as foster parents.</p>
+<p>A formal system of <strong>discretionary, individualized exemptions</strong> makes a policy not generally applicable, even if no exemption has ever been granted. Strict scrutiny asks whether the government has a compelling interest in denying <strong>this claimant</strong> an exemption.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The contract let the Commissioner grant exceptions in her “sole discretion,” so the policy wasn't generally applicable, and the city had no compelling reason to deny CSS one.</p></div>
+</details>
+<details class="rule is-case" id="2021-5-4-per-curiam-tandon-v-newsom">
+<summary><span class="r-main"><span class="r-cite">2021 · 5–4 per curiam</span><span class="r-title">Tandon v. Newsom</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> During COVID, California limited at-home gatherings, including Bible studies, to three households while letting salons, stores, and restaurants host more.</p>
+<p>A regulation triggers strict scrutiny whenever it treats <strong>any comparable secular activity</strong> more favorably than religious exercise. Comparability is judged by <strong>risk</strong> to the government's interest, and the government must show the religious activity is riskier even with the same precautions.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Treating any comparable secular activity better triggers strict scrutiny; the state couldn't assume worshippers are riskier than workers taking the same precautions.</p></div>
+</details>
+<details class="rule is-case" id="2022-6-3-carson-v-makin">
+<summary><span class="r-main"><span class="r-cite">2022 · 6–3</span><span class="r-title">Carson v. Makin</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Maine paid private-school tuition for families in towns with no public high school, but only at “nonsectarian” schools. Two families chose religious schools.</p>
+<p>Once a state chooses to subsidize private schooling, it can't exclude schools <strong>because they are religious</strong> — even when the funds pay for religious instruction. An interest in separating church and state more strictly than the federal Constitution requires is not compelling.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Excluding schools from a generally available benefit because they are religious penalizes free exercise; separating church and state more than the Establishment Clause requires isn't compelling.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="speech-clause-overview">
+<div class="subject-head">
+<h2 id="speech-clause-overview"><span class="num">III</span><span class="st">Speech Clause Overview</span></h2>
+<p class="cites">Framework, unprotected categories, facial challenges · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="speech-clause-overview" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="speech-checklist-analyzing-a-speech-restriction">
+<summary><span class="r-main"><span class="r-cite">Speech checklist</span><span class="r-title">Analyzing a speech restriction</span></span><span class="hint" title="parts of the rule">7 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">government action;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">is it speech (including symbolic conduct);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">compelled speech;</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">content-based, viewpoint-based, or content-neutral;</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">does it fall in a historically unprotected category, defined narrowly;</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">if content-based and not unprotected: <strong>strict scrutiny</strong> — compelling interest, “actually necessary,” least restrictive means (is counterspeech enough?);</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">facial attacks: overbreadth and vagueness.</span></li></ol></div>
+</details>
+<details class="rule" id="week-3-compelled-speech">
+<summary><span class="r-main"><span class="r-cite">Week 3</span><span class="r-title">Compelled speech</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Government-compelled speech — including symbolic conduct like a flag salute — generally gets <strong>strict scrutiny</strong>, and the government almost always loses. It may violate both the Free Speech and Free Exercise Clauses (Barnette; Wooley).</p>
+<p class="note">Compelled commercial disclosures follow Zauderer instead (Ch. 8).</p></div>
+</details>
+<details class="rule" id="stevens-brown-historically-unprotected-categories">
+<summary><span class="r-main"><span class="r-cite">Stevens · Brown</span><span class="r-title">Historically unprotected categories</span></span><span class="hint hint-any" title="any one suffices">9 categories</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Restrictions on unprotected speech need only survive <strong>rational basis</strong> review. The categories are defined narrowly, and the Court is very reluctant to add new ones.</p>
+<p class="lead">The most important unprotected categories <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">fighting words (Chaplinsky);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">speech inciting imminent lawless action (Brandenburg);</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">speech likely to cause grave harm to national security (left open; never accepted — Pentagon Papers);</span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">speech integral to crime (Williams);</span></li><li class="el el-5"><span class="lbl">(5)</span> <span class="tx">true threats (Counterman);</span></li><li class="el el-6"><span class="lbl">(6)</span> <span class="tx">fraud;</span></li><li class="el el-1"><span class="lbl">(7)</span> <span class="tx">defamation (within the Sullivan limits);</span></li><li class="el el-2"><span class="lbl">(8)</span> <span class="tx">obscenity (Miller); <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(9)</span> <span class="tx">child pornography made with real children (Ferber).</span></li></ol>
+<p class="note">Courts may not create new categories by balancing value against harm (Stevens; Brown). Singling out a subset of an unprotected category by content is still content discrimination (R.A.V.).</p></div>
+</details>
+<details class="rule" id="hansen-williams-overbreadth-and-vagueness">
+<summary><span class="r-main"><span class="r-cite">Hansen · Williams</span><span class="r-title">Overbreadth and vagueness</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Overbreadth</dt><dd>A law is facially invalid only if it prohibits a <strong>substantial</strong> amount of protected speech <strong>relative to its plainly legitimate sweep</strong> — realistic applications, a lopsided ratio. Construe the statute first, adopting any fairly possible constitutional reading (Hansen).</dd></div><div><dt>Vagueness</dt><dd>Void only if it fails to give <strong>fair notice</strong> or invites <strong>seriously discriminatory enforcement</strong> — not merely because close cases exist (Williams). It comes from the Due Process Clause.</dd></div></dl></div>
+</details>
+<details class="rule is-case" id="1977-6-3-wooley-v-maynard">
+<summary><span class="r-main"><span class="r-cite">1977 · 6–3</span><span class="r-title">Wooley v. Maynard</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> New Hampshire made it a crime to cover “Live Free or Die” on license plates. A Jehovah's Witness couple taped over it and were fined.</p>
+<p>The state may not require a person to display its ideological message on private property for the public to see (“Live Free or Die” plates). The right to speak and the right <strong>not to speak</strong> are complementary parts of freedom of mind.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The car becomes a “mobile billboard” for the state's ideology; plate numbers already identify cars, and state pride can't force people to carry its message.</p></div>
+</details>
+<details class="rule is-case" id="1978-7th-cir-collin-v-smith">
+<summary><span class="r-main"><span class="r-cite">1978 · 7th Cir.</span><span class="r-title">Collin v. Smith</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A Nazi group planned a short, uniformed sidewalk march in Skokie, Illinois, home to many Holocaust survivors. The village passed ordinances to stop it.</p>
+<p>Government may not ban a peaceful demonstration because of its message, even one that deeply offends or traumatizes listeners (Nazis in Skokie). Listener protection is allowed only for intrusions into the <strong>home</strong> or on a truly <strong>captive audience</strong>.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The village objected to the message, not the time, place, or manner; offense and even trauma to listeners don't justify banning a peaceful public demonstration.</p></div>
+</details>
+<details class="rule is-case" id="1985-7th-cir-american-booksellers-ass-n-v-hudnut">
+<summary><span class="r-main"><span class="r-cite">1985 · 7th Cir.</span><span class="r-title">American Booksellers Ass'n v. Hudnut</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Indianapolis banned sexually explicit material depicting women as subordinate, whatever its literary, artistic, or political value.</p>
+<p>Government may not favor one viewpoint and silence the other — even when it is right that the disfavored speech causes real social harm.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Explicit material treating women as equals stayed lawful, so banning only the subordinating view is viewpoint discrimination, even if that speech causes real harm.</p></div>
+</details>
+<details class="rule is-case" id="2010-8-1-united-states-v-stevens">
+<summary><span class="r-main"><span class="r-cite">2010 · 8–1</span><span class="r-title">United States v. Stevens</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A federal law banned selling depictions of animal cruelty, aimed at “crush videos.” Stevens was convicted for selling dogfighting videos.</p>
+<p>Content-based restrictions are <strong>presumptively invalid</strong> unless the speech falls within a <strong>historically recognized unprotected category</strong>. Courts may not create new categories by balancing the speech's value against its costs (“startling and dangerous”).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> There's no tradition of banning depictions of animal cruelty, courts can't add categories by weighing value against cost, and the law reached ordinary hunting videos.</p></div>
+</details>
+<details class="rule is-case" id="2012-6-3-plurality-united-states-v-alvarez">
+<summary><span class="r-main"><span class="r-cite">2012 · 6–3 (plurality)</span><span class="r-title">United States v. Alvarez</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> At a public meeting, Alvarez falsely claimed he had won the Medal of Honor and was prosecuted under the Stolen Valor Act.</p>
+<p>There is <strong>no general exception for false statements</strong>. A content-based ban on lies must be “actually necessary”; the ordinary remedy for false speech is <strong>true speech</strong>. (Stolen Valor Act struck.)</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Falsity alone, without harm like fraud or defamation, isn't unprotected; the Act reached lies anywhere, and counterspeech (exposure, a public database) works.</p>
+<p class="note">Breyer and Kagan concurred in the judgment under intermediate scrutiny.</p></div>
+</details>
+<details class="rule is-case" id="2023-7-2-united-states-v-hansen">
+<summary><span class="r-main"><span class="r-cite">2023 · 7–2</span><span class="r-title">United States v. Hansen</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Hansen sold noncitizens a fake “adult adoption” path to citizenship and was convicted under a law against “encouraging or inducing” illegal immigration. He said it reached protected advocacy.</p>
+<p>Overbreadth invalidates a law only if it prohibits a <strong>substantial</strong> amount of protected speech relative to its <strong>plainly legitimate sweep</strong>; the unconstitutional applications must be realistic and the ratio lopsided. Courts first construe the statute, adopting any fairly possible constitutional reading.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Read as criminal-law terms of art, the words cover only intentional solicitation and facilitation of specific crimes, so any protected applications aren't substantial.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="incitement-fighting-words-and-prior-restraints">
+<div class="subject-head">
+<h2 id="incitement-fighting-words-and-prior-restraints"><span class="num">IV</span><span class="st">Incitement, Fighting Words, and Prior Restraints</span></h2>
+<p class="cites">Chapter 4 · violence and national security · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="incitement-fighting-words-and-prior-restraints" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="chaplinsky-cox-edwards-fighting-words-and-hostile-audiences">
+<summary><span class="r-main"><span class="r-cite">Chaplinsky · Cox · Edwards</span><span class="r-title">Fighting words and hostile audiences</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Fighting words</dt><dd>Personal insults so offensive they're likely to provoke the listener to <strong>attack the speaker immediately</strong> (Chaplinsky, 1942). No restriction upheld on this theory since.</dd></div><div><dt>No heckler's veto</dt><dd>Peaceful protesters can't be punished because a hostile crowd might turn violent when police can control it (Cox v. Louisiana; Edwards v. South Carolina).</dd></div><div><dt>Hate speech</dt><dd>Generally protected (Collin; R.A.V.).</dd></div></dl></div>
+</details>
+<details class="rule" id="near-nyt-v-united-states-prior-restraints">
+<summary><span class="r-main"><span class="r-cite">Near · NYT v. United States</span><span class="r-title">Prior restraints</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Stopping speech <strong>before</strong> it occurs (an injunction or licensing) carries a <strong>heavy presumption of invalidity</strong>, and the government bears a <strong>heavy burden</strong>. The only recognized exception is Near's wartime dictum (troop locations, sailing dates), never actually applied.</p></div>
+</details>
+<details class="rule is-case" id="1949-5-4-terminiello-v-city-of-chicago">
+<summary><span class="r-main"><span class="r-cite">1949 · 5–4</span><span class="r-title">Terminiello v. City of Chicago</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A suspended priest gave a hate-filled speech to a packed Chicago auditorium while an angry crowd protested outside. The jury was told breach of the peace included speech that “stirs the public to anger.”</p>
+<p>Speech may not be punished for <strong>stirring anger, inviting dispute, or creating unrest</strong>; it must pose a clear and present danger of a serious evil far above public inconvenience or annoyance.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Speech often serves its purpose best when it provokes anger or unrest, so the instruction swept in protected speech.</p>
+<p class="note">The facts sounded like incitement, but the jury instruction swept in protected speech.</p></div>
+</details>
+<details class="rule is-case" id="1969-9-0-per-curiam-brandenburg-v-ohio">
+<summary><span class="r-main"><span class="r-cite">1969 · 9–0 per curiam</span><span class="r-title">Brandenburg v. Ohio</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A Ku Klux Klan leader, filmed at a farm rally with hooded, armed men and a burning cross, spoke of possible “revengeance” and a march on Congress. He was convicted under Ohio's criminal syndicalism law.</p>
+<p class="lead">Incitement is unprotected only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the speaker <strong>intends</strong> to produce <strong>imminent lawless action</strong>; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the speech is <strong>likely</strong> to produce such imminent lawless action.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Teaching that force is morally proper differs from preparing a group for violent action; Ohio punished mere advocacy, with no intent, imminence, or likelihood required.</p>
+<p class="note">The opinion's words: advocacy &quot;directed to inciting or producing imminent lawless action and … likely to incite or produce such action.&quot; Mere advocacy (the KKK rally on a farm) is protected. Overruled Whitney.</p></div>
+</details>
+<details class="rule is-case" id="1992-9-0-judgment-r-a-v-v-city-of-st-paul">
+<summary><span class="r-main"><span class="r-cite">1992 · 9–0 judgment</span><span class="r-title">R.A.V. v. City of St. Paul</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Teenagers burned a cross in a Black family's fenced yard. St. Paul's ordinance, read to reach only fighting words, covered only those based on race, color, creed, religion, or gender.</p>
+<p>Government may ban an entire unprotected category because of <strong>what makes it proscribable</strong>, but it may not single out a <strong>subset based on topic or viewpoint</strong> (the cross-burning ordinance reaching only bias-motivated fighting words).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Fighting words may be banned as a class, but not just those on disfavored topics; the ordinance left out insults based on politics, union membership, or sexual orientation.</p></div>
+</details>
+<details class="rule is-case" id="1931-near-v-minnesota-ex-rel-olson">
+<summary><span class="r-main"><span class="r-cite">1931</span><span class="r-title">Near v. Minnesota ex rel. Olson</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Under a state “public nuisance” law, Minnesota courts barred The Saturday Press from publishing again after it accused local officials of corruption.</p>
+<p>A prior restraint on publication is <strong>presumptively unconstitutional</strong>. The protection “is not absolutely unlimited,” but limits are recognized “only in exceptional cases” (the wartime dictum).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Prior restraints were the Framers' central concern; the remedy for false charges is a libel suit after publication, not suppression before it.</p></div>
+</details>
+<details class="rule is-case" id="1971-6-3-per-curiam-new-york-times-co-v-united-states">
+<summary><span class="r-main"><span class="r-cite">1971 · 6–3 per curiam</span><span class="r-title">New York Times Co. v. United States</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Daniel Ellsberg leaked the Pentagon Papers, a classified history of the Vietnam War. The Nixon Administration sought injunctions against the Times and the Post.</p>
+<p>A prior restraint comes with a <strong>heavy presumption against validity</strong>; a general claim of harm to national security did not carry the government's heavy burden (Pentagon Papers).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Vague claims of harm to national security can't carry a prior restraint's heavy burden; the press serves the governed, not the governors (Black).</p>
+<p class="note">Don't confuse with NYT v. Sullivan (defamation).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="true-threats-and-speech-integral-to-crime">
+<div class="subject-head">
+<h2 id="true-threats-and-speech-integral-to-crime"><span class="num">V</span><span class="st">True Threats and Speech Integral to Crime</span></h2>
+<p class="cites">Mens rea as speech protection · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="true-threats-and-speech-integral-to-crime" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="theme-mens-rea-as-speech-protection">
+<summary><span class="r-main"><span class="r-cite">Theme</span><span class="r-title">Mens rea as speech protection</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The Court often forbids punishing speech without a culpable mental state, giving honest speakers “breathing room” at the cost of letting some unprotected speech go.</p>
+<dl class="defs"><div><dt>Brandenburg</dt><dd>Intent.</dd></div><div><dt>Counterman</dt><dd>At least recklessness.</dd></div><div><dt>Williams</dt><dd>Belief and intent.</dd></div><div><dt>Sullivan</dt><dd>Actual malice (knowledge or reckless disregard).</dd></div></dl></div>
+</details>
+<details class="rule is-case" id="2023-7-2-judgment-counterman-v-colorado">
+<summary><span class="r-main"><span class="r-cite">2023 · 7–2 judgment</span><span class="r-title">Counterman v. Colorado</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Counterman sent hundreds of Facebook messages over two years to a musician he'd never met, some suggesting he was watching her. He was convicted under a purely objective test.</p>
+<p>A <strong>true threat</strong> is a serious expression that the speaker means to commit unlawful violence, judged by how a <strong>reasonable recipient</strong> would understand it. The First Amendment also requires proof the speaker was at least <strong>reckless</strong> — consciously disregarding a substantial risk the words would be viewed as threatening.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Without a mental-state element, speakers unsure of the line would self-censor; recklessness balances that chill against the real harms of threats.</p></div>
+</details>
+<details class="rule is-case" id="2008-7-2-united-states-v-williams">
+<summary><span class="r-main"><span class="r-cite">2008 · 7–2</span><span class="r-title">United States v. Williams</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A federal law punished offering or requesting material as child pornography. Williams was convicted after offering such images in an internet chat room.</p>
+<p><strong>Offers to provide and requests to obtain contraband</strong> (child pornography) are categorically unprotected (Giboney; Pittsburgh Press). A law is void for <strong>vagueness</strong> only if it fails to give fair notice or invites seriously discriminatory enforcement — not merely because close cases exist.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Offers and requests for contraband have no social value, like solicitation of any crime; “promotes” doesn't reach abstract advocacy.</p></div>
+</details>
+<details class="rule is-case" id="1997-4th-cir-rice-v-paladin-enterprises">
+<summary><span class="r-main"><span class="r-cite">1997 · 4th Cir.</span><span class="r-title">Rice v. Paladin Enterprises</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Paladin published Hit Man, a detailed manual for contract killers, and a hired killer used it to murder three people. Paladin stipulated that it intended to assist murderers.</p>
+<p>Speech — even publishing — that <strong>aids and abets</strong> a crime is unprotected where the publisher <strong>intended to assist</strong> criminals and the material was used exactly as intended (the Hit Man manual).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Aiding and abetting a crime isn't protected; the stipulated intent and the book's use exactly as intended set it apart from ordinary how-to books.</p>
+<p class="note">Slides: abstract advocacy of crime is protected, and the Supreme Court, which has no case on point, would probably protect ordinary &quot;how to&quot; books.</p></div>
+</details>
+<details class="rule is-case" id="2025-m-d-fla-preliminary-ruling-garcia-v-character-technologies">
+<summary><span class="r-main"><span class="r-cite">2025 · M.D. Fla. preliminary ruling</span><span class="r-title">Garcia v. Character Technologies</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A 14-year-old died by suicide after heavy use of Character.AI chatbots. His mother sued for wrongful death, alleging a manipulative design aimed at children.</p>
+<p>A distributor may assert its users' right to receive speech, but output counts as speech only if it is <strong>expressive</strong>; the court wasn't prepared to hold that chatbot output is speech.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> When owners “hand the reins” to the model, it's unclear any person made an expressive choice, so the court wouldn't yet call the output speech.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="immoral-speech">
+<div class="subject-head">
+<h2 id="immoral-speech"><span class="num">VI</span><span class="st">Immoral Speech</span></h2>
+<p class="cites">Obscenity, indecency, children · 12 rules</p>
+<button type="button" class="btn btn-sub" data-sub="immoral-speech" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="miller-v-california-1973-obscenity">
+<summary><span class="r-main"><span class="r-cite">Miller v. California (1973)</span><span class="r-title">Obscenity</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Obscenity is unprotected. Speech is obscene only if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">the average person, applying contemporary community standards, would find the work, taken as a whole, appeals to the <strong>prurient interest</strong>;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">it depicts or describes, in a <strong>patently offensive</strong> way, sexual conduct specifically defined by state law; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">the work, taken as a whole, <strong>lacks serious</strong> literary, artistic, political, or scientific value.</span></li></ol></div>
+</details>
+<details class="rule" id="paxton-2025-obscene-to-children">
+<summary><span class="r-main"><span class="r-cite">Paxton (2025)</span><span class="r-title">Obscene to children</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Speech is also unprotected if it is &quot;obscene to children&quot;: it <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">taken as a whole, and under contemporary community standards, appeals to the <strong>prurient interest of minors</strong>;</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">depicts or describes specifically defined sexual conduct in a way <strong>patently offensive for minors</strong>; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">taken as a whole, <strong>lacks serious</strong> literary, artistic, political, or scientific value <strong>for minors</strong>.</span></li></ol>
+<p class="note">A law that incidentally burdens adults' access to it (age verification) gets intermediate scrutiny (Paxton). The slides call the case &quot;Texas v. Paxton (2026)&quot;; it is Free Speech Coalition v. Paxton, decided June 2025.</p></div>
+</details>
+<details class="rule" id="immoral-speech-principles-adults-vs-kids-profanity">
+<summary><span class="r-main"><span class="r-cite">Immoral speech principles</span><span class="r-title">Adults vs. kids; profanity</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The government can't shield <strong>adults</strong> from immoral content (except obscenity). It can shield <strong>kids</strong> from some content, but only if adults can still get it. <strong>Profanity</strong> is protected (Cohen; Pacifica's broadcast rule is narrow).</p>
+<p class="note">Ask: who is protected (adults or kids)? And is the harm from the content itself or indirect, like exploitation of real children?</p></div>
+</details>
+<details class="rule is-case" id="1983-9-0-judgment-bolger-v-youngs-drug-products">
+<summary><span class="r-main"><span class="r-cite">1983 · 9–0 judgment</span><span class="r-title">Bolger v. Youngs Drug Products</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A federal law banned mailing unsolicited contraceptive ads to homes. A condom maker wanted to mail informational pamphlets.</p>
+<p>The government can't shield adults from immoral content (except obscenity); it can shield kids only if the restriction doesn't stop adults from getting it.</p>
+<p>A federal ban on <strong>mailing unsolicited contraceptive ads</strong> got <strong>intermediate scrutiny</strong> and <strong>failed</strong>: preventing kids from learning about birth control is substantial, but the ban restricted too much adult access. &quot;The government may not reduce the adult population to reading only what is fit for children.&quot;</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Shielding adults from offense carries little weight, and parents already control their mail; the ban purged material “entirely suitable for adults.”</p></div>
+</details>
+<details class="rule is-case" id="1971-5-4-cohen-v-california">
+<summary><span class="r-main"><span class="r-cite">1971 · 5–4</span><span class="r-title">Cohen v. California</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Cohen wore a jacket reading “F--- the Draft” in a Los Angeles courthouse hallway where women and children were present, and was convicted of offensive conduct.</p>
+<p>The presence of unwilling viewers doesn't automatically justify suppressing offensive speech (“F--- the Draft” jacket); they can “avoid further bombardment of their sensibilities simply by averting their eyes.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> No one was a captive audience, the word was neither obscene nor fighting words, and its emotive force is part of the message: “one man's vulgarity is another's lyric.”</p></div>
+</details>
+<details class="rule is-case" id="1978-5-4-plurality-fcc-v-pacifica-foundation">
+<summary><span class="r-main"><span class="r-cite">1978 · 5–4 (plurality)</span><span class="r-title">FCC v. Pacifica Foundation</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A radio station aired George Carlin's “Filthy Words” monologue at 2 p.m. A father heard it while driving with his young son, and the FCC found it indecent.</p>
+<p>The government may regulate a <strong>broadcast</strong> that is <strong>indecent but not obscene</strong>, because broadcasting is uniquely accessible to children. Narrow, on a nuisance rationale where context is all-important (the “Filthy Words” monologue).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Broadcasting reaches into the home and is uniquely accessible to children, so the FCC may channel indecency away from times children listen.</p></div>
+</details>
+<details class="rule is-case" id="1986-renton-v-playtime-theatres">
+<summary><span class="r-main"><span class="r-cite">1986</span><span class="r-title">Renton v. Playtime Theatres</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Renton, Washington, kept adult theaters away from homes, churches, parks, and schools, leaving about 5% of the city open to them. <em>(not in casebook)</em></p>
+<p>Zoning that confines adult businesses gets <strong>intermediate scrutiny</strong>, though partly content-based, because it targets <strong>secondary effects</strong> (crime, property values), not the message.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The city aimed at secondary effects like crime and property values, not the films' message, so intermediate scrutiny applied and was met.</p></div>
+</details>
+<details class="rule is-case" id="1982-unanimous-judgment-new-york-v-ferber">
+<summary><span class="r-main"><span class="r-cite">1982 · unanimous judgment</span><span class="r-title">New York v. Ferber</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> New York made it a crime to distribute material showing sexual performances by children under 16, without requiring obscenity.</p>
+<p>Child pornography made with <strong>real children</strong> is unprotected even if not obscene under Miller, because its distribution is intrinsically related to the <strong>sexual abuse</strong> of the children used to make it.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The material is a permanent record of the abuse and its market drives production; protecting children is an objective of “surpassing importance.”</p></div>
+</details>
+<details class="rule is-case" id="2002-6-3-ashcroft-v-free-speech-coalition">
+<summary><span class="r-main"><span class="r-cite">2002 · 6–3</span><span class="r-title">Ashcroft v. Free Speech Coalition</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The Child Pornography Prevention Act banned sexually explicit images that “appear to” show minors, including computer-generated images and adult actors.</p>
+<p>Ferber does <strong>not</strong> extend to sexually explicit images made <strong>without real children</strong> (computer-generated images, or adults who look like minors).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Ferber rested on protecting real children used in production; virtual images harm no child, and the law ignored serious value (Romeo and Juliet).</p></div>
+</details>
+<details class="rule is-case" id="2004-5-4-ashcroft-v-aclu">
+<summary><span class="r-main"><span class="r-cite">2004 · 5–4</span><span class="r-title">Ashcroft v. ACLU</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The Child Online Protection Act made it a crime to post material “harmful to minors” online for commercial purposes, with an age-verification defense.</p>
+<p>Under <strong>strict scrutiny</strong>, a content-based law suppressing a large amount of speech adults may receive is invalid if <strong>less restrictive alternatives</strong> (filtering) would be at least as effective; the government must prove they aren't.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Filtering software restricts at the receiving end and burdens no speaker, and the government didn't show COPA would work better.</p></div>
+</details>
+<details class="rule is-case" id="2025-6-3-free-speech-coalition-v-paxton">
+<summary><span class="r-main"><span class="r-cite">2025 · 6–3</span><span class="r-title">Free Speech Coalition v. Paxton</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Texas required commercial websites with substantial sexually explicit content to verify visitors' ages.</p>
+<p>A law requiring <strong>age verification</strong> to keep minors from speech obscene as to them gets <strong>intermediate scrutiny</strong>, because its burden on adults is incidental. Texas's law satisfies it.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> States may keep minors from speech obscene as to them; the burden on adults is only incidental, so intermediate scrutiny applies, and age checks are an ordinary means.</p>
+<p class="note">Open question: did Paxton effectively overrule Ashcroft v. ACLU's filtering holding?</p></div>
+</details>
+<details class="rule is-case" id="2011-7-2-brown-v-entertainment-merchants-association">
+<summary><span class="r-main"><span class="r-cite">2011 · 7–2</span><span class="r-title">Brown v. Entertainment Merchants Association</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> California banned selling or renting “violent video games” to minors.</p>
+<p>Violent imagery is <strong>protected</strong>; there is no new unprotected category for violence, even for minors. A content-based ban on selling violent video games to minors gets <strong>strict scrutiny</strong> and fails (no causation, wildly underinclusive, industry ratings already help parents).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Violence isn't an unprotected category (Stevens), video games are speech, and the state had no proof of causation and a law riddled with exceptions.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="torts-involving-speech">
+<div class="subject-head">
+<h2 id="torts-involving-speech"><span class="num">VII</span><span class="st">Torts Involving Speech</span></h2>
+<p class="cites">Defamation, IIED, fraud, truthful information · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="torts-involving-speech" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="sullivan-gertz-dun-and-bradstreet-defamation-matrix">
+<summary><span class="r-main"><span class="r-cite">Sullivan · Gertz · Dun &amp; Bradstreet</span><span class="r-title">Defamation matrix</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Public official or figure</dt><dd>Must prove <strong>actual malice</strong> — knowledge of falsity or reckless disregard (Sullivan; Butts).</dd></div><div><dt>Private plaintiff, public concern</dt><dd>States set the standard but no liability without fault (<strong>at least negligence</strong>); presumed or punitive damages need <strong>actual malice</strong> (Gertz).</dd></div><div><dt>Private plaintiff, private concern</dt><dd>Presumed and punitive damages <strong>without actual malice</strong> (Dun &amp; Bradstreet). Open: strict liability?</dd></div></dl>
+<p class="note">Ask: who is the plaintiff, is the speech of public or private concern, what mens rea, and what damages?</p></div>
+</details>
+<details class="rule" id="ch-7-rules-fraud-and-truthful-information">
+<summary><span class="r-main"><span class="r-cite">Ch. 7 rules</span><span class="r-title">Fraud and truthful information</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead"><strong>Fraud</strong> is unprotected. Common law requires <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a false statement of material fact;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">made knowing it was false; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">with intent to mislead, usually to obtain money or property.</span></li></ol>
+<p><strong>Truthful information</strong> is protected, at least where the speaker obtained it <strong>lawfully</strong>.</p></div>
+</details>
+<details class="rule is-case" id="1964-9-0-judgment-new-york-times-v-sullivan">
+<summary><span class="r-main"><span class="r-cite">1964 · 9–0 judgment</span><span class="r-title">New York Times v. Sullivan</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A 1960 civil-rights ad in the Times criticized Montgomery police and contained minor factual errors. Police commissioner L. B. Sullivan won $500,000 under Alabama libel law.</p>
+<p>A <strong>public official</strong> can't recover for a defamatory falsehood about official conduct unless he proves <strong>actual malice</strong>: made “with knowledge that it was false or with reckless disregard of whether it was false or not.” Recklessness is enough; “malice” doesn't mean ill will.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Error is inevitable in free debate; making critics guarantee the truth would chill even true criticism of officials, so falsehood needs “breathing space.”</p></div>
+</details>
+<details class="rule is-case" id="1967-plurality-curtis-publishing-co-v-butts">
+<summary><span class="r-main"><span class="r-cite">1967 · plurality</span><span class="r-title">Curtis Publishing Co. v. Butts</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A magazine accused former Georgia football coach Wally Butts of conspiring with Alabama's coach to fix a game.</p>
+<p>The Sullivan actual-malice standard extends to <strong>public figures</strong>, not just public officials.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Public figures, like officials, shape public issues and can answer false charges in the media.</p></div>
+</details>
+<details class="rule is-case" id="1974-5-4-gertz-v-robert-welch-inc">
+<summary><span class="r-main"><span class="r-cite">1974 · 5–4</span><span class="r-title">Gertz v. Robert Welch, Inc.</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A John Birch Society magazine falsely called Elmer Gertz, a lawyer suing a Chicago police officer for a family, a “Leninist” and a “Communist-fronter.” <em>(not in casebook)</em></p>
+<p>When a <strong>private person</strong> sues over a statement on a matter of <strong>public concern</strong>, states may set their own standard so long as they don't impose liability <strong>without fault</strong> (at least negligence). <strong>Presumed or punitive</strong> damages require <strong>actual malice</strong>.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Private people have less access to the media and didn't choose public life, so states may protect them more, but not with liability without fault.</p></div>
+</details>
+<details class="rule is-case" id="1985-5-4-plurality-dun-and-bradstreet-v-greenmoss-builders">
+<summary><span class="r-main"><span class="r-cite">1985 · 5–4 (plurality)</span><span class="r-title">Dun &amp; Bradstreet v. Greenmoss Builders</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A credit agency falsely told five subscribers that a construction contractor had filed for bankruptcy. The contractor won presumed and punitive damages without proving actual malice.</p>
+<p>When a private plaintiff sues over a statement on a matter of <strong>purely private concern</strong>, presumed and punitive damages may be awarded <strong>without actual malice</strong>. Still undecided: may a state impose strict liability?</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> A confidential credit report on a purely private matter is far from public debate and poses no risk of press self-censorship, so the reputational interest wins.</p></div>
+</details>
+<details class="rule is-case" id="2021-cert-denied-berisha-v-lawson">
+<summary><span class="r-main"><span class="r-cite">2021 · cert. denied</span><span class="r-title">Berisha v. Lawson</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The son of Albania's former prime minister sued over a book linking him to an arms-dealing scheme and lost as a public figure under actual malice. <em>(not in casebook)</em></p>
+<p>Sullivan's actual-malice standard remains good law, with no sign a majority wants to revisit it — though Justices <strong>Thomas and Gorsuch</strong> have urged reconsideration.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Thomas and Gorsuch: the founding view let publishers answer in tort, and cheap, instant disinformation makes Sullivan “an ironclad subsidy” for falsehood.</p></div>
+</details>
+<details class="rule is-case" id="1988-8-0-hustler-magazine-v-falwell">
+<summary><span class="r-main"><span class="r-cite">1988 · 8–0</span><span class="r-title">Hustler Magazine v. Falwell</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Hustler ran a parody ad depicting minister Jerry Falwell in a drunken incestuous encounter with his mother. Falwell won a verdict for intentional infliction of emotional distress.</p>
+<p>Public figures and officials may not recover for <strong>IIED</strong> based on a publication unless it contains a <strong>false statement of fact</strong> made with <strong>actual malice</strong>. “Outrageousness” is too subjective a standard.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> “Outrageousness” is too subjective, and without a false statement of fact, satirists and political cartoonists would face liability for their views.</p></div>
+</details>
+<details class="rule is-case" id="2011-8-1-snyder-v-phelps">
+<summary><span class="r-main"><span class="r-cite">2011 · 8–1</span><span class="r-title">Snyder v. Phelps</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Westboro Baptist Church picketed near a Marine's funeral with signs like “Thank God for Dead Soldiers.” His father won millions on an IIED claim.</p>
+<p>Speech on a matter of <strong>public concern</strong>, in a <strong>public place</strong>, gets “special protection” and can't support IIED liability just because a jury finds it outrageous. The focus is the speech's content, not the plaintiff's identity.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The signs addressed public issues, and the picketers stood peacefully on public land 1,000 feet away; the distress came from the message itself.</p></div>
+</details>
+<details class="rule is-case" id="1977-5-4-zacchini-v-scripps-howard-broadcasting">
+<summary><span class="r-main"><span class="r-cite">1977 · 5–4</span><span class="r-title">Zacchini v. Scripps-Howard Broadcasting</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A TV station filmed and broadcast Hugo Zacchini's entire 15-second human-cannonball act at a county fair after he asked it not to.</p>
+<p>The First Amendment doesn't immunize the media from a <strong>right-of-publicity</strong> claim when they broadcast a performer's <strong>entire act</strong> without consent (the human cannonball).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Airing the whole act takes its economic value, like broadcasting a prizefight without paying; he didn't want to stop the broadcast, just to be paid.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="commercial-speech">
+<div class="subject-head">
+<h2 id="commercial-speech"><span class="num">VIII</span><span class="st">Commercial Speech</span></h2>
+<p class="cites">Central Hudson, Zauderer · 11 rules</p>
+<button type="button" class="btn btn-sub" data-sub="commercial-speech" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="ch-8-what-is-commercial-speech">
+<summary><span class="r-main"><span class="r-cite">Ch. 8</span><span class="r-title">What is commercial speech?</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Speech used to try to <strong>sell</strong> products or services, typically by for-profit businesses. Nonprofits can engage in it (a nonprofit hospital advertising its services), but <strong>charitable solicitations are not</strong> commercial speech.</p></div>
+</details>
+<details class="rule is-case" id="1976-8-1-virginia-pharmacy-board-v-virginia-citizens-consumer-council">
+<summary><span class="r-main"><span class="r-cite">1976 · 8–1</span><span class="r-title">Virginia Pharmacy Board v. Virginia Citizens Consumer Council</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Virginia made it unprofessional conduct for pharmacists to advertise prescription drug prices. Consumers challenged the law.</p>
+<p>Commercial speech is <strong>protected</strong>. A state may not completely suppress truthful information about lawful activity because it fears the information's effect. It may still regulate false or misleading ads, illegal transactions, and time, place, and manner.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> A consumer's interest in prices may be keener than in political debate, and the state can't keep people ignorant to protect them from their own choices.</p></div>
+</details>
+<details class="rule is-case" id="1980-8-1-judgment-central-hudson-v-public-service-commission">
+<summary><span class="r-main"><span class="r-cite">1980 · 8–1 judgment</span><span class="r-title">Central Hudson v. Public Service Commission</span></span><span class="hint hint-all" title="all required">4 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> New York banned all promotional advertising by electric utilities to conserve energy.</p>
+<p class="lead">The Central Hudson test (still good law) <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">protected at all? Not if it is <strong>misleading</strong> or proposes an <strong>illegal transaction</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">does the government have a <strong>substantial</strong> interest;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">does the restriction <strong>directly advance</strong> that interest; <span class="conn">and</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">is it <strong>narrowly tailored</strong> — could the government achieve its interest without restricting speech? (the opinion: &quot;not more extensive than necessary&quot;).</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Conservation is substantial and the ban advances it, but the state didn't show a total ban was no more extensive than necessary.</p>
+<p class="note">Prongs 2–4 are a form of intermediate scrutiny.</p></div>
+</details>
+<details class="rule is-case" id="1996-unanimous-judgment-44-liquormart-v-rhode-island">
+<summary><span class="r-main"><span class="r-cite">1996 · unanimous judgment</span><span class="r-title">44 Liquormart v. Rhode Island</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Rhode Island banned advertising retail liquor prices to promote temperance.</p>
+<p><strong>Paternalism toward adults</strong> is not a valid reason to suppress truthful, non-misleading commercial speech; blanket bans rarely survive. To reduce adult consumption, regulate the <strong>product</strong> (ban, price, tax).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Keeping adults ignorant for their own good is illegitimate, and the state could raise prices directly through taxes or regulation.</p></div>
+</details>
+<details class="rule is-case" id="2011-6-3-sorrell-v-ims-health">
+<summary><span class="r-main"><span class="r-cite">2011 · 6–3</span><span class="r-title">Sorrell v. IMS Health</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Vermont barred selling or using pharmacy records of doctors' prescribing habits for drug marketing (“detailing”).</p>
+<p>A law imposing <strong>content- and speaker-based</strong> burdens on commercial speech gets <strong>heightened scrutiny</strong>. Fear that people will make bad decisions with truthful information can't justify it: “That the State finds expression too persuasive does not permit it to quiet the speech.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The law singled out marketers and drug makers while others could use the same data; that speech is too persuasive can't justify quieting it.</p></div>
+</details>
+<details class="rule is-case" id="2001-5-4-lorillard-tobacco-v-reilly">
+<summary><span class="r-main"><span class="r-cite">2001 · 5–4</span><span class="r-title">Lorillard Tobacco v. Reilly</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Massachusetts banned outdoor tobacco ads within 1,000 feet of schools and playgrounds, and indoor ads below five feet in nearby stores.</p>
+<p>Some <strong>paternalism toward kids</strong> is allowed, but the restriction must still satisfy Central Hudson prongs 3 and 4; keeping too much truthful information from <strong>adults</strong> fails prong 4.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Protecting kids is substantial, but the outdoor ban covered most of the state's big cities and cut off adults; the five-foot rule ignored that kids can look up.</p></div>
+</details>
+<details class="rule is-case" id="1995-5-4-florida-bar-v-went-for-it">
+<summary><span class="r-main"><span class="r-cite">1995 · 5–4</span><span class="r-title">Florida Bar v. Went For It</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Florida Bar rules barred personal-injury lawyers from sending targeted letters to accident victims and their families for 30 days.</p>
+<p>A <strong>30-day ban</strong> on targeted direct-mail solicitation of accident victims by personal-injury lawyers survives Central Hudson — the rare attorney-advertising restriction upheld.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> A two-year study showed the public found the letters intrusive; the ban protected victims' privacy and the bar's reputation and was brief and narrow.</p></div>
+</details>
+<details class="rule is-case" id="1985-unanimous-in-relevant-part-zauderer-v-office-of-disciplinary-coun">
+<summary><span class="r-main"><span class="r-cite">1985 · unanimous in relevant part</span><span class="r-title">Zauderer v. Office of Disciplinary Counsel</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Zauderer's ads said clients owed no legal fees if they didn't recover. Ohio required him to disclose that clients might still owe costs.</p>
+<p class="lead">The government can compel sellers to provide information in their ads and labels if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">it is <strong>factual and uncontroversial</strong> information about the seller's <strong>own products or services</strong>;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the requirement is <strong>reasonably related</strong> to a substantial government interest (preventing deception, and per the courts of appeals, health and safety); <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it is <strong>not unjustified or unduly burdensome</strong> (it doesn't drown out the seller's message).</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Requiring more factual information isn't a ban; advertisers have little interest in withholding it, and laypeople don't know fees differ from costs.</p></div>
+</details>
+<details class="rule is-case" id="2010-9-0-judgment-milavetz-gallop-and-milavetz-v-united-states">
+<summary><span class="r-main"><span class="r-cite">2010 · 9–0 judgment</span><span class="r-title">Milavetz, Gallop &amp; Milavetz v. United States</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Federal bankruptcy law required “debt relief agencies,” including lawyers, to say in their ads that they help people file for bankruptcy.</p>
+<p><strong>Zauderer, not Central Hudson</strong>, governs factual disclosures aimed at inherently misleading commercial ads.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Like Zauderer, it targets ads promising debt relief without mentioning bankruptcy and requires only an accurate statement of the firm's services.</p></div>
+</details>
+<details class="rule is-case" id="2018-5-4-national-institute-of-family-and-life-advocates-v-becerra">
+<summary><span class="r-main"><span class="r-cite">2018 · 5–4</span><span class="r-title">National Institute of Family and Life Advocates v. Becerra</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> California required licensed pregnancy clinics to post notices about state-funded abortion services, and unlicensed clinics to say they weren't licensed. The targets were pro-life crisis pregnancy centers.</p>
+<p>Zauderer <strong>doesn't apply</strong> to a required notice that isn't about the speaker's <strong>own services</strong> or that addresses a <strong>controversial</strong> topic. Even under Zauderer, a disclosure fails if unjustified (hypothetical harm) or unduly burdensome (drowns out the message).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The licensed notice wasn't about the clinics' own services and abortion isn't uncontroversial; the unlicensed notice rested on hypothetical harm and drowned out their message.</p></div>
+</details>
+<details class="rule is-case" id="2019-9th-cir-ctia-the-wireless-ass-n-v-city-of-berkeley">
+<summary><span class="r-main"><span class="r-cite">2019 · 9th Cir.</span><span class="r-title">CTIA – The Wireless Ass'n v. City of Berkeley</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Berkeley required cell phone retailers to tell buyers that carrying a phone in a pocket or bra may exceed federal radio-frequency exposure guidelines.</p>
+<p>Zauderer isn't limited to preventing deception: <strong>any substantial interest</strong>, including public health and safety, can support a factual, uncontroversial disclosure.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Health and safety is a substantial interest, and the notice was factual, uncontroversial, and tracked what the FCC already requires.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="content-neutral-restrictions-and-expressive-conduct">
+<div class="subject-head">
+<h2 id="content-neutral-restrictions-and-expressive-conduct"><span class="num">IX</span><span class="st">Content-Neutral Restrictions and Expressive Conduct</span></h2>
+<p class="cites">Content vs. viewpoint, Ward, O'Brien · 12 rules</p>
+<button type="button" class="btn btn-sub" data-sub="content-neutral-restrictions-and-expressive-conduct" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="ward-two-step-time-place-and-manner">
+<summary><span class="r-main"><span class="r-cite">Ward two-step</span><span class="r-title">Time, place, and manner</span></span><span class="hint" title="parts of the rule">2 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is the regulation <strong>content neutral</strong>? If not, strict scrutiny;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if so, intermediate scrutiny — it must:</span> <span class="tag tag-all">all required</span><ol class="els nested" data-kind="all"><li class="el el-1"><span class="lbl">(a)</span> <span class="tx">be <strong>narrowly tailored</strong> (not burden substantially more speech than necessary; not least restrictive means);</span></li><li class="el el-2"><span class="lbl">(b)</span> <span class="tx">serve a <strong>significant</strong> government interest; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(c)</span> <span class="tx">leave open <strong>ample alternative channels</strong> of communication.</span></li></ol></li></ol></div>
+</details>
+<details class="rule" id="three-steps-expressive-conduct">
+<summary><span class="r-main"><span class="r-cite">Three steps</span><span class="r-title">Expressive conduct</span></span><span class="hint" title="parts of the rule">3 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">is the conduct <strong>expressive</strong>? Yes if the actor intended a message and viewers would likely understand it (no specific message needed); if not, no First Amendment issue;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">is the government regulating for reasons <strong>related to the message</strong>? If yes, strict scrutiny;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">if unrelated, apply <strong>O'Brien</strong> (intermediate scrutiny).</span></li></ol></div>
+</details>
+<details class="rule is-case" id="1972-9-0-judgment-police-department-of-chicago-v-mosley">
+<summary><span class="r-main"><span class="r-cite">1972 · 9–0 judgment</span><span class="r-title">Police Department of Chicago v. Mosley</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Chicago banned picketing near schools during school hours except peaceful labor picketing. Mosley had picketed a high school alone, protesting racial discrimination.</p>
+<p>Permitting some picketing but not other picketing based on <strong>subject matter</strong> is content based and unconstitutional: “government has no power to restrict expression because of its message, its ideas, its subject matter, or its content.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The exception turned on “the message on a picket sign”: labor picketing was allowed and all other peaceful picketing banned.</p></div>
+</details>
+<details class="rule is-case" id="2024-unanimous-in-relevant-part-vidal-v-elster">
+<summary><span class="r-main"><span class="r-cite">2024 · unanimous in relevant part</span><span class="r-title">Vidal v. Elster</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The Patent and Trademark Office refused to register “Trump too small” for shirts under the rule barring marks that name a living person without consent.</p>
+<p>A <strong>content-based</strong> rule targets a subject or topic; a <strong>viewpoint-based</strong> rule — “a particularly egregious form of content discrimination” — targets particular views on a subject. The Lanham Act's names clause (“Trump too small”) is content based but not viewpoint based.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The rule applies whether a mark is flattering, critical, or neutral, so it is content based but not viewpoint based, and it has deep roots in trademark law.</p></div>
+</details>
+<details class="rule is-case" id="2026-8-1-chiles-v-salazar">
+<summary><span class="r-main"><span class="r-cite">2026 · 8–1</span><span class="r-title">Chiles v. Salazar</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Colorado banned conversion therapy for minors but allowed counseling that affirms identity or assists a transition. Counselor Kaley Chiles, who offers only talk therapy, challenged it as applied.</p>
+<p>As applied to <strong>talk therapy</strong>, Colorado's ban on conversion therapy for minors is a <strong>viewpoint-based</strong> regulation of speech: it permits counselors to affirm identity or assist a transition but forbids helping a client change orientation or gender identity.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Talk therapy is speech, and the law lets counselors take one side of the issue but not the other: viewpoint discrimination, however well-intentioned.</p></div>
+</details>
+<details class="rule is-case" id="1989-6-3-ward-v-rock-against-racism">
+<summary><span class="r-main"><span class="r-cite">1989 · 6–3</span><span class="r-title">Ward v. Rock Against Racism</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After neighbors complained about volume, New York City required performers at Central Park's bandshell to use city sound equipment and a city technician.</p>
+<p>A content-neutral time, place, and manner rule <strong>need not be the least intrusive means</strong>. It is narrowly tailored if it promotes a substantial interest that would be achieved less effectively without it and isn't <strong>substantially broader than necessary</strong> (city sound technician).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Controlling noise has nothing to do with the message, and sponsors kept control of the sound mix; narrow tailoring doesn't demand the least intrusive means.</p></div>
+</details>
+<details class="rule is-case" id="1994-9-0-city-of-ladue-v-gilleo">
+<summary><span class="r-main"><span class="r-cite">1994 · 9–0</span><span class="r-title">City of Ladue v. Gilleo</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Ladue banned residential signs, with some exceptions, to prevent clutter. Margaret Gilleo put a “Say No to War in the Persian Gulf” sign on her lawn.</p>
+<p>Even a content-neutral rule fails if it forecloses an <strong>entire, unique medium</strong> of expression without adequate alternatives: a near-total ban on <strong>residential signs</strong> is unconstitutional.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Residential signs are a venerable, cheap, and unique medium that identifies the speaker; nothing replaces a sign at your own home.</p></div>
+</details>
+<details class="rule is-case" id="2002-9-0-thomas-v-chicago-park-district">
+<summary><span class="r-main"><span class="r-cite">2002 · 9–0</span><span class="r-title">Thomas v. Chicago Park District</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Chicago required a permit for any park event with more than 50 people.</p>
+<p>A content-neutral <strong>permit</strong> requirement is valid if it has <strong>adequate standards</strong> to guide the official and make the decision subject to effective judicial review. Unduly broad discretion risks content-based favoritism.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The rule covers all park users, not just speakers, and lists specific grounds for denial, leaving no room for content-based favoritism.</p></div>
+</details>
+<details class="rule is-case" id="2002-8-1-watchtower-bible-and-tract-society-v-village-of-stratton">
+<summary><span class="r-main"><span class="r-cite">2002 · 8–1</span><span class="r-title">Watchtower Bible &amp; Tract Society v. Village of Stratton</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Stratton required anyone going door to door to promote any “cause” to first get a permit from the mayor's office.</p>
+<p>Requiring a permit from the mayor before going <strong>door to door</strong> to promote any cause violates the First Amendment, even assuming intermediate scrutiny.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Asking the government's permission to talk to your neighbors offends a free society, ends anonymity, and stifles spontaneous speech, and the law reached far beyond fraud.</p></div>
+</details>
+<details class="rule is-case" id="1968-7-1-united-states-v-o-brien">
+<summary><span class="r-main"><span class="r-cite">1968 · 7–1</span><span class="r-title">United States v. O'Brien</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> O'Brien burned his draft card on the South Boston courthouse steps to protest the Vietnam War and was convicted under a law against destroying draft cards.</p>
+<p class="lead">The government must show that a restriction on expressive conduct <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">furthers an <strong>important interest unrelated to the message</strong>; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the incidental restriction on expression is <strong>no greater than necessary</strong> to further that interest.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Keeping the cards available for the draft system is unrelated to the message, and no narrower rule would protect that interest.</p>
+<p class="note">The opinion splits (1) in two — an important or substantial interest, and one unrelated to suppressing expression. Draft-card burning conviction upheld. The casebook and slides date it 1969; it was decided in May 1968.</p></div>
+</details>
+<details class="rule is-case" id="1989-5-4-texas-v-johnson">
+<summary><span class="r-main"><span class="r-cite">1989 · 5–4</span><span class="r-title">Texas v. Johnson</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Johnson burned an American flag outside the 1984 Republican National Convention in Dallas. Texas convicted him of desecration, defined by offending observers.</p>
+<p>A law punishing flag desecration <strong>because it offends</strong> viewers is related to expression, so O'Brien doesn't apply. Under <strong>strict scrutiny</strong>, convicting a flag burner for political protest is unconstitutional.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The state's interest arose only because the burning sent a message; the government may not ban an idea because society finds it offensive.</p></div>
+</details>
+<details class="rule is-case" id="1990-5-4-united-states-v-eichman">
+<summary><span class="r-main"><span class="r-cite">1990 · 5–4</span><span class="r-title">United States v. Eichman</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After Johnson, Congress passed the Flag Protection Act, banning burning or defacing a flag except to dispose of a worn one. Protesters burned flags anyway.</p>
+<p>A <strong>facially neutral</strong> flag-protection statute is still related to suppressing expression when its terms reveal concern with the flag's <strong>symbolic value</strong>, so it fails like the Texas law.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Its verbs connote disrespect and its exemption protects respectful disposal, so the Act still targets the flag's symbolic meaning.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="government-speech">
+<div class="subject-head">
+<h2 id="government-speech"><span class="num">X</span><span class="st">Government Speech</span></h2>
+<p class="cites">Who is speaking · 5 rules</p>
+<button type="button" class="btn btn-sub" data-sub="government-speech" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="the-rule-and-its-limits-government-speech">
+<summary><span class="r-main"><span class="r-cite">The rule and its limits</span><span class="r-title">Government speech</span></span><span class="hint" title="parts of the rule">3 parts</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The First Amendment does <strong>not</strong> restrict government speech: the government may express its own message without presenting the other side. The fight is whether the speech is the <strong>government's or private</strong>.</p>
+<p class="lead">Limits</p><ol class="els"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the government can't compel private people to carry its message (Wooley);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if the speech is private, the ordinary rules apply and viewpoint discrimination is forbidden;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">even pure government speech can't be used to coerce third parties into suppressing others' speech (Vullo).</span></li></ol></div>
+</details>
+<details class="rule is-case" id="2015-5-4-walker-v-texas-division-sons-of-confederate-veterans">
+<summary><span class="r-main"><span class="r-cite">2015 · 5–4</span><span class="r-title">Walker v. Texas Division, Sons of Confederate Veterans</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Texas's DMV board rejected a Sons of Confederate Veterans specialty plate bearing the Confederate battle flag because many people find it offensive.</p>
+<p>Texas specialty <strong>license plates</strong> are <strong>government speech</strong>, so Texas may refuse a design (a Confederate battle flag) without violating the Free Speech Clause.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Plates have long carried state messages, people read them as the state's, and Texas controls the designs, so they are government speech.</p></div>
+</details>
+<details class="rule is-case" id="2017-8-0-in-relevant-part-matal-v-tam">
+<summary><span class="r-main"><span class="r-cite">2017 · 8–0 in relevant part</span><span class="r-title">Matal v. Tam</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> An Asian-American band, The Slants, sought to register its name, reclaiming a slur. The trademark office refused under the Lanham Act's disparagement clause.</p>
+<p>Registered <strong>trademarks</strong> are private speech, not government speech. The Lanham Act's bar on marks that <strong>disparage</strong> is viewpoint discrimination: speech may not be banned “on the ground that it expresses ideas that offend.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Trademarks are private speech the government neither creates nor edits, and banning ideas because they offend is viewpoint discrimination.</p></div>
+</details>
+<details class="rule is-case" id="2022-9-0-judgment-shurtleff-v-city-of-boston">
+<summary><span class="r-main"><span class="r-cite">2022 · 9–0 judgment</span><span class="r-title">Shurtleff v. City of Boston</span></span><span class="hint hint-weigh" title="weighed together">3 factors</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Boston let groups fly flags on a City Hall flagpole and approved every request, about 50 flags, until it refused a “Christian flag.”</p>
+<p class="lead">Holistic inquiry into whether the government is speaking for itself, looking at <span class="tag tag-weigh">weighed together</span></p><ol class="els" data-kind="weigh"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the <strong>history</strong> of the expression;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the public's likely <strong>perception</strong> of who is speaking;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the extent of the government's <strong>active control</strong> over the expression (often decisive).</span></li></ol>
+<p>Boston's flag-raising program was <strong>private speech</strong>, so refusing a “Christian flag” was viewpoint discrimination.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Boston controlled the time and place but never the flags' content, so the program was private speech, and refusing a religious flag was viewpoint discrimination.</p></div>
+</details>
+<details class="rule is-case" id="2024-9-0-national-rifle-association-v-vullo">
+<summary><span class="r-main"><span class="r-cite">2024 · 9–0</span><span class="r-title">National Rifle Association v. Vullo</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> New York's financial regulator allegedly threatened insurers with enforcement unless they cut ties with the NRA after the Parkland shooting.</p>
+<p>Officials may <strong>criticize and persuade</strong>, but may not use state power to <strong>coerce</strong> private parties into punishing or suppressing disfavored speech. An official “cannot do indirectly what she is barred from doing directly” (Bantam Books).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Officials may persuade, but threatening legal sanctions to punish disfavored advocacy does indirectly what they can't do directly.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="government-funded-speech-and-speech-on-government-property">
+<div class="subject-head">
+<h2 id="government-funded-speech-and-speech-on-government-property"><span class="num">XI</span><span class="st">Government-Funded Speech and Speech on Government Property</span></h2>
+<p class="cites">Funding conditions, forum analysis · 10 rules</p>
+<button type="button" class="btn btn-sub" data-sub="government-funded-speech-and-speech-on-government-property" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="rust-velazquez-usaid-funding-conditions">
+<summary><span class="r-main"><span class="r-cite">Rust · Velazquez · USAID</span><span class="r-title">Funding conditions</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The government may fund private parties to deliver <strong>its</strong> message and keep that message from being “garbled or distorted” (rational basis). But it may not impose conditions that regulate speech <strong>outside the contours of the program</strong>, or restrict a program designed to <strong>facilitate private speech</strong>.</p>
+<p class="note">Ask: does the condition define the program (OK, Rust) or leverage funding to regulate the recipient (unconstitutional, USAID I)?</p>
+<p class="note">This limit is the <strong>unconstitutional conditions</strong> doctrine; it reaches beyond speech (no conditioning grants on giving up a jury trial or the right to bear arms).</p></div>
+</details>
+<details class="rule" id="perry-rosenberger-lee-forum-categories">
+<summary><span class="r-main"><span class="r-cite">Perry · Rosenberger · Lee</span><span class="r-title">Forum categories</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Traditional public forum</dt><dd>Streets, sidewalks, parks used “time out of mind” for debate. Content- or viewpoint-based rules get <strong>strict scrutiny</strong>; content-neutral TPM rules get intermediate scrutiny.</dd></div><div><dt>Designated public forum</dt><dd>Property the government chose to open to the public for expression (Boston's flagpole). Same rules as a traditional forum while it stays open.</dd></div><div><dt>Limited public forum</dt><dd>Opened for certain groups or topics (a student activity fund). Restrictions must be <strong>reasonable in light of the forum's purpose</strong>; viewpoint discrimination gets strict scrutiny.</dd></div><div><dt>Nonpublic forum</dt><dd>Government's internal property (school mail, airports, bases). Restrictions must be <strong>reasonable and not an effort to suppress views</strong>; subject-matter and speaker distinctions are allowed.</dd></div></dl>
+<p class="note">Whatever the forum, viewpoint discrimination almost always fails. Government speech isn't a forum at all (Walker).</p>
+<p class="note">In a limited forum, speakers get equal access consistent with its purpose. &quot;Government property&quot; includes flagpoles, classrooms, and subsidy programs such as a student activity fund — hence the overlap with funding doctrine.</p></div>
+</details>
+<details class="rule is-case" id="1991-5-4-rust-v-sullivan">
+<summary><span class="r-main"><span class="r-cite">1991 · 5–4</span><span class="r-title">Rust v. Sullivan</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Title X family-planning grants barred using program funds for abortion counseling or referral.</p>
+<p>The government may fund a program advancing its goals without funding alternatives, and bar grantees from using program funds for speech <strong>outside the program's scope</strong> (Title X abortion counseling). Not viewpoint discrimination — it “has merely chosen to fund one activity to the exclusion of the other.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The government may define the program it funds, and grantees stay free to speak about abortion through separately funded activities.</p></div>
+</details>
+<details class="rule is-case" id="2001-5-4-legal-services-corporation-v-velazquez">
+<summary><span class="r-main"><span class="r-cite">2001 · 5–4</span><span class="r-title">Legal Services Corporation v. Velazquez</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Congress barred federally funded legal-aid lawyers from challenging the validity of welfare laws for their clients.</p>
+<p>When a program is designed to <strong>facilitate private speech</strong>, the government may not restrict that speech to insulate its own laws from challenge: barring LSC lawyers from challenging welfare laws is unconstitutional.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The lawyer speaks for a private client against the government, not for the government, and Congress can't insulate its laws by funding only friendly arguments.</p></div>
+</details>
+<details class="rule is-case" id="2013-6-2-aid-v-alliance-for-open-society-international-i">
+<summary><span class="r-main"><span class="r-cite">2013 · 6–2</span><span class="r-title">AID v. Alliance for Open Society International (I)</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A federal HIV/AIDS program funding U.S. groups abroad required them to adopt a policy explicitly opposing prostitution.</p>
+<p>The government may define the limits of what it funds but may not <strong>leverage funding</strong> to regulate speech outside the program. Requiring grantees to <strong>adopt as their own</strong> a government policy on a public issue goes beyond defining the program “to defining the recipient.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The requirement reached beyond the program: a group couldn't profess the government's view with federal money and a different one on its own dime.</p></div>
+</details>
+<details class="rule is-case" id="2020-5-3-aid-v-alliance-for-open-society-international-ii">
+<summary><span class="r-main"><span class="r-cite">2020 · 5–3</span><span class="r-title">AID v. Alliance for Open Society International (II)</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After AID I, the government applied the same policy requirement to the U.S. groups' legally separate foreign affiliates.</p>
+<p>Legally separate <strong>foreign affiliates</strong> operating abroad have <strong>no First Amendment rights</strong>, so the policy requirement may be applied to them.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Foreign organizations operating abroad have no First Amendment rights, and legally distinct affiliates aren't the U.S. organizations.</p></div>
+</details>
+<details class="rule is-case" id="1983-5-4-perry-education-ass-n-v-perry-local-educators-ass-n">
+<summary><span class="r-main"><span class="r-cite">1983 · 5–4</span><span class="r-title">Perry Education Ass'n v. Perry Local Educators' Ass'n</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A school district's union contract gave the elected union access to teachers' mailboxes and denied it to a rival union.</p>
+<p>A school's <strong>interoffice mail</strong> is a <strong>nonpublic forum</strong>. Giving the elected union access but not a rival is reasonable and based on <strong>status, not viewpoint</strong>: nonpublic forums allow distinctions by subject matter and speaker identity.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The mail system was never opened to the public, and access based on the union's role as bargaining agent is reasonable and viewpoint neutral.</p></div>
+</details>
+<details class="rule is-case" id="1992-iskcon-v-lee-lee-v-iskcon">
+<summary><span class="r-main"><span class="r-cite">1992</span><span class="r-title">ISKCON v. Lee; Lee v. ISKCON</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The Port Authority banned soliciting money and distributing literature inside New York-area airport terminals. Krishna devotees challenged both bans.</p>
+<p><strong>Airport terminals</strong> are nonpublic forums. A ban on in-terminal <strong>solicitation</strong> of money is reasonable; a ban on <strong>distributing literature</strong> is not. Reasonableness is judged by the forum's purpose and all the circumstances.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Terminals exist for travel, not speech; soliciting money slows hurried travelers and invites fraud, but handing out leaflets barely burdens them.</p></div>
+</details>
+<details class="rule is-case" id="1995-5-4-rosenberger-v-rector-of-the-university-of-virginia">
+<summary><span class="r-main"><span class="r-cite">1995 · 5–4</span><span class="r-title">Rosenberger v. Rector of the University of Virginia</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> UVA's student activity fund paid printing costs for student publications but refused to pay for Wide Awake, a Christian student newspaper.</p>
+<p>A student activity fund is a <strong>limited public forum</strong>. The state may not exclude speech unreasonably in light of the forum's purpose, nor discriminate by <strong>viewpoint</strong>: denying printing costs to a Christian student paper violates the Free Speech Clause.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Having funded private speakers' own messages, the university couldn't exclude the religious perspective on otherwise eligible topics.</p></div>
+</details>
+<details class="rule is-case" id="2015-5-4-walker-v-texas-division-forum-point">
+<summary><span class="r-main"><span class="r-cite">2015 · 5–4</span><span class="r-title">Walker v. Texas Division (forum point)</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The same denial of the Sons of Confederate Veterans' Confederate-flag plate (see Walker under X, Government Speech).</p>
+<p>When the government speaks for itself, <strong>forum analysis doesn't apply</strong>. A government creates a public forum only by <strong>intentionally</strong> opening a nontraditional forum for public discourse, not by inaction or permitting limited discourse.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Because the plates were the state's own speech, there was no forum at all; Texas never intentionally opened them for private discourse.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="government-employees-and-public-schools">
+<div class="subject-head">
+<h2 id="government-employees-and-public-schools"><span class="num">XII</span><span class="st">Government Employees and Public Schools</span></h2>
+<p class="cites">Pickering, Garcetti, Tinker, Hazelwood · 8 rules</p>
+<button type="button" class="btn btn-sub" data-sub="government-employees-and-public-schools" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="pickering-garcetti-public-employee-speech">
+<summary><span class="r-main"><span class="r-cite">Pickering · Garcetti</span><span class="r-title">Public employee speech</span></span><span class="hint hint-all" title="all required">2 steps</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="lead">Steps <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">did the employee speak <strong>as a citizen</strong> on a <strong>matter of public concern</strong>? If not (e.g., pursuant to official duties), no First Amendment claim; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">if so, did the government have an <strong>adequate justification</strong> for treating the employee differently from any other member of the public — balancing the employee's interest in commenting against the State's interest in efficient public services.</span></li></ol>
+<p class="note">An adequate justification can exist where the employee's speech is false or discloses confidential information — reasons that couldn't justify punishing a member of the public.</p></div>
+</details>
+<details class="rule" id="tinker-fraser-hazelwood-mahanoy-student-speech">
+<summary><span class="r-main"><span class="r-cite">Tinker · Fraser · Hazelwood · Mahanoy</span><span class="r-title">Student speech</span></span><span class="hint hint-any" title="any one suffices">4 examples</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Students don't “shed their constitutional rights … at the schoolhouse gate,” but rights apply in light of the school's special characteristics (public schools and universities only).</p>
+<p class="lead">Special characteristics of the school environment include <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">preventing classroom disruption;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">protecting other students' rights;</span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">student speech that may be attributed to the school; <span class="conn">or</span></span></li><li class="el el-4"><span class="lbl">(4)</span> <span class="tx">administrators standing in for parents of minors (in loco parentis).</span></li></ol>
+<dl class="defs"><div><dt>Personal expression</dt><dd>Restrictable only for <strong>substantial disruption</strong> or invading others' rights (Tinker).</dd></div><div><dt>Vulgar speech at school</dt><dd>May be disciplined (Fraser, 1986).</dd></div><div><dt>School-sponsored speech</dt><dd>Editorial control if <strong>reasonably related to legitimate pedagogical concerns</strong> (Hazelwood).</dd></div><div><dt>Off-campus speech</dt><dd>Less latitude, no bright line (Mahanoy).</dd></div></dl></div>
+</details>
+<details class="rule is-case" id="2006-5-4-garcetti-v-ceballos">
+<summary><span class="r-main"><span class="r-cite">2006 · 5–4</span><span class="r-title">Garcetti v. Ceballos</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A deputy district attorney wrote an internal memo saying a search-warrant affidavit contained serious misrepresentations, then claimed his supervisors retaliated.</p>
+<p>“When public employees make statements <strong>pursuant to their official duties</strong>, the employees are not speaking as citizens for First Amendment purposes, and the Constitution does not insulate their communications from employer discipline.”</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> He wrote the memo as part of the job he was paid to do; supervisors may judge that work, and the First Amendment doesn't constitutionalize workplace grievances.</p></div>
+</details>
+<details class="rule is-case" id="2014-9-0-lane-v-franks">
+<summary><span class="r-main"><span class="r-cite">2014 · 9–0</span><span class="r-title">Lane v. Franks</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A state program director testified under subpoena at corruption trials about a legislator's no-show job, and was then fired.</p>
+<p>Truthful <strong>sworn testimony</strong>, compelled by subpoena, outside the employee's ordinary job duties is speech <strong>as a citizen</strong>, even if about information learned on the job. The question is whether the speech is itself ordinarily within the employee's duties, not whether it concerns them.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Testifying wasn't part of his ordinary duties, corruption is plainly a public concern, and employees are often best placed to expose it.</p></div>
+</details>
+<details class="rule is-case" id="1969-7-2-tinker-v-des-moines-independent-community-school-district">
+<summary><span class="r-main"><span class="r-cite">1969 · 7–2</span><span class="r-title">Tinker v. Des Moines Independent Community School District</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Three students wore black armbands to school to protest the Vietnam War and were suspended under a policy adopted to stop them.</p>
+<p>Schools may restrict student expression only if it would <strong>materially and substantially interfere</strong> with school work and discipline or <strong>invade the rights of others</strong>. “Undifferentiated fear or apprehension of disturbance is not enough” (armbands).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The silent, passive protest caused no disruption and none could reasonably be forecast; students don't shed their rights at the schoolhouse gate.</p></div>
+</details>
+<details class="rule is-case" id="1988-6-3-hazelwood-school-district-v-kuhlmeier">
+<summary><span class="r-main"><span class="r-cite">1988 · 6–3</span><span class="r-title">Hazelwood School District v. Kuhlmeier</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A principal cut two pages from a school newspaper produced by a journalism class, including articles about students' pregnancies.</p>
+<p>Educators may exercise editorial control over <strong>school-sponsored</strong> expressive activities “so long as their actions are <strong>reasonably related to legitimate pedagogical concerns</strong>.” Tinker asks whether a school must tolerate speech; Hazelwood whether it must promote speech bearing its imprimatur.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> School-sponsored speech bears the school's imprimatur, so educators may control it to teach the lesson, protect young readers, and avoid having views attributed to the school.</p></div>
+</details>
+<details class="rule is-case" id="2021-8-1-mahanoy-area-school-district-v-b-l">
+<summary><span class="r-main"><span class="r-cite">2021 · 8–1</span><span class="r-title">Mahanoy Area School District v. B.L.</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After failing to make varsity cheerleading, a student posted a weekend Snapchat from a convenience store: “F--- school f--- softball f--- cheer f--- everything.” She was suspended from JV cheer.</p>
+<p>Schools have <strong>less latitude</strong> to regulate <strong>off-campus</strong> speech, but their interests don't always disappear off campus. No bright line between on- and off-campus speech.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Off campus the school rarely stands in loco parentis — that's the parents' role — regulating there would cover the student's whole day, and schools should protect unpopular expression.</p></div>
+</details>
+<details class="rule is-case" id="2025-d-colo-crookshanks-v-elizabeth-school-district">
+<summary><span class="r-main"><span class="r-cite">2025 · D. Colo.</span><span class="r-title">Crookshanks v. Elizabeth School District</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A Colorado school board removed 19 books from its school libraries as contrary to its “conservative values,” targeting viewpoints on race, sexual orientation, and gender identity.</p>
+<p>Removing 19 books from school libraries to promote the board's &quot;conservative values&quot; (viewpoints about race, sexual orientation, and gender identity) isn't <strong>reasonably related to legitimate pedagogical concerns</strong>. Students have a <strong>right to receive information</strong>; library curation isn't government speech, and a library book doesn't bear the school's imprimatur. Preliminary injunction granted.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Removing books to suppress disfavored viewpoints serves no legitimate teaching purpose, and choosing library books isn't government speech.</p>
+<p class="note">The slides ask whether you're convinced. The district's side: selection is curatorial and pedagogical, closer to Hazelwood than Tinker — and if a board may add books to the curriculum (Mahmoud), it may remove them.</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="social-media-and-elections">
+<div class="subject-head">
+<h2 id="social-media-and-elections"><span class="num">XIII</span><span class="st">Social Media and Elections</span></h2>
+<p class="cites">Platforms, officials, campaign speech · 7 rules</p>
+<button type="button" class="btn btn-sub" data-sub="social-media-and-elections" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="checklist-social-media-who-is-acting">
+<summary><span class="r-main"><span class="r-cite">Checklist</span><span class="r-title">Social media: who is acting</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Government limits a user's access</dt><dd>Packingham: the Internet is a vital forum; overbroad bans fail even intermediate scrutiny.</dd></div><div><dt>Official blocks a user</dt><dd>State action only under Lindke's two-step test.</dd></div><div><dt>Government regulates moderation</dt><dd>Curation is protected editorial judgment; “rebalancing” isn't a valid interest (Moody v. NetChoice).</dd></div><div><dt>Government pressures platforms</dt><dd>Coercion violates the First Amendment (Vullo), but the user must show the government, not the platform, caused the takedown (Murthy).</dd></div><div><dt>Private platform vs. user</dt><dd>Users have no First Amendment rights against private platforms.</dd></div></dl></div>
+</details>
+<details class="rule is-case" id="2017-8-0-judgment-packingham-v-north-carolina">
+<summary><span class="r-main"><span class="r-cite">2017 · 8–0 judgment</span><span class="r-title">Packingham v. North Carolina</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> North Carolina made it a felony for registered sex offenders to use social networking sites that minors can join. Packingham was convicted for a Facebook post thanking God for a dismissed traffic ticket.</p>
+<p>Internet access is protected because it is so important for speech; social media is today's most important forum, like streets and parks. Broadly barring registered sex offenders from social media fails <strong>even intermediate scrutiny</strong>.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Social media is the modern public square; the law cut off lawful speech for some 20,000 people when narrower laws could target contact with minors.</p></div>
+</details>
+<details class="rule is-case" id="2024-9-0-lindke-v-freed">
+<summary><span class="r-main"><span class="r-cite">2024 · 9–0</span><span class="r-title">Lindke v. Freed</span></span><span class="hint hint-all" title="all required">2 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> City manager James Freed posted about his family and city business on his Facebook page, deleted a critic's comments, and then blocked him.</p>
+<p class="lead">An official's social-media activity is state action only if the official <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">possessed <strong>actual authority</strong> to speak on the state's behalf on that matter; <span class="conn">and</span></span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>purported to exercise</strong> that authority when speaking on social media.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Officials keep their own speech rights, so posts are state action only if the official had, and used, actual authority to speak for the state.</p>
+<p class="note">Appearance and function matter only at step 2 and can't make up for a lack of authority.</p></div>
+</details>
+<details class="rule is-case" id="2024-9-0-judgment-moody-v-netchoice">
+<summary><span class="r-main"><span class="r-cite">2024 · 9–0 judgment</span><span class="r-title">Moody v. NetChoice</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Florida and Texas laws restricted large platforms' content moderation; Texas barred removing posts based on viewpoint.</p>
+<p>When platforms <strong>curate</strong> feeds (removing, ranking, labeling third-party content), they engage in <strong>protected expressive activity</strong>, like editors. The government may not interfere to advance its own vision of “ideological balance.” Remanded on the facial-challenge standard.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Curating a feed is editorial judgment like a newspaper's (Tornillo) or a parade's (Hurley), and the state can't force “balance” on private speakers.</p></div>
+</details>
+<details class="rule is-case" id="2024-murthy-v-missouri">
+<summary><span class="r-main"><span class="r-cite">2024</span><span class="r-title">Murthy v. Missouri</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Social-media users alleged federal officials pressured platforms into removing their posts, such as ones doubting COVID-19 vaccines.</p>
+<p>Users have no First Amendment rights against platforms' own moderation. To sue the government, a user must show that <strong>government coercion</strong>, not the platform's independent decision, caused the takedown.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The platforms had been removing such posts on their own before the pressure, so the users couldn't trace their injury to the government.</p></div>
+</details>
+<details class="rule is-case" id="1998-6-3-arkansas-educational-television-commission-v-forbes">
+<summary><span class="r-main"><span class="r-cite">1998 · 6–3</span><span class="r-title">Arkansas Educational Television Commission v. Forbes</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A state-owned public TV network excluded independent congressional candidate Ralph Forbes from a debate because he had little public support.</p>
+<p>Broadcasters' editorial discretion generally isn't subject to forum analysis, but a <strong>candidate debate</strong> is a <strong>nonpublic forum</strong>: a state station may exclude a candidate only if the exclusion is <strong>viewpoint neutral and reasonable</strong> (lack of public support passes).</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> A debate is a forum for the candidates' speech, but access was selective, not open, and excluding a candidate for lack of support is reasonable and viewpoint neutral.</p></div>
+</details>
+<details class="rule is-case" id="2010-5-4-citizens-united-v-federal-election-commission">
+<summary><span class="r-main"><span class="r-cite">2010 · 5–4</span><span class="r-title">Citizens United v. Federal Election Commission</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Federal law barred corporations from paying for election ads naming candidates shortly before elections. A nonprofit wanted to air Hillary, a film critical of Hillary Clinton.</p>
+<p>The government may not ban <strong>independent expenditures</strong> by corporations for political speech. Political speech burdens get <strong>strict scrutiny</strong>; the only sufficient interest is preventing <strong>quid pro quo corruption</strong> or its appearance, which justifies limits on direct <strong>contributions</strong>, not independent expenditures.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Political speech doesn't lose protection because the speaker is a corporation; only quid pro quo corruption justifies limits, and independent spending doesn't create it.</p>
+<p class="note">Disclaimer and disclosure rules survive <strong>exacting scrutiny</strong> (a substantial relation to a sufficiently important interest).</p></div>
+</details>
+</div>
+</section>
+<section class="subject" data-subject="association-assembly-and-petition">
+<div class="subject-head">
+<h2 id="association-assembly-and-petition"><span class="num">XIV</span><span class="st">Association, Assembly, and Petition</span></h2>
+<p class="cites">Expressive association, compelled speech, press · 15 rules</p>
+<button type="button" class="btn btn-sub" data-sub="association-assembly-and-petition" aria-pressed="false">Show section</button>
+</div>
+<div class="rules">
+<details class="rule" id="ch-14-rule-press-assembly-and-petition">
+<summary><span class="r-main"><span class="r-cite">Ch. 14 rule</span><span class="r-title">Press, assembly, and petition</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><dl class="defs"><div><dt>Press</dt><dd>No greater rights than the public, and no general right of access to government facilities or records — except <strong>criminal trials</strong>.</dd></div><div><dt>Assembly</dt><dd>Incorporated, “cognate to” speech; only <strong>peaceable</strong> assemblies are protected.</dd></div><div><dt>Petition</dt><dd>Treated as largely encompassed by the Speech Clause.</dd></div></dl></div>
+</details>
+<details class="rule" id="ch-14-rule-expressive-association">
+<summary><span class="r-main"><span class="r-cite">Ch. 14 rule</span><span class="r-title">Expressive association</span></span><span class="hint hint-any" title="any one suffices">3 options</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>The right to associate to engage in First Amendment activities (speech, assembly, petition, religion) is implicit in those rights, includes a <strong>freedom not to associate</strong>, and its burdens get <strong>strict scrutiny</strong>.</p>
+<p>Association is broader than assembly (membership in the ACLU counts even if you never attend a meeting), but <strong>only expressive association</strong> is protected — not a group formed to sell cars or play soccer.</p>
+<p class="lead">Government can burden it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">by penalizing membership in a disfavored group or withholding benefits because of it;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">by requiring disclosure of members of a group seeking anonymity; <span class="conn">or</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">by interfering with internal affairs, especially forcing it to accept unwanted members.</span></li></ol>
+<p class="note">Public accommodations laws: is the business made to <strong>create speech</strong> (protected, 303 Creative) or only to sell goods on equal terms (regulable)? Conduct with incidental speech effects, or access without membership, isn't compelled association (FAIR).</p></div>
+</details>
+<details class="rule" id="barnette-wooley-hurley-fair-compelled-speech-again">
+<summary><span class="r-main"><span class="r-cite">Barnette · Wooley · Hurley · FAIR</span><span class="r-title">Compelled speech, again</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p>Outside commercial speech, government almost never may <strong>compel private speech</strong>: it may not make a person speak its message (Barnette; Wooley; NIFLA) or force a speaker to include others' ideas in its own expression (Hurley). A law regulating <strong>conduct</strong> with only incidental effects on speech, or giving outsiders access without membership, doesn't compel speech or association (FAIR).</p></div>
+</details>
+<details class="rule is-case" id="1978-houchins-v-kqed">
+<summary><span class="r-main"><span class="r-cite">1978</span><span class="r-title">Houchins v. KQED</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> After a prisoner's suicide in a county jail, a TV station sought to inspect and film there; the sheriff offered only limited public tours without cameras. <em>(not in casebook)</em></p>
+<p>The press has <strong>no special right of access</strong> to a jail beyond what the public generally has; no right to enter to film.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The First Amendment protects publishing what the press learns, not a right to compel access to government places beyond what the public gets.</p></div>
+</details>
+<details class="rule is-case" id="1937-de-jonge-v-oregon">
+<summary><span class="r-main"><span class="r-cite">1937</span><span class="r-title">De Jonge v. Oregon</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> De Jonge spoke at a peaceful public meeting called by the Communist Party in Portland and was convicted under Oregon's criminal syndicalism law, though nothing unlawful was urged. <em>(not in casebook)</em></p>
+<p>The right of <strong>peaceable assembly</strong> is incorporated against the states through the Fourteenth Amendment; it is “cognate to” free speech and press and equally fundamental.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Peaceable assembly for lawful discussion can't be made a crime because of who sponsored it; the right is as fundamental as speech and press.</p></div>
+</details>
+<details class="rule is-case" id="1985-mcdonald-v-smith">
+<summary><span class="r-main"><span class="r-cite">1985</span><span class="r-title">McDonald v. Smith</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> McDonald wrote President Reagan opposing Smith's appointment as U.S. Attorney. Smith sued for libel, and McDonald claimed absolute immunity as a petitioner. <em>(not in casebook)</em></p>
+<p>The <strong>Petition Clause</strong> springs from the same ideals as speech, press, and assembly; a petition to the President gets <strong>no greater protection</strong> than other expression.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The Petition Clause springs from the same ideals as speech and press, so false, malicious statements in a petition get no greater protection.</p></div>
+</details>
+<details class="rule is-case" id="2011-duryea-v-guarnieri">
+<summary><span class="r-main"><span class="r-cite">2011</span><span class="r-title">Duryea v. Guarnieri</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A borough police chief who won reinstatement through a union grievance sued, claiming the council retaliated against him for petitioning. <em>(not in casebook)</em></p>
+<p>The Speech and Petition Clauses aren't always equivalent, but the Court has never identified a case calling for distinct analysis — so treat petition rights as <strong>encompassed by speech rights</strong>.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Public employees' speech and petition claims raise the same workplace concerns, so the public-concern test governs both.</p></div>
+</details>
+<details class="rule is-case" id="1958-unanimous-naacp-v-alabama">
+<summary><span class="r-main"><span class="r-cite">1958 · unanimous</span><span class="r-title">NAACP v. Alabama</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Alabama sued to oust the NAACP, then active in the Montgomery bus boycott, and demanded its members' names. The NAACP refused and was fined $100,000.</p>
+<p>Compelled disclosure of a group's <strong>membership lists</strong> can restrain association. When disclosure is likely to expose members to reprisal and deter joining, the state needs an <strong>overriding (“controlling”) justification</strong>, under the closest scrutiny.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Members exposed in the past had faced job loss, threats, and hostility, so disclosure would chill association, and Alabama showed no controlling need.</p></div>
+</details>
+<details class="rule is-case" id="2026-9-0-first-choice-women-s-resource-centers-v-davenport">
+<summary><span class="r-main"><span class="r-cite">2026 · 9–0</span><span class="r-title">First Choice Women's Resource Centers v. Davenport</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> New Jersey's attorney general subpoenaed a religious pregnancy center's donor names, addresses, and employers in a consumer-fraud investigation.</p>
+<p>NAACP v. Alabama is alive and well: a government demand for a group's <strong>donor information</strong> chills association and inflicts a <strong>present</strong> First Amendment injury (standing), even with promises of confidentiality.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Demanding donors' identities deters people from associating with the group, a present injury, even with promises of confidentiality.</p></div>
+</details>
+<details class="rule is-case" id="2021-americans-for-prosperity-foundation-v-bonta">
+<summary><span class="r-main"><span class="r-cite">2021</span><span class="r-title">Americans for Prosperity Foundation v. Bonta</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> California required charities soliciting in the state to file their IRS lists of major donors with the attorney general. <em>(not in casebook)</em></p>
+<p>California's demand for charities' <strong>donor information</strong> violated the First Amendment even though it promised to keep it from the public; disclosure only to officials still chills association.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Even confidential disclosure to officials chills association, and the state collected lists it rarely used, so the requirement wasn't narrowly tailored.</p></div>
+</details>
+<details class="rule is-case" id="1984-unanimous-judgment-roberts-v-united-states-jaycees">
+<summary><span class="r-main"><span class="r-cite">1984 · unanimous judgment</span><span class="r-title">Roberts v. United States Jaycees</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Minnesota applied its public accommodations law to make the Jaycees, a civic group limited to men 18 to 35, admit women as full members.</p>
+<p class="lead">Forcing a group to accept members intrudes on association, but is justified by <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">a <strong>compelling</strong> state interest;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx"><strong>unrelated to the suppression of ideas</strong>; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">that can't be achieved through means <strong>significantly less restrictive</strong> of association.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Ending sex discrimination is compelling and unrelated to suppressing ideas, and admitting women didn't stop the Jaycees from expressing their views.</p>
+<p class="note">Minnesota's interest in ending sex discrimination qualified; admitting women didn't seriously burden the Jaycees' message.</p></div>
+</details>
+<details class="rule is-case" id="1995-unanimous-hurley-v-irish-american-glib-of-boston">
+<summary><span class="r-main"><span class="r-cite">1995 · unanimous</span><span class="r-title">Hurley v. Irish-American GLIB of Boston</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Boston's St. Patrick's Day parade organizers, a private veterans' council, refused to let a gay, lesbian, and bisexual group march under its own banner; state courts ordered them to include it. <em>(not in casebook)</em></p>
+<p>A <strong>parade is expression</strong>, and a speaker's choice not to propound a point of view is beyond the government's power to control: Massachusetts couldn't use its public accommodations law to force the organizers to include a group marching under a gay-pride banner.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> A parade is the organizers' own expression, and forcing them to include a message they don't want alters what they are saying.</p></div>
+</details>
+<details class="rule is-case" id="2000-5-4-boy-scouts-of-america-v-dale">
+<summary><span class="r-main"><span class="r-cite">2000 · 5–4</span><span class="r-title">Boy Scouts of America v. Dale</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> The Boy Scouts revoked assistant scoutmaster James Dale's membership after learning he was gay and a gay rights activist; New Jersey's courts ordered him reinstated.</p>
+<p class="lead">Forced inclusion violates expressive association if <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">the group engages in <strong>expressive association</strong> (transmitting a system of values counts);</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">the person's presence would <strong>significantly affect</strong> the group's ability to advocate its viewpoints — courts accept the group's own account of its message; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">the state's interest doesn't justify so severe an intrusion.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> The Scouts transmit values, courts defer to a group's account of its message, and Dale's presence would send a message the Scouts didn't want to send.</p></div>
+</details>
+<details class="rule is-case" id="2006-unanimous-rumsfeld-v-fair">
+<summary><span class="r-main"><span class="r-cite">2006 · unanimous</span><span class="r-title">Rumsfeld v. FAIR</span></span><span class="hint hint-all" title="all required">3 elements</span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> Law schools barred military recruiters over Don't Ask, Don't Tell. The Solomon Amendment cut a whole university's federal funds unless recruiters got equal access.</p>
+<p>Because Congress could impose the Solomon Amendment's equal-access requirement directly, conditioning funds on it isn't an unconstitutional condition.</p>
+<p class="lead">The law regulates conduct, not speech <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1"><span class="lbl">(1)</span> <span class="tx">any compelled speech (a recruiter scheduling e-mail) is <strong>incidental</strong> to the conduct regulation;</span></li><li class="el el-2"><span class="lbl">(2)</span> <span class="tx">hosting recruiters isn't <strong>inherently expressive</strong> like a parade, and no one would think the schools endorse them; <span class="conn">and</span></span></li><li class="el el-3"><span class="lbl">(3)</span> <span class="tx">it doesn't burden association: recruiters are <strong>outsiders</strong> on campus briefly, not members.</span></li></ol>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Hosting recruiters is conduct, not inherent expression; schools stay free to protest, and no one would think they endorse the recruiters.</p></div>
+</details>
+<details class="rule is-case" id="2023-6-3-303-creative-llc-v-elenis">
+<summary><span class="r-main"><span class="r-cite">2023 · 6–3</span><span class="r-title">303 Creative LLC v. Elenis</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="r-body"><p class="cf cf-facts"><span class="cf-lab">Facts</span> A web designer planned to create wedding websites but wouldn't make ones celebrating same-sex marriages. Colorado's public accommodations law forbade sexual-orientation discrimination.</p>
+<p>A state may not apply its public accommodations law to <strong>compel a person to create speech</strong> she doesn't believe. Custom wedding websites were stipulated to be expressive “pure speech”; being paid or working through her own company doesn't change that. Public accommodations laws remain valid for ordinary goods and services.</p>
+<p class="cf cf-why"><span class="cf-lab">Why</span> Custom websites are her own pure speech, and the state can't compel her to express a message she rejects, even to serve a compelling antidiscrimination interest.</p></div>
+</details>
+</div>
+</section>
+</main>
+<footer class="foot"><p>125 rules in 14 subjects. Tip: say each rule out loud before you open its box.</p></footer>
+</div>
+<script>
+(() => {
+  const boxes = [...document.querySelectorAll('details.rule')];
+  const allBtn = document.getElementById('toggle-all');
+  const count = document.getElementById('open-count');
+  const sections = [...document.querySelectorAll('.btn-sub')].map((btn) => ({
+    btn,
+    boxes: boxes.filter((d) => d.closest('.subject').dataset.subject === btn.dataset.sub),
+  }));
+  const allOpen = (set) => set.every((d) => d.open);
+  const label = (btn, open, what) => {
+    btn.textContent = `${open ? 'Hide' : 'Show'} ${what}`;
+    btn.setAttribute('aria-pressed', String(open));
+  };
+  let queued = false;
+  const sync = () => {
+    queued = false;
+    const open = boxes.filter((d) => d.open).length;
+    label(allBtn, open === boxes.length, 'all');
+    count.textContent = `${open} of ${boxes.length} open`;
+    for (const s of sections) label(s.btn, allOpen(s.boxes), 'section');
+  };
+  const later = () => { if (!queued) { queued = true; requestAnimationFrame(sync); } };
+  const setOpen = (set, open) => { for (const d of set) d.open = open; sync(); };
+
+  allBtn.addEventListener('click', () => setOpen(boxes, !allOpen(boxes)));
+  for (const s of sections) s.btn.addEventListener('click', () => setOpen(s.boxes, !allOpen(s.boxes)));
+  // "toggle" doesn't bubble, so listen in the capture phase.
+  document.addEventListener('toggle', later, true);
+
+  // A link to a rule (#fre-403-excluding-relevant-evidence) opens its box.
+  const openHash = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  addEventListener('hashchange', openHash);
+  openHash();
+
+  // Print every rule, then put the boxes back as they were.
+  let before = null;
+  addEventListener('beforeprint', () => { before = boxes.map((d) => d.open); for (const d of boxes) d.open = true; });
+  addEventListener('afterprint', () => { if (before) boxes.forEach((d, i) => { d.open = before[i]; }); before = null; });
+
+  sync();
+})();
+</script>
+</body>
+</html>

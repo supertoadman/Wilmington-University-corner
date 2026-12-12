@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Amendment Checklist Drill</title>
+<meta name="description" content="An hour of timed recall on the First Amendment essay checklist: fill the blanks in each rule, match the cases, type the rules cold, and work short fact patterns. What you miss comes back.">
+<style>
+/* First Amendment Checklist Drill. Colors follow the site's light and dark themes: the site's viewer sets
+   data-theme on this page's root, and a downloaded copy follows the system setting. */
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --text: #1c2430; --muted: #5d6673; --line: #dde0e6; --line-strong: #c7ccd4;
+  --accent: #5b4b8a; --accent-ink: #46386f; --accent-bg: #efecf7; --on-accent: #ffffff;
+  --ok: #17703a; --ok-bg: #e7f6ec; --bad: #b3261e; --bad-bg: #fdecea; --warn: #8a5a00; --warn-bg: #fdf3d8;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+  --accent: #b4a7e0; --accent-ink: #cdc3ee; --accent-bg: rgba(180, 167, 224, .14); --on-accent: #14101f;
+  --ok: #7ddc9c; --ok-bg: rgba(74, 222, 128, .12); --bad: #ff9c94; --bad-bg: rgba(248, 113, 113, .13); --warn: #f5cf6b; --warn-bg: rgba(250, 204, 21, .12);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --surface: #161e27; --text: #e8e6e1; --muted: #9ba4af; --line: #2a3440; --line-strong: #3a4654;
+    --accent: #b4a7e0; --accent-ink: #cdc3ee; --accent-bg: rgba(180, 167, 224, .14); --on-accent: #14101f;
+    --ok: #7ddc9c; --ok-bg: rgba(74, 222, 128, .12); --bad: #ff9c94; --bad-bg: rgba(248, 113, 113, .13); --warn: #f5cf6b; --warn-bg: rgba(250, 204, 21, .12);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 var(--sans); }
+button, input, textarea { font: inherit; color: inherit; }
+.wrap { max-width: 780px; margin: 0 auto; padding: 18px 16px 120px; }
+h1 { margin: 6px 0 6px; font: 700 30px/1.15 var(--serif); color: var(--accent-ink); }
+h2 { margin: 0 0 8px; font: 700 22px/1.2 var(--serif); }
+p { margin: 0 0 12px; }
+.muted { color: var(--muted); }
+.small { font-size: 14.5px; }
+
+/* The strip that stays at the top during a run */
+.bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 8px 16px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar[hidden] { display: none; }
+.bar .stage { font-weight: 700; color: var(--accent-ink); }
+.bar .count, .bar .clock { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+.bar .pace { padding: 1px 9px; border-radius: 99px; font-size: 13.5px; font-weight: 600; background: var(--accent-bg); color: var(--accent-ink); }
+.bar .pace.behind { background: var(--warn-bg); color: var(--warn); }
+.bar .pace.ahead { background: var(--ok-bg); color: var(--ok); }
+.bar .spacer { flex: 1 1 auto; }
+.meter { flex: 1 0 100%; height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.meter i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s; }
+
+.card { margin: 14px 0; padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.tag { display: inline-block; margin: 0 8px 8px 0; padding: 1px 9px; border-radius: 99px; background: var(--accent-bg); color: var(--accent-ink); font-size: 13.5px; font-weight: 700; }
+.kicker { margin: 0 0 6px; font-size: 13.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.prompt { font: 20px/1.6 var(--serif); }
+.facts { font: 19px/1.6 var(--serif); padding: 12px 14px; border-left: 3px solid var(--accent); background: var(--accent-bg); border-radius: 0 8px 8px 0; }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.btn { padding: 10px 16px; border-radius: 9px; border: 1px solid var(--line-strong); background: var(--surface); cursor: pointer; font-weight: 600; }
+.btn:hover { border-color: var(--accent); }
+.btn:focus-visible, .choice:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn-quiet { border-color: transparent; background: none; color: var(--muted); font-weight: 500; padding: 6px 10px; }
+.btn[disabled] { opacity: .5; cursor: default; }
+
+/* Fill the blanks */
+.blank { display: inline-block; margin: 0 2px; padding: 1px 6px; min-width: 5ch; max-width: 100%; border: 0; border-bottom: 2px solid var(--accent); border-radius: 4px 4px 0 0; background: var(--accent-bg); font: inherit; }
+.blank.ok { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); font-weight: 600; }
+.blank.bad { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); text-decoration: line-through; }
+.fix { margin: 0 4px 0 2px; padding: 0 5px; border-radius: 4px; background: var(--ok-bg); color: var(--ok); font-weight: 700; }
+.verdict { margin: 12px 0 0; font-weight: 700; }
+.verdict.ok { color: var(--ok); }
+.verdict.bad { color: var(--bad); }
+
+/* Choices */
+.step { margin-top: 14px; }
+.step > p { margin: 0 0 8px; font-weight: 700; }
+.choices { display: grid; gap: 8px; }
+.choice { display: flex; gap: 10px; align-items: baseline; width: 100%; padding: 11px 13px; text-align: left; border-radius: 9px; border: 1px solid var(--line-strong); background: var(--surface); cursor: pointer; }
+.choice:hover:not([disabled]) { border-color: var(--accent); background: var(--accent-bg); }
+.choice .key { flex: none; width: 1.5em; height: 1.5em; line-height: 1.5em; text-align: center; border-radius: 5px; background: var(--accent-bg); color: var(--accent-ink); font-size: 13px; font-weight: 700; }
+.choice[disabled] { cursor: default; }
+.choice.ok { border-color: var(--ok); background: var(--ok-bg); }
+.choice.bad { border-color: var(--bad); background: var(--bad-bg); }
+.choice.dim { opacity: .55; }
+
+/* Cold recall */
+textarea, .line { width: 100%; padding: 10px 12px; border-radius: 9px; border: 1px solid var(--line-strong); background: var(--bg); }
+textarea { min-height: 150px; resize: vertical; line-height: 1.5; }
+label.field { display: block; margin: 14px 0 6px; font-weight: 700; }
+.elements { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+.elements li { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 8px; background: var(--bad-bg); }
+.elements li.hit { background: var(--ok-bg); }
+.elements li.extra { background: none; border: 1px dashed var(--line-strong); color: var(--muted); }
+.elements li.extra.hit { border-style: solid; border-color: var(--ok); color: var(--text); }
+.elements .mark { flex: none; width: 1.2em; font-weight: 800; }
+.elements li.hit .mark { color: var(--ok); }
+.elements li:not(.hit) .mark { color: var(--bad); }
+.elements .what { flex: 1 1 auto; }
+.elements .btn { padding: 3px 9px; font-size: 14px; }
+.model { margin: 14px 0 0; padding: 12px 14px; border-radius: 9px; border: 1px solid var(--line); background: var(--bg); font: 17.5px/1.6 var(--serif); }
+.model b, .answer b { color: var(--accent-ink); }
+.note { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--accent-bg); font-size: 15.5px; }
+.note.ok { background: var(--ok-bg); }
+.note.bad { background: var(--bad-bg); }
+
+/* Fact patterns */
+fieldset { margin: 16px 0 0; padding: 0; border: 0; }
+legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
+.checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px; }
+.check { display: flex; gap: 9px; align-items: baseline; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.check input { flex: none; width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
+.check.ok { border-color: var(--ok); background: var(--ok-bg); }
+.check.bad { border-color: var(--bad); background: var(--bad-bg); }
+.check.miss { border-color: var(--warn); background: var(--warn-bg); }
+.check .why { margin-left: auto; font-size: 13px; font-weight: 700; white-space: nowrap; }
+
+/* Warm-up */
+.rows { display: grid; gap: 8px; margin-top: 12px; }
+.row { display: grid; grid-template-columns: 2.2em 1fr; gap: 6px 8px; align-items: baseline; }
+.row .n { text-align: right; font-weight: 700; color: var(--muted); }
+.row .line.ok { border-color: var(--ok); background: var(--ok-bg); }
+.row .line.bad { border-color: var(--bad); background: var(--bad-bg); }
+.row .real { grid-column: 2; font-size: 15px; color: var(--muted); }
+
+/* Start and score */
+.modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 14px 0 4px; }
+.mode { padding: 14px 16px; text-align: left; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--surface); cursor: pointer; }
+.mode b { display: block; font-size: 19px; }
+.mode span { color: var(--muted); font-size: 15px; }
+.mode.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.mode.main span { color: inherit; opacity: .9; }
+.plan { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.plan li { display: grid; grid-template-columns: 3.6em 1fr; gap: 10px; }
+.plan .min { font-weight: 700; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+details { margin-top: 10px; }
+summary { cursor: pointer; font-weight: 600; }
+.units { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 12px; margin-top: 8px; }
+.units label { display: flex; gap: 8px; align-items: baseline; font-size: 15.5px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15.5px; }
+th, td { padding: 6px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+th { font-size: 13px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.low { color: var(--bad); font-weight: 700; }
+td.full { color: var(--ok); font-weight: 700; }
+.big { font: 700 44px/1 var(--serif); color: var(--accent-ink); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 6px 0 4px; }
+.kpi { padding: 10px 12px; border-radius: 10px; background: var(--accent-bg); }
+.kpi b { display: block; font: 700 24px/1.2 var(--serif); }
+.kpi span { font-size: 14px; color: var(--muted); }
+.missed details { margin: 0; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.missed .answer { margin: 8px 0 2px; font: 16.5px/1.55 var(--serif); }
+.paused { text-align: center; padding: 40px 18px; }
+
+@media (max-width: 560px) {
+  body { font-size: 16.5px; }
+  .wrap { padding: 12px 12px 130px; }
+  .prompt { font-size: 18.5px; }
+  .card { padding: 15px 14px 14px; }
+  /* The main buttons stay in reach at the bottom of a phone screen. */
+  .actions.stick { position: sticky; bottom: 0; margin: 14px -14px -14px; padding: 10px 14px; background: var(--surface); border-top: 1px solid var(--line); border-radius: 0 0 12px 12px; }
+  .actions.stick .btn-primary { flex: 1 1 auto; }
+}
+</style>
+</head>
+<body>
+<header class="bar" id="bar" hidden></header>
+<main class="wrap" id="app"><h1>First Amendment Checklist Drill</h1><p>This page needs JavaScript to run.</p></main>
+<script type="application/json" id="drill-data">{"id":"first-amendment-checklist-drill","title":"First Amendment Checklist Drill","budget":{"warm":180,"blanks":1080,"cases":840,"cold":1080,"hypos":300},"tests":{"strict":"Strict scrutiny","tpm":"Intermediate scrutiny for a time, place, and manner regulation","obrien":"The O’Brien test","category":"The test for an unprotected category","hudson":"Central Hudson","zauderer":"Zauderer","forum":"The forum rule: reasonable, and no viewpoint discrimination","pickering":"The Pickering test","student":"The student speech rules","funding":"The funding rule: inside or outside the program","permit":"Adequate standards for a permit"},"cases":{"lindke":{"name":"Lindke v. Freed","k":"lindke","cue":"A city manager deletes a critic’s comments from his own Facebook page, where he posts both family news and city business, and then blocks him.","stands":"An official’s social-media activity is government action only if he had actual authority to speak for the government and purported to exercise it."},"vullo":{"name":"NRA v. Vullo","k":"vullo|nra","cue":"A state financial regulator allegedly threatens insurers and banks with enforcement unless they cut ties with a gun-rights group.","stands":"Officials may persuade, but they may not threaten to use government power to coerce private parties into suppressing someone else’s speech.","won":true},"netchoice":{"name":"Moody v. NetChoice","k":"netchoice|moody","cue":"Two states limit how large social-media platforms may remove, rank, or label their users’ posts.","stands":"A platform’s content moderation is expressive activity, like a newspaper’s choice of which articles to print."},"citizens":{"name":"Citizens United v. Federal Election Commission","k":"citizensunited","cue":"A nonprofit corporation wants to distribute a film critical of a presidential candidate shortly before an election, but federal law bars corporate spending on such speech.","stands":"The government may not limit the independent expenditures that corporations make to influence elections.","won":true},"barnette":{"name":"West Virginia State Board of Education v. Barnette","k":"barnette","cue":"In the middle of the Second World War, a state expels the children of Jehovah’s Witnesses for refusing to salute the flag.","stands":"The government may not compel anyone to affirm a belief.","won":true},"hurley":{"name":"Hurley v. Irish-American Gay, Lesbian and Bisexual Group of Boston","k":"hurley","cue":"A state uses its public accommodations law to make the private organizers of a St. Patrick’s Day parade include a group marching under a gay pride banner.","stands":"A speaker cannot be made to carry someone else’s message in its own expression.","won":true},"creative":{"name":"303 Creative v. Elenis","k":"303","cue":"A web designer will serve any customer but will not design websites celebrating same-sex weddings, and the state’s public accommodations law would require her to.","stands":"The government may not compel a person to create speech she does not believe.","won":true},"fair":{"name":"Rumsfeld v. FAIR","k":"fair|rumsfeld","cue":"Congress conditions federal funds on law schools admitting military recruiters on the same terms as other recruiters.","stands":"A regulation of conduct that only incidentally involves speech is not compelled speech.","won":false},"obrien":{"name":"United States v. O’Brien","k":"obrien","cue":"A man burns his draft card on the steps of a courthouse to protest the Vietnam War and is convicted under a law against destroying draft cards.","stands":"A restriction on expressive conduct that is unrelated to the message gets intermediate scrutiny.","won":false},"johnson":{"name":"Texas v. Johnson","k":"johnson","cue":"A protester burns an American flag outside a political convention and is convicted under a law against desecrating the flag in a way that seriously offends viewers.","stands":"A restriction on expressive conduct that is aimed at the message gets strict scrutiny.","won":true},"rav":{"name":"R.A.V. v. City of St. Paul","k":"rav","cue":"Teenagers burn a cross in a Black family’s yard, and one is charged under an ordinance that reaches only fighting words based on race, color, creed, religion, or gender.","stands":"Even within an unprotected category, the government may not single out speech by its subject or viewpoint.","won":true},"hudnut":{"name":"American Booksellers Association v. Hudnut","k":"hudnut|booksellers","cue":"A city makes it unlawful to publish words or images that are sexually explicit and degrading to women.","stands":"Outlawing one point of view is viewpoint discrimination, even when the government’s motive is a good one.","won":true},"renton":{"name":"Renton v. Playtime Theatres","k":"renton","cue":"A city uses its zoning law to keep adult theaters out of certain areas, to reduce crime and protect property values.","stands":"A law aimed at the secondary effects of speech, and not at its message, gets only intermediate scrutiny.","won":false},"packingham":{"name":"Packingham v. North Carolina","k":"packingham","cue":"A state makes it a felony for a registered sex offender to access social-networking sites that minors can use.","stands":"Access to the Internet is protected, and the ban burdened substantially more speech than necessary even under intermediate scrutiny.","won":true},"collin":{"name":"Collin v. Smith","k":"collin|skokie","cue":"A Nazi party plans to march through a village that is home to thousands of Holocaust survivors, and the village passes ordinances to stop it.","stands":"Hateful speech is protected, even when it traumatizes the people who hear it.","won":true},"brown":{"name":"Brown v. Entertainment Merchants Association","k":"brown","cue":"A state bans the sale or rental of violent video games to minors.","stands":"The Court will not create a new unprotected category for violent speech, even to protect children.","won":true},"cohen":{"name":"Cohen v. California","k":"cohen","cue":"A man is convicted for wearing a jacket with a profane message about the draft in a courthouse hallway.","stands":"Profanity is protected, and adults who are offended by a message are expected to look away.","won":true},"brandenburg":{"name":"Brandenburg v. Ohio","k":"brandenburg","cue":"A Ku Klux Klan leader gives a speech at a rally on an isolated farm, advocating violence, and is convicted under a state law.","stands":"Speech is unprotected incitement only if the speaker intends to produce imminent lawless action and the speech is likely to produce it.","won":true},"chaplinsky":{"name":"Chaplinsky v. New Hampshire","k":"chaplinsky","cue":"A man calls a city marshal a damned racketeer and a damned fascist to his face, on a public sidewalk.","stands":"Fighting words, personal insults likely to provoke an immediate violent response, are unprotected.","won":false},"edwards":{"name":"Edwards v. South Carolina and Cox v. Louisiana","k":"edwards|cox","cue":"Peaceful civil rights protesters are punished after unruly white crowds gather against them, though police are present and able to keep order.","stands":"There is no heckler’s veto: a hostile audience is not a reason to punish the speaker.","won":true},"counterman":{"name":"Counterman v. Colorado","k":"counterman","cue":"A man sends hundreds of Facebook messages to a local musician he has never met, some suggesting he is watching her, and is convicted under a purely objective standard.","stands":"A true threat requires that the speaker was at least reckless about the threatening nature of the statement.","won":true},"williams":{"name":"United States v. Williams","k":"williams","cue":"A man offers child pornography in an Internet chat room and is convicted under a federal law against offering or requesting it.","stands":"An offer to engage in an illegal transaction is speech integral to crime and is unprotected.","won":false},"miller":{"name":"Miller v. California","k":"miller","cue":"A man mails brochures with explicit pictures, advertising adult books, to people who never asked for them.","stands":"The three-part test for obscenity: prurient interest, patently offensive, and no serious value."},"pacifica":{"name":"FCC v. Pacifica Foundation","k":"pacifica","cue":"A radio station airs a comedian’s “Filthy Words” monologue in the middle of the afternoon, and a father hears it while driving with his young son.","stands":"The narrow exception that lets the government regulate an indecent broadcast as a way to protect children.","won":false},"paxton":{"name":"Free Speech Coalition v. Paxton","k":"paxton","cue":"A state requires commercial websites that publish sexually explicit content to verify the ages of their visitors.","stands":"Age verification that burdens adults only incidentally gets intermediate scrutiny, and it passes.","won":false},"bolger":{"name":"Bolger v. Youngs Drug Products","k":"bolger","cue":"A federal law makes it illegal to mail unsolicited advertisements for contraceptives to people’s homes.","stands":"The government may not reduce the adult population to reading only what is fit for children.","won":true},"ferber":{"name":"New York v. Ferber","k":"ferber","cue":"A state bans the distribution of material showing sexual performances by actual children, whether or not it is obscene.","stands":"Child pornography made with actual children is unprotected, because the ban prevents their exploitation.","won":false},"ashcroft":{"name":"Ashcroft v. Free Speech Coalition","k":"ashcroft","cue":"Congress bans sexually explicit images that only appear to depict minors, made with computer imaging or with adults who look like children.","stands":"The child pornography rule does not reach images made without actual children.","won":true},"sullivan":{"name":"New York Times v. Sullivan","k":"timesvsullivan|nytvsullivan|^sullivan$","cue":"A civil rights advertisement in a newspaper criticizes the Montgomery police and gets small facts wrong, and a jury awards the police commissioner five hundred thousand dollars.","stands":"A public official cannot recover for defamation without actual malice.","won":true},"butts":{"name":"Curtis Publishing v. Butts","k":"butts|curtis","cue":"A magazine accuses a former university football coach of conspiring to fix a game.","stands":"The actual malice standard extends to public figures."},"gertz":{"name":"Gertz v. Robert Welch","k":"gertz","cue":"A magazine falsely calls a lawyer a Communist after he sues a police officer.","stands":"An ordinary person suing over a matter of public concern needs only negligence, but needs actual malice for presumed or punitive damages."},"dun":{"name":"Dun and Bradstreet v. Greenmoss Builders","k":"dun|bradstreet|greenmoss","cue":"A credit reporting company falsely reports that a construction contractor is bankrupt.","stands":"On a matter of private concern, presumed and punitive damages are available without actual malice.","won":false},"hustler":{"name":"Hustler Magazine v. Falwell","k":"hustler|falwell","cue":"A magazine publishes a parody that portrays a famous minister in a drunken encounter with his mother, and a jury awards him damages for emotional distress.","stands":"A public figure cannot recover for emotional distress without a false statement made with actual malice.","won":true},"snyder":{"name":"Snyder v. Phelps","k":"snyder|phelps","cue":"Members of a church picket near a Marine’s funeral with signs such as “Thank God for Dead Soldiers,” and his father wins a verdict for emotional distress.","stands":"Speech in a public place on a matter of public concern cannot be the basis of liability for emotional distress, even if it is outrageous.","won":true},"zacchini":{"name":"Zacchini v. Scripps-Howard Broadcasting","k":"zacchini","cue":"A television station films and broadcasts a performer’s entire human cannonball act without paying him.","stands":"The First Amendment does not excuse broadcasting a performer’s entire act.","won":false},"hudson":{"name":"Central Hudson Gas and Electric v. Public Service Commission","k":"centralhudson|hudson","cue":"To save energy, a state bans all promotional advertising by electric utilities.","stands":"The four-part test for a restriction on commercial speech.","won":true},"liquormart":{"name":"44 Liquormart v. Rhode Island","k":"44|liquormart","g":"paternalism","cue":"A state bans advertising of liquor prices, hoping that higher prices will mean less drinking.","stands":"Paternalism is not a legitimate reason to suppress accurate commercial speech directed to adults.","won":true},"sorrell":{"name":"Sorrell v. IMS Health","k":"sorrell","g":"paternalism","cue":"A state bars pharmacies from selling records of what doctors prescribe to companies that would use them for drug marketing.","stands":"A state may not quiet speech out of fear that the speech will be too persuasive.","won":true},"lorillard":{"name":"Lorillard Tobacco v. Reilly","k":"lorillard","cue":"A state bans outdoor tobacco advertising within a thousand feet of schools and playgrounds.","stands":"A restriction meant to protect children fails if it keeps too many adults from getting truthful information.","won":true},"zauderer":{"name":"Zauderer v. Office of Disciplinary Counsel","k":"zauderer","g":"disclosure","cue":"A lawyer advertises that clients owe no legal fees if they lose, and the state requires him to disclose that they might still owe costs.","stands":"The government may compel factual and uncontroversial disclosures about a seller’s own products or services.","won":false},"milavetz":{"name":"Milavetz, Gallop and Milavetz v. United States","k":"milavetz","g":"disclosure","cue":"Congress requires debt relief agencies, including law firms, to say in their advertisements that they help people file for bankruptcy.","stands":"A required statement of what the advertiser’s own services are is upheld under the lenient disclosure test.","won":false},"nifla":{"name":"NIFLA v. Becerra","k":"nifla|becerra","cue":"A state requires licensed pregnancy clinics to post a notice about state-funded services, including abortion.","stands":"The lenient disclosure test does not apply when the notice is not about the speaker’s own services and its message is controversial.","won":true},"shurtleff":{"name":"Shurtleff v. City of Boston","k":"shurtleff","cue":"A city lets private groups raise flags of their choosing on a City Hall flagpole, approves every request, and then refuses a Christian flag.","stands":"Whether speech is the government’s turns on history, public perception, and government control, and these flags were private speech.","won":true},"rust":{"name":"Rust v. Sullivan","k":"rust","cue":"Congress funds family-planning clinics and prohibits the money from being used for abortion counseling.","stands":"The government may fund one activity to the exclusion of another, and limit the message it pays for.","won":false},"perry":{"name":"Perry Education Association v. Perry Local Educators’ Association","k":"perry","g":"nonpublic","cue":"A school district lets the union that represents its teachers use the interoffice mail system and denies access to a rival union.","stands":"In a nonpublic forum, a restriction is upheld if it is reasonable and not an effort to suppress disfavored views.","won":false},"forbes":{"name":"Arkansas Educational Television Commission v. Forbes","k":"forbes|arkansas","g":"nonpublic","cue":"A state-owned television station excludes an independent candidate from a debate because he has very little support in the polls.","stands":"A debate on a state-owned station is a nonpublic forum, and an exclusion that is reasonable and not due to the candidate’s views is allowed.","won":false},"pickering":{"name":"Pickering v. Board of Education","k":"pickering","cue":"A public-school teacher is fired for writing a letter to the local newspaper that criticizes the school board.","stands":"The two-step test for a government employee’s speech: a citizen on a matter of public concern, then a balancing test.","won":true},"kennedy":{"name":"Kennedy v. Bremerton School District","k":"kennedy|bremerton","cue":"A public high school football coach kneels and prays quietly at midfield after games, and the school district disciplines him.","stands":"A brief, quiet, personal prayer is private speech that coerces no one, and the Establishment Clause is read by historical practices.","won":true},"tinker":{"name":"Tinker v. Des Moines","k":"tinker","cue":"Students wear black armbands to school to protest the Vietnam War and are suspended.","stands":"A school may restrict a student’s own expression only if it materially disrupts classwork, involves substantial disorder, or invades the rights of others.","won":true},"hazelwood":{"name":"Hazelwood School District v. Kuhlmeier","k":"hazelwood|kuhlmeier","cue":"A principal removes articles from a school-sponsored student newspaper.","stands":"Educators may control school-sponsored speech if their actions are reasonably related to legitimate pedagogical concerns.","won":false},"mahanoy":{"name":"Mahanoy Area School District v. B.L.","k":"mahanoy","cue":"A student who misses the varsity cheerleading squad complains in vulgar terms on Snapchat, off campus on a weekend, and is suspended from the junior varsity squad.","stands":"Schools have less latitude to regulate off-campus speech.","won":true},"crookshanks":{"name":"Crookshanks v. Elizabeth School District","k":"crookshanks","cue":"A school board removes nineteen books from its school libraries because they are contrary to the board’s conservative values.","stands":"A school board has no legitimate pedagogical interest in removing library books because of their viewpoint.","won":true},"pentagon":{"name":"New York Times v. United States (the Pentagon Papers case)","k":"pentagon|newyorktimesvunitedstates|nytvus","cue":"The government asks the courts to stop two newspapers from publishing a classified report on the Vietnam War.","stands":"A prior restraint comes with a heavy presumption against its validity, and the government bears a very heavy burden.","won":true},"thomas":{"name":"Thomas v. Chicago Park District","k":"thomas|chicagopark","cue":"A city requires a permit for events of more than fifty people in its parks.","stands":"A permit requirement is valid if it is content neutral and does not give officials too much discretion.","won":false},"smith":{"name":"Employment Division v. Smith","k":"employmentdivision|divisionvsmith|^smith$","cue":"Two members of the Native American Church are fired for using peyote in a religious ceremony and are denied unemployment benefits.","stands":"A neutral and generally applicable law that interferes with religious exercise does not require an exemption.","won":false},"lukumi":{"name":"Church of the Lukumi Babalu Aye v. City of Hialeah","k":"lukumi|hialeah","cue":"After a Santeria church plans to open, a city prohibits the ritual killing of animals while still allowing hunting and fishing.","stands":"A law that provides exemptions for nonreligious conduct but not for religious conduct disfavors religion.","won":true},"masterpiece":{"name":"Masterpiece Cakeshop v. Colorado Civil Rights Commission","k":"masterpiece","cue":"A baker refuses, for religious reasons, to design a wedding cake for a same-sex couple, and a state commission that showed hostility to his faith rules against him.","stands":"A law that looks neutral on its face disfavors religion if it is applied in ways that disfavor religion.","won":true},"fulton":{"name":"Fulton v. City of Philadelphia","k":"fulton","cue":"A city stops referring foster children to a Catholic agency that will not certify same-sex couples, under a contract that lets an official grant exceptions in her sole discretion.","stands":"Discretion to grant exemptions is a big red flag: the policy is not generally applicable.","won":true},"yoder":{"name":"Wisconsin v. Yoder","k":"yoder","g":"parents","cue":"Amish parents refuse to send their children to school until age sixteen, as state law requires.","stands":"Parents may get an exemption from a neutral law that interferes with the religious education of their children.","won":true},"mahmoud":{"name":"Mahmoud v. Taylor","k":"mahmoud","g":"parents","cue":"A school district adds storybooks with gay and transgender characters to its elementary school lessons and stops allowing opt-outs.","stands":"Religious parents have a right to opt their young children out of certain lessons.","won":true},"lemon":{"name":"Lemon v. Kurtzman","k":"lemon","cue":"Two states pay part of the salaries of teachers in religious schools.","stands":"The overruled test that asked whether the government had become too entangled with religion."},"naacp":{"name":"NAACP v. Alabama","k":"naacp","cue":"During the civil rights movement, a state demands the names of an organization’s rank-and-file members.","stands":"Making a group disclose members who have reason to stay anonymous chills their freedom to associate.","won":true},"dale":{"name":"Boy Scouts of America v. Dale","k":"dale|boyscouts","cue":"A scouting organization revokes the membership of an assistant scoutmaster who is gay and a gay rights activist, and state courts order him reinstated.","stands":"A group cannot be forced to accept a member whose presence would significantly affect its ability to express its message.","won":true}},"hypos":[{"facts":"A city ordinance bans the use of sound amplifiers in any public park after nine at night. A group holding a late vigil with a bullhorn is fined.","spot":[4,5,10],"ok":[14],"test":"tpm","why":"The ordinance applies no matter what is said, so it is content neutral (question four). It controls the time, place, and manner of speech (question five) in a park, which is a traditional public forum (question ten), where a content-neutral rule gets the time, place, and manner test. Ask whether it is narrowly tailored to serve a significant interest, such as reducing noise, and whether it leaves open ample alternative channels. The group can still hold its vigil without amplification, or earlier in the evening.","compare":"Packingham v. North Carolina (a law that failed even this test); Thomas v. Chicago Park District."},{"facts":"A state makes it a crime to burn the state flag “in a way the actor knows will offend observers.” A protester burns one at a rally outside the capitol and is convicted.","spot":[3,4],"ok":[6,13],"test":"strict","why":"Burning a flag at a rally is expressive conduct (question three). The law punishes it because of how observers react to the message, so it is aimed at the message and is content based (question four). O’Brien does not apply. Strict scrutiny does, and protecting people from offense is never enough.","compare":"Texas v. Johnson. Contrast United States v. O’Brien, where the interest had nothing to do with the message."},{"facts":"A public high school suspends a student from the debate team for an Instagram post, written at home on a Saturday, that crudely insults the debate coach.","spot":[12],"ok":[6],"test":"student","why":"This is discipline of a public-school student (question twelve). The speech was off campus, where schools have less latitude. Ask whether the post materially disrupted classwork, involved substantial disorder, or invaded the rights of others, or whether it was serious bullying or a threat. A crude insult, without evidence of disruption, is not enough.","compare":"Mahanoy Area School District v. B.L.; Tinker v. Des Moines."},{"facts":"A county health inspector writes a letter to the local newspaper criticizing the county’s decision to cut restaurant inspections. The county fires her.","spot":[11],"ok":[],"test":"pickering","why":"She is a government employee (question eleven). Step one: writing a letter to the newspaper is not part of an inspector’s official duties, so she spoke as a private citizen, and spending on public health is a matter of public concern. Step two: balance her interest against the county’s interest in the efficiency of its services. The county needs an adequate justification, such as proof that the letter was false or disclosed confidential information.","compare":"Pickering v. Board of Education; Kennedy v. Bremerton School District."},{"facts":"A city budget analyst writes the weekly report her job requires, and in it she criticizes the mayor’s spending plan. The mayor demotes her.","spot":[11],"ok":[8],"test":"pickering","why":"She is a government employee (question eleven), and the claim fails at step one. Writing the report was part of her official duties, so she was speaking for the government, not as a private citizen. That speech counts as government speech, and the government gets to control its own message. There is no balancing.","compare":"Contrast Pickering v. Board of Education, where the teacher wrote to the newspaper as a citizen."},{"facts":"To protect children, a state bans all outdoor advertising of vaping products within a thousand feet of any school or playground. A shop that sells only to adults sues.","spot":[7],"ok":[4],"test":"hudson","why":"An advertisement is commercial speech (question seven), so Central Hudson applies, not strict scrutiny. The ads are accurate, and the product is lawful for adults. Protecting children is a substantial interest, and the ban may directly advance it. The fight is over the last part: in a city, a thousand-foot rule can amount to a nearly complete ban that keeps too many adults from getting truthful information.","compare":"Lorillard Tobacco v. Reilly; Bolger v. Youngs Drug Products."},{"facts":"A state requires chain restaurants to print calorie counts next to each item on their menus. A restaurant chain objects that it is being forced to speak.","spot":[2,7],"ok":[],"test":"zauderer","why":"The law compels speech (question two), but it is a required factual disclosure in commercial speech (question seven), which gets the more lenient Zauderer test. Calorie counts are factual and uncontroversial information about the seller’s own products. The requirement is reasonably related to a substantial interest in consumers’ health, and it does not drown out the restaurant’s own message.","compare":"Zauderer v. Office of Disciplinary Counsel; Milavetz. Contrast NIFLA v. Becerra."},{"facts":"A city lets community groups post flyers on a bulletin board in the City Hall lobby, “for announcements of local events.” A clerk removes a flyer for a church’s Easter service because it is religious.","spot":[4,8,10],"ok":[],"test":"forum","why":"First ask who is speaking (question eight). The city never shaped or controlled the flyers, so they are private speech, not government speech. The board is government property opened for a limited purpose, which makes it a limited public forum (question ten). The flyer announces a local event, so it fits the purpose, and it was removed only because of its religious point of view. That is viewpoint discrimination (question four), which triggers strict scrutiny in every forum.","compare":"Shurtleff v. City of Boston. Contrast Perry and Forbes, where the lines were drawn by status and by public support, not by views."},{"facts":"At a rally, a speaker tells an angry crowd that a rival group “will get what is coming to them someday.” He is convicted under a law that bans “speech that advocates violence.”","spot":[4,6,13],"ok":[],"test":"category","why":"The law punishes speech because of its message, so it is content based (question four). It survives only if the speech falls in an unprotected category (question six). Under Brandenburg, incitement requires that the speaker intend to produce imminent lawless action, and that the speech be likely to produce it. “Someday” is not imminent, so this is mere advocacy, which is protected. A law that bans all advocacy of violence also prohibits a substantial amount of protected speech, which is an overbreadth problem (question thirteen).","compare":"Brandenburg v. Ohio; Collin v. Smith."},{"facts":"After being fired, a man posts on social media, tagging his former manager: “I know where you park. Sleep well.” He is convicted under a statute that requires only that a reasonable person would feel threatened.","spot":[6],"ok":[4,13],"test":"category","why":"The question is whether this is a true threat, an unprotected category (question six). The statement may be objectively threatening, because a reasonable person could perceive it as a threat. But under Counterman, the state must also prove that the speaker was at least reckless about the threatening nature of the statement. A conviction that rests on the objective standard alone cannot stand.","compare":"Counterman v. Colorado."},{"facts":"A federal grant pays community clinics to run classes on quitting smoking. The grant forbids the clinics to use any money, including their own private donations, to advocate for legalizing marijuana.","spot":[9],"ok":[4],"test":"funding","why":"This is a condition on government funds (question nine). The government may limit the message its own money pays for, so it could bar using grant money for anything but the classes. But this condition reaches the clinics’ own money, and a subject unrelated to the program. It regulates speech outside the contours of the spending program, which the unconstitutional conditions doctrine forbids.","compare":"Contrast Rust v. Sullivan, where the limit applied only to program funds."},{"facts":"A town requires a permit for any parade. The police chief may deny a permit “whenever he believes the parade would not be in the town’s best interest.” A veterans’ group is denied a permit with no explanation.","spot":[5,13,14],"ok":[4,10],"test":"permit","why":"A parade permit rule is a time, place, and manner regulation (question five), and a permit that must be obtained before speaking is a prior restraint (question thirteen). The problem is discretion (question fourteen). “The town’s best interest” is not an adequate standard. It does not constrain the chief’s decision or allow effective judicial review, so he can favor or disfavor speech based on its content.","compare":"Contrast Thomas v. Chicago Park District, where the permit rule was content neutral and did not give officials too much discretion."}],"questions":[{"n":1,"text":"What is the challenged government action?","short":"Government action","re":"action"},{"n":2,"text":"Does the government action restrict/compel speech?","short":"Restrict or compel speech","re":["restrict|compel","speech"]},{"n":3,"text":"Does the government action restrict/compel expressive conduct?","short":"Expressive conduct","re":"conduct"},{"n":4,"text":"Is the government action content based? viewpoint based? content neutral?","short":"Content based, viewpoint based, content neutral","re":"content|viewpoint"},{"n":5,"text":"Is it a time, place, or manner regulation?","short":"Time, place, or manner","re":"time|place|manner|tpm"},{"n":6,"text":"Is the speech in one of the unprotected categories?","short":"Unprotected categories","re":"unprotected|categor"},{"n":7,"text":"Is it commercial speech?","short":"Commercial speech","re":"commercial"},{"n":8,"text":"Is it government speech or private speech?","short":"Government speech or private speech","re":"government speech|private speech|govt speech|gov speech"},{"n":9,"text":"Is the government action a condition on government funds?","short":"Condition on government funds","re":"fund|condition|money|grant|spending"},{"n":10,"text":"Is the speaker on/using government property? Which type of forum?","short":"Government property and forum","re":"forum|property"},{"n":11,"text":"Is this speech by a government employee?","short":"Government employee","re":"employee"},{"n":12,"text":"Is this speech by a public-school student?","short":"Public-school student","re":"student|school"},{"n":13,"text":"Is the government action overbroad? vague? a prior restraint?","short":"Overbroad, vague, prior restraint","re":"overbr|vague|prior restraint"},{"n":14,"text":"Does the government action give an official too much discretion?","short":"Too much discretion","re":"discretion|permit"},{"n":15,"text":"What test or level of scrutiny applies?","short":"What test applies","re":"test|scrutiny|standard|level"},{"n":16,"text":"Does the challenged government action satisfy the test?","short":"Does it satisfy the test","re":"satisf|pass|meet|apply|survive"}],"units":[{"id":"q1","tag":"Q1","title":"Government action","cases":["lindke","vullo"],"cloze":["The First Amendment restricts only the [[government]]. It binds state and local governments through the [[Fourteenth Amendment|14th Amendment|Fourteenth|14th]].","Under Lindke v. Freed, an official’s social-media activity is government action only if the official had [[actual authority]] to speak for the government on the matter, and [[purported]] to exercise that authority in the posts.","Officials may criticize and [[persuade]]. But under NRA v. Vullo, they may not threaten to use government power to [[bully|coerce]] private parties into suppressing someone else’s speech."],"cold":[{"prompt":"When is a public official’s social-media activity government action? And what may officials not do to private parties?","model":"An official’s social-media activity is government action only if the official had actual authority to speak for the government on the matter, and purported to exercise that authority in the posts (Lindke). Officials may criticize and persuade, but they may not threaten to use government power to bully private parties into suppressing someone else’s speech (Vullo).","elements":[{"t":"actual authority to speak for the government","re":"actual authority"},{"t":"purported to exercise that authority in the posts","re":"purport|exercis|invok|us(e|ed|ing) (that|the|his|her|its) authority"},{"t":"officials may criticize and persuade","re":"persua|critici","opt":true},{"t":"but may not coerce private parties into suppressing speech","re":"coerc|bully|threat"}]}]},{"id":"q2","tag":"Q2","title":"Restrict or compel speech","cases":["netchoice","citizens","barnette","hurley","creative","fair"],"cloze":["A law restricts speech when it [[punishes]] the speech, imposes [[liability]] for it, requires [[permission]] for it, or denies a [[benefit]] because of it.","The freedom of speech includes the right [[not to speak|not to]]. Government-compelled speech is subject to [[strict scrutiny|strict]], and the government almost always [[loses]].","Two things are not compelled speech: a required factual disclosure in [[commercial]] advertising, and a regulation of [[conduct]] that only [[incidentally]] involves speech."],"cold":[{"prompt":"State the rule on compelled speech, and the two things that are not compelled speech.","model":"The freedom of speech includes the right not to speak. Government-compelled speech is subject to strict scrutiny, and the government almost always loses. Two things are not compelled speech: a required factual disclosure in commercial advertising, and a regulation of conduct that only incidentally involves speech.","elements":[{"t":"the right not to speak","re":"not to speak|refrain","opt":true},{"t":"compelled speech gets strict scrutiny","re":"strict scrutiny"},{"t":"the government almost always loses","re":"loses|lose|fail","opt":true},{"t":"not compelled speech: factual disclosure in commercial advertising","re":"commercial|disclos"},{"t":"not compelled speech: conduct that only incidentally involves speech","re":"conduct"}]}]},{"id":"q3","tag":"Q3","title":"Expressive conduct","cases":["obrien","johnson"],"cloze":["Conduct is expressive if the actor [[intended]] to convey a message and, under the circumstances, it was [[likely]] that those who saw the conduct would [[understand]] the message.","Ask one question: is the government trying to [[suppress]] the message? If yes, [[strict scrutiny|strict]] applies. If no, the restriction gets [[intermediate scrutiny|intermediate]] under United States v. O’Brien.","Under O’Brien, the restriction must further an [[important|substantial|important or substantial]] interest that is [[unrelated]] to the suppression of expression, and the incidental restriction on expression must be no greater than [[necessary|essential]]."],"cold":[{"prompt":"When is conduct expressive, and what test applies to a restriction on it?","model":"Conduct is expressive if the actor intended to convey a message and it was likely that those who saw the conduct would understand the message. If the government is trying to suppress the message, strict scrutiny applies (Texas v. Johnson). If not, the restriction gets intermediate scrutiny under O’Brien: it must further an important or substantial interest that is unrelated to the suppression of expression, and the incidental restriction on expression must be no greater than necessary.","elements":[{"t":"the actor intended to convey a message","re":"intend|intent"},{"t":"viewers were likely to understand it","re":"underst"},{"t":"aimed at the message: strict scrutiny","re":"strict scrutiny"},{"t":"otherwise O’Brien, intermediate scrutiny","re":"o.?brien|intermediate"},{"t":"an important or substantial interest","re":"important|substantial"},{"t":"unrelated to the suppression of expression","re":"unrelated"},{"t":"restriction no greater than necessary","re":"no greater|greater than"}]}]},{"id":"q4","tag":"Q4","title":"Content based, viewpoint based, content neutral","cases":["rav","hudnut","renton"],"cloze":["A restriction is content based if it is based on the speaker’s [[message]]. It is subject to [[strict scrutiny|strict]], unless the speech is [[commercial]] or falls in one of the [[unprotected]] categories.","A viewpoint-based restriction depends on the speaker’s [[point of view|viewpoint|perspective]]. It is almost always fatal, in every type of [[forum]], and even within an [[unprotected]] category.","A restriction is content neutral if it has essentially nothing to do with the speaker’s [[message]]. The government’s [[purpose]] is the key. It is subject to [[intermediate scrutiny|intermediate]].","Under Renton, a zoning law aimed at [[secondary effects|secondary]] gets only [[intermediate scrutiny|intermediate]]. A listener’s [[reaction]] to speech is never a secondary effect."],"cold":[{"prompt":"Define content based, viewpoint based, and content neutral, and give the level of scrutiny for each.","model":"A restriction is content based if it is based on the speaker’s message. It is subject to strict scrutiny, unless the speech is commercial or falls in an unprotected category. A viewpoint-based restriction is a particularly bad form of content-based restriction: it depends on the speaker’s point of view, and it is almost always fatal. A restriction is content neutral if it is justified without reference to content, and it is subject to intermediate scrutiny.","elements":[{"t":"content based: based on the message or topic","re":"message|topic|subject|idea|what is said"},{"t":"content based: strict scrutiny","re":"strict scrutiny"},{"t":"viewpoint based: depends on the point of view, one side","re":"point of view|perspective|one side|side of"},{"t":"viewpoint based: almost always fatal","re":"almost always|fatal|loses|invalid|worst|bad form","opt":true},{"t":"content neutral: unrelated to the message, justified without reference to content","re":"without reference|unrelated|regardless|nothing to do|no matter what"},{"t":"content neutral: intermediate scrutiny","re":"intermediate"}]}]},{"id":"q5","tag":"Q5","title":"Time, place, and manner","cases":["packingham"],"cloze":["A time, place, and manner regulation will be upheld if it is [[narrowly tailored]] to serve a [[significant]] government interest and leaves open [[ample]] alternative [[channels]] for communication.","Narrowly tailored here does not mean the [[least restrictive]] means. The regulation is narrowly tailored as long as it does not burden [[substantially]] more speech than necessary.","The government may protect unwilling listeners only in the [[home]], or when they are truly a [[captive]] audience. Everyone else is expected to [[look away]]."],"cold":[{"prompt":"State the test for a time, place, and manner regulation.","model":"First, is the regulation content neutral? If not, strict scrutiny applies. If it is, it will be upheld if it is narrowly tailored to serve a significant government interest and leaves open ample alternative channels for communication. Narrowly tailored does not mean the least restrictive means: the regulation must not burden substantially more speech than necessary.","elements":[{"t":"content neutral","re":"content[- ]neutral"},{"t":"narrowly tailored","re":"narrowly tailored"},{"t":"a significant government interest","re":"significant"},{"t":"ample alternative channels","re":"alternative"},{"t":"not the least restrictive means; not substantially more speech than necessary","re":"least restrictive|substantially more","opt":true}]}]},{"id":"q6a","tag":"Q6","title":"Unprotected speech: incitement and fighting words","cases":["collin","brown","cohen","brandenburg","chaplinsky","edwards"],"cloze":["A restriction on unprotected speech only needs to survive [[rational basis|rational]] review. The Court defines the categories [[narrowly]], and it is very [[reluctant]] to add new ones.","Why does the First Amendment protect so much speech that is false, offensive, or harmful? The answer is [[distrust]]. The Framers did not trust government officials to sort [[truth]] from falsity.","Speech is unprotected incitement only if the speaker [[intends]] to produce [[imminent]] lawless action, and the speech is [[likely]] to produce such action.","Fighting words are personal [[insults]] so offensive that they are likely to provoke the listener to respond by [[attacking]] the speaker, and the violent response must be likely to be [[immediate|imminent]].","There is no [[heckler’s veto|hecklers veto]]. The government may not restrict speech because a hostile [[audience|crowd]] threatens violence, at least when [[police]] are on the scene and can prevent it."],"cold":[{"prompt":"State the Brandenburg test for incitement.","model":"Speech is unprotected incitement only if the speaker intends to produce imminent lawless action, and the speech is likely to produce such imminent lawless action. Mere advocacy of violence is protected.","elements":[{"t":"the speaker intends to produce it","re":"inten|directed"},{"t":"imminent","re":"imminent|immediate"},{"t":"lawless action","re":"lawless|violen|illegal|unlawful"},{"t":"the speech is likely to produce it","re":"likely"},{"t":"mere advocacy is protected","re":"advoca","opt":true}]},{"prompt":"Define fighting words, and state the rule against the heckler’s veto.","model":"Fighting words are personal insults so offensive that they are likely to provoke the listener to respond by attacking the speaker, and the violent response must be likely to be immediate. There is no heckler’s veto: the government may not restrict or punish speech because a hostile audience threatens violence, at least when police are on the scene, or nearby, and can prevent it.","elements":[{"t":"personal insults","re":"insult|epithet"},{"t":"likely to provoke the listener to attack","re":"provoke|attack|violen|fight"},{"t":"the response must be immediate","re":"immediate|imminent"},{"t":"a hostile audience is no reason to punish the speaker","re":"hostile|audience|crowd|mob"},{"t":"at least when police can prevent the violence","re":"police","opt":true}]}]},{"id":"q6b","tag":"Q6","title":"Unprotected speech: threats, crime, obscenity, children","cases":["counterman","williams","miller","pacifica","paxton","bolger","ferber","ashcroft"],"cloze":["A true threat must be [[objectively]] threatening, meaning a [[reasonable]] person would perceive it as a threat. And under Counterman, the speaker must have been at least [[reckless]].","Speech [[integral]] to crime is unprotected: an offer to buy or sell heroin, hiring a hit man. [[Abstract]] advocacy of crime stays protected.","Miller: the average person, applying contemporary [[community]] standards, would find that the work, taken as a whole, appeals to the [[prurient]] interest. It depicts sexual conduct in a [[patently]] offensive way. And it lacks [[serious]] literary, artistic, political, or scientific value.","Age verification that burdens adults only [[incidentally]] gets [[intermediate scrutiny|intermediate]]. But the government may not reduce the adult population to reading only what is fit for [[children]].","Child pornography made with [[actual|real]] children is unprotected, even if it is not [[obscene]]. That reasoning does not reach images made with [[computer|computers]] imaging or with adults who look like children."],"cold":[{"prompt":"State the rule for true threats.","model":"True threats of violence are unprotected, as opposed to threats made as a joke or an exaggeration. The statement must be objectively threatening, meaning a reasonable person would perceive it as a threat. And under Counterman, the speaker must have been at least reckless about the threatening nature of the statement.","elements":[{"t":"objectively threatening: a reasonable person would perceive a threat","re":"objectiv|reasonable person"},{"t":"the speaker was at least reckless","re":"reckless"},{"t":"not a joke or an exaggeration","re":"joke|exagger|hyperbol","opt":true}]},{"prompt":"State the Miller test for obscenity.","model":"A work is obscene if all three are true. One: the average person, applying contemporary community standards, would find that the work, taken as a whole, appeals to the prurient interest. Two: the work depicts or describes, in a patently offensive way, sexual conduct specifically defined by the applicable state law. Three: the work, taken as a whole, lacks serious literary, artistic, political, or scientific value.","elements":[{"t":"the average person, contemporary community standards","re":"community standard"},{"t":"appeals to the prurient interest","re":"prurient"},{"t":"patently offensive depiction of sexual conduct","re":"patently offensive"},{"t":"lacks serious literary, artistic, political, or scientific value","re":"serious"},{"t":"taken as a whole","re":"as a whole","opt":true}]}]},{"id":"q6c","tag":"Q6","title":"Unprotected speech: defamation, torts, fraud","cases":["sullivan","butts","gertz","dun","hustler","snyder","zacchini"],"cloze":["A public official cannot recover damages for defamation unless the defendant made a false statement with [[actual malice]], which means [[knowledge]] that it was false or [[reckless]] disregard for whether it was false.","When the plaintiff is an ordinary person and the statement involves a matter of [[public]] concern, the defendant can be held liable as long as he was [[negligent]]. But [[presumed]] or punitive damages require actual malice.","When an ordinary person sues over a statement on a matter of [[private]] concern, presumed and [[punitive]] damages are available without actual malice.","A public figure cannot recover for emotional distress unless a [[false]] statement was made with actual malice. A test based on [[outrageousness|outrageous]] is too malleable a standard to protect speech.","Fraud requires a false statement of [[material]] fact, made [[knowing|knowingly]] that it is false and with the [[intent]] to mislead the listener, in order to obtain [[money]] or property."],"cold":[{"prompt":"State the First Amendment rules for defamation: a public official, an ordinary person on a matter of public concern, and a matter of private concern.","model":"A public official or public figure cannot recover unless the defendant made a false statement with actual malice, which means knowledge that it was false or reckless disregard for whether it was false (Sullivan, Butts). When the plaintiff is an ordinary person and the statement involves a matter of public concern, the defendant can be held liable if he was negligent, but presumed or punitive damages require actual malice (Gertz). On a matter of private concern, presumed and punitive damages are available without actual malice (Dun and Bradstreet).","elements":[{"t":"public official or figure: actual malice","re":"actual malice"},{"t":"actual malice: knowledge of falsity or reckless disregard","re":"reckless"},{"t":"ordinary person, public concern: negligence","re":"negligen"},{"t":"but actual malice for presumed or punitive damages","re":"presumed|punitive"},{"t":"private concern: presumed and punitive damages without actual malice","re":"private"}]}]},{"id":"q7","tag":"Q7","title":"Commercial speech","cases":["hudson","liquormart","sorrell","lorillard","zauderer","milavetz","nifla"],"cloze":["Commercial speech is speech used to try to [[sell]] goods or services. Charitable [[fundraising|solicitation]] is not commercial speech.","Central Hudson: commercial speech is unprotected if it is [[misleading]] or proposes an [[illegal]] transaction. Otherwise the government needs a [[substantial]] interest, the restriction must [[directly]] advance it, and it must be narrowly [[tailored]].","[[Paternalism]] is not a legitimate reason to suppress accurate commercial speech directed to [[adults]]. To reduce consumption, the government must regulate the [[product]] directly.","The government can compel sellers to provide [[factual]] and [[uncontroversial]] information about their [[own]] products or services, if the requirement is [[reasonably]] related to a substantial government interest and is not unjustified or unduly [[burdensome]]."],"cold":[{"prompt":"State the Central Hudson test.","model":"Commercial speech is unprotected if it is misleading or proposes an illegal transaction. If the speech is protected, the government must show that it has a substantial interest, that the restriction directly advances that interest, and that the restriction is narrowly tailored, meaning it is not more extensive than necessary to serve the interest.","elements":[{"t":"unprotected if misleading or about an illegal transaction","re":"mislead|illegal|unlawful|lawful"},{"t":"a substantial interest","re":"substantial"},{"t":"the restriction directly advances it","re":"direct"},{"t":"narrowly tailored: not more extensive than necessary","re":"narrowly tailored|more extensive|than necessary"}]},{"prompt":"State the Zauderer test for compelled commercial speech.","model":"The government can compel sellers to provide factual and uncontroversial information about their own products or services, in their advertising and labeling, if the requirement is reasonably related to a substantial government interest, and is not unjustified or unduly burdensome.","elements":[{"t":"factual information","re":"factual"},{"t":"uncontroversial","re":"uncontroversial|noncontroversial|not controversial"},{"t":"about the seller’s own products or services","re":"own|their (product|service|good)"},{"t":"reasonably related to a substantial interest","re":"reasonably related"},{"t":"not unjustified or unduly burdensome","re":"burden"}]}]},{"id":"q8","tag":"Q8","title":"Government speech","cases":["shurtleff"],"cloze":["The First Amendment does not [[restrict|constrain|limit]] government speech. When the government speaks, it may choose its [[message]].","Shurtleff looks to three types of evidence: the [[history]] of the expression, the public’s likely [[perception]] of who is speaking, and the extent to which the government has actively shaped or [[controlled]] the expression.","Government speech has two limits. The government may not [[compel]] private people to carry its message, and officials may not threaten to use government power to [[bully|coerce]] private parties into suppressing someone else’s speech."],"cold":[{"prompt":"State the rule for government speech, and the test for deciding who is speaking.","model":"The First Amendment does not restrict government speech: when the government speaks, it may choose its message. To decide whether speech is the government’s or a private person’s, the Court conducts a holistic inquiry and looks to three types of evidence: the history of the expression, the public’s likely perception of who is speaking, and the extent to which the government has actively shaped or controlled the expression (Shurtleff).","elements":[{"t":"the First Amendment does not restrict government speech","re":"not restrict|n.t restrict|not constrain|not limit|not apply|unrestricted|choose its"},{"t":"the history of the expression","re":"histor"},{"t":"the public’s likely perception of who is speaking","re":"percei|percep"},{"t":"how far the government shaped or controlled it","re":"control|shap"}]}]},{"id":"q9","tag":"Q9","title":"Conditions on government funds","cases":["rust"],"cloze":["The government may pay private parties to communicate the government’s [[message]], and it may limit the message, because the speech counts as [[government]] speech.","The government may not impose conditions that regulate speech outside the [[contours|scope]] of the spending program. That is the [[unconstitutional]] conditions doctrine.","In Rust, the government had merely chosen to [[fund]] one activity to the exclusion of another, and the clinics remained free to speak about abortion [[outside]] the program."],"cold":[{"prompt":"State the rule for speech conditions on government funds.","model":"The government may pay private parties to communicate the government’s message, and it may limit the message, because the speech counts as government speech (Rust). But under the unconstitutional conditions doctrine, the government may not impose conditions that regulate speech outside the contours of the spending program. Ask whether the condition defines what the program pays for, or uses the money as leverage over the recipient’s own speech.","elements":[{"t":"the government may limit the message it pays for","re":"government.?s? (own )?(message|speech)|its (own )?message|limit the message"},{"t":"no conditions on speech outside the contours of the program","re":"outside|contour|scope|beyond"},{"t":"the unconstitutional conditions doctrine","re":"unconstitutional condition","opt":true},{"t":"not leverage over the recipient’s own speech","re":"leverage|own (money|funds|speech)","opt":true}]}]},{"id":"q10","tag":"Q10","title":"Government property and forums","cases":["perry","forbes"],"cloze":["A traditional public forum is property that has historically been open to the public for expression: [[streets]], [[sidewalks]], and [[parks]].","In a traditional or designated public forum, [[strict scrutiny|strict]] applies if the restriction is based on content or viewpoint, and the time, place, and [[manner]] test applies if it is content neutral.","In a limited public forum, restrictions must be [[reasonable]] in light of the forum’s limited [[purpose]], and viewpoint discrimination triggers [[strict scrutiny|strict]].","A nonpublic forum is property used for the government’s own [[internal]] purposes. Restrictions are upheld if they are [[reasonable]] and not an effort to suppress disfavored [[views|viewpoints]]."],"cold":[{"prompt":"Name the four types of forum and the rule for each.","model":"A traditional public forum (streets, sidewalks, parks) and a designated public forum get the same rules: strict scrutiny if the restriction is based on content or viewpoint, and the time, place, and manner test if it is content neutral. In a limited public forum, restrictions must be reasonable in light of the forum’s limited purpose, and viewpoint discrimination triggers strict scrutiny. In a nonpublic forum, restrictions are upheld if they are reasonable and not an effort to suppress disfavored views.","elements":[{"t":"traditional public forum","re":"traditional"},{"t":"designated public forum","re":"designated"},{"t":"limited public forum","re":"limited"},{"t":"nonpublic forum","re":"non-?public"},{"t":"public forums: strict scrutiny if content based","re":"strict scrutiny"},{"t":"limited and nonpublic: reasonable","re":"reasonable"},{"t":"no viewpoint discrimination","re":"viewpoint|views"}]}]},{"id":"q11","tag":"Q11","title":"Government employees","cases":["pickering","kennedy"],"cloze":["Pickering step one: was the employee speaking as a private [[citizen]], and not speaking for the government, on a matter of public [[concern]]?","Speech made as part of the employee’s official [[duties]] counts as [[government]] speech, and the government gets to control its own message.","Step two is a [[balancing]] test. The government needs an adequate [[justification]] for restricting its employee’s speech."],"cold":[{"prompt":"State the Pickering test.","model":"Step one: was the employee speaking as a private citizen, and not speaking for the government, on a matter of public concern? Speech made as part of the employee’s official duties counts as government speech, and the government gets to control its own message. Step two is a balancing test: the interest of the employee, as a citizen, in commenting on matters of public concern, against the interest of the government, as an employer, in promoting the efficiency of its public services. The government needs an adequate justification.","elements":[{"t":"speaking as a private citizen","re":"citizen"},{"t":"on a matter of public concern","re":"public concern"},{"t":"official duties count as government speech","re":"dut|for the government|government speech"},{"t":"then a balancing test","re":"balanc|weigh"},{"t":"the government’s interest in efficiency; an adequate justification","re":"efficien|justif"}]}]},{"id":"q12","tag":"Q12","title":"Public-school students","cases":["tinker","hazelwood","mahanoy","crookshanks"],"cloze":["Students do not shed their rights at the [[schoolhouse]] gate, but courts apply the First Amendment in light of the special [[characteristics]] of the school environment.","A school may restrict a student’s own expression only if it materially [[disrupts]] classwork, involves substantial [[disorder]], or invades the [[rights]] of others.","Educators may control school-[[sponsored]] speech so long as their actions are reasonably related to legitimate [[pedagogical]] concerns.","Schools have [[less]] latitude to regulate off-[[campus]] speech, but a school may still reach things like serious [[bullying]] or threats."],"cold":[{"prompt":"State the rules for student speech in public schools.","model":"Students do not shed their rights at the schoolhouse gate, but courts apply the First Amendment in light of the special characteristics of the school environment. A school may restrict a student’s own expression only if it materially disrupts classwork, involves substantial disorder, or invades the rights of others (Tinker). Educators may control school-sponsored speech so long as their actions are reasonably related to legitimate pedagogical concerns (Hazelwood). Schools have less latitude to regulate off-campus speech (Mahanoy).","elements":[{"t":"special characteristics of the school environment","re":"special characteristic|schoolhouse"},{"t":"material disruption or substantial disorder","re":"disrupt|disorder"},{"t":"or invading the rights of others","re":"rights of"},{"t":"school-sponsored speech: legitimate pedagogical concerns","re":"pedagog"},{"t":"less latitude over off-campus speech","re":"off[- ]campus"}]}]},{"id":"q13","tag":"Q13","title":"Overbreadth, vagueness, prior restraint","cases":["pentagon"],"cloze":["A challenger can win by showing that the statute prohibits a [[substantial]] amount of protected speech, measured against its plainly [[legitimate]] sweep. If so, it is unconstitutional on its [[face]].","A law is vague if it does not give a person of ordinary intelligence fair [[notice]] of what is prohibited, or gives so little guidance that it encourages [[discriminatory]] enforcement.","A prior restraint [[blocks]] speech from happening, as opposed to punishing the speaker after the fact. It comes with a heavy [[presumption]] against its validity, and the government bears a very heavy [[burden]]."],"cold":[{"prompt":"Define overbreadth, vagueness, and prior restraint.","model":"Overbreadth: a statute is unconstitutional on its face, and cannot be enforced against anyone, if it prohibits a substantial amount of protected speech, measured against its plainly legitimate sweep. Vagueness: a law is void if it does not give a person of ordinary intelligence fair notice of what is prohibited, or gives so little guidance to officials that it encourages discriminatory enforcement. Prior restraint: a restriction that blocks speech from happening, as opposed to punishing the speaker after the fact. It comes with a heavy presumption against its validity.","elements":[{"t":"overbreadth: a substantial amount of protected speech","re":"substantial"},{"t":"unconstitutional on its face","re":"face|facial","opt":true},{"t":"vagueness: no fair notice","re":"notice"},{"t":"or encourages discriminatory enforcement","re":"discriminat|arbitrar"},{"t":"prior restraint: blocks speech before it happens","re":"before|block|prevent|in advance"},{"t":"a heavy presumption against validity","re":"presum|heavy burden"}]}]},{"id":"q14","tag":"Q14","title":"Too much discretion","cases":["thomas"],"cloze":["A permit requirement must contain adequate [[standards]] to constrain the official’s decision and make it subject to effective judicial [[review]].","If the official has unduly broad [[discretion]] to grant or deny a permit, there is a risk that the official will favor or disfavor speech based on its [[content]]."],"cold":[{"prompt":"State the rule for permit requirements and official discretion.","model":"If an official has unduly broad discretion to grant or deny a permit, there is a risk that the official will favor or disfavor speech based on its content. So a permit requirement must contain adequate standards to constrain the official’s decision and make it subject to effective judicial review.","elements":[{"t":"adequate standards to constrain the official","re":"standard"},{"t":"effective judicial review","re":"review"},{"t":"unduly broad discretion is the problem","re":"discretion"},{"t":"the risk is favoring speech by its content","re":"content|viewpoint|favor","opt":true}]}]},{"id":"q15","tag":"Q15–16","title":"Choosing and applying the test","cases":[],"cloze":["Under strict scrutiny, the government must prove that the restriction is the [[least restrictive]] way to achieve a [[compelling]] interest, and the government almost always [[loses]].","Under strict scrutiny, intermediate scrutiny, and Central Hudson, the [[government]] bears the burden. Protecting people from [[offense]] is never enough.","Under O’Brien, ask whether the government’s interest would exist even if the conduct [[communicated]] nothing."],"cold":[{"prompt":"State strict scrutiny and intermediate scrutiny, and say who bears the burden.","model":"Strict scrutiny: the government must prove that the restriction is the least restrictive way to achieve a compelling interest, and the government almost always loses. Intermediate scrutiny: the restriction must be narrowly tailored to serve a significant government interest and leave open ample alternative channels for communication. The government bears the burden under both.","elements":[{"t":"strict: the least restrictive way","re":"least restrictive"},{"t":"strict: a compelling interest","re":"compelling"},{"t":"intermediate: narrowly tailored","re":"narrowly tailored"},{"t":"intermediate: a significant interest","re":"significant"},{"t":"intermediate: ample alternative channels","re":"alternative","opt":true},{"t":"the government bears the burden","re":"burden"}]}]},{"id":"fe","tag":"Religion","title":"Free Exercise","cases":["smith","lukumi","masterpiece","fulton","yoder","mahmoud"],"cloze":["The fact that a [[neutral]] and generally [[applicable]] law interferes with a person’s religious exercise does not violate the Free Exercise Clause.","If a law [[disfavors]] religion, [[strict scrutiny|strict]] applies. The usual result is that the government must give the religious claimant an [[exemption]].","A law disfavors religion if it provides exemptions for [[nonreligious|secular]] conduct but not for religious conduct, if it is [[applied]] in ways that disfavor religion, or if it gives the decisionmaker [[discretion]] to grant exemptions.","Two special situations require an exemption even from a neutral law: religious [[education]], and the [[ministerial]] exemption."],"cold":[{"prompt":"State the Free Exercise rule, and what counts as disfavoring religion.","model":"The fact that a neutral and generally applicable law interferes with a person’s religious exercise does not violate the Free Exercise Clause, so the government does not have to grant an exemption (Smith). If a law disfavors religion, strict scrutiny applies. A law disfavors religion if it provides exemptions for nonreligious conduct but not for religious conduct (Lukumi), if it is applied in ways that disfavor religion (Masterpiece Cakeshop), or if it gives the decisionmaker discretion to grant exemptions (Fulton).","elements":[{"t":"a neutral law","re":"neutral"},{"t":"that is generally applicable requires no exemption","re":"generally applicable"},{"t":"disfavoring religion: strict scrutiny","re":"strict scrutiny"},{"t":"exemptions for nonreligious conduct but not religious conduct","re":"exempt"},{"t":"applied in ways that disfavor religion","re":"appl|hostil"},{"t":"discretion to grant exemptions","re":"discretion"}]},{"prompt":"Name the two special situations that require an exemption even from a neutral and generally applicable law.","model":"Religious education: parents have a right to control the religious education of their children, and strict scrutiny applies if the government refuses an exemption (Yoder, Mahmoud). And the ministerial exemption: the government cannot interfere with the relationship between a church and its ministers.","elements":[{"t":"religious education: parents and their children","re":"educat|parent|upbring"},{"t":"the ministerial exemption","re":"minister"}]}]},{"id":"ec","tag":"Religion","title":"Establishment Clause","cases":["lemon"],"cloze":["The government cannot establish an official [[church|religion]], favor one [[religion]] over another, or [[coerce]] people to accept, repudiate, or affirm religious beliefs.","The Lemon test, which asked whether the government had become too [[entangled]] with religion, has been overruled. Today the Court looks to [[historical]] practices.","The government does not have to [[subsidize]] private schools. But if it chooses to, it cannot [[exclude]] religious schools from the program, because the Free [[Exercise]] Clause forbids it."],"cold":[{"prompt":"State the Establishment Clause rules.","model":"The government cannot establish an official church, favor one religion over another, or coerce people to accept, repudiate, or affirm religious beliefs. The Lemon test has been overruled. Today the Court looks to historical practices, and asks whether the Framers would have regarded the government’s action as an establishment of religion (Kennedy).","elements":[{"t":"no official church","re":"official (church|religion)|establish"},{"t":"no coercion of religious belief","re":"coerc"},{"t":"the test is historical practices","re":"histor|tradition|framers"},{"t":"no favoring one religion over another","re":"favor|prefer","opt":true},{"t":"the Lemon test is overruled","re":"lemon","opt":true}]}]},{"id":"assoc","tag":"Association","title":"Expressive association","cases":["naacp","dale"],"cloze":["Only [[expressive]] association is protected. A government burden on it is subject to [[strict scrutiny|strict]], which means the government almost always loses.","The government can burden the right directly, by making an organization [[unlawful|illegal]]; indirectly, by making a group [[disclose]] its members; or by [[compelled|forced]] association.","Forced inclusion violates the right if the group engages in expressive association, the person’s presence would [[significantly]] affect the group’s ability to express its [[message]], and the state’s interest does not [[justify]] the intrusion."],"cold":[{"prompt":"State the rules for expressive association.","model":"Only expressive association is protected, and a government burden on it is subject to strict scrutiny. The government can burden the right directly, by making an organization unlawful; indirectly, by making a group disclose its members (NAACP v. Alabama); or by compelled association. Forced inclusion violates the right if the group engages in expressive association, the person’s presence would significantly affect the group’s ability to express its message, and the state’s interest does not justify the intrusion (Dale).","elements":[{"t":"only expressive association is protected","re":"expressive"},{"t":"a burden gets strict scrutiny","re":"strict scrutiny"},{"t":"compelled disclosure of members","re":"disclos|member(ship)? list|names"},{"t":"forced inclusion: presence would significantly affect the group’s message","re":"significant|message|affect"},{"t":"and the state’s interest does not justify it","re":"justif","opt":true}]}]}]}</script>
+<script>
+// First Amendment Checklist Drill: a timed run of recall on the essay checklist. Three laps over the same
+// rules, harder each time (fill the blanks, cases, cold recall), then fact patterns and a scorecard.
+// Everything is read from the page's own data with JSON.parse and written with textContent. Progress is
+// kept in this browser (localStorage) and sent nowhere.
+(() => {
+  'use strict';
+  const D = JSON.parse(document.getElementById('drill-data').textContent);
+  const KEY = `drill:${D.id}`;
+  const STAGES = ['warm', 'blanks', 'cases', 'cold', 'hypos'];
+  const NAME = { warm: 'Warm-up', blanks: 'Lap 1: Fill the blanks', cases: 'Lap 2: Cases', cold: 'Lap 3: Cold', hypos: 'Fact patterns' };
+  const WHAT = {
+    warm: 'Type the sixteen questions in order. A few words each is enough: the page looks for the key idea.',
+    blanks: 'Each rule appears with its key terms missing. Type them. A hint costs the point. Anything you miss comes back at the end of the lap.',
+    cases: 'Rapid fire. Match the facts to the case, say what it stands for, and say whether the First Amendment claim won. Tap, or press the number keys.',
+    cold: 'The prompt appears alone. Type the rule from memory, then name a case you would compare. The page checks for the required parts and shows the model answer beside yours.',
+    hypos: 'Short fact patterns. Mark the checklist questions you would write about, pick the test, and compare your answer.',
+  };
+
+  // --- small helpers -------------------------------------------------------------------------
+  const app = document.getElementById('app');
+  const bar = document.getElementById('bar');
+  const h = (tag, props, ...kids) => {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(props || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') e.className = v;
+      else if (k === 'text') e.textContent = v;
+      else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else if (k in e && k !== 'list') e[k] = v;
+      else e.setAttribute(k, v === true ? '' : v);
+    }
+    for (const kid of kids.flat()) if (kid != null && kid !== false) e.append(kid);
+    return e;
+  };
+  const now = () => Math.floor(Date.now() / 1000);
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const clock = (s) => `${Math.floor(Math.abs(s) / 60)}:${String(Math.abs(s) % 60).padStart(2, '0')}`;
+  const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  const norm = (s) => String(s).toLowerCase().replace(/[’‘]/g, '\'').replace(/[^a-z0-9' ]+/g, ' ').replace(/\b(the|a|an)\b/g, ' ').replace(/\s+/g, ' ').trim();
+  const lev = (a, b) => {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  };
+  // A typed answer counts if it matches an accepted answer, allowing a slip of the keys in a longer word.
+  const close = (typed, answers) => {
+    const a = norm(typed);
+    if (!a) return false;
+    return answers.some((x) => { const b = norm(x); return a === b || (b.length >= 10 ? lev(a, b) <= 2 : b.length >= 5 && lev(a, b) <= 1); });
+  };
+  const tests = (re, text) => [].concat(re).every((r) => new RegExp(r, 'i').test(text));
+
+  // --- the items ------------------------------------------------------------------------------
+  const ITEMS = {};
+  const unitOfCase = {};
+  for (const u of D.units) {
+    u.nums = (u.tag.match(/\d+/g) || []).map(Number);
+    u.cloze.forEach((text, i) => { ITEMS[`${u.id}-b${i + 1}`] = { kind: 'blanks', unit: u, text }; });
+    u.cold.forEach((c, i) => { ITEMS[`${u.id}-k${i + 1}`] = { kind: 'cold', unit: u, ...c }; });
+    u.cases.forEach((k) => { unitOfCase[k] = u; ITEMS[`case-${k}`] = { kind: 'cases', unit: u, key: k, c: D.cases[k] }; });
+  }
+  D.hypos.forEach((x, i) => { ITEMS[`h${i + 1}`] = { kind: 'hypos', ...x }; });
+  for (const id of Object.keys(ITEMS)) ITEMS[id].id = id;
+  const idsOf = (kind, u) => Object.keys(ITEMS).filter((id) => ITEMS[id].kind === kind && (!u || ITEMS[id].unit === u));
+
+  // --- saved state ----------------------------------------------------------------------------
+  let S = { v: 1, items: {}, run: null, history: [], units: null };
+  try { const raw = JSON.parse(localStorage.getItem(KEY)); if (raw && raw.v === 1) S = Object.assign(S, raw); } catch { /* start fresh */ }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* storage is full or off: the run still works */ } };
+  let run = S.run && S.run.q ? S.run : null;
+  let paused = false, timeUp = false, ticker = null, keys = null;
+
+  // What to ask first: what you missed last time or ran out of time for, then what you have never seen,
+  // then what you saw longest ago.
+  const rank = (id) => { const st = S.items[id]; return !st ? 1 : st.c || st.l === 0 ? 0 : 2 + st.t / 1e11; };
+  const take = (ids, n) => ids.map((id) => [rank(id), Math.random(), id]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, n).map((x) => x[2]);
+  const inOrder = (ids, all) => ids.slice().sort((a, b) => all.indexOf(a) - all.indexOf(b));
+
+  function newRun(mode) {
+    const units = D.units.filter((u) => !S.units || S.units.includes(u.id));
+    const hour = mode === 'hour';
+    const q = { warm: ['warm'], blanks: [], cases: [], cold: [], hypos: [] };
+    let cases = [];
+    for (const u of units) {
+      const b = idsOf('blanks', u), k = idsOf('cold', u), c = idsOf('cases', u);
+      q.blanks.push(...inOrder(take(b, hour ? 2 : b.length), b));
+      q.cold.push(...inOrder(take(k, hour ? 1 : k.length), k));
+      cases.push(...take(c, hour ? (c.length >= 6 ? 3 : 2) : c.length));
+    }
+    q.cases = shuffle(cases);
+    const nums = new Set(units.flatMap((u) => u.nums));
+    const hypos = idsOf('hypos').filter((id) => units.length === D.units.length || ITEMS[id].spot.some((n) => nums.has(n)));
+    q.hypos = take(hypos, hour ? 3 : hypos.length);
+    if (units.length !== D.units.length) q.warm = [];
+    run = S.run = { mode, began: now(), stage: 0, phase: 'intro', pos: 0, q, first: {}, retry: {}, fixed: {}, clock: 0, extra: 0, total: 0, warm: null };
+    while (run.stage < STAGES.length && !run.q[STAGES[run.stage]].length) run.stage++;
+    if (run.stage >= STAGES.length) run.phase = 'score';
+    save();
+    render();
+  }
+
+  const stage = () => STAGES[run.stage];
+  const queue = () => run.q[stage()];
+  const budget = () => (run.mode === 'hour' ? D.budget[stage()] + run.extra : 0);
+
+  // Record an answer. A first miss sends the item to the end of the lap once.
+  function mark(id, right) {
+    const st = S.items[id] || (S.items[id] = { s: 0, r: 0, w: 0 });
+    st.s++; st[right ? 'r' : 'w']++; st.t = now(); st.l = right ? 1 : 0; delete st.c;
+    if (!(id in run.first)) {
+      run.first[id] = right ? 1 : 0;
+      if (!right) { run.retry[id] = 1; queue().push(id); }
+    } else if (right) run.fixed[id] = 1;
+    save();
+  }
+
+  function next() {
+    run.pos++;
+    const left = queue().slice(run.pos);
+    if (!left.length) run.phase = 'end';
+    else if (timeUp && left.some((id) => !(id in run.first))) run.phase = 'timeup';
+    save();
+    render();
+  }
+  function endStage() {
+    // Anything not reached is asked first next time.
+    for (const id of queue().slice(run.pos)) if (!(id in run.first)) (S.items[id] || (S.items[id] = { s: 0, r: 0, w: 0 })).c = 1;
+    run.phase = 'end';
+    save();
+    render();
+  }
+  function nextStage() {
+    do run.stage++; while (run.stage < STAGES.length && !run.q[STAGES[run.stage]].length);
+    run.pos = 0; run.clock = 0; run.extra = 0; timeUp = false;
+    run.phase = run.stage >= STAGES.length ? 'score' : 'intro';
+    save();
+    render();
+  }
+
+  // --- the clock ------------------------------------------------------------------------------
+  function tick() {
+    if (!run || run.phase !== 'item' || paused) return;
+    run.clock++; run.total++;
+    if (run.mode === 'hour' && run.clock >= budget()) timeUp = true;
+    if (run.total % 5 === 0) save();
+    drawBar();
+  }
+  function drawBar() {
+    const show = run && run.phase !== 'score';
+    bar.hidden = !show;
+    if (!show) return;
+    const s = stage(), q = queue(), hour = run.mode === 'hour';
+    const done = Math.min(run.pos, q.length), frac = q.length ? done / q.length : 0;
+    let pace = null;
+    if (hour && run.phase === 'item' && s !== 'warm' && s !== 'hypos') {
+      const d = frac - run.clock / budget();
+      pace = d > 0.08 ? ['Ahead of pace', 'ahead'] : d < -0.08 ? ['Behind pace', 'behind'] : ['On pace', ''];
+    }
+    const left = budget() - run.clock;
+    bar.replaceChildren(...[
+      h('span', { class: 'stage', text: NAME[s] }),
+      run.phase === 'item' && s !== 'warm' ? h('span', { class: 'count', text: `${Math.min(run.pos + 1, q.length)} of ${q.length}${q.indexOf(q[run.pos]) < run.pos ? ' · retry' : ''}` }) : null,
+      pace ? h('span', { class: `pace ${pace[1]}`, text: pace[0] }) : null,
+      h('span', { class: 'spacer' }),
+      h('span', { class: 'clock', text: hour ? (left >= 0 ? `Lap ${clock(left)} left` : `Lap ${clock(left)} over`) + ` · total ${clock(run.total)}` : `Time ${clock(run.total)}` }),
+      run.phase === 'item' ? h('button', { class: 'btn btn-quiet', type: 'button', text: paused ? 'Resume' : 'Pause', onclick: () => { paused = !paused; render(); } }) : null,
+      h('button', { class: 'btn btn-quiet', type: 'button', text: 'End run', onclick: confirmEnd }),
+      h('div', { class: 'meter' }, h('i', { style: `width:${Math.round(frac * 100)}%` })),
+    ].filter(Boolean));
+  }
+  function confirmEnd() {
+    paused = true;
+    show(h('div', { class: 'card paused' },
+      h('h2', { text: 'End this run?' }),
+      h('p', { class: 'muted', text: 'You will go to the scorecard with what you have done so far. What you did not reach is asked first next time.' }),
+      h('div', { class: 'actions', style: 'justify-content:center' },
+        h('button', { class: 'btn btn-primary', type: 'button', text: 'End the run', onclick: () => { for (const s of STAGES.slice(run.stage)) for (const id of run.q[s].slice(s === stage() ? run.pos : 0)) if (id !== 'warm' && !(id in run.first)) (S.items[id] || (S.items[id] = { s: 0, r: 0, w: 0 })).c = 1; paused = false; run.phase = 'score'; save(); render(); } }),
+        h('button', { class: 'btn', type: 'button', text: 'Keep going', onclick: () => { paused = false; render(); } }))));
+    drawBar();
+  }
+
+  // --- drawing --------------------------------------------------------------------------------
+  function show(...nodes) {
+    keys = null;
+    app.replaceChildren(...nodes.filter(Boolean));
+    window.scrollTo(0, 0);
+  }
+  const focusLater = (node) => setTimeout(() => { try { node.focus({ preventScroll: false }); } catch { /* gone */ } }, 30);
+
+  function render() {
+    if (!run) return start();
+    drawBar();
+    if (run.phase === 'score') return score();
+    if (paused) return show(h('div', { class: 'card paused' }, h('h2', { text: 'Paused' }), h('p', { class: 'muted', text: 'The clock is stopped and the question is hidden.' }), h('div', { class: 'actions', style: 'justify-content:center' }, h('button', { class: 'btn btn-primary', type: 'button', text: 'Resume', onclick: () => { paused = false; render(); } }))));
+    if (run.phase === 'intro') return intro();
+    if (run.phase === 'timeup') return timeUpCard();
+    if (run.phase === 'end') return stageEnd();
+    const id = queue()[run.pos];
+    if (id === 'warm') return warm();
+    const item = ITEMS[id];
+    return { blanks, cases, cold, hypos }[item.kind](item);
+  }
+
+  function start() {
+    bar.hidden = true;
+    const last = S.history[S.history.length - 1];
+    const picked = new Set(S.units || D.units.map((u) => u.id));
+    const boxes = D.units.map((u) => h('label', null, h('input', { type: 'checkbox', checked: picked.has(u.id), onchange: (e) => { e.target.checked ? picked.add(u.id) : picked.delete(u.id); S.units = picked.size === D.units.length ? null : D.units.map((x) => x.id).filter((x) => picked.has(x)); save(); note.textContent = picked.size ? '' : 'Pick at least one part.'; } }), h('span', { text: `${u.tag} · ${u.title}` })));
+    const note = h('p', { class: 'small muted' });
+    const go = (mode) => () => { if (!picked.size) { note.textContent = 'Pick at least one part.'; return; } newRun(mode); };
+    show(
+      h('h1', { text: D.title }),
+      h('p', { text: 'One hour of recall on the essay checklist. You meet every rule three times, and it gets harder each time: first with blanks, then through its cases, then cold. Whatever you miss comes back.' }),
+      S.run ? h('div', { class: 'card' }, h('h2', { text: 'You have a run in progress' }), h('p', { class: 'muted', text: `${NAME[STAGES[Math.min(S.run.stage, STAGES.length - 1)]]}, ${clock(S.run.total)} on the clock.` }), h('div', { class: 'actions' }, h('button', { class: 'btn btn-primary', type: 'button', text: 'Resume the run', onclick: () => { run = S.run; if (run.phase === 'item') run.phase = 'intro'; render(); } }))) : null,
+      h('div', { class: 'modes' },
+        h('button', { class: 'mode main', type: 'button', onclick: go('hour') }, h('b', { text: 'Start the hour' }), h('span', { text: 'Timed. A pass over every part, about 60 minutes. What you miss or do not reach comes first next time.' })),
+        h('button', { class: 'mode', type: 'button', onclick: go('free') }, h('b', { text: 'No clock' }), h('span', { text: `Everything: ${idsOf('blanks').length} rules with blanks, ${idsOf('cases').length} cases, ${idsOf('cold').length} cold prompts, ${idsOf('hypos').length} fact patterns.` }))),
+      note,
+      h('div', { class: 'card' },
+        h('p', { class: 'kicker', text: 'The hour' }),
+        h('ul', { class: 'plan' },
+          ...[['3 min', 'Warm-up: the sixteen questions, in order.'], ['18 min', 'Lap 1: fill the blanks in each rule.'], ['14 min', 'Lap 2: cases. Facts to name, what it stands for, who won.'], ['18 min', 'Lap 3: cold. Type each rule from memory and name a case.'], ['5 min', 'Fact patterns: which questions are in play, and what test applies.'], ['2 min', 'Scorecard: your weakest parts and everything you missed.']]
+            .map(([m, t]) => h('li', null, h('span', { class: 'min', text: m }), h('span', { text: t })))),
+        h('details', null, h('summary', { text: 'Choose which parts to drill' }), h('div', { class: 'units' }, boxes))),
+      last ? h('p', { class: 'small muted', text: `Last run: ${new Date(last.d * 1000).toLocaleDateString()} · ${last.right} of ${last.total} right on the first try (${Math.round((100 * last.right) / Math.max(1, last.total))}%) · ${clock(last.secs)}.${S.history.length > 1 ? ` ${plural(S.history.length, 'run')} so far.` : ''}` }) : null,
+      h('p', { class: 'small muted', text: 'Your progress is saved in this browser only.' }),
+    );
+  }
+
+  function intro() {
+    const s = stage(), q = queue();
+    const size = s === 'warm' ? 'Sixteen questions' : plural(q.length, s === 'cases' ? 'case' : s === 'hypos' ? 'fact pattern' : s === 'cold' ? 'prompt' : 'rule');
+    const b = h('button', { class: 'btn btn-primary', type: 'button', text: 'Start', onclick: () => { run.phase = 'item'; save(); render(); } });
+    show(h('div', { class: 'card' },
+      h('p', { class: 'kicker', text: `Stage ${STAGES.filter((x) => run.q[x].length).indexOf(s) + 1} of ${STAGES.filter((x) => run.q[x].length).length}` }),
+      h('h2', { text: NAME[s] }),
+      h('p', { text: WHAT[s] }),
+      h('p', { class: 'muted', text: `${size}${run.mode === 'hour' ? ` · ${Math.round(D.budget[s] / 60)} minutes` : ''}. The clock starts when you press Start.` }),
+      h('div', { class: 'actions' }, b)));
+    focusLater(b);
+  }
+
+  function timeUpCard() {
+    const left = queue().slice(run.pos).filter((id) => !(id in run.first)).length;
+    const b = h('button', { class: 'btn btn-primary', type: 'button', text: 'Move on', onclick: endStage });
+    show(h('div', { class: 'card' },
+      h('h2', { text: 'Time for this lap is up' }),
+      h('p', { text: `${plural(left, 'item')} left. If you move on, they are asked first on your next run.` }),
+      h('div', { class: 'actions' }, b, h('button', { class: 'btn', type: 'button', text: 'Two more minutes', onclick: () => { run.extra += 120; timeUp = false; run.phase = 'item'; save(); render(); } }))));
+    focusLater(b);
+  }
+
+  const tally = (s) => {
+    if (s === 'warm') return run.warm ? { right: run.warm[0], total: run.warm[1], fixed: 0, still: 0 } : { right: 0, total: 0, fixed: 0, still: 0 };
+    const ids = Object.keys(run.first).filter((id) => ITEMS[id] && ITEMS[id].kind === s);
+    const right = ids.filter((id) => run.first[id]).length, fixed = ids.filter((id) => !run.first[id] && run.fixed[id]).length;
+    return { right, total: ids.length, fixed, still: ids.length - right - fixed };
+  };
+  function stageEnd() {
+    const s = stage(), t = tally(s);
+    const last = !STAGES.slice(run.stage + 1).some((x) => run.q[x].length);
+    const b = h('button', { class: 'btn btn-primary', type: 'button', text: last ? 'See the scorecard' : `On to ${NAME[STAGES.slice(run.stage + 1).find((x) => run.q[x].length)]}`, onclick: nextStage });
+    show(h('div', { class: 'card' },
+      h('p', { class: 'kicker', text: `${NAME[s]} · done` }),
+      h('p', { class: 'big', text: `${t.right} of ${t.total}` }),
+      h('p', { text: s === 'warm' ? 'questions placed in order.' : `right on the first try${t.fixed ? `, ${t.fixed} fixed on the retry` : ''}${t.still ? `, ${t.still} still to learn` : ''}.` }),
+      h('div', { class: 'actions' }, b)));
+    focusLater(b);
+  }
+
+  // --- warm-up --------------------------------------------------------------------------------
+  function warm() {
+    const inputs = D.questions.map((q) => h('input', { class: 'line', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, 'aria-label': `Question ${q.n}` }));
+    const rows = D.questions.map((q, i) => h('div', { class: 'row' }, h('span', { class: 'n', text: `${q.n}.` }), inputs[i]));
+    const out = h('p', { class: 'verdict' });
+    let checked = false;
+    const main = h('button', { class: 'btn btn-primary', type: 'button', text: 'Check', onclick: act });
+    function act() {
+      if (checked) return next();
+      checked = true;
+      let right = 0;
+      D.questions.forEach((q, i) => {
+        const ok = tests(q.re, inputs[i].value);
+        if (ok) right++;
+        inputs[i].classList.add(ok ? 'ok' : 'bad');
+        inputs[i].readOnly = true;
+        rows[i].append(h('span', { class: 'real', text: q.text }));
+      });
+      run.warm = [right, D.questions.length];
+      out.textContent = `${right} of ${D.questions.length} in the right place.`;
+      out.classList.add(right === D.questions.length ? 'ok' : 'bad');
+      main.textContent = 'Next';
+      save();
+      focusLater(main);
+    }
+    inputs.forEach((inp, i) => inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); inputs[i + 1] ? inputs[i + 1].focus() : act(); } }));
+    show(h('div', { class: 'card' },
+      h('p', { class: 'kicker', text: 'Warm-up' }),
+      h('h2', { text: 'The sixteen questions, in order' }),
+      h('p', { class: 'muted', text: 'A few words for each. Press Enter to move down.' }),
+      h('div', { class: 'rows' }, rows), out,
+      h('div', { class: 'actions stick' }, main)));
+    focusLater(inputs[0]);
+  }
+
+  const head = (item, kind) => h('p', null, h('span', { class: 'tag', text: item.unit.tag }), h('span', { class: 'muted small', text: `${item.unit.title}${kind ? ` · ${kind}` : ''}` }));
+
+  // --- lap 1: fill the blanks -----------------------------------------------------------------
+  function blanks(item) {
+    const parts = item.text.split(/\[\[(.+?)\]\]/);
+    const inputs = [];
+    const line = h('p', { class: 'prompt' });
+    parts.forEach((p, i) => {
+      if (i % 2 === 0) { line.append(p); return; }
+      const answers = p.split('|');
+      const inp = h('input', { class: 'blank', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, 'aria-label': `Blank ${inputs.length + 1}`, size: Math.max(6, Math.min(26, answers[0].length + 2)) });
+      inp.answers = answers;
+      inputs.push(inp);
+      line.append(inp);
+    });
+    let checked = false, helped = false;
+    const out = h('p', { class: 'verdict' });
+    const main = h('button', { class: 'btn btn-primary', type: 'button', text: 'Check', onclick: act });
+    const hint = h('button', { class: 'btn', type: 'button', text: 'Hint', onclick: () => {
+      const inp = inputs.find((x) => !close(x.value, x.answers));
+      if (!inp) return;
+      helped = true;
+      inp.value = '';
+      inp.placeholder = inp.answers[0].split(' ').map((w) => `${w[0]}…`).join(' ');
+      inp.focus();
+    } });
+    const giveUp = h('button', { class: 'btn btn-quiet', type: 'button', text: 'Show the answers', onclick: () => { helped = true; act(); } });
+    function act() {
+      if (checked) return next();
+      checked = true;
+      let ok = 0;
+      for (const inp of inputs) {
+        const good = close(inp.value, inp.answers);
+        if (good) ok++;
+        inp.classList.add(good ? 'ok' : 'bad');
+        inp.readOnly = true;
+        if (!good) { if (!inp.value.trim()) inp.value = '—'; inp.after(h('span', { class: 'fix', text: inp.answers[0] })); }
+        else inp.value = inp.answers.find((a) => norm(a) === norm(inp.value)) || inp.value;
+      }
+      const right = ok === inputs.length && !helped;
+      out.textContent = right ? 'Right.' : ok === inputs.length ? 'Right, but the hint costs the point.' : `${ok} of ${inputs.length}.`;
+      out.classList.add(right ? 'ok' : 'bad');
+      hint.remove(); giveUp.remove();
+      main.textContent = 'Next';
+      mark(item.id, right);
+      focusLater(main);
+    }
+    inputs.forEach((inp, i) => inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); !checked && inputs[i + 1] && !inputs[i + 1].value ? inputs[i + 1].focus() : act(); } }));
+    show(h('div', { class: 'card' }, head(item, 'fill the blanks'), line, out, h('div', { class: 'actions stick' }, main, hint, giveUp)));
+    focusLater(inputs[0]);
+  }
+
+  // --- lap 2: cases ---------------------------------------------------------------------------
+  function others(key, n, same) {
+    const unit = unitOfCase[key], c = D.cases[key];
+    const pool = Object.keys(D.cases).filter((k) => k !== key && same(D.cases[k], c));
+    const near = shuffle(pool.filter((k) => unitOfCase[k] === unit));
+    const idx = D.units.indexOf(unit);
+    const far = shuffle(pool.filter((k) => unitOfCase[k] !== unit)).sort((a, b) => Math.abs(D.units.indexOf(unitOfCase[a]) - idx) - Math.abs(D.units.indexOf(unitOfCase[b]) - idx));
+    return near.concat(far).slice(0, n);
+  }
+  function cases(item) {
+    const c = item.c, key = item.key;
+    const byName = Math.random() < 0.5;
+    const distinct = (a, b) => !(a.g && a.g === b.g);
+    const steps = [];
+    if (byName) steps.push({ ask: 'Which case is this?', lead: c.cue, opts: shuffle([key, ...others(key, 3, () => true)]).map((k) => ({ text: D.cases[k].name, right: k === key })) });
+    else steps.push({ ask: 'Which facts are this case?', lead: c.name, name: true, opts: shuffle([key, ...others(key, 2, distinct)]).map((k) => ({ text: D.cases[k].cue, right: k === key })) });
+    steps.push({ ask: 'What does it stand for?', opts: shuffle([key, ...others(key, 2, distinct)]).map((k) => ({ text: D.cases[k].stands, right: k === key })) });
+    if (typeof c.won === 'boolean') steps.push({ ask: 'Did the First Amendment claim win?', opts: [{ text: 'Yes, it won', right: c.won }, { text: 'No, it lost', right: !c.won }] });
+    let at = 0, allRight = true, timer = null;
+    const body = h('div');
+    const out = h('div');
+    const card = h('div', { class: 'card' }, h('p', { class: 'kicker', text: 'Case' }), h('p', { class: byName ? 'facts' : 'prompt', text: steps[0].lead, style: byName ? '' : 'font-weight:700' }), body, out);
+    function draw() {
+      const st = steps[at];
+      const buttons = st.opts.map((o, i) => h('button', { class: 'choice', type: 'button', onclick: () => pick(i) }, h('span', { class: 'key', text: String(i + 1) }), h('span', { text: o.text })));
+      const block = h('div', { class: 'step' }, h('p', { text: st.ask }), h('div', { class: 'choices' }, buttons));
+      body.append(block);
+      keys = (e) => { const n = Number(e.key); if (n >= 1 && n <= st.opts.length) { e.preventDefault(); pick(n - 1); } };
+      function pick(i) {
+        keys = null;
+        const good = st.opts[i].right;
+        if (!good) allRight = false;
+        buttons.forEach((b, j) => { b.disabled = true; b.classList.add(st.opts[j].right ? 'ok' : j === i ? 'bad' : 'dim'); });
+        at++;
+        if (at < steps.length) { setTimeout(draw, good ? 250 : 900); return; }
+        mark(item.id, allRight);
+        const nextBtn = h('button', { class: 'btn btn-primary', type: 'button', text: 'Next', onclick: () => { clearTimeout(timer); next(); } });
+        out.append(
+          h('p', { class: `verdict ${allRight ? 'ok' : 'bad'}`, text: allRight ? 'Right.' : 'Missed. It comes back at the end of the lap.' }),
+          h('p', { class: 'note' }, h('b', { text: `${c.name}. ` }), `${c.stands}`),
+          h('div', { class: 'actions stick' }, nextBtn));
+        keys = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); clearTimeout(timer); next(); } };
+        if (allRight) timer = setTimeout(() => { if (run && run.phase === 'item' && queue()[run.pos] === item.id) next(); }, 1100);
+        focusLater(nextBtn);
+      }
+      if (at > 0) block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+    show(card);
+    draw();
+  }
+
+  // --- lap 3: cold ----------------------------------------------------------------------------
+  function cold(item) {
+    const box = h('textarea', { 'aria-label': 'Your answer', autocomplete: 'off', spellcheck: false, placeholder: 'Type the rule from memory.' });
+    const unitCases = item.unit.cases;
+    const caseBox = h('input', { class: 'line', type: 'text', autocomplete: 'off', spellcheck: false, 'aria-label': 'A case you would compare' });
+    const out = h('div');
+    let checked = false, hits = [];
+    const main = h('button', { class: 'btn btn-primary', type: 'button', text: 'Check my answer', onclick: act });
+    const giveUp = h('button', { class: 'btn btn-quiet', type: 'button', text: 'Show the answer', onclick: () => { box.value = box.value || ''; act(); } });
+    function act() {
+      if (checked) { mark(item.id, item.elements.every((e, i) => e.opt || hits[i])); return next(); }
+      checked = true;
+      const text = box.value.toLowerCase().replace(/[’‘]/g, '\'');
+      hits = item.elements.map((e) => tests(e.re, text));
+      box.readOnly = true; caseBox.readOnly = true;
+      const list = h('ul', { class: 'elements' });
+      const verdict = h('p', { class: 'verdict' });
+      const redraw = () => {
+        list.replaceChildren(...item.elements.map((e, i) => h('li', { class: `${hits[i] ? 'hit' : ''}${e.opt ? ' extra' : ''}` },
+          h('span', { class: 'mark', text: hits[i] ? '✓' : '✗' }),
+          h('span', { class: 'what', text: e.opt ? `${e.t} (extra)` : e.t }),
+          h('button', { class: 'btn', type: 'button', text: hits[i] ? 'I did not say this' : 'I said this', onclick: () => { hits[i] = !hits[i]; redraw(); } }))));
+        const need = item.elements.filter((e) => !e.opt).length, got = item.elements.filter((e, i) => !e.opt && hits[i]).length;
+        verdict.textContent = got === need ? `All ${need} required parts. That counts.` : `${got} of ${need} required parts. It comes back at the end of the lap.`;
+        verdict.className = `verdict ${got === need ? 'ok' : 'bad'}`;
+      };
+      redraw();
+      // The case: any case on this part of the checklist counts.
+      const typed = caseBox.value.toLowerCase().replace(/[^a-z0-9]+/g, '');
+      const found = typed ? Object.keys(D.cases).find((k) => new RegExp(D.cases[k].k).test(typed)) : null;
+      const fits = found && (!unitCases.length || unitCases.includes(found));
+      const names = (unitCases.length ? unitCases : []).map((k) => D.cases[k].name).join('; ');
+      const caseNote = !unitCases.length ? null
+        : h('p', { class: `note ${fits ? 'ok' : typed ? 'bad' : ''}` }, h('b', { text: fits ? `${D.cases[found].name}: yes. ` : found ? `${D.cases[found].name} belongs under ${unitOfCase[found].tag}. ` : typed ? 'That case is not on this part of the checklist. ' : 'No case named. ' }), `Cases here: ${names}.`);
+      out.append(verdict, h('p', { class: 'small muted', text: 'The page looks for key phrases. If you said a part in other words, press “I said this.”' }), list,
+        h('p', { class: 'kicker', style: 'margin-top:16px', text: 'Model answer' }), h('div', { class: 'model', text: item.model }), caseNote);
+      giveUp.remove();
+      main.textContent = 'Next';
+      focusLater(main);
+      list.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+    box.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); act(); } });
+    caseBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); act(); } });
+    show(h('div', { class: 'card' }, head(item, 'cold'),
+      h('p', { class: 'prompt', style: 'font-weight:700', text: item.prompt }), box,
+      unitCases.length ? h('label', { class: 'field' }, 'Name a case you would compare', caseBox) : null,
+      out, h('div', { class: 'actions stick' }, main, giveUp)));
+    focusLater(box);
+  }
+
+  // --- fact patterns --------------------------------------------------------------------------
+  function hypos(item) {
+    const asked = D.questions.filter((q) => q.n > 1 && q.n < 15);
+    const boxes = asked.map((q) => h('input', { type: 'checkbox' }));
+    const checks = asked.map((q, i) => h('label', { class: 'check' }, boxes[i], h('span', { text: `${q.n}. ${q.short}` })));
+    const testKeys = shuffle(Object.keys(D.tests));
+    const radios = testKeys.map((k) => h('input', { type: 'radio', name: 'test', value: k }));
+    const testRows = testKeys.map((k, i) => h('label', { class: 'check' }, radios[i], h('span', { text: D.tests[k] })));
+    const out = h('div');
+    let checked = false;
+    const main = h('button', { class: 'btn btn-primary', type: 'button', text: 'Check', onclick: act });
+    function act() {
+      if (checked) return next();
+      checked = true;
+      let missed = 0, extra = 0;
+      asked.forEach((q, i) => {
+        const on = boxes[i].checked, must = item.spot.includes(q.n), fair = item.ok.includes(q.n);
+        boxes[i].disabled = true;
+        if (must && on) { checks[i].classList.add('ok'); checks[i].append(h('span', { class: 'why', text: 'yes' })); }
+        else if (must) { missed++; checks[i].classList.add('miss'); checks[i].append(h('span', { class: 'why', text: 'missed' })); }
+        else if (on && fair) checks[i].append(h('span', { class: 'why muted', text: 'fair to raise' }));
+        else if (on) { extra++; checks[i].classList.add('bad'); checks[i].append(h('span', { class: 'why', text: 'not in play' })); }
+      });
+      const chosen = radios.find((r) => r.checked);
+      radios.forEach((r, i) => { r.disabled = true; if (r.value === item.test) testRows[i].classList.add('ok'); else if (r.checked) testRows[i].classList.add('bad'); });
+      const testRight = !!chosen && chosen.value === item.test;
+      const right = !missed && extra <= 1 && testRight;
+      out.append(
+        h('p', { class: `verdict ${right ? 'ok' : 'bad'}`, text: right ? 'Right.' : `${missed ? `${plural(missed, 'question')} missed. ` : ''}${extra > 1 ? `${extra} that are not in play. ` : ''}${testRight ? '' : 'Wrong test.'}`.trim() }),
+        h('p', { class: 'kicker', style: 'margin-top:14px', text: 'How to write it' }), h('div', { class: 'model', text: item.why }),
+        h('p', { class: 'note' }, h('b', { text: 'Compare: ' }), item.compare));
+      main.textContent = 'Next';
+      mark(item.id, right);
+      focusLater(main);
+      out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+    show(h('div', { class: 'card' },
+      h('p', { class: 'kicker', text: 'Fact pattern' }),
+      h('p', { class: 'facts', text: item.facts }),
+      h('fieldset', null, h('legend', { text: 'Which questions would you write about? (1, 15 and 16 are always in play.)' }), h('div', { class: 'checks' }, checks)),
+      h('fieldset', null, h('legend', { text: 'Which test applies?' }), h('div', { class: 'checks' }, testRows)),
+      out, h('div', { class: 'actions stick' }, main)));
+  }
+
+  // --- scorecard ------------------------------------------------------------------------------
+  function answerOf(id) {
+    const it = ITEMS[id];
+    if (it.kind === 'blanks') { const p = h('p', { class: 'answer' }); it.text.split(/\[\[(.+?)\]\]/).forEach((s, i) => p.append(i % 2 ? h('b', { text: s.split('|')[0] }) : s)); return p; }
+    if (it.kind === 'cases') return h('p', { class: 'answer' }, h('b', { text: `${it.c.name}. ` }), `${it.c.cue} ${it.c.stands}${typeof it.c.won === 'boolean' ? ` The First Amendment claim ${it.c.won ? 'won' : 'lost'}.` : ''}`);
+    if (it.kind === 'cold') return h('p', { class: 'answer', text: it.model });
+    return h('p', { class: 'answer' }, `${it.why} `, h('b', { text: 'Compare: ' }), it.compare);
+  }
+  const labelOf = (id) => { const it = ITEMS[id]; return it.kind === 'hypos' ? `Fact pattern · ${it.facts.slice(0, 70)}…` : `${it.unit.tag} · ${it.unit.title} · ${it.kind === 'cases' ? it.c.name : it.kind === 'cold' ? it.prompt : 'fill the blanks'}`; };
+  function score() {
+    bar.hidden = true;
+    const kinds = ['blanks', 'cases', 'cold'];
+    const first = run.first, ids = Object.keys(first);
+    const right = ids.filter((id) => first[id]).length;
+    const rows = D.units.map((u) => {
+      const cells = kinds.map((k) => { const mine = ids.filter((id) => ITEMS[id].kind === k && ITEMS[id].unit === u); return [mine.filter((id) => first[id]).length, mine.length]; });
+      const r = cells.reduce((a, c) => a + c[0], 0), t = cells.reduce((a, c) => a + c[1], 0);
+      return { u, cells, r, t };
+    }).filter((x) => x.t);
+    const weakest = rows.filter((x) => x.t >= 2 && x.r < x.t).sort((a, b) => a.r / a.t - b.r / b.t).slice(0, 3);
+    if (!run.logged) { run.logged = 1; S.history.push({ d: now(), mode: run.mode, right, total: ids.length, secs: run.total }); S.history = S.history.slice(-20); }
+    const missed = ids.filter((id) => !first[id]);
+    const cell = ([r, t]) => h('td', { class: `num${!t ? '' : r === t ? ' full' : r / t < 0.5 ? ' low' : ''}`, text: t ? `${r} / ${t}` : '–' });
+    const t = Object.fromEntries(STAGES.map((s) => [s, tally(s)]));
+    S.run = null;
+    save();
+    const again = h('button', { class: 'btn btn-primary', type: 'button', text: 'Run it again, misses first', onclick: () => newRun(run.mode) });
+    show(
+      h('h1', { text: 'Scorecard' }),
+      h('div', { class: 'card' },
+        h('p', { class: 'big', text: ids.length ? `${Math.round((100 * right) / ids.length)}%` : '–' }),
+        h('p', { text: `${right} of ${ids.length} right on the first try, in ${clock(run.total)}.` }),
+        h('div', { class: 'kpis' },
+          ...[['warm', 'in order'], ['blanks', 'blanks'], ['cases', 'cases'], ['cold', 'cold'], ['hypos', 'fact patterns']].filter(([s]) => t[s].total).map(([s, label]) => h('div', { class: 'kpi' }, h('b', { text: `${t[s].right} / ${t[s].total}` }), h('span', { text: label })))),
+        h('div', { class: 'actions' }, again, h('button', { class: 'btn', type: 'button', text: 'Back to the start', onclick: () => { run = null; render(); } }))),
+      weakest.length ? h('div', { class: 'card' }, h('h2', { text: 'Your weakest parts' }), h('ul', { class: 'plan' }, ...weakest.map((x) => h('li', null, h('span', { class: 'min', text: `${x.r} / ${x.t}` }), h('span', { text: `${x.u.tag} · ${x.u.title}` })))), h('p', { class: 'small muted', style: 'margin-top:10px', text: 'What you missed in them comes first on your next run.' })) : null,
+      rows.length ? h('div', { class: 'card' }, h('h2', { text: 'By part of the checklist' }),
+        h('table', null, h('thead', null, h('tr', null, h('th', { text: 'Part' }), h('th', { text: 'Blanks' }), h('th', { text: 'Cases' }), h('th', { text: 'Cold' }))),
+          h('tbody', null, ...rows.map((x) => h('tr', null, h('td', { text: `${x.u.tag} · ${x.u.title}` }), ...x.cells.map(cell)))))) : null,
+      missed.length ? h('div', { class: 'card missed' }, h('h2', { text: `What you missed (${missed.length})` }), h('p', { class: 'small muted', text: 'Open each one to see the answer.' }),
+        ...missed.map((id) => h('details', null, h('summary', { text: `${labelOf(id)}${run.fixed[id] ? ' · fixed on the retry' : ''}` }), answerOf(id)))) : null,
+    );
+    focusLater(again);
+  }
+
+  document.addEventListener('keydown', (e) => { if (keys && !e.ctrlKey && !e.metaKey && !e.altKey && !/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) keys(e); });
+  ticker = setInterval(tick, 1000);
+  window.addEventListener('pagehide', () => { if (run) save(); });
+  run = null; // always open on the start screen; a run in progress is offered there
+  render();
+})();
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap"><link rel="stylesheet" href="../../assets/refs.css?v=30836a0812"><script src="../../assets/refs.js?v=30836a0812" data-root="../../" data-index="assets/refs/con-law-ii.json?v=30836a0812" defer></script></body>
+</html>
