@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { narratedInfo, injectNarratedMix, ruleRefs, refFit, practiceFor, injectNarratedPractice, questionHash, readPracticePins } from '../scripts/lib/narrated.mjs';
+import { narratedInfo, injectNarratedMix, ruleRefs, refFit, practiceFor, injectNarratedPractice, questionHash, readPracticePins, checklistInfo, readChecklistPins, checklistPractice, injectChecklistSite, CHECKLIST_PINS_FORMAT } from '../scripts/lib/narrated.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -38,6 +38,7 @@ test('content/ narrated pages carry what a mix needs, and no site list', () => {
     for (const [name, meta] of Object.entries(JSON.parse(fs.readFileSync(file, 'utf8')).documents || {})) {
       if (!meta.media || !/\.html$/i.test(name)) continue;
       const html = fs.readFileSync(path.join(ROOT, 'content', dir, name), 'utf8');
+      if (checklistInfo(html)) continue; // a narrated checklist: see its own tests below
       const m = /<script type="application\/json" id="nr-data">([\s\S]*?)<\/script>/.exec(html);
       assert.ok(m, `${dir}/${name}: no nr-data`);
       const D = JSON.parse(m[1]);
@@ -58,7 +59,8 @@ test('content/ narrated pages carry what a mix needs, and no site list', () => {
 });
 
 test('the site copy of each narrated page lists every narrated outline with working relative links', { skip: !built && 'run npm run build first' }, () => {
-  const files = fs.readdirSync(path.join(DIST, 'files'), { recursive: true }).filter((f) => /-narrated\.html$/.test(String(f)));
+  const files = fs.readdirSync(path.join(DIST, 'files'), { recursive: true }).filter((f) => /-narrated\.html$/.test(String(f)))
+    .filter((f) => !checklistInfo(fs.readFileSync(path.join(DIST, 'files', String(f)), 'utf8')));
   assert.ok(files.length >= 1, 'no narrated pages in dist/files');
   for (const f of files) {
     const at = path.join(DIST, 'files', String(f));
@@ -212,5 +214,130 @@ test('the site copy of each narrated page names real questions, and its practice
       assert.ok(rids.has(rid), `${f}: ${rid} isn't a card on the page`);
       for (const [i, n] of list) assert.ok(sets[i]?.has(n), `${f}: ${P.sets[i]}#${n} isn't a question`);
     }
+  }
+});
+
+// ---- The narrated checklist (cn-data): a page that plays a recording a sentence at a time and stops after each part ----
+
+const checklistPage = (data) => `<!doctype html><html><body><main></main>\n<script type="application/json" id="cn-data">${JSON.stringify(data)}</script>\n<script>/* player */</script></body></html>`;
+
+test('checklistInfo reads the key, title, drill and stops, and ignores other pages', () => {
+  const html = checklistPage({ key: 'x-checklist', title: 'X Checklist', drill: 'X_Drill.html', stops: [{ id: 'q1' }, { id: 'q2' }] });
+  assert.deepEqual(checklistInfo(html), { key: 'x-checklist', title: 'X Checklist', drill: 'X_Drill.html', stops: ['q1', 'q2'] });
+  assert.equal(checklistInfo(page({ key: 'narrated:k-x', title: 'X', boxes: [] })), null);
+  assert.equal(checklistInfo('<script type="application/json" id="cn-data">{not json</script>'), null);
+  assert.equal(checklistInfo(checklistPage({ key: 'x', title: 'X' })), null);
+  assert.equal(narratedInfo(html), null, 'a narrated checklist is not a narrated outline');
+});
+
+test('checklistPractice places only the questions pinned with a matching fingerprint', () => {
+  const qa = { n: '1', q: 'Stem one?', o: ['a', 'b'], a: 1 }, qb = { n: '2', q: 'Stem two?', o: ['a', 'b'], a: 0 }, qc = { n: '3', q: 'Stem three?', o: ['a', 'b'], a: 0 };
+  const sets = [{ slug: 'set-a', questions: [qa, qb, qc] }, { slug: 'set-b', questions: [{ ...qa, n: '9' }] }];
+  const pins = { format: CHECKLIST_PINS_FORMAT, questions: {
+    'set-a:1': { h: questionHash(qa), s: ['q1', 'q2'] },
+    'set-a:2': { h: 'deadbeef', s: ['q1'] }, // rewritten since it was placed
+    'set-a:3': { h: questionHash(qc), s: ['gone'] }, // a stop the page no longer has
+    'set-b:9': { h: questionHash(qa), s: [] }, // audited: belongs nowhere
+  } };
+  const p = checklistPractice(['q1', 'q2'], sets, pins);
+  assert.deepEqual(p.sets, ['set-a']);
+  assert.deepEqual(p.stops, { q1: [[0, '1']], q2: [[0, '1']] });
+  assert.equal(p.placed, 1);
+  assert.equal(p.total, 4);
+  assert.equal(p.stale, 1);
+  assert.deepEqual(p.lost, ['set-a:3 → gone']);
+  assert.deepEqual(checklistPractice(['q1'], sets, null).stops, {}, 'nothing is guessed without placements');
+  assert.throws(() => readChecklistPins('{"format":"narrated-practice/v1","questions":{}}'));
+  assert.equal(readChecklistPins(JSON.stringify(pins)).format, CHECKLIST_PINS_FORMAT);
+});
+
+test('injectChecklistSite adds the site block before the page data, escaped', () => {
+  const html = checklistPage({ key: 'x', title: 'X', stops: [] });
+  const out = injectChecklistSite(html, { shuffle: '../../shuffle/', back: '../subjects/x/y/', course: 'x', drill: 'x-drill.html', sets: ['s</script>'], stops: {} });
+  const at = out.indexOf('id="cn-site"');
+  assert.ok(at > 0 && at < out.indexOf('id="cn-data"'));
+  assert.deepEqual(JSON.parse(/<script type="application\/json" id="cn-site">([^<]*)<\/script>/.exec(out)[1]).sets, ['s</script>']);
+  assert.equal(injectChecklistSite('<html></html>', {}), '<html></html>');
+});
+
+// Every narrated checklist under content/: [{ dir, name, html, info, data }].
+function checklists() {
+  const out = [];
+  for (const dir of fs.readdirSync(path.join(ROOT, 'content'))) {
+    const file = path.join(ROOT, 'content', dir, 'subject.json');
+    if (!fs.existsSync(file)) continue;
+    const docs = JSON.parse(fs.readFileSync(file, 'utf8')).documents || {};
+    for (const [name, meta] of Object.entries(docs)) {
+      if (!/\.html$/i.test(name)) continue;
+      const html = fs.readFileSync(path.join(ROOT, 'content', dir, name), 'utf8');
+      const info = checklistInfo(html);
+      if (info) out.push({ dir, name, meta, docs, html, info, data: JSON.parse(/<script type="application\/json" id="cn-data">([\s\S]*?)<\/script>/.exec(html)[1]) });
+    }
+  }
+  return out;
+}
+
+test('content/ narrated checklists are timed, name their audio and drill, and carry no site block', () => {
+  for (const { dir, name, meta, docs, html, info, data } of checklists()) {
+    const where = `${dir}/${name}`;
+    assert.doesNotMatch(html, /id="cn-site"/, `${where}: the site block belongs only in the served copy`);
+    assert.ok(meta.media, `${where}: no media folder in subject.json`);
+    for (const p of data.parts) assert.ok(fs.existsSync(path.join(ROOT, 'content', dir, p.src)), `${where}: ${p.src} is missing`);
+    assert.ok(p0(data.parts), `${where}: the parts don't run end to end`);
+    assert.ok(docs[info.drill], `${where}: its drill (${info.drill}) is not a document of the course`);
+    // Sentences in order, each with a time for every word.
+    let last = -1;
+    for (const it of data.items) {
+      assert.ok(it.t > last, `${where}: sentences out of order at ${it.t}`);
+      last = it.t;
+      assert.equal(it.x.split(' ').length, it.o.length, `${where}: a sentence at ${it.t} has words without times`);
+      for (const [a, b, key] of it.c || []) assert.ok(a < b && data.cases[key], `${where}: an unknown case at ${it.t}`);
+    }
+    // Stops: one per drill part, in order, each before the next section starts.
+    assert.equal(new Set(info.stops).size, info.stops.length, `${where}: duplicate stop ids`);
+    for (const st of data.stops) {
+      const next = data.secs[st.sec + 1];
+      if (next) assert.ok(st.at > data.secs[st.sec].t && st.at < next.t, `${where}: stop ${st.id} is not in the pause before the next part`);
+      else assert.equal(st.at, null, `${where}: the last stop is the end of the narration`);
+    }
+    // The drill page has a part for every stop.
+    const drill = fs.readFileSync(path.join(ROOT, 'content', dir, info.drill), 'utf8');
+    const dd = JSON.parse(/<script type="application\/json" id="drill-data">([\s\S]*?)<\/script>/.exec(drill)[1]);
+    const parts = new Set((dd.sections || []).map((x) => x.id));
+    for (const id of info.stops) assert.ok(parts.has(id), `${where}: the drill has no part "${id}"`);
+    assert.equal(dd.id, data.drillId, `${where}: the drill's id differs, so its saved levels would not show`);
+    // Its placements name only stops the page has.
+    const pinFile = path.join(ROOT, 'content', dir, `${name}.practice.json`);
+    if (fs.existsSync(pinFile)) {
+      const pins = readChecklistPins(fs.readFileSync(pinFile, 'utf8'));
+      for (const [key, pin] of Object.entries(pins.questions)) for (const id of pin.s) assert.ok(info.stops.includes(id), `${where}: ${key} is placed on "${id}", which is not a stop`);
+    }
+  }
+});
+const p0 = (parts) => parts.every((p, i) => (i === 0 ? p.start === 0 : Math.abs(p.start - (parts[i - 1].start + parts[i - 1].dur)) < 0.01));
+
+test('the site copy of each narrated checklist links to Shuffle mode, its drill and real questions', { skip: !built && 'run npm run build first' }, () => {
+  const files = fs.readdirSync(path.join(DIST, 'files'), { recursive: true }).filter((f) => /\.html$/.test(String(f)))
+    .map((f) => ({ f: String(f), at: path.join(DIST, 'files', String(f)) })).filter(({ at }) => /id="cn-data"/.test(fs.readFileSync(at, 'utf8')));
+  assert.equal(files.length, checklists().length, 'a narrated checklist is missing from dist/files');
+  for (const { f, at } of files) {
+    const html = fs.readFileSync(at, 'utf8');
+    const m = /<script type="application\/json" id="cn-site">([^<]*)<\/script>/.exec(html);
+    assert.ok(m, `${f}: no cn-site block`);
+    const S = JSON.parse(m[1]);
+    for (const u of [S.shuffle, S.back, S.drill]) assert.ok(!u.startsWith('/') && !/^[a-z]+:/i.test(u), `${f}: ${u} is not relative`);
+    const shuffle = path.join(path.dirname(at), S.shuffle);
+    assert.ok(fs.existsSync(path.join(shuffle, 'index.html')), `${f}: ${S.shuffle} isn't Shuffle mode`);
+    assert.ok(fs.existsSync(path.join(shuffle, S.back, 'index.html')), `${f}: ${S.back} doesn't lead back to the page`);
+    assert.match(fs.readFileSync(path.join(path.dirname(at), S.drill), 'utf8'), /id="drill-data"/, `${f}: ${S.drill} isn't the drill`);
+    const stops = new Set(checklistInfo(html).stops);
+    const sets = S.sets.map((s) => new Set(JSON.parse(fs.readFileSync(path.join(DIST, 'play', 'data', S.course, `${s}.json`), 'utf8')).map((q) => String(q.n))));
+    for (const [id, list] of Object.entries(S.stops)) {
+      assert.ok(stops.has(id), `${f}: ${id} isn't a stop on the page`);
+      for (const [i, n] of list) assert.ok(sets[i]?.has(n), `${f}: ${S.sets[i]}#${n} isn't a question`);
+    }
+    // Every audio part is served beside the page.
+    const data = JSON.parse(/<script type="application\/json" id="cn-data">([\s\S]*?)<\/script>/.exec(html)[1]);
+    for (const p of data.parts) assert.ok(fs.existsSync(path.join(path.dirname(at), p.src)), `${f}: ${p.src} is not served`);
   }
 });

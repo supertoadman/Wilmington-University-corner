@@ -53,3 +53,35 @@ questions on that case.
 After adding or editing questions in a course with a narrated page, run `check`, review the questions it lists, and
 `freeze` with fixes. After regenerating a narrated page, run `check`: a renamed card's `rid` loses its pins, and
 `tests/narrated.test.mjs` fails until they are re-audited.
+
+## The narrated checklist
+
+`content/Con Law II/First_Amendment_Checklist_Narrated.html` (a `cn-data` block, not `nr-data`) is a different kind of
+page: it plays a recording a sentence at a time and stops after each part of the essay checklist to offer the
+Checklist Drill on that part or the course's quiz questions on it. None of the above applies to it: the audit script
+does not see it, and the build never guesses where its questions go. Its placements sit beside it in the same place
+but in their own format:
+
+```
+content/Con Law II/First_Amendment_Checklist_Narrated.html.practice.json
+{
+  "format": "checklist-practice/v1",
+  "note": "…",
+  "questions": {
+    "<set slug>:<n>": { "h": "1a2b3c4d", "s": ["q4", "q16"] },
+    "<set slug>:<n>": { "h": "5e6f7a8b", "s": [] }
+  }
+}
+```
+
+- `s` lists the stops (the page's stop ids, which are the drill's part ids: `q1` … `q14`, `q16` for questions 15
+  and 16 together, `religion`, `association`); `[]` means the checklist does not cover what the question tests.
+- `h` is the same fingerprint as above. A question whose fingerprint no longer matches, or that the file does not
+  list, is left off every stop until it is placed again.
+- The file is written by the page's own `map-questions.mjs` (in the Con Law II course folder, under
+  `Narration/Checklist/Page build`), which places each question by its topic label: rules for single topic tags
+  first, then for whole topic areas. Run it after `npm run build`, with `--list` to read every placement, then
+  build again. The build's `narrated checklist:` line says how many questions are on how many stops and how many
+  are new or changed since they were placed.
+- The build puts the result in the served copy as `#cn-site` (`checklistPractice()` and `injectChecklistSite()` in
+  `scripts/lib/narrated.mjs`), with Shuffle mode's address, the way back, and the drill page's served file.

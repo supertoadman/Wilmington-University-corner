@@ -222,3 +222,77 @@ export function injectNarratedPractice(html, practice) {
   const json = JSON.stringify(practice).replace(/</g, '\\u003c');
   return `${html.slice(0, m.index)}<script type="application/json" id="nr-practice">${json}</script>\n${html.slice(m.index)}`;
 }
+
+// ---------------------------------------------------------------------------------------------------------------
+// The narrated checklist: a page that plays a recording a sentence at a time (the First Amendment essay checklist),
+// made by its own generator, with its data in <script type="application/json" id="cn-data">. After each part it can
+// stop and offer a drill page on that part or the course's quiz questions on it, so the site's copy gets #cn-site:
+// { shuffle, back, course, drill, sets: [set slugs], stops: { stop id: [[set index, n], ...] } }, where shuffle is
+// Shuffle mode's address from the page, back is the page's own document page from Shuffle mode, and drill is the
+// drill page's served file beside it. Which questions go with which stop is never guessed: only the placements in
+// <file>.practice.json beside the page (format checklist-practice/v1, written by the page's own tools) are used,
+// each with the question's fingerprint, so a rewritten question drops off until it is placed again.
+// A downloaded copy has no #cn-site and only plays.
+// ---------------------------------------------------------------------------------------------------------------
+
+const CHECKLIST_DATA = /<script type="application\/json" id="cn-data">([\s\S]*?)<\/script>/;
+export const CHECKLIST_PINS_FORMAT = 'checklist-practice/v1';
+
+/** A narrated checklist's key, title, drill file and stop ids from its cn-data block, or null when the page isn't one. */
+export function checklistInfo(html) {
+  const m = CHECKLIST_DATA.exec(html);
+  if (!m) return null;
+  try {
+    const d = JSON.parse(m[1]);
+    if (typeof d.key !== 'string' || typeof d.title !== 'string' || !Array.isArray(d.stops)) return null;
+    return { key: d.key, title: d.title, drill: typeof d.drill === 'string' ? d.drill : null, stops: d.stops.map((s) => String(s.id)) };
+  } catch {
+    return null;
+  }
+}
+
+/** The placements beside a narrated checklist (<file>.practice.json): { questions: { "<set>:<n>": { h, s: [stop ids] } } }. */
+export function readChecklistPins(text) {
+  const d = JSON.parse(text);
+  if (d?.format !== CHECKLIST_PINS_FORMAT || !d.questions || typeof d.questions !== 'object') throw new Error(`not a ${CHECKLIST_PINS_FORMAT} file`);
+  return d;
+}
+
+/**
+ * Which of a course's questions each stop of a narrated checklist offers. stops: the page's stop ids; sets:
+ * [{ slug, questions }] in the play/data shape; pins: readChecklistPins() or null. Returns { sets, stops, placed,
+ * total, stale, lost }: stops maps a stop id to [[set index, n], ...], only sets with a placed question are
+ * listed, stale counts questions whose text changed since they were placed (or that were never placed), and lost
+ * names placements on a stop the page no longer has.
+ */
+export function checklistPractice(stops, sets, pins) {
+  const out = { sets: [], stops: {}, placed: 0, total: 0, stale: 0, lost: [] };
+  const known = new Set(stops);
+  const setIndex = new Map();
+  for (const { slug, questions } of sets) {
+    for (const q of questions) {
+      out.total++;
+      const key = `${slug}:${q.n}`;
+      const pin = pins?.questions?.[key];
+      if (!pin || pin.h !== questionHash(q)) { out.stale++; continue; }
+      const at = [...new Set(Array.isArray(pin.s) ? pin.s.map(String) : [])];
+      let any = false;
+      for (const id of at) {
+        if (!known.has(id)) { out.lost.push(`${key} → ${id}`); continue; }
+        if (!setIndex.has(slug)) { setIndex.set(slug, out.sets.length); out.sets.push(slug); }
+        (out.stops[id] ||= []).push([setIndex.get(slug), String(q.n)]);
+        any = true;
+      }
+      if (any) out.placed++;
+    }
+  }
+  return out;
+}
+
+/** Adds the #cn-site block just before the page's cn-data block (the site's copy only). */
+export function injectChecklistSite(html, site) {
+  const m = CHECKLIST_DATA.exec(html);
+  if (!m) return html;
+  const json = JSON.stringify(site).replace(/</g, '\\u003c');
+  return `${html.slice(0, m.index)}<script type="application/json" id="cn-site">${json}</script>\n${html.slice(m.index)}`;
+}

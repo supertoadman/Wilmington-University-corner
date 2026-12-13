@@ -24,7 +24,7 @@ import { refIndex, injectRefs, outlineSections } from './lib/refs.mjs';
 import { readCaseLinks, caseCards, linkCaseNames } from './lib/case-links.mjs';
 import { readMcq, normalizeMcq, hasMcqBlock, mcqText } from './lib/mcq.mjs';
 import { renderPracticeShell, injectAnswerLog } from './lib/practice-shell.mjs';
-import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice, readPracticePins } from './lib/narrated.mjs';
+import { narratedInfo, injectNarratedMix, practiceFor, injectNarratedPractice, readPracticePins, checklistInfo, readChecklistPins, checklistPractice, injectChecklistSite } from './lib/narrated.mjs';
 import { extractQuestions } from './lib/quiz.mjs';
 import { readCards, normalizeCards, hasCardsBlock, cardsText } from './lib/cards.mjs';
 import { renderCardsShell } from './lib/cards-shell.mjs';
@@ -495,9 +495,37 @@ function narratedPractice(d) {
     course: d.subject.slug, sets: p.sets, cards: p.cards,
   };
 }
+// A narrated checklist (its own generator; cn-data, see scripts/lib/narrated.mjs) stops after each part to offer a
+// drill page or the course's questions on it: its served copy gets #cn-site, with Shuffle mode's address, the way
+// back, the drill page's served file (the document its data names), and each stop's questions from the placements
+// beside the page (<file>.practice.json). Nothing is guessed: a question with no placement is left out.
+const checklists = new Map(subjects.flatMap((s) => s.documents).filter((d) => !d.archived && d.zipped && /\.html?$/i.test(d.filename))
+  .map((d) => [d, checklistInfo(d.raw.toString('utf8'))]).filter(([, info]) => info));
+function checklistSite(d) {
+  const info = checklists.get(d);
+  const drill = info.drill ? d.subject.documents.find((x) => x.source === info.drill && !x.archived && x.zipped) : null;
+  if (!drill) { console.warn(`  narrated checklist: ${d.id}: its drill page (${info.drill || 'none named'}) is not in the course, so it will only play`); return null; }
+  const sets = d.subject.documents.filter((x) => x.type === 'practice' && x.format.mime === 'text/html' && !x.archived)
+    .map((x) => ({ slug: x.slug, questions: questionsOf(x) })).filter((x) => x.questions.length);
+  const pinFile = path.join(CONTENT, d.subject.folder, `${d.source}.practice.json`);
+  const pins = fs.existsSync(pinFile) ? readChecklistPins(fs.readFileSync(pinFile, 'utf8')) : null;
+  const p = checklistPractice(info.stops, sets, pins);
+  if (p.lost.length) console.warn(`  narrated checklist: ${d.id}: ${p.lost.length} placement(s) name a stop the page no longer has: ${p.lost.slice(0, 5).join(', ')}`);
+  console.log(`  narrated checklist: ${d.id}: ${p.placed} of ${p.total} questions on ${Object.keys(p.stops).length} of ${info.stops.length} stops${p.stale ? ` (${p.stale} new or changed since they were placed: rerun the page's map-questions.mjs)` : ''}`);
+  return {
+    shuffle: `${path.posix.relative(path.posix.dirname(P.file(d)), 'shuffle')}/`,
+    back: `${path.posix.relative('shuffle', P.doc(d))}/`,
+    course: d.subject.slug, drill: path.posix.relative(path.posix.dirname(P.file(d)), P.file(drill)),
+    sets: p.sets, stops: p.stops,
+  };
+}
 const withRefs = (d) => {
-  if (!refPages.has(d) && !d.practiceShell && !narratedPages.has(d)) return d.raw;
+  if (!refPages.has(d) && !d.practiceShell && !narratedPages.has(d) && !checklists.has(d)) return d.raw;
   let html = d.raw.toString('utf8');
+  if (checklists.has(d)) {
+    const site = checklistSite(d);
+    if (site) html = injectChecklistSite(html, site);
+  }
   if (narratedPages.has(d)) {
     html = injectNarratedMix(html, narratedFor(d));
     const practice = narratedPractice(d);
