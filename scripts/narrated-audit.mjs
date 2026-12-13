@@ -7,7 +7,7 @@
 //   node scripts/narrated-audit.mjs labels "<Course folder>" [--set <slug or alias>] [--all]
 //   node scripts/narrated-audit.mjs show   "<Course folder>" <set:n> [<set:n> ...]
 //   node scripts/narrated-audit.mjs cards  "<Course folder>" [--page <file part>]
-//   node scripts/narrated-audit.mjs freeze "<Course folder>" --page <file part> [--fixes <file.json>]
+//   node scripts/narrated-audit.mjs freeze "<Course folder>" --page <file part> [--fixes <file.json>] [--sets <slug,slug|all>]
 //   node scripts/narrated-audit.mjs check  ["<Course folder>"]
 //
 // dump: each narrated page's cards in order, each with the questions placed on it and how (pin = audited, rule =
@@ -18,6 +18,9 @@
 // the top); anywhere a key is read, "<alias>:<n>" and "<set slug>:<n>" both work. --all adds archived sets.
 // freeze: writes <page>.practice.json beside the page: every question's current cards (audited pin, else the guess),
 // with --fixes applied on top ({ "<set>:<n>": ["<rid>", ...] }, [] for no card). Unknown keys or rids are errors.
+// --sets limits the page to the sets named (slugs or aliases), written to the file as "sets": the page then offers
+// only their questions, and every command here shows only them for it. The limit stays on later freezes; --sets all
+// lifts it.
 // check: per narrated page, how many questions are audited, not yet audited, or pinned to a card that's gone; exits
 // 1 if a pin names a lost card or a pin file lists a question no set has.
 // Everything is read with JSON.parse or the build's readers; nothing in content/ is run.
@@ -239,7 +242,20 @@ function freeze(folder) {
     }
   }
   if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-  const p = practiceFor(page.html, sets.map((s) => ({ slug: s.slug, questions: s.questions })), { pins: pinsOf(page) });
+  // The sets the page draws on: --sets names them (slugs or aliases; "all" lifts a limit), else the pin file's own
+  // "sets" stays. A page limited to some sets pins only their questions.
+  const was = pinsOf(page);
+  let only = was?.sets || null;
+  if (flag('sets') !== null) {
+    only = flag('sets').toLowerCase() === 'all' ? null : flag('sets').split(',').map((x) => x.trim()).filter(Boolean).map((x) => {
+      const s = sets.find((y) => [y.slug, y.alias].some((z) => z.toLowerCase() === x.toLowerCase()));
+      if (!s) { console.error(`--sets: ${x}: no such active set (${sets.map((y) => y.slug).join(', ')})`); process.exit(1); }
+      return s.slug;
+    });
+  }
+  const p = practiceFor(page.html, sets.map((s) => ({ slug: s.slug, questions: s.questions })), { pins: was || only ? { format: PINS_FORMAT, questions: was?.questions || {}, ...(only && { sets: only }) } : null });
+  const stray = Object.keys(fixes).filter((k) => !p.why.some((w) => w.key === k));
+  if (stray.length) { console.error(`fixes: not in the sets this page draws on (${(only || []).join(', ')}): ${stray.join(', ')}`); process.exit(1); }
   const hashes = new Map(sets.flatMap((s) => s.questions.map((q) => [`${s.slug}:${q.n}`, questionHash(q)])));
   const questions = {};
   let changed = 0;
@@ -256,9 +272,9 @@ function freeze(folder) {
   };
   // One question per line, so a change shows as a one-line diff.
   const body = Object.entries(questions).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
-  const json = `{\n  "format": ${JSON.stringify(out.format)},\n  "page": ${JSON.stringify(out.page)},\n  "note": ${JSON.stringify(out.note)},\n  "questions": {\n${body}\n  }\n}\n`;
+  const json = `{\n  "format": ${JSON.stringify(out.format)},\n  "page": ${JSON.stringify(out.page)},\n  "note": ${JSON.stringify(out.note)},\n${only ? `  "sets": ${JSON.stringify(only)},\n` : ''}  "questions": {\n${body}\n  }\n}\n`;
   fs.writeFileSync(`${page.file}.practice.json`, json);
-  console.log(`wrote ${path.relative(ROOT, page.file)}.practice.json: ${Object.keys(questions).length} questions, ${Object.values(questions).filter((v) => !v.c.length).length} on no card, ${changed} changed by fixes`);
+  console.log(`wrote ${path.relative(ROOT, page.file)}.practice.json: ${Object.keys(questions).length} questions${only ? ` from ${only.join(', ')} only` : ''}, ${Object.values(questions).filter((v) => !v.c.length).length} on no card, ${changed} changed by fixes`);
 }
 
 function check(folder) {

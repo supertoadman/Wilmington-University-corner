@@ -30,6 +30,11 @@ content/<Course>/<Page>.html.practice.json
 - Questions a pin file doesn't list (a new set, new questions) are guessed. The build log line
   `narrated practice: … (N audited, M not yet)` counts them.
 - The build reads this file with `JSON.parse` only and skips it as a document (like `.meta.json`).
+- An optional `"sets": ["<set slug>", …]` beside `"questions"` limits the page to those sets. The course's other
+  sets are left out of it altogether: not guessed, not counted, not offered. Use it when a narration was written
+  from one set, so its stops quiz on that set (Professional Responsibility Rules to Recite draws only on
+  `pr-60-question-finals`, the 300 questions its explanations come from). `freeze --sets <slug,slug>` writes it, it
+  stays on later freezes, and `freeze --sets all` lifts it.
 
 Placement standard: a question goes on a card only if answering it turns on that card's rule or case, and all its
 cards lie in one part: the part that teaches its topic area. A cross-reference to a rule taught elsewhere (a 403
@@ -47,7 +52,7 @@ questions on that case.
 | `dump "<Course>" [--page P] [--how text,area]` | Each card with the questions on it and how they got there. |
 | `show "<Course>" EPF:1.2 …` | One question in full, with choices and rationales. |
 | `cards "<Course>"` | The cards (`rid | label`) by part. |
-| `freeze "<Course>" --page P [--fixes f.json]` | Writes the pin file: every question's current cards, with `{ "<set or alias>:<n>": [rids] }` fixes on top. |
+| `freeze "<Course>" --page P [--fixes f.json] [--sets a,b]` | Writes the pin file: every question's current cards, with `{ "<set or alias>:<n>": [rids] }` fixes on top. `--sets` limits the page to those sets. |
 | `check ["<Course>"]` | Counts audited, not-yet-audited, and lost pins (cards the page no longer has); exits 1 on lost pins. |
 
 After adding or editing questions in a course with a narrated page, run `check`, review the questions it lists, and

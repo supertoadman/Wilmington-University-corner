@@ -131,6 +131,7 @@ export function questionHash(q) {
 export function readPracticePins(text) {
   const d = JSON.parse(text);
   if (d?.format !== PINS_FORMAT || !d.questions || typeof d.questions !== 'object') throw new Error(`not a ${PINS_FORMAT} file`);
+  if (d.sets !== undefined && !(Array.isArray(d.sets) && d.sets.length && d.sets.every((s) => typeof s === 'string' && s))) throw new Error('"sets" must be a list of set slugs');
   return d;
 }
 export const PINS_FORMAT = 'narrated-practice/v1';
@@ -139,7 +140,9 @@ export const PINS_FORMAT = 'narrated-practice/v1';
  * Which of a course's questions go with each card of a narrated page. sets: [{ slug, questions }] in the
  * play/data shape (q, o, a, e, oe, topic, n). pins: the page's audited placements (readPracticePins), which win
  * for every question they list with a matching fingerprint ("<set>:<n>": { h, c: [rids] }, c may be empty);
- * the rules above place the rest. Returns { sets, cards, placed, total, audited, unaudited, lost, why }, where
+ * the rules above place the rest. A pin file's optional "sets" (a list of set slugs) limits the page to those sets:
+ * the course's other sets are left out of it altogether, so a narration written from one set quizzes on that set.
+ * Returns { sets, cards, placed, total, audited, unaudited, lost, why }, where
  * cards maps each card's rid to [[set index, n], ...], only sets with a placed question are listed, lost names
  * pinned cards the page no longer has, and why lists each question's cards and how they were chosen (pin, rule,
  * case, area or text, with the text likeness).
@@ -150,6 +153,7 @@ export function practiceFor(html, sets, { pins = null } = {}) {
   if (!cards.length) return out;
   const byRid = new Map(cards.map((c, i) => [c.rid, i]));
   const pinned = pins?.questions || null;
+  if (Array.isArray(pins?.sets)) sets = sets.filter((s) => pins.sets.includes(s.slug));
   const match = matcher(cards.map((c) => ({ text: c.text })));
   const setIndex = new Map();
   const put = (ci, slug, n) => {

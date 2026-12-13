@@ -318,6 +318,59 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .defs > div.anim > dt { animation: e-slide .7s var(--spring) both; }
 .defs > div.anim > dd { animation: e-fade .7s .15s both; }
 
+/* ---------- Explanations: what the narration says after a rule, a sentence at a time (--explain) ---------- */
+/* A card with an explanation grows as it is read, so it hangs from the top of the stage, not its middle. */
+.nr-slide > .nr-card.has-ex { margin-top: clamp(0px, 4vh, 34px); margin-bottom: auto; }
+/* Until it is said, a sentence takes no room. */
+.nr-card .nr-ex:not(.on), .nr-card .nr-ex [data-t]:not(.on) { display: none; }
+.nr-ex { margin: 2px 22px 12px; padding: 13px 0 2px; border-top: 1px dashed var(--line-strong); }
+.nr-card .nr-ex.anim { animation: none; clip-path: none; }
+.nr-ex-h { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font: 700 11.5px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink); }
+.nr-ex-h::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 calc(3px + var(--v) * 5px) color-mix(in srgb, var(--accent) 24%, transparent); }
+.nr-ex-h::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-strong), transparent); transform-origin: 0 50%; }
+.nr-ex.anim .nr-ex-h { animation: e-slide .7s var(--spring) both; }
+.nr-ex.anim .nr-ex-h::after { animation: t-line .9s .15s var(--ease) both; }
+.nr-ex-p { margin: 0 0 12px; }
+.nr-ex-p:last-child { margin-bottom: 4px; }
+/* One sentence to a line. The one being said stands forward, and its words light as they are spoken; the ones
+   already said step back. */
+.nr-ex-s { display: block; position: relative; margin: 0 -10px; padding: 5px 10px 5px 15px; border-radius: 10px; font-size: clamp(16.5px, 1.65vw, 19px); line-height: 1.55; color: var(--text); opacity: .62; transition: opacity .6s, background-color .6s; }
+.nr-ex-s::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--accent); transform: scaleY(0); transform-origin: 50% 0; transition: transform .45s var(--ease); }
+.nr-card .nr-ex-s.on { opacity: .62; }
+.nr-card .nr-ex-s.on.now { opacity: 1; background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.nr-ex-s.now::before { transform: scaleY(1); }
+.nr-ex-s .w { transition: opacity .22s, color .3s, text-shadow .3s; }
+.nr-ex-s.now .w { opacity: .4; }
+.nr-ex-s.now .w.lit { opacity: 1; }
+.nr-ex-s.now .w.cur { color: var(--accent-ink); text-shadow: 0 0 calc(6px + var(--v) * 10px) color-mix(in srgb, var(--accent) 40%, transparent); }
+.nr-ex-s .w.ref { color: var(--accent-ink); font-weight: 650; }
+/* While the explanation is read, the rule above steps back. */
+.nr-card.has-ex .r-body { transition: opacity .8s var(--ease); }
+.nr-card.explaining .r-body { opacity: .58; }
+/* Paused, everything on the card reads at full strength. */
+.nr-app:not(.is-playing) .nr-card .nr-ex-s.on, .nr-app:not(.is-playing) .nr-card.explaining .r-body, .nr-app:not(.is-playing) .nr-ex-s.now .w { opacity: 1; }
+/* Nine entrances, taken in turn (recite-narrated.js sets data-sfx). */
+.nr-card .nr-ex-s.anim { animation-duration: .7s; animation-fill-mode: both; animation-timing-function: var(--spring); clip-path: none; }
+.nr-card .nr-ex-s.anim .w { animation: none; }
+.nr-card .nr-ex-s[data-sfx="rise"].anim { animation-name: x-rise; }
+@keyframes x-rise { from { opacity: 0; transform: translateY(18px); } }
+.nr-card .nr-ex-s[data-sfx="slide"].anim { animation-name: x-slide; }
+@keyframes x-slide { from { opacity: 0; transform: translateX(-34px); } }
+.nr-card .nr-ex-s[data-sfx="blur"].anim { animation-name: x-blur; animation-timing-function: var(--ease); animation-duration: .9s; }
+@keyframes x-blur { from { opacity: 0; filter: blur(10px); transform: scale(1.03); } }
+.nr-card .nr-ex-s[data-sfx="flip"].anim { animation-name: x-flip; transform-origin: 50% 0; animation-duration: .8s; }
+@keyframes x-flip { from { opacity: 0; transform: perspective(700px) rotateX(-80deg); } }
+.nr-card .nr-ex-s[data-sfx="pop"].anim { animation-name: x-pop; transform-origin: 8% 50%; }
+@keyframes x-pop { from { opacity: 0; transform: scale(.8); } }
+.nr-card .nr-ex-s[data-sfx="unroll"].anim { animation-name: x-unroll; animation-timing-function: cubic-bezier(.6, 0, .2, 1); animation-duration: .8s; }
+@keyframes x-unroll { from { clip-path: inset(0 100% 0 0 round 10px); } to { clip-path: inset(0 0 0 0 round 10px); } }
+.nr-card .nr-ex-s[data-sfx="drop"].anim { animation-name: x-drop; animation-timing-function: cubic-bezier(.3, 1.5, .5, 1); }
+@keyframes x-drop { from { opacity: 0; transform: translateY(-20px) rotate(-.8deg); } }
+.nr-card .nr-ex-s[data-sfx="swing"].anim { animation-name: x-swing; transform-origin: 0 50%; animation-duration: .85s; }
+@keyframes x-swing { from { opacity: 0; transform: perspective(700px) rotateY(55deg); } }
+.nr-card .nr-ex-s[data-sfx="words"].anim { animation-name: e-fade; animation-duration: .2s; }
+.nr-card .nr-ex-s[data-sfx="words"].anim .w { animation: e-word .5s var(--spring) both; animation-delay: calc(var(--i) * 20ms); }
+
 /* ---------- Card entrances and exits ---------- */
 .nr-slide.in > .nr-card { animation-duration: 1s; animation-fill-mode: both; animation-timing-function: var(--ease); }
 .in-rise > .nr-card { animation-name: c-rise; animation-timing-function: var(--spring) !important; }
@@ -505,13 +558,13 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-qm-seg input:checked + span { background: var(--accent); color: #fff; }
 :root[data-theme="dark"] .nr-qm-seg input:checked + span { color: #0f151b; }
 .nr-qm-seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-.nr-qm-more { max-width: 460px; margin: 8px auto 0; font: 13px/1.6 var(--sans); color: var(--muted); }
+.nr-qm-more, .nr-qm-off { max-width: 460px; margin: 8px auto 0; font: 13px/1.6 var(--sans); color: var(--muted); }
 .nr-qm-more label { white-space: nowrap; color: var(--text); font-weight: 600; }
 .nr-qm-more select { margin-left: 4px; padding: 2px 4px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: 600 13px/1.3 var(--sans); cursor: pointer; }
 .nr-qm-more select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .nr-pqd .nr-qm { margin: 12px 4px 4px; padding: 0 2px 14px; border-bottom: 1px solid var(--line); }
 .nr-pqd .nr-qm-h { margin: 0 4px 8px; }
-.nr-pqd .nr-qm-more { margin: 8px 4px 0; }
+.nr-pqd .nr-qm-more, .nr-pqd .nr-qm-off { margin: 8px 4px 0; }
 /* Quiz mode on: a dot on the top bar's Practice button. */
 .quiz-on .nr-pq-open::after { content: ""; flex: none; width: 7px; height: 7px; margin-left: 2px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 25%, transparent); }
 
@@ -644,6 +697,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   .nr-slide { padding: 6px 10px 24px; }
   .nr-rhead { padding: 14px 14px 10px; flex-wrap: wrap; }
   .nr-card .r-body { padding: 6px 14px 12px; }
+  .nr-ex { margin: 2px 14px 10px; }
+  .nr-ex-s { margin: 0 -6px; padding: 5px 6px 5px 13px; }
   .nr-player { padding: 6px 10px calc(8px + env(safe-area-inset-bottom)); }
   .nr-controls { grid-template-columns: 1fr auto; }
   .nr-time { grid-column: 1; grid-row: 2; }
@@ -782,6 +837,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <div class="nr-qm" role="group" aria-labelledby="nr-qm-h-menu" hidden>
 <p class="nr-qm-h" id="nr-qm-h-menu">Quiz me as I go</p>
 <div class="nr-qm-seg"><label><input type="radio" name="nr-qm-menu" value="off"><span>Off</span></label><label><input type="radio" name="nr-qm-menu" value="part"><span>After each part</span></label><label><input type="radio" name="nr-qm-menu" value="rule"><span>After each rule</span></label></div>
+<p class="nr-qm-off">Off plays the narration straight through. Pick a stop and it pauses there for the questions on what you just heard.</p>
 <p class="nr-qm-more" hidden>The narration pauses for the questions on what you just heard. <label>Questions each stop <select aria-label="Questions each stop"><option value="0">All</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>. Continue moves on whenever you like.</p>
 </div>
 <div class="nr-pqd-now" id="nr-pqd-now" hidden><p class="nr-pqd-h">On screen now</p><div class="nr-pqd-now-btns"></div></div>
@@ -804,6 +860,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <div class="nr-qm" role="group" aria-labelledby="nr-qm-h-start" hidden>
 <p class="nr-qm-h" id="nr-qm-h-start">Quiz me as I go</p>
 <div class="nr-qm-seg"><label><input type="radio" name="nr-qm-start" value="off"><span>Off</span></label><label><input type="radio" name="nr-qm-start" value="part"><span>After each part</span></label><label><input type="radio" name="nr-qm-start" value="rule"><span>After each rule</span></label></div>
+<p class="nr-qm-off">Off plays the narration straight through. Pick a stop and it pauses there for the questions on what you just heard.</p>
 <p class="nr-qm-more" hidden>The narration pauses for the questions on what you just heard. <label>Questions each stop <select aria-label="Questions each stop"><option value="0">All</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>. Continue moves on whenever you like.</p>
 </div>
 <p class="nr-start-keys">Space play or pause · ← → 10 seconds · N / P next or previous rule · S speed · R loop · C captions · B build my audio · T contents</p>
@@ -1772,6 +1829,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const card = document.importNode($(`#${b.id}`, x.src.cards), true);
     card.removeAttribute('id'); card.hidden = false;
     card.dataset.fx = ELFX[pb];
+    prepExplain(card, pb);
     const next = document.createElement('div');
     next.className = 'nr-slide';
     next.append(card);
@@ -1850,6 +1908,41 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     });
     h.setAttribute('aria-label', text);
   }
+  // ---------- Explanations: what a narration says after a rule, on the card a sentence at a time ----------
+  // A card's .nr-ex (build-recite-narrated.mjs --explain) holds the paragraphs the narration adds after the rule.
+  // Each sentence is a target of its own and takes no room until it is said; its data-w gives when each of its words
+  // is said (hundredths of a second from the sentence's start), so the words light up as they are spoken. Sentences
+  // take turns among a few entrances, the same ones on every visit, and rule numbers in them wear the accent.
+  const SFX = ['rise', 'slide', 'blur', 'flip', 'words', 'pop', 'unroll', 'drop', 'swing'];
+  const RULE_NO = /^\(?\d+\.\d+(?:\([a-z0-9]{1,3}\))*[.,;:)]*$/i, PARA_NO = /^(?:\([a-z0-9]{1,3}\))+[.,;:]*$/i;
+  function prepExplain(card, pb) {
+    $$('.nr-ex-s', card).forEach((n, i) => {
+      n.dataset.sfx = SFX[(pb * 5 + i * 4) % SFX.length];
+      const words = n.textContent.split(/[ \t\r\n]+/).filter(Boolean);
+      const at = (n.dataset.w || '').split(' ').filter(Boolean).map((x) => +x / 100);
+      n.textContent = '';
+      words.forEach((w, k) => {
+        const sp = el('span', 'w', w);
+        sp.style.setProperty('--i', k);
+        const before = k ? words[k - 1] : '';
+        const listed = k > 1 && /^(and|or|through)$/i.test(before) && n.children[k - 2].classList.contains('ref'); // "(b) and (c)", "1.7 or 1.9"
+        if (RULE_NO.test(w) || (PARA_NO.test(w) && (/^paragraphs?$/i.test(before) || listed))) { sp.classList.add('ref'); if (/^(rules?|paragraphs?)$/i.test(before)) n.lastElementChild.classList.add('ref'); }
+        if (k) n.append(' ');
+        n.append(sp);
+      });
+      n.wordAt = at.length === words.length ? at : null;
+      n.wordLit = -1;
+    });
+  }
+  // Light the words of the sentence being said, up to the one whose time has come.
+  function lightWords(n, dt) {
+    const at = n.wordAt, ws = n.children;
+    let k = ws.length;
+    if (at) { k = 0; while (k < at.length && at[k] <= dt + 0.08) k++; }
+    if (k === n.wordLit) return;
+    for (let i = 0; i < ws.length; i++) { ws[i].classList.toggle('lit', i < k); ws[i].classList.toggle('cur', i === k - 1); }
+    n.wordLit = k;
+  }
   // Split a target's own text into words (not inside nested lists), for the word-by-word styles.
   function splitWords(n) {
     if (n.dataset.split) return;
@@ -1879,11 +1972,11 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const n = x.n;
     n.classList.add('on');
     if (!animate || reduce) return;
+    follow(n); // before its entrance moves it: where it will rest
     const fx = n.closest('.nr-card').dataset.fx;
-    if ((fx === 'words' || fx === 'type') && n.closest('.rule') && !n.matches('.tag')) splitWords(n);
+    if ((fx === 'words' || fx === 'type') && n.closest('.rule') && !n.matches('.tag') && !n.closest('.nr-ex')) splitWords(n);
     n.classList.remove('anim'); void n.offsetWidth; n.classList.add('anim');
     setTimeout(() => n.classList.remove('anim'), 2600);
-    follow(n);
   }
   function hide(x) { x.on = false; x.n.classList.remove('on', 'anim', 'now'); }
   function updateHint(animate) {
@@ -1981,7 +2074,14 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
       else if (x.on) { hide(x); changed = true; }
     }
     const ln = latest && latest.n;
-    if (ln !== nowEl) { if (nowEl) nowEl.classList.remove('now'); nowEl = ln; if (nowEl && slide && slide.contains(nowEl)) nowEl.classList.add('now'); }
+    if (ln !== nowEl) {
+      if (nowEl) nowEl.classList.remove('now');
+      nowEl = ln;
+      if (nowEl && slide && slide.contains(nowEl)) nowEl.classList.add('now');
+      const card = slide && slide.firstElementChild;
+      if (card && card.classList.contains('has-ex')) card.classList.toggle('explaining', !!(nowEl && nowEl.closest('.nr-ex')));
+    }
+    if (nowEl && nowEl.wordLit !== undefined) lightWords(nowEl, T - latest.t);
     if (changed) updateHint(true);
     // Voice glow from the loudness envelope (10 per second).
     const e = src.D.env[clip().p]; const k = Math.floor(local() * 10);
@@ -2441,6 +2541,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
       for (const r of $$('input[type="radio"]', f)) r.checked = r.value === qz.mode;
       const sel = $('select', f); if (sel) sel.value = String(qz.cap);
       const more = $('.nr-qm-more', f); if (more) more.hidden = !on;
+      const offNote = $('.nr-qm-off', f); if (offNote) offNote.hidden = on;
     }
     app.classList.toggle('quiz-on', on);
     const what = qz.mode === 'part' ? 'after each part' : `after each ${SELF.unit[0]}`;

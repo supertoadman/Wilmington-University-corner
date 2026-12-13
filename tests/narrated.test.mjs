@@ -169,6 +169,25 @@ test('audited placements win over the guesses, and lapse when the question chang
   assert.throws(() => readPracticePins('{"questions":{}}'));
 });
 
+test('a pin file\'s "sets" limits a narrated page to those question sets', () => {
+  const html = narratedPage([
+    { rid: 'r16', cite: 'MR 1.6', title: 'Confidentiality', body: 'information relating to the representation' },
+    { rid: 'r84', cite: 'MR 8.4', title: 'Misconduct', body: 'dishonesty fraud deceit' },
+  ]);
+  const q = (n, topic) => ({ n, topic, q: `Question ${n}.`, o: ['x', 'y'], a: 0, e: '' });
+  const sets = [{ slug: 'finals', questions: [q('1', 'Confidentiality — MR 1.6(a): the duty'), q('2', 'Regulation — MR 8.4(c): deceit')] },
+    { slug: 'book', questions: [q('1', 'Confidentiality — MR 1.6(b): exceptions'), q('2', 'Regulation — MR 8.4(b): crimes')] }];
+  const all = practiceFor(html, sets);
+  assert.deepEqual([all.total, all.placed, all.sets], [4, 4, ['finals', 'book']]);
+  const pins = readPracticePins(JSON.stringify({ format: 'narrated-practice/v1', sets: ['finals'], questions: {} }));
+  const p = practiceFor(html, sets, { pins });
+  assert.deepEqual([p.total, p.placed, p.sets], [2, 2, ['finals']], 'the other set is not counted, placed or listed');
+  assert.deepEqual(p.cards, { r16: [[0, '1']], r84: [[0, '2']] });
+  assert.ok(p.why.every((w) => w.key.startsWith('finals:')));
+  assert.throws(() => readPracticePins(JSON.stringify({ format: 'narrated-practice/v1', sets: 'finals', questions: {} })), /sets/);
+  assert.throws(() => readPracticePins(JSON.stringify({ format: 'narrated-practice/v1', sets: [], questions: {} })), /sets/);
+});
+
 // Questions added since the last audit are only reported (the build log, narrated-audit.mjs check), not failed here,
 // so a new practice set doesn't hold up a deploy.
 test('content/ audited placements name real cards and real questions', async () => {
