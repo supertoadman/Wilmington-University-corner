@@ -331,7 +331,7 @@ async function loadSubjects() {
         if (!/<meta[^>]+name=["']viewport["']/i.test(html)) {
           const tag = '<meta name="viewport" content="width=device-width, initial-scale=1">';
           // Insert after <head>, <html> or the doctype, whichever exists; some files are bare fragments.
-          const anchor = [/<head[^>]*>/i, /<html[^>]*>/i, /<!doctype[^>]*>/i].find((re) => re.test(html));
+          const anchor = [/<head\b[^>]*>/i, /<html\b[^>]*>/i, /<!doctype[^>]*>/i].find((re) => re.test(html));
           html = anchor ? html.replace(anchor, (m) => `${m}
 ${tag}`) : `${tag}
 ${html}`;
