@@ -318,6 +318,59 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .defs > div.anim > dt { animation: e-slide .7s var(--spring) both; }
 .defs > div.anim > dd { animation: e-fade .7s .15s both; }
 
+/* ---------- Explanations: what the narration says after a rule, a sentence at a time (--explain) ---------- */
+/* A card with an explanation grows as it is read, so it hangs from the top of the stage, not its middle. */
+.nr-slide > .nr-card.has-ex { margin-top: clamp(0px, 4vh, 34px); margin-bottom: auto; }
+/* Until it is said, a sentence takes no room. */
+.nr-card .nr-ex:not(.on), .nr-card .nr-ex [data-t]:not(.on) { display: none; }
+.nr-ex { margin: 2px 22px 12px; padding: 13px 0 2px; border-top: 1px dashed var(--line-strong); }
+.nr-card .nr-ex.anim { animation: none; clip-path: none; }
+.nr-ex-h { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font: 700 11.5px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink); }
+.nr-ex-h::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 calc(3px + var(--v) * 5px) color-mix(in srgb, var(--accent) 24%, transparent); }
+.nr-ex-h::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-strong), transparent); transform-origin: 0 50%; }
+.nr-ex.anim .nr-ex-h { animation: e-slide .7s var(--spring) both; }
+.nr-ex.anim .nr-ex-h::after { animation: t-line .9s .15s var(--ease) both; }
+.nr-ex-p { margin: 0 0 12px; }
+.nr-ex-p:last-child { margin-bottom: 4px; }
+/* One sentence to a line. The one being said stands forward, and its words light as they are spoken; the ones
+   already said step back. */
+.nr-ex-s { display: block; position: relative; margin: 0 -10px; padding: 5px 10px 5px 15px; border-radius: 10px; font-size: clamp(16.5px, 1.65vw, 19px); line-height: 1.55; color: var(--text); opacity: .62; transition: opacity .6s, background-color .6s; }
+.nr-ex-s::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--accent); transform: scaleY(0); transform-origin: 50% 0; transition: transform .45s var(--ease); }
+.nr-card .nr-ex-s.on { opacity: .62; }
+.nr-card .nr-ex-s.on.now { opacity: 1; background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.nr-ex-s.now::before { transform: scaleY(1); }
+.nr-ex-s .w { transition: opacity .22s, color .3s, text-shadow .3s; }
+.nr-ex-s.now .w { opacity: .4; }
+.nr-ex-s.now .w.lit { opacity: 1; }
+.nr-ex-s.now .w.cur { color: var(--accent-ink); text-shadow: 0 0 calc(6px + var(--v) * 10px) color-mix(in srgb, var(--accent) 40%, transparent); }
+.nr-ex-s .w.ref { color: var(--accent-ink); font-weight: 650; }
+/* While the explanation is read, the rule above steps back. */
+.nr-card.has-ex .r-body { transition: opacity .8s var(--ease); }
+.nr-card.explaining .r-body { opacity: .58; }
+/* Paused, everything on the card reads at full strength. */
+.nr-app:not(.is-playing) .nr-card .nr-ex-s.on, .nr-app:not(.is-playing) .nr-card.explaining .r-body, .nr-app:not(.is-playing) .nr-ex-s.now .w { opacity: 1; }
+/* Nine entrances, taken in turn (recite-narrated.js sets data-sfx). */
+.nr-card .nr-ex-s.anim { animation-duration: .7s; animation-fill-mode: both; animation-timing-function: var(--spring); clip-path: none; }
+.nr-card .nr-ex-s.anim .w { animation: none; }
+.nr-card .nr-ex-s[data-sfx="rise"].anim { animation-name: x-rise; }
+@keyframes x-rise { from { opacity: 0; transform: translateY(18px); } }
+.nr-card .nr-ex-s[data-sfx="slide"].anim { animation-name: x-slide; }
+@keyframes x-slide { from { opacity: 0; transform: translateX(-34px); } }
+.nr-card .nr-ex-s[data-sfx="blur"].anim { animation-name: x-blur; animation-timing-function: var(--ease); animation-duration: .9s; }
+@keyframes x-blur { from { opacity: 0; filter: blur(10px); transform: scale(1.03); } }
+.nr-card .nr-ex-s[data-sfx="flip"].anim { animation-name: x-flip; transform-origin: 50% 0; animation-duration: .8s; }
+@keyframes x-flip { from { opacity: 0; transform: perspective(700px) rotateX(-80deg); } }
+.nr-card .nr-ex-s[data-sfx="pop"].anim { animation-name: x-pop; transform-origin: 8% 50%; }
+@keyframes x-pop { from { opacity: 0; transform: scale(.8); } }
+.nr-card .nr-ex-s[data-sfx="unroll"].anim { animation-name: x-unroll; animation-timing-function: cubic-bezier(.6, 0, .2, 1); animation-duration: .8s; }
+@keyframes x-unroll { from { clip-path: inset(0 100% 0 0 round 10px); } to { clip-path: inset(0 0 0 0 round 10px); } }
+.nr-card .nr-ex-s[data-sfx="drop"].anim { animation-name: x-drop; animation-timing-function: cubic-bezier(.3, 1.5, .5, 1); }
+@keyframes x-drop { from { opacity: 0; transform: translateY(-20px) rotate(-.8deg); } }
+.nr-card .nr-ex-s[data-sfx="swing"].anim { animation-name: x-swing; transform-origin: 0 50%; animation-duration: .85s; }
+@keyframes x-swing { from { opacity: 0; transform: perspective(700px) rotateY(55deg); } }
+.nr-card .nr-ex-s[data-sfx="words"].anim { animation-name: e-fade; animation-duration: .2s; }
+.nr-card .nr-ex-s[data-sfx="words"].anim .w { animation: e-word .5s var(--spring) both; animation-delay: calc(var(--i) * 20ms); }
+
 /* ---------- Card entrances and exits ---------- */
 .nr-slide.in > .nr-card { animation-duration: 1s; animation-fill-mode: both; animation-timing-function: var(--ease); }
 .in-rise > .nr-card { animation-name: c-rise; animation-timing-function: var(--spring) !important; }
@@ -505,13 +558,13 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 .nr-qm-seg input:checked + span { background: var(--accent); color: #fff; }
 :root[data-theme="dark"] .nr-qm-seg input:checked + span { color: #0f151b; }
 .nr-qm-seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-.nr-qm-more { max-width: 460px; margin: 8px auto 0; font: 13px/1.6 var(--sans); color: var(--muted); }
+.nr-qm-more, .nr-qm-off { max-width: 460px; margin: 8px auto 0; font: 13px/1.6 var(--sans); color: var(--muted); }
 .nr-qm-more label { white-space: nowrap; color: var(--text); font-weight: 600; }
 .nr-qm-more select { margin-left: 4px; padding: 2px 4px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: 600 13px/1.3 var(--sans); cursor: pointer; }
 .nr-qm-more select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .nr-pqd .nr-qm { margin: 12px 4px 4px; padding: 0 2px 14px; border-bottom: 1px solid var(--line); }
 .nr-pqd .nr-qm-h { margin: 0 4px 8px; }
-.nr-pqd .nr-qm-more { margin: 8px 4px 0; }
+.nr-pqd .nr-qm-more, .nr-pqd .nr-qm-off { margin: 8px 4px 0; }
 /* Quiz mode on: a dot on the top bar's Practice button. */
 .quiz-on .nr-pq-open::after { content: ""; flex: none; width: 7px; height: 7px; margin-left: 2px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 25%, transparent); }
 
@@ -644,6 +697,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
   .nr-slide { padding: 6px 10px 24px; }
   .nr-rhead { padding: 14px 14px 10px; flex-wrap: wrap; }
   .nr-card .r-body { padding: 6px 14px 12px; }
+  .nr-ex { margin: 2px 14px 10px; }
+  .nr-ex-s { margin: 0 -6px; padding: 5px 6px 5px 13px; }
   .nr-player { padding: 6px 10px calc(8px + env(safe-area-inset-bottom)); }
   .nr-controls { grid-template-columns: 1fr auto; }
   .nr-time { grid-column: 1; grid-row: 2; }
@@ -782,6 +837,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <div class="nr-qm" role="group" aria-labelledby="nr-qm-h-menu" hidden>
 <p class="nr-qm-h" id="nr-qm-h-menu">Quiz me as I go</p>
 <div class="nr-qm-seg"><label><input type="radio" name="nr-qm-menu" value="off"><span>Off</span></label><label><input type="radio" name="nr-qm-menu" value="part"><span>After each part</span></label><label><input type="radio" name="nr-qm-menu" value="rule"><span>After each rule</span></label></div>
+<p class="nr-qm-off">Off plays the narration straight through. Pick a stop and it pauses there for the questions on what you just heard.</p>
 <p class="nr-qm-more" hidden>The narration pauses for the questions on what you just heard. <label>Questions each stop <select aria-label="Questions each stop"><option value="0">All</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>. Continue moves on whenever you like.</p>
 </div>
 <div class="nr-pqd-now" id="nr-pqd-now" hidden><p class="nr-pqd-h">On screen now</p><div class="nr-pqd-now-btns"></div></div>
@@ -804,6 +860,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <div class="nr-qm" role="group" aria-labelledby="nr-qm-h-start" hidden>
 <p class="nr-qm-h" id="nr-qm-h-start">Quiz me as I go</p>
 <div class="nr-qm-seg"><label><input type="radio" name="nr-qm-start" value="off"><span>Off</span></label><label><input type="radio" name="nr-qm-start" value="part"><span>After each part</span></label><label><input type="radio" name="nr-qm-start" value="rule"><span>After each rule</span></label></div>
+<p class="nr-qm-off">Off plays the narration straight through. Pick a stop and it pauses there for the questions on what you just heard.</p>
 <p class="nr-qm-more" hidden>The narration pauses for the questions on what you just heard. <label>Questions each stop <select aria-label="Questions each stop"><option value="0">All</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>. Continue moves on whenever you like.</p>
 </div>
 <p class="nr-start-keys">Space play or pause · ← → 10 seconds · N / P next or previous rule · S speed · R loop · C captions · B build my audio · T contents</p>
@@ -1017,8 +1074,9 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-40" data-rid="2-318-third-party-beneficiaries" data-s="4" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-318</span><span class="r-title">Third-party beneficiaries</span></span></header>
-<div class="r-body"><dl class="defs"><div data-t="1595.78"><dt>Alt. A (majority)</dt><dd>The buyer's family, household, or home guests, if injured <strong>in person</strong>. Silent on vertical privity.</dd></div><div data-t="1607.1"><dt>Alt. B</dt><dd>Any <strong>natural person</strong> reasonably expected to use, consume, or be affected, if injured in person.</dd></div><div data-t="1615.98"><dt>Alt. C</dt><dd>Any <strong>person</strong> reasonably expected to use, consume, or be affected, and injured (property or economic loss in some states).</dd></div></dl>
-<p class="note" data-t="1626.94">The seller can't exclude these beneficiaries, but disclaimers and remedy limits binding the buyer bind them. Many courts require no vertical privity for a consumer's merchantability claim against the manufacturer.</p></div>
+<div class="r-body"><dl class="defs"><div data-t="1595.78"><dt>Alt. A (majority)</dt><dd>A natural person in the buyer's family or household, or a guest in the home, reasonably expected to use, consume, or be affected by the goods, if injured <strong>in person</strong>. Silent on vertical privity.</dd></div><div data-t="1607.1"><dt>Alt. B</dt><dd>Any <strong>natural person</strong> reasonably expected to use, consume, or be affected, if injured in person.</dd></div><div data-t="1615.98"><dt>Alt. C</dt><dd>Any <strong>person</strong> reasonably expected to use, consume, or be affected, and injured (property or economic loss in some states).</dd></div></dl>
+<p class="note" data-t="1626.94">The seller can't exclude these beneficiaries, but disclaimers and remedy limits binding the buyer bind them. Many courts require no vertical privity for a consumer's merchantability claim against the manufacturer.</p>
+<p class="note" data-t="1627.12"><strong>Horizontal privity:</strong> which non-buyers may sue (§ 2-318). <strong>Vertical privity:</strong> whether a buyer may sue a remote seller up the chain (left to the courts).</p></div>
 </article>
 <section class="nr-card nr-title" id="nb-41" data-s="5" hidden>
 <span class="nr-numeral" aria-hidden="true">VI</span>
@@ -1053,7 +1111,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-47" data-rid="2-719-limited-remedies-and-consequential-exclusions" data-s="5" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-719</span><span class="r-title">Limited remedies and consequential exclusions</span></span><span class="hint" title="parts of the rule">3 parts</span></header>
-<div class="r-body"><p class="lead" data-t="1841.41">Rules</p><ol class="els"><li class="el el-1" data-t="1848.83"><span class="lbl">(1)</span> <span class="tx">the parties may substitute or limit remedies (repair or replace, return and refund); an agreed remedy is optional unless <strong>expressly exclusive</strong>;</span></li><li class="el el-2" data-t="1859.01"><span class="lbl">(2)</span> <span class="tx">if an exclusive remedy <strong>fails of its essential purpose</strong>, the general UCC remedies return;</span></li><li class="el el-3" data-t="1865.15"><span class="lbl">(3)</span> <span class="tx">consequential damages may be excluded <strong>unless unconscionable</strong> — prima facie unconscionable for personal injury from consumer goods; excluding commercial loss is not.</span></li></ol>
+<div class="r-body"><p class="lead" data-t="1841.41">Rules</p><ol class="els"><li class="el el-1" data-t="1848.83"><span class="lbl">(1)</span> <span class="tx">the parties may substitute or limit remedies (repair or replace, return and refund); an agreed remedy is optional unless <strong>expressly exclusive</strong>;</span></li><li class="el el-2" data-t="1859.01"><span class="lbl">(2)</span> <span class="tx">if an exclusive or limited remedy <strong>fails of its essential purpose</strong> (repairs never fix the defect; a store credit from a bankrupt seller), the general UCC remedies return;</span></li><li class="el el-3" data-t="1865.15"><span class="lbl">(3)</span> <span class="tx">consequential damages may be excluded <strong>unless unconscionable</strong> — prima facie unconscionable for personal injury from consumer goods; excluding commercial loss is not.</span></li></ol>
 <p class="note" data-t="1877.35">Razor (independent approach): a failed repair remedy doesn't automatically void the consequential exclusion — it falls only if unconscionable. Limitations are never implied and needn't be conspicuous.</p>
 <p class="note" data-t="1892.81">Two kinds of limits: liquidated damages and limits on the types of remedies. Limits are never implied. Ask: (1) is the limit part of the agreement? (2) is it enforceable?</p></div>
 </article>
@@ -1113,16 +1171,16 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <span class="nr-numeral" aria-hidden="true">VIII</span>
 <p class="nr-kick" data-t="2340.39">Part Eight</p>
 <h2 class="nr-h" data-t="2340.64">Risk of Loss</h2>
-<p class="nr-cites" data-t="2342.49">§§ 2-509, 2-510, 2-327<span class="nr-dot">·</span>4 rules</p>
+<p class="nr-cites" data-t="2342.49">§§ 2-319 to 2-322, 2-509, 2-510, 2-327<span class="nr-dot">·</span>4 rules</p>
 </section>
 <article class="nr-card rule" id="nb-59" data-rid="2-509-2-510-risk-of-loss-decision-steps" data-s="7" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§§ 2-509, 2-510</span><span class="r-title">Risk-of-loss decision steps</span></span><span class="hint" title="parts of the rule">7 steps</span></header>
-<div class="r-body"><p class="lead" data-t="2353.63">Ask in order</p><ol class="els"><li class="el el-1" data-t="2355.81"><span class="lbl">(1)</span> <span class="tx">an agreement on risk? Follow it (§ 2-509(4)); sale on approval: seller's until acceptance (§ 2-327);</span></li><li class="el el-2" data-t="2366.71"><span class="lbl">(2)</span> <span class="tx">seller in breach? Risk stays on seller (§ 2-510(1)–(2));</span></li><li class="el el-3" data-t="2374.43"><span class="lbl">(3)</span> <span class="tx">buyer in breach as to identified conforming goods? Risk on buyer to the extent of seller's insurance gap (§ 2-510(3));</span></li><li class="el el-4" data-t="2385.99"><span class="lbl">(4)</span> <span class="tx">carrier, shipment contract: passes on due delivery to the carrier (§ 2-509(1)(a));</span></li><li class="el el-5" data-t="2394.47"><span class="lbl">(5)</span> <span class="tx">carrier, destination contract: passes on due tender at the destination (§ 2-509(1)(b));</span></li><li class="el el-6" data-t="2403.61"><span class="lbl">(6)</span> <span class="tx">bailee, goods not moved: § 2-509(2);</span></li><li class="el el-1" data-t="2409.51"><span class="lbl">(7)</span> <span class="tx">everything else: merchant seller → on buyer's <strong>receipt</strong>; non-merchant → on <strong>tender</strong> (§ 2-509(3)).</span></li></ol>
+<div class="r-body"><p class="lead" data-t="2353.63">Ask in order</p><ol class="els"><li class="el el-1" data-t="2355.81"><span class="lbl">(1)</span> <span class="tx">an agreement on risk? Follow it (§ 2-509(4)); sale on approval: seller's until acceptance (§ 2-327);</span></li><li class="el el-2" data-t="2366.71"><span class="lbl">(2)</span> <span class="tx">seller in breach? Risk stays on seller (§ 2-510(1)–(2));</span></li><li class="el el-3" data-t="2374.43"><span class="lbl">(3)</span> <span class="tx">buyer in breach as to identified conforming goods? Risk on buyer to the extent of seller's insurance gap (§ 2-510(3));</span></li><li class="el el-4" data-t="2385.99"><span class="lbl">(4)</span> <span class="tx">carrier, shipment contract: passes on due delivery to the carrier (§ 2-509(1)(a));</span></li><li class="el el-5" data-t="2394.47"><span class="lbl">(5)</span> <span class="tx">carrier, destination contract: passes on due tender at the destination (§ 2-509(1)(b));</span></li><li class="el el-6" data-t="2403.61"><span class="lbl">(6)</span> <span class="tx">bailee, goods not moved: § 2-509(2);</span></li><li class="el el-1" data-t="2409.51"><span class="lbl">(7)</span> <span class="tx">everything else: merchant seller → on buyer's <strong>receipt</strong> (taking physical possession, § 2-103(1)(c)); non-merchant → on <strong>tender</strong> (§ 2-509(3)).</span></li></ol>
 <p class="note" data-t="2419.55">Three principles (§ 2-509 cmt. 3, § 2-510): risk should fall on (1) the party who controls the goods, (2) the party most likely insured, and (3) the party in breach. Risk of loss isn't the same question as performance or breach.</p></div>
 </article>
 <article class="nr-card rule" id="nb-60" data-rid="2-509-1-shipment-vs-destination-contracts" data-s="7" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-509(1)</span><span class="r-title">Shipment vs. destination contracts</span></span></header>
-<div class="r-body"><dl class="defs"><div data-t="2443.03"><dt>Shipment (presumed)</dt><dd>Risk passes when the goods are <strong>duly delivered to the carrier</strong>. Signals: F.O.B. seller's city, “ship to,” C.I.F., C.&amp;F.</dd></div><div data-t="2454.59"><dt>Destination</dt><dd>Risk passes when the goods are <strong>duly tendered at the destination</strong>. Signals: F.O.B. buyer's city, seller expressly agrees to deliver at a place, ex-ship.</dd></div></dl>
+<div class="r-body"><dl class="defs"><div data-t="2443.03"><dt>Shipment (presumed)</dt><dd>Risk passes when the goods are <strong>duly delivered to the carrier</strong>, even if shipped under reservation. Signals: F.O.B. seller's city, “ship to,” C.I.F., C.&amp;F.</dd></div><div data-t="2454.59"><dt>Destination</dt><dd>Risk passes when the goods are <strong>duly tendered at the destination</strong> so as to enable the buyer to take delivery. Signals: F.O.B. buyer's city, seller expressly agrees to deliver at a place, ex-ship.</dd></div></dl>
 <p class="note" data-t="2467.47">Naming a destination or paying freight doesn't make it a destination contract (“delivered to” the site is still a shipment contract). The seller's own truck is not a carrier.</p></div>
 </article>
 <article class="nr-card rule" id="nb-61" data-rid="2-509-2-goods-held-by-a-bailee" data-s="7" hidden>
@@ -1131,7 +1189,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-62" data-rid="2-510-effect-of-breach-on-risk" data-s="7" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-510</span><span class="r-title">Effect of breach on risk</span></span><span class="hint" title="parts of the rule">3 parts</span></header>
-<div class="r-body"><p class="lead" data-t="2512.82">Rules</p><ol class="els"><li class="el el-1" data-t="2518.19"><span class="lbl">(1)</span> <span class="tx">a tender so nonconforming that it gives a right to reject leaves risk on the seller until cure or acceptance;</span></li><li class="el el-2" data-t="2525.75"><span class="lbl">(2)</span> <span class="tx">a buyer who rightfully revokes may treat risk as the seller's from the beginning, to the extent of the buyer's insurance shortfall;</span></li><li class="el el-3" data-t="2534.29"><span class="lbl">(3)</span> <span class="tx">if the buyer repudiates or breaches as to conforming goods already identified, the seller may treat risk as the buyer's for a commercially reasonable time, to the extent of the seller's insurance shortfall.</span></li></ol>
+<div class="r-body"><p class="lead" data-t="2512.82">Rules</p><ol class="els"><li class="el el-1" data-t="2518.19"><span class="lbl">(1)</span> <span class="tx">a tender so nonconforming that it gives a right to reject leaves risk on the seller until cure or acceptance;</span></li><li class="el el-2" data-t="2525.75"><span class="lbl">(2)</span> <span class="tx">a buyer who rightfully revokes may treat risk as the seller's from the beginning, to the extent of the buyer's insurance shortfall;</span></li><li class="el el-3" data-t="2534.29"><span class="lbl">(3)</span> <span class="tx">if the buyer repudiates or breaches as to conforming goods already identified <strong>before risk has passed to it</strong>, the seller may treat risk as the buyer's for a commercially reasonable time, to the extent of the seller's insurance shortfall.</span></li></ol>
 <p class="note" data-t="2547.27">Packaging that breaches § 2-504 shifts risk only if it caused the loss.</p></div>
 </article>
 <section class="nr-card nr-title" id="nb-63" data-s="8" hidden>
@@ -1142,21 +1200,22 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </section>
 <article class="nr-card rule" id="nb-64" data-rid="2-609-adequate-assurance" data-s="8" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-609</span><span class="r-title">Adequate assurance</span></span><span class="hint hint-all" title="all required">4 steps</span></header>
-<div class="r-body"><p class="lead" data-t="2567.29">Steps <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="2569.25"><span class="lbl">(1)</span> <span class="tx">reasonable grounds for insecurity arise about the other party's performance;</span></li><li class="el el-2" data-t="2573.33"><span class="lbl">(2)</span> <span class="tx">demand adequate assurance of due performance <strong>in writing</strong>;</span></li><li class="el el-3" data-t="2579.09"><span class="lbl">(3)</span> <span class="tx">until it arrives, suspend performance if commercially reasonable; <span class="conn">and</span></span></li><li class="el el-4" data-t="2586.33"><span class="lbl">(4)</span> <span class="tx">failure to give adequate assurance within a reasonable time, <strong>not over 30 days</strong>, after a justified demand is a repudiation.</span></li></ol>
-<p class="note" data-t="2593.83">Between merchants, grounds and adequacy follow commercial standards. Grounds are objective and needn't come from this contract (Top of Iowa). Demanding more than adequate assurance can itself be a repudiation.</p>
+<div class="r-body"><p class="lead" data-t="2567.29">Steps <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="2569.25"><span class="lbl">(1)</span> <span class="tx">reasonable grounds for insecurity arise about the other party's performance;</span></li><li class="el el-2" data-t="2573.33"><span class="lbl">(2)</span> <span class="tx">demand adequate assurance of due performance <strong>in writing</strong>;</span></li><li class="el el-3" data-t="2579.09"><span class="lbl">(3)</span> <span class="tx">until it arrives, suspend any performance for which the agreed return hasn't already been received, if commercially reasonable; <span class="conn">and</span></span></li><li class="el el-4" data-t="2586.33"><span class="lbl">(4)</span> <span class="tx">failure to give adequate assurance within a reasonable time, <strong>not over 30 days</strong>, after receiving a justified demand is a repudiation.</span></li></ol>
+<p class="note" data-t="2593.83">Between merchants, grounds and adequacy follow commercial standards. Grounds are objective and needn't come from this contract (Top of Iowa). Demanding more than adequate assurance can itself be a repudiation. Accepting an improper delivery or payment doesn't prejudice the right to demand assurance of future performance.</p>
 <p class="note" data-t="2607.35">The slides' three questions: (1) reasonable grounds for insecurity? (2) are the assurances requested reasonable? (3) is the response adequate?</p></div>
 </article>
 <article class="nr-card rule" id="nb-65" data-rid="2-610-anticipatory-repudiation" data-s="8" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-610</span><span class="r-title">Anticipatory repudiation</span></span><span class="hint hint-any" title="any one suffices">2 options</span></header>
 <div class="r-body"><p data-t="2626.73">When a party repudiates a performance not yet due whose loss will <strong>substantially impair</strong> the contract's value, the aggrieved party may</p>
-<p class="lead" data-t="2634.67">Options <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="2637.89"><span class="lbl">(a)</span> <span class="tx">await performance for a commercially reasonable time; <span class="conn">or</span></span></li><li class="el el-2" data-t="2641.73"><span class="lbl">(b)</span> <span class="tx">resort to any remedy for breach, even after urging retraction.</span></li></ol>
-<p data-t="2646.75">and in either case <strong>suspend</strong> its own performance.</p>
-<p class="note" data-t="2652.33">Demanding more than the contract gives is not a repudiation unless performance is conditioned on it (cmt. 2).</p></div>
+<p class="lead" data-t="2634.67">Options <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="2637.89"><span class="lbl">(a)</span> <span class="tx">await performance for a commercially reasonable time; <span class="conn">or</span></span></li><li class="el el-2" data-t="2641.73"><span class="lbl">(b)</span> <span class="tx">resort to any remedy for breach (§ 2-703 or § 2-711), even after saying it would wait and urging retraction.</span></li></ol>
+<p data-t="2646.75">and in either case <strong>suspend</strong> its own performance; an aggrieved seller may also identify goods or salvage unfinished goods (§ 2-704).</p>
+<p class="note" data-t="2652.33">Demanding more than the contract gives is not a repudiation unless performance is conditioned on it (cmt. 2).</p>
+<p class="note" data-t="2652.51">Repudiation: an overt communication of intention, or an action, that makes performance impossible or shows a clear determination not to continue (cmt. 1); also a failure of § 2-609 assurance. Waiting past a commercially reasonable time forfeits damages that should have been avoided (cmt. 1).</p></div>
 </article>
 <article class="nr-card rule" id="nb-66" data-rid="2-611-retraction" data-s="8" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-611</span><span class="r-title">Retraction</span></span><span class="hint hint-any" title="any one suffices">3 options</span></header>
 <div class="r-body"><p class="lead" data-t="2665.79">The repudiating party may retract until its next performance is due, unless the aggrieved party has <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="2673.61"><span class="lbl">(1)</span> <span class="tx">cancelled;</span></li><li class="el el-2" data-t="2676.15"><span class="lbl">(2)</span> <span class="tx">materially changed position; <span class="conn">or</span></span></li><li class="el el-3" data-t="2678.81"><span class="lbl">(3)</span> <span class="tx">otherwise indicated it considers the repudiation final.</span></li></ol>
-<p data-t="2683.91">A retraction must include any assurance justifiably demanded under § 2-609, and it reinstates the contract.</p></div>
+<p data-t="2683.91">Retraction may be by any method that clearly indicates an intent to perform, but must include any assurance justifiably demanded under § 2-609. It reinstates the repudiating party's rights, with due excuse and allowance to the aggrieved party for any delay the repudiation caused.</p></div>
 </article>
 <article class="nr-card rule" id="nb-67" data-rid="week-8-slides-excuse-doctrines" data-s="8" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">Week 8 slides</span><span class="r-title">Excuse doctrines</span></span></header>
@@ -1183,7 +1242,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <span class="nr-numeral" aria-hidden="true">X</span>
 <p class="nr-kick" data-t="2863.44">Part Ten</p>
 <h2 class="nr-h" data-t="2863.69">Assignment, Delegation, and Termination</h2>
-<p class="nr-cites" data-t="2865.67">§§ 2-210, 2-309, 9-406<span class="nr-dot">·</span>4 rules</p>
+<p class="nr-cites" data-t="2865.67">§§ 2-210, 2-309, 9-404, 9-406<span class="nr-dot">·</span>4 rules</p>
 </section>
 <article class="nr-card rule" id="nb-72" data-rid="2-210-1-6-delegation-of-duties" data-s="9" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-210(1), (6)</span><span class="r-title">Delegation of duties</span></span></header>
@@ -1191,12 +1250,13 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-73" data-rid="2-210-2-assignment-of-rights" data-s="9" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-210(2)</span><span class="r-title">Assignment of rights</span></span><span class="hint hint-any" title="any one suffices">3 options</span></header>
-<div class="r-body"><p class="lead" data-t="2906.59">All rights are assignable unless the assignment would materially <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="2911.71"><span class="lbl">(1)</span> <span class="tx">change the other party's duty;</span></li><li class="el el-2" data-t="2914.55"><span class="lbl">(2)</span> <span class="tx">increase the burden or risk imposed on it; <span class="conn">or</span></span></li><li class="el el-3" data-t="2918.75"><span class="lbl">(3)</span> <span class="tx">impair its chance of obtaining return performance.</span></li></ol>
-<p data-t="2923.29">A right to damages for breach of the whole contract, or a right arising from the assignor's full performance, is assignable despite a contrary agreement.</p></div>
+<div class="r-body"><p class="lead" data-t="2906.59">Unless otherwise agreed (and subject to § 9-406), all rights of seller or buyer are assignable except where the assignment would materially <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="2911.71"><span class="lbl">(1)</span> <span class="tx">change the other party's duty;</span></li><li class="el el-2" data-t="2914.55"><span class="lbl">(2)</span> <span class="tx">increase the burden or risk imposed on it; <span class="conn">or</span></span></li><li class="el el-3" data-t="2918.75"><span class="lbl">(3)</span> <span class="tx">impair its chance of obtaining return performance.</span></li></ol>
+<p data-t="2923.29">A right to damages for breach of the whole contract, or a right arising from the assignor's full performance, is assignable despite a contrary agreement.</p>
+<p data-t="2923.47"><strong>§ 2-210(3):</strong> a security interest in the seller's rights is not such a material change unless its enforcement actually delegates material performance of the seller — and even then it stays effective, with the seller liable for damages the buyer couldn't reasonably prevent.</p></div>
 </article>
 <article class="nr-card rule" id="nb-74" data-rid="2-210-4-5-9-406-d-anti-assignment-clauses-and-the-contract" data-s="9" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§§ 2-210(4)–(5), 9-406(d)</span><span class="r-title">Anti-assignment clauses and “the contract”</span></span></header>
-<div class="r-body"><dl class="defs"><div data-t="2943.89"><dt>“May not assign the contract”</dt><dd>Bars only delegation of performance, not assignment of rights (§ 2-210(4)).</dd></div><div data-t="2955.11"><dt>Assigning “the contract”</dt><dd>Assignment of rights plus delegation; the assignee's acceptance is a promise to perform, enforceable by either party (§ 2-210(5)).</dd></div><div data-t="2965.35"><dt>Right to payment</dt><dd>A ban on assigning it is ineffective, and assigning it isn't a breach (§ 9-406(d)).</dd></div></dl></div>
+<div class="r-body"><dl class="defs"><div data-t="2943.89"><dt>“May not assign the contract”</dt><dd>Bars only delegation of performance, not assignment of rights (§ 2-210(4)).</dd></div><div data-t="2955.11"><dt>Assigning “the contract”</dt><dd>Assigning “the contract” or “all my rights under the contract” is an assignment of rights plus delegation, unless language or circumstances (such as an assignment for security) indicate otherwise; the assignee's acceptance is a promise to perform, enforceable by the assignor or the other party (§ 2-210(5)).</dd></div><div data-t="2965.35"><dt>Right to payment</dt><dd>A term that prohibits, restricts, or requires consent to assigning it is ineffective, and so is a term making the assignment a breach or default (§ 9-406(d)).</dd></div></dl></div>
 </article>
 <article class="nr-card rule" id="nb-75" data-rid="2-106-3-4-2-309-2-3-termination-vs-cancellation" data-s="9" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§§ 2-106(3)–(4), 2-309(2)–(3)</span><span class="r-title">Termination vs. cancellation</span></span></header>
@@ -1214,7 +1274,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-711</span><span class="r-title">Buyer's remedies roadmap</span></span><span class="hint hint-any" title="any one suffices">3 options</span></header>
 <div class="r-body"><p data-t="3040.51">When the seller fails to deliver or repudiates, or the buyer rightfully rejects or justifiably revokes, the buyer may <strong>cancel</strong>, <strong>recover the price paid</strong>, and</p>
 <p class="lead" data-t="3049.97">Then <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3052.95"><span class="lbl">(a)</span> <span class="tx">cover and recover damages under § 2-712;</span></li><li class="el el-2" data-t="3056.77"><span class="lbl">(b)</span> <span class="tx">recover market damages under § 2-713; <span class="conn">or</span></span></li><li class="el el-3" data-t="3061.21"><span class="lbl">(c)</span> <span class="tx">where allowed, get the goods (§§ 2-502, 2-716).</span></li></ol>
-<p data-t="3066.67"><strong>§ 2-711(3):</strong> after rightful rejection or justified revocation, the buyer has a security interest in goods it holds for payments made and expenses incurred, and may resell them like a seller.</p>
+<p data-t="3066.67"><strong>§ 2-711(3):</strong> after rightful rejection or justified revocation, the buyer has a security interest in goods in its possession or control for payments made on the price and expenses reasonably incurred in inspecting, receiving, transporting, and caring for them; it may hold and resell them like a seller (§ 2-706), accounting for any excess over that interest (§ 2-706(6)).</p>
 <p class="note" data-t="3080.33">Every remedy aims at the expectation interest, not more (§ 1-305(a)); no punitive damages.</p></div>
 </article>
 <article class="nr-card rule" id="nb-78" data-rid="2-711-2-714-2-608-buyer-s-options-by-how-the-seller-breached" data-s="10" hidden>
@@ -1223,7 +1283,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-79" data-rid="2-716-specific-performance-and-replevin" data-s="10" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-716</span><span class="r-title">Specific performance and replevin</span></span></header>
-<div class="r-body"><dl class="defs"><div data-t="3166.99"><dt>Specific performance (1)</dt><dd>May be decreed where the goods are <strong>unique or in other proper circumstances</strong> (inability to cover is the usual sign). Discretionary; goods needn't be identified.</dd></div><div data-t="3181.77"><dt>Replevin (3)</dt><dd>A legal right for <strong>identified</strong> goods if, after reasonable effort, the buyer <strong>can't cover</strong> (or effort would be unavailing), or the goods were shipped under reservation and the security interest is satisfied or tendered.</dd></div></dl>
+<div class="r-body"><dl class="defs"><div data-t="3166.99"><dt>Specific performance (1)</dt><dd>May be decreed where the goods are <strong>unique or in other proper circumstances</strong> (inability to cover is the usual sign). Discretionary; goods needn't be identified. The decree may include terms on payment of the price, damages, or other relief (§ 2-716(2)).</dd></div><div data-t="3181.77"><dt>Replevin (3)</dt><dd>A legal right for <strong>identified</strong> goods if, after reasonable effort, the buyer <strong>can't cover</strong> (or effort would be unavailing), or the goods were shipped under reservation and the security interest is satisfied or tendered. For goods bought for personal, family, or household purposes, the right vests when the buyer acquires a special property (identification), even before the seller repudiates or fails to deliver.</dd></div></dl>
 <p class="note" data-t="3195.59">No self-help: both need a court order.</p></div>
 </article>
 <article class="nr-card rule" id="nb-80" data-rid="2-502-recovering-identified-goods" data-s="10" hidden>
@@ -1242,7 +1302,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-713</span><span class="r-title">Market damages</span></span></header>
 <div class="r-body"><p data-t="3281.81"><strong>Damages = market price − contract price + incidental + consequential − expenses saved.</strong> Only if the buyer hasn't covered.</p>
 <dl class="defs"><div data-t="3293.59"><dt>Time</dt><dd>When the buyer <strong>learned of the breach</strong> (after repudiation, courts split: learned of repudiation, a commercially reasonable time after, or the time for performance).</dd></div><div data-t="3307.61"><dt>Place</dt><dd>The place for tender — or the place of arrival after rejection or revocation on arrival.</dd></div></dl>
-<p class="note" data-t="3316.97">Direction: substitute minus contract, never the reverse. § 2-723(1): if a repudiation case is tried before the time for performance, use the price when the party learned of the repudiation.</p></div>
+<p class="note" data-t="3316.97">Direction: substitute minus contract, never the reverse. § 2-723(1): if a repudiation case is tried before the time for performance, use the price when the party learned of the repudiation (all of § 2-723 is in XIII).</p></div>
 </article>
 <article class="nr-card rule" id="nb-83" data-rid="2-715-incidental-and-consequential-damages" data-s="10" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-715</span><span class="r-title">Incidental and consequential damages</span></span><span class="hint hint-all" title="all required">4 elements</span></header>
@@ -1263,13 +1323,14 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-86" data-rid="2-612-installment-contracts" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-612</span><span class="r-title">Installment contracts</span></span></header>
-<div class="r-body"><p data-t="3441.77">An installment contract requires or authorizes delivery in <strong>separate lots</strong> to be separately accepted.</p>
-<dl class="defs"><div data-t="3447.17"><dt>Reject an installment</dt><dd>Only if the nonconformity <strong>substantially impairs that installment</strong> and can't be cured. With adequate assurance of cure, the buyer must accept.</dd></div><div data-t="3457.29"><dt>Cancel the whole</dt><dd>Only if nonconformity in one or more installments <strong>substantially impairs the value of the whole</strong> contract.</dd></div><div data-t="3465.03"><dt>Reinstatement</dt><dd>Accepting a nonconforming installment without seasonably notifying cancellation, suing only on past installments, or demanding future performance reinstates the contract.</dd></div></dl></div>
+<div class="r-body"><p data-t="3441.77">An installment contract requires or authorizes delivery in <strong>separate lots</strong> to be separately accepted, even if it says “each delivery is a separate contract.”</p>
+<dl class="defs"><div data-t="3447.17"><dt>Reject an installment</dt><dd>Only if the nonconformity <strong>substantially impairs that installment</strong> and can't be cured, or is a defect in the required documents. If the whole isn't substantially impaired and the seller gives adequate assurance of cure, the buyer must accept.</dd></div><div data-t="3457.29"><dt>Cancel the whole</dt><dd>Only if nonconformity in one or more installments <strong>substantially impairs the value of the whole</strong> contract.</dd></div><div data-t="3465.03"><dt>Reinstatement</dt><dd>Accepting a nonconforming installment without seasonably notifying cancellation, suing only on past installments, or demanding future performance reinstates the contract.</dd></div></dl></div>
 </article>
 <article class="nr-card rule" id="nb-87" data-rid="2-602-2-605-making-a-rejection-effective" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§§ 2-602, 2-605</span><span class="r-title">Making a rejection effective</span></span><span class="hint hint-all" title="all required">2 elements</span></header>
 <div class="r-body"><p class="lead" data-t="3485.45">An effective rejection is <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="3488.43"><span class="lbl">(1)</span> <span class="tx">made within a reasonable time after delivery or tender; <span class="conn">and</span></span></li><li class="el el-2" data-t="3491.63"><span class="lbl">(2)</span> <span class="tx">with seasonable notice to the seller.</span></li></ol>
-<p class="lead" data-t="3496.03"><strong>§ 2-605:</strong> failing to state a defect ascertainable by reasonable inspection bars relying on it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3505.67"><span class="lbl">(a)</span> <span class="tx">where the seller could have cured it if stated seasonably; <span class="conn">or</span></span></li><li class="el el-2" data-t="3511.35"><span class="lbl">(b)</span> <span class="tx">between merchants, after the seller's written request for a full and final written statement of defects.</span></li></ol></div>
+<p class="lead" data-t="3496.03"><strong>§ 2-605(1):</strong> failing to state, in connection with rejection, a particular defect ascertainable by reasonable inspection bars relying on it to justify rejection or to establish breach <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3505.67"><span class="lbl">(a)</span> <span class="tx">where the seller could have cured it if stated seasonably; <span class="conn">or</span></span></li><li class="el el-2" data-t="3511.35"><span class="lbl">(b)</span> <span class="tx">between merchants, after the seller's written request, made after rejection, for a full and final written statement of all defects.</span></li></ol>
+<p data-t="3511.53"><strong>§ 2-605(2):</strong> paying against documents without reserving rights bars recovering the payment for defects apparent in the documents.</p></div>
 </article>
 <article class="nr-card rule" id="nb-88" data-rid="problem-7-13-matrix-rightful-vs-effective-rejection" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">Problem 7-13 matrix</span><span class="r-title">Rightful vs. effective rejection</span></span></header>
@@ -1277,22 +1338,23 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-89" data-rid="2-508-seller-s-cure" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-508</span><span class="r-title">Seller's cure</span></span><span class="hint hint-any" title="any one suffices">2 options</span></header>
-<div class="r-body"><p class="lead" data-t="3572.93">After a rejected nonconforming tender, the seller may cure <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3578.37"><span class="lbl">(1)</span> <span class="tx">if the time for performance hasn't expired: on seasonable notice, by a conforming delivery within the contract time; <span class="conn">or</span></span></li><li class="el el-2" data-t="3586.47"><span class="lbl">(2)</span> <span class="tx">if it had reasonable grounds to believe the tender would be acceptable: on seasonable notice, within a further reasonable time.</span></li></ol>
+<div class="r-body"><p class="lead" data-t="3572.93">After a rejected nonconforming tender, the seller may cure <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3578.37"><span class="lbl">(1)</span> <span class="tx">if the time for performance hasn't expired: on seasonable notice, by a conforming delivery within the contract time; <span class="conn">or</span></span></li><li class="el el-2" data-t="3586.47"><span class="lbl">(2)</span> <span class="tx">if it had reasonable grounds to believe the tender would be acceptable, with or without a money allowance: on seasonable notice, within a <strong>further reasonable time</strong> to substitute a conforming tender.</span></li></ol>
 <p class="note" data-t="3595.67">A right, not a duty — the buyer can't force cure. Late delivery can't be cured. A cure that doesn't conform isn't a cure.</p></div>
 </article>
 <article class="nr-card rule" id="nb-90" data-rid="2-602-2-2-603-2-604-buyer-s-duties-for-rejected-goods" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§§ 2-602(2), 2-603, 2-604</span><span class="r-title">Buyer's duties for rejected goods</span></span></header>
-<div class="r-body"><dl class="defs"><div data-t="3614.29"><dt>§ 2-602(2)</dt><dd>Don't exercise ownership; hold goods in your possession with reasonable care long enough for the seller to remove them.</dd></div><div data-t="3625.47"><dt>§ 2-603</dt><dd>A merchant buyer, where the seller has no agent at the market, must follow reasonable instructions and try to sell perishables.</dd></div><div data-t="3635.61"><dt>§ 2-604</dt><dd>With no instructions, the buyer may store, reship, or resell for the seller's account.</dd></div></dl>
+<div class="r-body"><dl class="defs"><div data-t="3614.29"><dt>§ 2-602(2)</dt><dd>After rejection any exercise of ownership is wrongful against the seller. A buyer in possession must hold the goods with reasonable care at the seller's disposition long enough for the seller to remove them, and has no further obligations as to rightfully rejected goods.</dd></div><div data-t="3625.47"><dt>§ 2-603</dt><dd>A <strong>merchant buyer</strong>, when the seller has no agent or place of business at the market of rejection, must follow the seller's reasonable instructions (not reasonable if indemnity for expenses isn't forthcoming on demand) and, with no instructions, make reasonable efforts to sell goods that are <strong>perishable or threaten to decline in value speedily</strong>. It is reimbursed, from the seller or the proceeds, for reasonable expenses of caring for and selling them, plus a selling commission: the one usual in the trade, or a reasonable sum <strong>not over 10% of the gross proceeds</strong>. The buyer is held only to good faith, and good-faith conduct is neither acceptance nor conversion.</dd></div><div data-t="3635.61"><dt>§ 2-604</dt><dd>If the seller gives no instructions within a reasonable time after notice of rejection, any buyer may store the goods for the seller's account, reship them to the seller, or resell them for the seller's account, with the same reimbursement — not acceptance or conversion.</dd></div></dl>
 <p class="note" data-t="3642.53">Reasonable, necessary use after rejection isn't acceptance (Johannsen factors: seller's instructions, buyer's hardship, mitigation, prejudice to seller, seller's bad faith).</p></div>
 </article>
 <article class="nr-card rule" id="nb-91" data-rid="2-606-acceptance" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-606</span><span class="r-title">Acceptance</span></span><span class="hint hint-any" title="any one suffices">3 options</span></header>
-<div class="r-body"><p class="lead" data-t="3661.07">The buyer accepts when it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3663.69"><span class="lbl">(a)</span> <span class="tx">after a reasonable opportunity to inspect, signifies the goods conform or that it will keep them despite nonconformity;</span></li><li class="el el-2" data-t="3672.43"><span class="lbl">(b)</span> <span class="tx">fails to make an effective rejection (but not before a reasonable opportunity to inspect); <span class="conn">or</span></span></li><li class="el el-3" data-t="3679.41"><span class="lbl">(c)</span> <span class="tx">does any act inconsistent with the seller's ownership.</span></li></ol>
+<div class="r-body"><p class="lead" data-t="3661.07">The buyer accepts when it <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3663.69"><span class="lbl">(a)</span> <span class="tx">after a reasonable opportunity to inspect, signifies the goods conform or that it will keep them despite nonconformity;</span></li><li class="el el-2" data-t="3672.43"><span class="lbl">(b)</span> <span class="tx">fails to make an effective rejection (but not before a reasonable opportunity to inspect); <span class="conn">or</span></span></li><li class="el el-3" data-t="3679.41"><span class="lbl">(c)</span> <span class="tx">does any act inconsistent with the seller's ownership — but an act wrongful against the seller is an acceptance only if the seller ratifies it.</span></li></ol>
 <p data-t="3684.29">Accepting part of a commercial unit accepts the whole unit.</p></div>
 </article>
 <article class="nr-card rule" id="nb-92" data-rid="2-607-effects-of-acceptance" data-s="11" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-607</span><span class="r-title">Effects of acceptance</span></span><span class="hint hint-all" title="all required">4 elements</span></header>
-<div class="r-body"><p class="lead" data-t="3692.93">Once it accepts, the buyer <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="3697.97"><span class="lbl">(1)</span> <span class="tx">must pay at the contract rate;</span></li><li class="el el-2" data-t="3701.05"><span class="lbl">(2)</span> <span class="tx">can't reject the goods;</span></li><li class="el el-3" data-t="3704.23"><span class="lbl">(3)</span> <span class="tx">must notify the seller of breach within a reasonable time after it discovers or should have discovered it, <strong>or be barred from any remedy</strong>; <span class="conn">and</span></span></li><li class="el el-4" data-t="3711.95"><span class="lbl">(4)</span> <span class="tx">bears the burden of proving the breach.</span></li></ol>
+<div class="r-body"><p class="lead" data-t="3692.93">Once it accepts, the buyer <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="3697.97"><span class="lbl">(1)</span> <span class="tx">must pay at the contract rate;</span></li><li class="el el-2" data-t="3701.05"><span class="lbl">(2)</span> <span class="tx">can't reject the goods, and can't revoke for a nonconformity it knew of unless it accepted on the reasonable assumption of a seasonable cure — but acceptance doesn't itself impair any other remedy;</span></li><li class="el el-3" data-t="3704.23"><span class="lbl">(3)</span> <span class="tx">must notify the seller of breach within a reasonable time after it discovers or should have discovered it, <strong>or be barred from any remedy</strong>; if sued for infringement, must notify the seller within a reasonable time after notice of the suit or lose any remedy over (§ 2-607(3)(b)); <span class="conn">and</span></span></li><li class="el el-4" data-t="3711.95"><span class="lbl">(4)</span> <span class="tx">bears the burden of proving the breach.</span></li></ol>
+<p data-t="3712.13"><strong>§ 2-607(5), vouching in:</strong> a buyer sued on a warranty or other obligation its seller is answerable for may give the seller written notice of the suit; if the notice says the seller may come in and defend and will otherwise be bound, a seller that doesn't defend is bound by fact findings common to both suits.</p>
 <p class="note" data-t="3715.55">§ 2-607(3)(a) applies only to accepted goods; § 2-605 to rejected goods. Courts are lenient on content, but most require some pre-suit notice.</p></div>
 </article>
 <article class="nr-card rule" id="nb-93" data-rid="2-714-2-717-damages-for-accepted-goods" data-s="11" hidden>
@@ -1314,7 +1376,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <span class="nr-numeral" aria-hidden="true">XIII</span>
 <p class="nr-kick" data-t="3892.44">Part Thirteen</p>
 <h2 class="nr-h" data-t="3892.69">Seller's Remedies</h2>
-<p class="nr-cites" data-t="3895.21">§§ 2-507, 2-702 to 2-710, 2-718(2), 2-725<span class="nr-dot">·</span>11 rules</p>
+<p class="nr-cites" data-t="3895.21">§§ 2-507, 2-702 to 2-710, 2-718(2), 2-723, 2-724, 2-725<span class="nr-dot">·</span>11 rules</p>
 </section>
 <article class="nr-card rule" id="nb-97" data-rid="2-703-seller-s-remedies-catalog" data-s="12" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-703</span><span class="r-title">Seller's remedies catalog</span></span><span class="hint hint-any" title="any one suffices">6 remedies</span></header>
@@ -1323,8 +1385,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 </article>
 <article class="nr-card rule" id="nb-98" data-rid="2-709-action-for-the-price" data-s="12" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-709</span><span class="r-title">Action for the price</span></span><span class="hint hint-any" title="any one suffices">2 options</span></header>
-<div class="r-body"><p class="lead" data-t="3967.11">When the buyer fails to pay as due, the seller may recover the price of <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3972.23"><span class="lbl">(a)</span> <span class="tx">goods <strong>accepted</strong>, or conforming goods lost or damaged within a commercially reasonable time after risk passed to the buyer; <span class="conn">or</span></span></li><li class="el el-2" data-t="3979.69"><span class="lbl">(b)</span> <span class="tx">goods identified to the contract that the seller <strong>can't resell</strong> at a reasonable price after reasonable effort (or effort would be unavailing).</span></li></ol>
-<p data-t="3988.25">The seller holds the goods for the buyer and credits any later resale proceeds; if not entitled to the price, it still gets § 2-708 damages.</p>
+<div class="r-body"><p class="lead" data-t="3967.11">When the buyer fails to pay as due, the seller may recover, <strong>with incidental damages</strong>, the price of <span class="tag tag-any">any one suffices</span></p><ol class="els" data-kind="any"><li class="el el-1" data-t="3972.23"><span class="lbl">(a)</span> <span class="tx">goods <strong>accepted</strong>, or conforming goods lost or damaged within a commercially reasonable time after risk passed to the buyer; <span class="conn">or</span></span></li><li class="el el-2" data-t="3979.69"><span class="lbl">(b)</span> <span class="tx">goods identified to the contract that the seller <strong>can't resell</strong> at a reasonable price after reasonable effort (or effort would be unavailing).</span></li></ol>
+<p data-t="3988.25">A seller suing for the price must hold for the buyer identified goods still in its control, but may resell them any time before collecting the judgment, crediting the net proceeds; paying the judgment entitles the buyer to goods not resold. A seller not entitled to the price still gets § 2-708 damages.</p>
 <p class="note" data-t="3999.23">The goods needn't be worthless — reasonable effort at a reasonable price is the test.</p></div>
 </article>
 <article class="nr-card rule" id="nb-99" data-rid="2-507-2-2-702-2-reclaiming-goods-from-the-buyer" data-s="12" hidden>
@@ -1341,8 +1403,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <article class="nr-card rule" id="nb-101" data-rid="2-706-resale-damages" data-s="12" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-706</span><span class="r-title">Resale damages</span></span><span class="hint hint-all" title="all required">4 elements</span></header>
 <div class="r-body"><p data-t="4134.77"><strong>Damages = contract price − resale price + incidental − expenses saved.</strong></p>
-<p class="lead" data-t="4142.27">Requirements <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="4145.53"><span class="lbl">(1)</span> <span class="tx">resale in good faith;</span></li><li class="el el-2" data-t="4147.49"><span class="lbl">(2)</span> <span class="tx">commercially reasonable in every aspect — method, manner, time, place, and terms;</span></li><li class="el el-3" data-t="4155.01"><span class="lbl">(3)</span> <span class="tx">reasonably identified as referring to the broken contract; <span class="conn">and</span></span></li><li class="el el-4" data-t="4159.11"><span class="lbl">(4)</span> <span class="tx">for a private sale, reasonable notification to the buyer of the intent to resell.</span></li></ol>
-<p class="note" data-t="4165.37">Public sale: identified goods only (unless a futures market), a usual place, notice of time and place (except perishables), goods available to inspect; seller may buy. A bad resale only loses this measure. A good-faith purchaser takes free of the buyer; seller keeps any profit.</p></div>
+<p class="lead" data-t="4142.27">Requirements <span class="tag tag-all">all required</span></p><ol class="els" data-kind="all"><li class="el el-1" data-t="4145.53"><span class="lbl">(1)</span> <span class="tx">resale in good faith;</span></li><li class="el el-2" data-t="4147.49"><span class="lbl">(2)</span> <span class="tx">commercially reasonable in every aspect — method, manner, time, place, and terms;</span></li><li class="el el-3" data-t="4155.01"><span class="lbl">(3)</span> <span class="tx">reasonably identified as referring to the broken contract (the goods needn't have existed or been identified before the breach); <span class="conn">and</span></span></li><li class="el el-4" data-t="4159.11"><span class="lbl">(4)</span> <span class="tx">for a private sale, reasonable notification to the buyer of the intent to resell.</span></li></ol>
+<p class="note" data-t="4165.37">Public or private sale, as a unit or in parcels. Public sale: identified goods only (unless a futures market), a usual place, notice of time and place (except perishables), goods available to inspect; seller may buy. A bad resale only loses this measure. A good-faith purchaser takes free of the buyer; seller keeps any profit.</p></div>
 </article>
 <article class="nr-card rule" id="nb-102" data-rid="2-708-1-market-damages" data-s="12" hidden>
 <header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-708(1)</span><span class="r-title">Market damages</span></span></header>
@@ -1370,8 +1432,8 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
 <p data-t="4331.17">Subject to offset for damages the seller proves under Article 2 and benefits the buyer received.</p></div>
 </article>
 <article class="nr-card rule" id="nb-107" data-rid="2-725-statute-of-limitations" data-s="12" hidden>
-<header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-725</span><span class="r-title">Statute of limitations</span></span><span class="hint" title="parts of the rule">2 parts</span></header>
-<div class="r-body"><p class="lead" data-t="4340.15">Rules</p><ol class="els"><li class="el el-1" data-t="4344.85"><span class="lbl">(1)</span> <span class="tx">four years from accrual; the parties may shorten it to <strong>not less than one year</strong> but may not extend it;</span></li><li class="el el-2" data-t="4352.09"><span class="lbl">(2)</span> <span class="tx">a claim accrues when the breach occurs, regardless of knowledge; a warranty is breached on <strong>tender</strong>, unless it explicitly extends to future performance (then on discovery).</span></li></ol></div>
+<header class="nr-rhead"><span class="r-main"><span class="r-cite">§ 2-725</span><span class="r-title">Statute of limitations</span></span><span class="hint" title="parts of the rule">4 parts</span></header>
+<div class="r-body"><p class="lead" data-t="4340.15">Rules</p><ol class="els"><li class="el el-1" data-t="4344.85"><span class="lbl">(1)</span> <span class="tx"><strong>four years</strong> from accrual; by the original agreement the parties may shorten it to <strong>not less than one year</strong> but may not extend it;</span></li><li class="el el-2" data-t="4352.09"><span class="lbl">(2)</span> <span class="tx">a claim accrues when the breach occurs, regardless of knowledge; a warranty is breached on <strong>tender of delivery</strong>, unless it explicitly extends to future performance of the goods and discovery must await that performance (then when the breach is or should have been discovered);</span></li><li class="el el-3" data-t="4352.27"><span class="lbl">(3)</span> <span class="tx">a timely action that ends leaving another action available for the same breach may be brought again within <strong>six months</strong> after it ended — unless it ended by voluntary discontinuance or dismissal for failure to prosecute;</span></li><li class="el el-4" data-t="4352.45"><span class="lbl">(4)</span> <span class="tx">the law on tolling is unchanged.</span></li></ol></div>
 </article>
 <section class="nr-card nr-title" id="nb-108" data-s="13" hidden>
 <span class="nr-numeral" aria-hidden="true">XIV</span>
@@ -1807,6 +1869,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const card = document.importNode($(`#${b.id}`, x.src.cards), true);
     card.removeAttribute('id'); card.hidden = false;
     card.dataset.fx = ELFX[pb];
+    prepExplain(card, pb);
     const next = document.createElement('div');
     next.className = 'nr-slide';
     next.append(card);
@@ -1885,6 +1948,41 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     });
     h.setAttribute('aria-label', text);
   }
+  // ---------- Explanations: what a narration says after a rule, on the card a sentence at a time ----------
+  // A card's .nr-ex (build-recite-narrated.mjs --explain) holds the paragraphs the narration adds after the rule.
+  // Each sentence is a target of its own and takes no room until it is said; its data-w gives when each of its words
+  // is said (hundredths of a second from the sentence's start), so the words light up as they are spoken. Sentences
+  // take turns among a few entrances, the same ones on every visit, and rule numbers in them wear the accent.
+  const SFX = ['rise', 'slide', 'blur', 'flip', 'words', 'pop', 'unroll', 'drop', 'swing'];
+  const RULE_NO = /^\(?\d+\.\d+(?:\([a-z0-9]{1,3}\))*[.,;:)]*$/i, PARA_NO = /^(?:\([a-z0-9]{1,3}\))+[.,;:]*$/i;
+  function prepExplain(card, pb) {
+    $$('.nr-ex-s', card).forEach((n, i) => {
+      n.dataset.sfx = SFX[(pb * 5 + i * 4) % SFX.length];
+      const words = n.textContent.split(/[ \t\r\n]+/).filter(Boolean);
+      const at = (n.dataset.w || '').split(' ').filter(Boolean).map((x) => +x / 100);
+      n.textContent = '';
+      words.forEach((w, k) => {
+        const sp = el('span', 'w', w);
+        sp.style.setProperty('--i', k);
+        const before = k ? words[k - 1] : '';
+        const listed = k > 1 && /^(and|or|through)$/i.test(before) && n.children[k - 2].classList.contains('ref'); // "(b) and (c)", "1.7 or 1.9"
+        if (RULE_NO.test(w) || (PARA_NO.test(w) && (/^paragraphs?$/i.test(before) || listed))) { sp.classList.add('ref'); if (/^(rules?|paragraphs?)$/i.test(before)) n.lastElementChild.classList.add('ref'); }
+        if (k) n.append(' ');
+        n.append(sp);
+      });
+      n.wordAt = at.length === words.length ? at : null;
+      n.wordLit = -1;
+    });
+  }
+  // Light the words of the sentence being said, up to the one whose time has come.
+  function lightWords(n, dt) {
+    const at = n.wordAt, ws = n.children;
+    let k = ws.length;
+    if (at) { k = 0; while (k < at.length && at[k] <= dt + 0.08) k++; }
+    if (k === n.wordLit) return;
+    for (let i = 0; i < ws.length; i++) { ws[i].classList.toggle('lit', i < k); ws[i].classList.toggle('cur', i === k - 1); }
+    n.wordLit = k;
+  }
   // Split a target's own text into words (not inside nested lists), for the word-by-word styles.
   function splitWords(n) {
     if (n.dataset.split) return;
@@ -1914,11 +2012,11 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
     const n = x.n;
     n.classList.add('on');
     if (!animate || reduce) return;
+    follow(n); // before its entrance moves it: where it will rest
     const fx = n.closest('.nr-card').dataset.fx;
-    if ((fx === 'words' || fx === 'type') && n.closest('.rule') && !n.matches('.tag')) splitWords(n);
+    if ((fx === 'words' || fx === 'type') && n.closest('.rule') && !n.matches('.tag') && !n.closest('.nr-ex')) splitWords(n);
     n.classList.remove('anim'); void n.offsetWidth; n.classList.add('anim');
     setTimeout(() => n.classList.remove('anim'), 2600);
-    follow(n);
   }
   function hide(x) { x.on = false; x.n.classList.remove('on', 'anim', 'now'); }
   function updateHint(animate) {
@@ -2016,7 +2114,14 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
       else if (x.on) { hide(x); changed = true; }
     }
     const ln = latest && latest.n;
-    if (ln !== nowEl) { if (nowEl) nowEl.classList.remove('now'); nowEl = ln; if (nowEl && slide && slide.contains(nowEl)) nowEl.classList.add('now'); }
+    if (ln !== nowEl) {
+      if (nowEl) nowEl.classList.remove('now');
+      nowEl = ln;
+      if (nowEl && slide && slide.contains(nowEl)) nowEl.classList.add('now');
+      const card = slide && slide.firstElementChild;
+      if (card && card.classList.contains('has-ex')) card.classList.toggle('explaining', !!(nowEl && nowEl.closest('.nr-ex')));
+    }
+    if (nowEl && nowEl.wordLit !== undefined) lightWords(nowEl, T - latest.t);
     if (changed) updateHint(true);
     // Voice glow from the loudness envelope (10 per second).
     const e = src.D.env[clip().p]; const k = Math.floor(local() * 10);
@@ -2476,6 +2581,7 @@ body.nr { overflow: hidden; transition: --hue 2.4s var(--ease); }
       for (const r of $$('input[type="radio"]', f)) r.checked = r.value === qz.mode;
       const sel = $('select', f); if (sel) sel.value = String(qz.cap);
       const more = $('.nr-qm-more', f); if (more) more.hidden = !on;
+      const offNote = $('.nr-qm-off', f); if (offNote) offNote.hidden = on;
     }
     app.classList.toggle('quiz-on', on);
     const what = qz.mode === 'part' ? 'after each part' : `after each ${SELF.unit[0]}`;
