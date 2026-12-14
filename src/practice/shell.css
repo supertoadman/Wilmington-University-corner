@@ -70,6 +70,7 @@ button, select, input { font: inherit; color: inherit; }
 .shuffle-bar { position: sticky; top: var(--header-h); z-index: 5; padding: 10px 0 12px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .shuffle-bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .shuffle-bar .btn { min-height: 38px; padding: 0 14px; font-size: 14px; }
+.shuffle-bar .btn:disabled { opacity: .5; cursor: default; transform: none; }
 .shuffle-score { margin: 0 auto 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 .shuffle-score span { color: var(--muted); font-weight: 400; }
 .shuffle-meter { margin-top: 10px; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }

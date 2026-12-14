@@ -1204,6 +1204,7 @@ export function shuffle(ctx) {
         <p class="shuffle-score" data-shuffle-score aria-live="polite">0 / 0</p>
         ${topicsButton('data-shuffle-topics-run')}
         <button class="btn btn-ghost" type="button" data-shuffle-missed>Retry missed</button>
+        <button class="btn btn-ghost" type="button" data-shuffle-all hidden>Show all</button>
         <button class="btn btn-ghost" type="button" data-shuffle-again>${icon('shuffle')} Reshuffle</button>
         <button class="btn btn-ghost" type="button" data-shuffle-change>Change sets</button>
         <a class="btn btn-ghost" href="${root}stats/" data-shuffle-stats>${icon('chart-column')} Your stats</a>

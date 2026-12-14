@@ -120,6 +120,7 @@ ol.qs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:
       <button class="btn primary" id="shufA">Shuffle answers</button>
       <button class="btn" id="shufQ">Shuffle questions</button>
       <button class="btn" id="missed">Retry missed</button>
+      <button class="btn" id="showAll" style="display:none">Show all</button>
       <button class="btn" id="flagged">Flagged</button>
       <button class="btn" id="reset">Reset</button>
     </div>
@@ -801,6 +802,17 @@ function section(title, qs) {
   return sec;
 }
 
+// Retry missed deals the questions answered wrong into a round of their own. Inside a round it deals again every
+// one not yet answered right, so you can keep retrying until none are left. Show all goes back to every question.
+const retryNext = () => (st.onlyMissed ? [...st.missed] : Object.keys(st.picked)).filter(id => st.picked[id] !== 0);
+const retryWrong = ids => ids.some(id => id in st.picked);
+function retryLabel() {
+  const b = document.getElementById("missed"), next = retryNext(), wrong = retryWrong(next);
+  const cleared = st.onlyMissed && !next.length;
+  b.textContent = wrong ? "Retry missed (" + next.length + ")" : cleared ? "No misses left" : "Retry missed";
+  b.disabled = !wrong;
+  document.getElementById("showAll").style.display = st.onlyMissed ? "" : "none";
+}
 function render() {
   const root = document.getElementById("list"); root.innerHTML = "";
   const vis = visible();
@@ -809,12 +821,12 @@ function render() {
   else AREAS.forEach(a => { const qs = vis.filter(q => q.area === a); if (qs.length) root.appendChild(section(a, qs)); });
   paintTopics();
   ["all","base","var"].forEach(k => document.getElementById("k-" + k).setAttribute("aria-pressed", st.kind === k));
-  document.getElementById("missed").textContent = st.onlyMissed ? "Show all" : "Retry missed";
   flagLabel();
   score();
 }
 
 function score() {
+  retryLabel();
   const vis = visible(), done = vis.filter(q => st.picked[q.id] !== undefined), right = done.filter(q => st.picked[q.id] === 0).length;
   document.getElementById("score").innerHTML = right + " / " + done.length + " correct <span>· " + done.length + " of " + vis.length + " answered</span>";
   document.getElementById("meter").style.width = vis.length ? (done.length / vis.length * 100) + "%" : "0";
@@ -854,12 +866,13 @@ document.getElementById("shufA").onclick = () => { shuffleAnswers(); st.picked =
 document.getElementById("shufQ").onclick = () => { st.order = shuffle(st.order); st.shuffled = true; render(); window.scrollTo({ top:0 }); };
 document.getElementById("reset").onclick = () => { st.picked = {}; st.out = {}; st.onlyMissed = false; st.onlyFlagged = false; st.kind = "all"; st.shuffled = false; st.order = QB.map(q => q.id); shuffleAnswers(); render(); };
 document.getElementById("missed").onclick = () => {
-  if (st.onlyMissed) { st.onlyMissed = false; render(); return; }
-  st.missed = new Set(Object.keys(st.picked).filter(id => st.picked[id] !== 0));
-  if (!st.missed.size) return;
+  const next = retryNext();
+  if (!retryWrong(next)) return;
+  st.missed = new Set(next);
   st.missed.forEach(id => { delete st.picked[id]; delete st.out[id]; st.opts[id] = shuffle(st.opts[id]); });
   st.onlyMissed = true; st.onlyFlagged = false; render(); window.scrollTo({ top:0 });
 };
+document.getElementById("showAll").onclick = () => { st.onlyMissed = false; render(); window.scrollTo({ top:0 }); };
 // Flagged: the flagged questions on their own, answers cleared and letters reshuffled, for another try.
 document.getElementById("flagged").onclick = () => {
   if (st.onlyFlagged) { st.onlyFlagged = false; render(); return; }

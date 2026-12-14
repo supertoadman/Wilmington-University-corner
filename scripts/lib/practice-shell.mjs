@@ -78,6 +78,7 @@ ${asset('shell.css')}</style>
         <button class="btn btn-ghost" type="button" id="sh-shufq" title="Put the questions in a random order">Shuffle questions</button>
         <button class="btn btn-ghost" type="button" id="sh-missed">Retry missed</button>
         <button class="btn btn-ghost" type="button" id="sh-flagged">Flagged</button>
+        <button class="btn btn-ghost" type="button" id="sh-all" hidden>Show all</button>
         <button class="btn btn-ghost" type="button" id="sh-reset">Reset</button>
       </div>
       <div class="shuffle-meter"><i id="sh-meter"></i></div>

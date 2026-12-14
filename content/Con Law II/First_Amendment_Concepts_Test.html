@@ -98,6 +98,7 @@ h1 { margin: 6px 0 8px; font: 500 clamp(28px, 4.4vw, 40px)/1.1 var(--serif); let
       <button type="button" id="order-outline" aria-pressed="true">Outline order</button>
       <button type="button" id="order-shuffle" aria-pressed="false">Shuffle</button>
       <button type="button" id="missed">Retry missed</button>
+      <button type="button" id="show-all" hidden>Show all</button>
       <button type="button" id="reset">Reset</button>
       <span class="spacer"></span>
       <span class="score" id="score"></span>
@@ -361,12 +362,21 @@ const QB = [
     return li;
   }
 
+  // Retry missed deals the questions answered wrong into a round of their own. Inside a round it deals again
+  // every one not yet answered right, so you can keep retrying until none are left. Show all goes back.
+  function retryNext() { return visible().filter((q) => st.picked[q.id] !== q.a && (st.onlyMissed || st.picked[q.id] !== undefined)); }
+  function retryLabel() {
+    const next = retryNext(), wrong = next.some((q) => st.picked[q.id] !== undefined);
+    const cleared = st.onlyMissed && !next.length;
+    $('missed').textContent = wrong ? `Retry missed (${next.length})` : cleared ? 'No misses left' : 'Retry missed';
+    $('missed').disabled = !wrong;
+    $('show-all').hidden = !st.onlyMissed;
+  }
   function render() {
     const vis = visible();
     const list = $('list');
     list.replaceChildren(...vis.map(card));
     if (!vis.length) list.append(el('li', 'empty', st.onlyMissed ? 'No missed questions in this view. Nice work.' : 'No questions here. Press Topics and tick more topics.'));
-    $('missed').textContent = st.onlyMissed ? 'Show all' : 'Retry missed';
     $('order-outline').setAttribute('aria-pressed', st.mode === 'outline');
     $('order-shuffle').setAttribute('aria-pressed', st.mode === 'shuffle');
     paintTopics();
@@ -374,6 +384,7 @@ const QB = [
   }
 
   function score() {
+    retryLabel();
     const vis = visible();
     const done = vis.filter((q) => st.picked[q.id] !== undefined);
     const right = done.filter((q) => st.picked[q.id] === q.a).length;
@@ -386,9 +397,8 @@ const QB = [
   $('order-outline').addEventListener('click', () => { st.mode = 'outline'; save(); render(); });
   $('order-shuffle').addEventListener('click', () => { st.mode = 'shuffle'; st.stack = shuffle(QB.map((q) => q.id)); save(); render(); });
   $('missed').addEventListener('click', () => {
-    if (st.onlyMissed) { st.onlyMissed = false; save(); render(); return; }
-    const missed = visible().filter((q) => st.picked[q.id] !== undefined && st.picked[q.id] !== q.a);
-    if (!missed.length) return;
+    const missed = retryNext();
+    if (!missed.some((q) => st.picked[q.id] !== undefined)) return;
     st.missed = new Set(missed.map((q) => q.id));
     for (const q of missed) { delete st.picked[q.id]; delete st.out[q.id]; st.order[q.id] = shuffle(st.order[q.id]); }
     st.onlyMissed = true;
@@ -396,6 +406,7 @@ const QB = [
     render();
     window.scrollTo({ top: 0 });
   });
+  $('show-all').addEventListener('click', () => { st.onlyMissed = false; save(); render(); window.scrollTo({ top: 0 }); });
   $('reset').addEventListener('click', () => {
     if (!confirm('Clear all your answers and start over?')) return;
     st.picked = {}; st.out = {}; st.missed = new Set(); st.onlyMissed = false;

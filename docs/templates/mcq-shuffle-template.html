@@ -92,6 +92,7 @@ button, select, input { font: inherit; color: inherit; }
 .shuffle-bar { position: sticky; top: var(--header-h); z-index: 5; padding: 10px 0 12px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .shuffle-bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .shuffle-bar .btn { min-height: 38px; padding: 0 14px; font-size: 14px; }
+.shuffle-bar .btn:disabled { opacity: .5; cursor: default; transform: none; }
 .shuffle-score { margin: 0 auto 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 .shuffle-score span { color: var(--muted); font-weight: 400; }
 .shuffle-meter { margin-top: 10px; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
@@ -243,6 +244,7 @@ button, select, input { font: inherit; color: inherit; }
         <button class="btn btn-ghost" type="button" id="sh-shufq" title="Put the questions in a random order">Shuffle questions</button>
         <button class="btn btn-ghost" type="button" id="sh-missed">Retry missed</button>
         <button class="btn btn-ghost" type="button" id="sh-flagged">Flagged</button>
+        <button class="btn btn-ghost" type="button" id="sh-all" hidden>Show all</button>
         <button class="btn btn-ghost" type="button" id="sh-reset">Reset</button>
       </div>
       <div class="shuffle-meter"><i id="sh-meter"></i></div>
@@ -718,10 +720,9 @@ return { topicsButton: topicsButton, showTopics: showTopics, topicFilter: topicF
     $('sh-m-exam').setAttribute('aria-pressed', st.mode === 'exam');
     $('sh-grade').hidden = st.mode !== 'exam';
     $('sh-hint').textContent = st.mode === 'exam' ? 'Pick your answers, then grade.' : 'Each answer is checked as you pick it.';
-    $('sh-missed').textContent = st.only === 'missed' ? 'Show all' : 'Retry missed';
     const n = flags.list().length;
-    $('sh-flagged').textContent = st.only === 'flagged' ? 'Show all' : `Flagged (${n})`;
-    $('sh-flagged').disabled = st.only !== 'flagged' && !n;
+    $('sh-flagged').textContent = `Flagged (${n})`;
+    $('sh-flagged').disabled = !n;
     $('sh-exam').value = st.exam;
     paintTopics();
     // One button: shuffle the questions, and press again to put them back in the set's order.
@@ -729,7 +730,19 @@ return { topicsButton: topicsButton, showTopics: showTopics, topicFilter: topicF
     $('sh-shufq').title = st.shufQ ? 'Put the questions back in the set’s order' : 'Put the questions in a random order';
     $('sh-shufo').checked = st.shufO;
   }
+  // Retry missed deals the questions answered wrong into a round of their own. Inside a round it deals
+  // again every one not yet answered right, so you can keep retrying until none are left. Show all
+  // goes back to every question.
+  function toRetry() { return visible().filter((q) => !(st.shown.has(q.id) && st.picked[q.id] === q.a) && (st.only === 'missed' || st.shown.has(q.id))); }
+  function retryButtons() {
+    const wrong = visible().some((q) => st.shown.has(q.id) && st.picked[q.id] !== q.a);
+    const cleared = st.only === 'missed' && visible().every((q) => st.shown.has(q.id) && st.picked[q.id] === q.a);
+    $('sh-missed').textContent = wrong ? `Retry missed (${toRetry().length})` : cleared ? 'No misses left' : 'Retry missed';
+    $('sh-missed').disabled = !wrong;
+    $('sh-all').hidden = !st.only;
+  }
   function score() {
+    retryButtons();
     const vis = visible();
     const done = vis.filter((q) => st.picked[q.id] !== undefined).length;
     const shown = vis.filter((q) => st.shown.has(q.id));
@@ -774,7 +787,6 @@ return { topicsButton: topicsButton, showTopics: showTopics, topicFilter: topicF
   });
   $('sh-grade').addEventListener('click', () => { grade(visible()); render(); top(); });
   const retry = (kind, ids) => {
-    if (st.only === kind) { st.only = ''; render(); return; }
     if (!ids.size) return;
     for (const id of ids) {
       delete st.picked[id]; delete st.out[id]; st.shown.delete(id);
@@ -784,7 +796,8 @@ return { topicsButton: topicsButton, showTopics: showTopics, topicFilter: topicF
     st.only = kind; st.subset = ids;
     render(); top();
   };
-  $('sh-missed').addEventListener('click', () => retry('missed', new Set(visible().filter((q) => st.shown.has(q.id) && st.picked[q.id] !== q.a).map((q) => q.id))));
+  $('sh-missed').addEventListener('click', () => { const next = toRetry(); if (next.some((q) => st.shown.has(q.id))) retry('missed', new Set(next.map((q) => q.id))); });
+  $('sh-all').addEventListener('click', () => { st.only = ''; st.subset = new Set(); render(); top(); });
   $('sh-flagged').addEventListener('click', () => retry('flagged', new Set(flags.list())));
   // Reset starts the answers, order and exam over; the topics you picked stay picked.
   $('sh-reset').addEventListener('click', () => { st = Object.assign(fresh(st.mode), { skip: st.skip }); render(); top(); });

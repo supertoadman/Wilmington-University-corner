@@ -294,10 +294,9 @@
     $('sh-m-exam').setAttribute('aria-pressed', st.mode === 'exam');
     $('sh-grade').hidden = st.mode !== 'exam';
     $('sh-hint').textContent = st.mode === 'exam' ? 'Pick your answers, then grade.' : 'Each answer is checked as you pick it.';
-    $('sh-missed').textContent = st.only === 'missed' ? 'Show all' : 'Retry missed';
     const n = flags.list().length;
-    $('sh-flagged').textContent = st.only === 'flagged' ? 'Show all' : `Flagged (${n})`;
-    $('sh-flagged').disabled = st.only !== 'flagged' && !n;
+    $('sh-flagged').textContent = `Flagged (${n})`;
+    $('sh-flagged').disabled = !n;
     $('sh-exam').value = st.exam;
     paintTopics();
     // One button: shuffle the questions, and press again to put them back in the set's order.
@@ -305,7 +304,19 @@
     $('sh-shufq').title = st.shufQ ? 'Put the questions back in the set’s order' : 'Put the questions in a random order';
     $('sh-shufo').checked = st.shufO;
   }
+  // Retry missed deals the questions answered wrong into a round of their own. Inside a round it deals
+  // again every one not yet answered right, so you can keep retrying until none are left. Show all
+  // goes back to every question.
+  function toRetry() { return visible().filter((q) => !(st.shown.has(q.id) && st.picked[q.id] === q.a) && (st.only === 'missed' || st.shown.has(q.id))); }
+  function retryButtons() {
+    const wrong = visible().some((q) => st.shown.has(q.id) && st.picked[q.id] !== q.a);
+    const cleared = st.only === 'missed' && visible().every((q) => st.shown.has(q.id) && st.picked[q.id] === q.a);
+    $('sh-missed').textContent = wrong ? `Retry missed (${toRetry().length})` : cleared ? 'No misses left' : 'Retry missed';
+    $('sh-missed').disabled = !wrong;
+    $('sh-all').hidden = !st.only;
+  }
   function score() {
+    retryButtons();
     const vis = visible();
     const done = vis.filter((q) => st.picked[q.id] !== undefined).length;
     const shown = vis.filter((q) => st.shown.has(q.id));
@@ -350,7 +361,6 @@
   });
   $('sh-grade').addEventListener('click', () => { grade(visible()); render(); top(); });
   const retry = (kind, ids) => {
-    if (st.only === kind) { st.only = ''; render(); return; }
     if (!ids.size) return;
     for (const id of ids) {
       delete st.picked[id]; delete st.out[id]; st.shown.delete(id);
@@ -360,7 +370,8 @@
     st.only = kind; st.subset = ids;
     render(); top();
   };
-  $('sh-missed').addEventListener('click', () => retry('missed', new Set(visible().filter((q) => st.shown.has(q.id) && st.picked[q.id] !== q.a).map((q) => q.id))));
+  $('sh-missed').addEventListener('click', () => { const next = toRetry(); if (next.some((q) => st.shown.has(q.id))) retry('missed', new Set(next.map((q) => q.id))); });
+  $('sh-all').addEventListener('click', () => { st.only = ''; st.subset = new Set(); render(); top(); });
   $('sh-flagged').addEventListener('click', () => retry('flagged', new Set(flags.list())));
   // Reset starts the answers, order and exam over; the topics you picked stay picked.
   $('sh-reset').addEventListener('click', () => { st = Object.assign(fresh(st.mode), { skip: st.skip }); render(); top(); });

@@ -347,9 +347,21 @@ if (host) {
 
   function render() {
     list.replaceChildren(...visible().map(card));
-    $('[data-shuffle-missed]').textContent = st.onlyMissed ? 'Show all' : 'Retry missed';
     runTopics();
     score();
+  }
+
+  // Retry missed deals the questions answered wrong into a round of their own. Inside a round it deals
+  // again every one not yet answered right, so you can keep retrying until none are left. Show all
+  // goes back to the whole stack.
+  function toRetry() { return visible().filter((q) => st.picked[q.id] !== q.a && (st.onlyMissed || st.picked[q.id] !== undefined)); }
+  function retryButtons() {
+    const wrong = visible().some((q) => st.picked[q.id] !== undefined && st.picked[q.id] !== q.a);
+    const cleared = st.onlyMissed && visible().every((q) => st.picked[q.id] === q.a);
+    const b = $('[data-shuffle-missed]');
+    b.textContent = wrong ? `Retry missed (${toRetry().length})` : cleared ? 'No misses left' : 'Retry missed';
+    b.disabled = !wrong;
+    $('[data-shuffle-all]').hidden = !st.onlyMissed;
   }
 
   // The Topics button above the stack: changing the topics deals a new stack from them. A drill
@@ -389,6 +401,7 @@ if (host) {
     s.append(el('span', '', `· ${done.length} of ${vis.length} answered`));
     $('[data-shuffle-meter]').style.width = vis.length ? `${(done.length / vis.length) * 100}%` : '0';
     host.classList.toggle('shuffle-all-done', vis.length > 0 && done.length === vis.length); // a quiz stop's Continue lights up
+    retryButtons();
   }
 
   $('[data-shuffle-again]').addEventListener('click', () => deal(pool));
@@ -400,17 +413,20 @@ if (host) {
     window.scrollTo({ top: 0 });
   });
   $('[data-shuffle-missed]').addEventListener('click', () => {
-    if (st.onlyMissed) { st.onlyMissed = false; render(); return; }
-    const missed = new Set(stack.filter((q) => st.picked[q.id] !== undefined && st.picked[q.id] !== q.a).map((q) => q.id));
-    if (!missed.size) return;
-    for (const q of stack) {
-      if (!missed.has(q.id)) continue;
+    const next = toRetry();
+    if (!next.some((q) => st.picked[q.id] !== undefined)) return;
+    for (const q of next) {
       delete st.picked[q.id];
       delete st.out[q.id];
       if (!q.fixed) shuffle(q.order);
     }
-    st.missed = missed;
+    st.missed = new Set(next.map((q) => q.id));
     st.onlyMissed = true;
+    render();
+    window.scrollTo({ top: host.offsetTop - 80 });
+  });
+  $('[data-shuffle-all]').addEventListener('click', () => {
+    st.onlyMissed = false;
     render();
     window.scrollTo({ top: host.offsetTop - 80 });
   });
