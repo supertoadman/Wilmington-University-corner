@@ -255,10 +255,11 @@ export function checklistInfo(html) {
   }
 }
 
-/** The placements beside a narrated checklist (<file>.practice.json): { questions: { "<set>:<n>": { h, s: [stop ids] } } }. */
+/** The placements beside a narrated checklist (<file>.practice.json): { sets?: [set slugs], questions: { "<set>:<n>": { h, s: [stop ids] } } }. */
 export function readChecklistPins(text) {
   const d = JSON.parse(text);
   if (d?.format !== CHECKLIST_PINS_FORMAT || !d.questions || typeof d.questions !== 'object') throw new Error(`not a ${CHECKLIST_PINS_FORMAT} file`);
+  if (d.sets !== undefined && !(Array.isArray(d.sets) && d.sets.length && d.sets.every((s) => typeof s === 'string' && s))) throw new Error('"sets" must be a list of set slugs');
   return d;
 }
 
@@ -267,10 +268,13 @@ export function readChecklistPins(text) {
  * [{ slug, questions }] in the play/data shape; pins: readChecklistPins() or null. Returns { sets, stops, placed,
  * total, stale, lost }: stops maps a stop id to [[set index, n], ...], only sets with a placed question are
  * listed, stale counts questions whose text changed since they were placed (or that were never placed), and lost
- * names placements on a stop the page no longer has.
+ * names placements on a stop the page no longer has. A placements file's optional "sets" (a list of set slugs)
+ * limits the page to those sets: the course's other sets are left out of it altogether, neither offered nor
+ * counted, so a checklist with a question set written for it quizzes on that set alone.
  */
 export function checklistPractice(stops, sets, pins) {
   const out = { sets: [], stops: {}, placed: 0, total: 0, stale: 0, lost: [] };
+  if (Array.isArray(pins?.sets)) sets = sets.filter((s) => pins.sets.includes(s.slug));
   const known = new Set(stops);
   const setIndex = new Map();
   for (const { slug, questions } of sets) {

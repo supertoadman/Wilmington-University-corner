@@ -63,7 +63,7 @@ After adding or editing questions in a course with a narrated page, run `check`,
 
 `content/Con Law II/First_Amendment_Checklist_Narrated.html` (a `cn-data` block, not `nr-data`) is a different kind of
 page: it plays a recording a sentence at a time and stops after each part of the essay checklist to offer the
-Checklist Drill on that part or the course's quiz questions on it. None of the above applies to it: the audit script
+Checklist Drill on that part or quiz questions on it. None of the above applies to it: the audit script
 does not see it, and the build never guesses where its questions go. Its placements sit beside it in the same place
 but in their own format:
 
@@ -72,8 +72,9 @@ content/Con Law II/First_Amendment_Checklist_Narrated.html.practice.json
 {
   "format": "checklist-practice/v1",
   "note": "…",
+  "sets": ["first-amendment-checklist-questions"],
   "questions": {
-    "<set slug>:<n>": { "h": "1a2b3c4d", "s": ["q4", "q16"] },
+    "<set slug>:<n>": { "h": "1a2b3c4d", "s": ["q4"] },
     "<set slug>:<n>": { "h": "5e6f7a8b", "s": [] }
   }
 }
@@ -83,9 +84,19 @@ content/Con Law II/First_Amendment_Checklist_Narrated.html.practice.json
   and 16 together, `religion`, `association`); `[]` means the checklist does not cover what the question tests.
 - `h` is the same fingerprint as above. A question whose fingerprint no longer matches, or that the file does not
   list, is left off every stop until it is placed again.
-- The file is written by the page's own `map-questions.mjs` (in the Con Law II course folder, under
-  `Narration/Checklist/Page build`), which places each question by its topic label: rules for single topic tags
-  first, then for whole topic areas. Run it after `npm run build`, with `--list` to read every placement, then
+- `sets` (optional, as for a narrated outline) limits the page to the sets it names. The course's other sets are
+  left out of the page altogether: not offered, and not counted as waiting to be placed.
+- The checklist quizzes only on the set written for it, `First_Amendment_Checklist_Questions.mcq.json`
+  (`first-amendment-checklist-questions`): one group of questions per stop, each testing a different point of that
+  part of the narration, and every question's id is `<part>.<number>`, where the part is 1 to 14 for checklist
+  questions 1 to 14, 16 for questions 15 and 16, 17 for religion and 18 for expressive association (`6.14`, `17.3`),
+  so Shuffle mode labels it `Q6.14`. Its source is in the
+  Con Law II course folder under `Narration/Checklist/Questions` (`parts/*.mjs`, `node build.mjs` writes the
+  `.mcq.json` here). Add a question with the next free number; never renumber or reuse an id. The course's other
+  sets are not offered on this page, and this set is not offered on the narrated Rules to Recite, whose own pin file
+  names its two sets in `"sets"`.
+- The placements file is written by the page's own `map-questions.mjs` (same folder, under `Page build`), which
+  reads each question's stop from the part number in its id. Run it after `npm run build`, with `--list` to read every placement, then
   build again. The build's `narrated checklist:` line says how many questions are on how many stops and how many
   are new or changed since they were placed.
 - The build puts the result in the served copy as `#cn-site` (`checklistPractice()` and `injectChecklistSite()` in

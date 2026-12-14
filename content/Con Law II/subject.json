@@ -58,9 +58,14 @@
       "title": "First Amendment Essay Checklist (Narrated)",
       "type": "outline",
       "media": "First_Amendment_Checklist_Audio",
-      "description": "The essay checklist read aloud: 55 minutes of recorded narration in two parts, with every sentence coming up on screen as it is said, a word at a time. Each of the sixteen questions opens with its own title card and color, and religion and expressive association follow. Case names light up in gold with a card saying what the case stands for and whether the First Amendment claim won, and the words the Checklist Drill will ask you for are underlined as they are spoken. After each question the narration can stop and let you choose: the Checklist Drill on that question (five levels: the order so far, fill the blanks, cases, cold recall, a fact pattern), multiple-choice questions on it, or keep listening. Contents with a drill and a quiz for every part, playback speed, a scrubber colored by question, and resume where you left off.",
+      "description": "The essay checklist read aloud: 55 minutes of recorded narration in two parts, with every sentence coming up on screen as it is said, a word at a time. Each of the sixteen questions opens with its own title card and color, and religion and expressive association follow. Case names light up in gold with a card saying what the case stands for and whether the First Amendment claim won, and the words the Checklist Drill will ask you for are underlined as they are spoken. After each question the narration can stop and let you choose: the Checklist Drill on that question (five levels: the order so far, fill the blanks, cases, cold recall, a fact pattern), the multiple-choice questions written for that part (First Amendment Checklist Questions), or keep listening. Contents with a drill and a quiz for every part, playback speed, a scrubber colored by question, and resume where you left off.",
       "tags": ["First Amendment", "essay", "checklist", "audio", "narrated", "rules", "cases", "drill", "quiz", "free speech", "Religion Clauses", "freedom of association", "Weeks 1–16"],
       "order": 0.455
+    },
+    "First_Amendment_Checklist_Questions.mcq.json": {
+      "slug": "first-amendment-checklist-questions",
+      "tags": ["First Amendment", "MCQ", "essay", "checklist", "narrated", "quiz", "free speech", "Religion Clauses", "freedom of association", "Weeks 1–16"],
+      "order": 0.457
     },
     "First_Amendment_Checklist_Drill.html": {
       "slug": "first-amendment-checklist-drill",

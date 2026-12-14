@@ -2,6 +2,7 @@
   "format": "narrated-practice/v1",
   "page": "First_Amendment_Rules_to_Recite_Narrated.html",
   "note": "Audited placements for this narrated page's Practice this: each \"<set slug>:<n>\" lists the cards (rids) it belongs on, [] for none. h fingerprints the question; when it no longer matches, the build guesses again. Write with node scripts/narrated-audit.mjs freeze (docs/narrated-practice.md).",
+  "sets": ["first-amendment-concepts-test","first-amendment-bar-exam-questions"],
   "questions": {
     "first-amendment-bar-exam-questions:1.1": {"h":"05160701","c":["1943-6-3-west-virginia-state-board-of-education-v-barnette"]},
     "first-amendment-bar-exam-questions:1.2": {"h":"e51cdb9a","c":["2022-6-3-kennedy-v-bremerton-school-district"]},
@@ -179,7 +180,7 @@
     "first-amendment-concepts-test:46": {"h":"f8453fca","c":["1986-renton-v-playtime-theatres"]},
     "first-amendment-concepts-test:47": {"h":"5c69798b","c":["1982-unanimous-judgment-new-york-v-ferber"]},
     "first-amendment-concepts-test:48": {"h":"927fe121","c":["2002-6-3-ashcroft-v-free-speech-coalition"]},
-    "first-amendment-concepts-test:49": {"h":"ab064474","c":["2025-6-3-free-speech-coalition-v-paxton","2004-5-4-ashcroft-v-aclu"]},
+    "first-amendment-concepts-test:49": {"h":"ab064474","c":["2004-5-4-ashcroft-v-aclu","2025-6-3-free-speech-coalition-v-paxton"]},
     "first-amendment-concepts-test:50": {"h":"665df296","c":["2011-7-2-brown-v-entertainment-merchants-association"]},
     "first-amendment-concepts-test:51": {"h":"2a11c65b","c":["immoral-speech-principles-adults-vs-kids-profanity"]},
     "first-amendment-concepts-test:52": {"h":"19843f6a","c":["ch-7-rules-fraud-and-truthful-information"]},

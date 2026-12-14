@@ -270,6 +270,23 @@ test('checklistPractice places only the questions pinned with a matching fingerp
   assert.equal(readChecklistPins(JSON.stringify(pins)).format, CHECKLIST_PINS_FORMAT);
 });
 
+test('checklistPractice leaves out every set a placements file\'s "sets" does not name', () => {
+  const qa = { n: 'q1.1', q: 'Stem one?', o: ['a', 'b'], a: 1 }, qb = { n: 'q2.1', q: 'Stem two?', o: ['a', 'b'], a: 0 };
+  const sets = [{ slug: 'other', questions: [{ ...qa, n: '1' }, { ...qb, n: '2' }] }, { slug: 'own', questions: [qa, qb] }];
+  const pins = { format: CHECKLIST_PINS_FORMAT, sets: ['own'], questions: {
+    'own:q1.1': { h: questionHash(qa), s: ['q1'] },
+    'own:q2.1': { h: questionHash(qb), s: ['q2'] },
+    'other:1': { h: questionHash(qa), s: ['q1'] }, // an old placement in a set the page no longer draws on
+  } };
+  const p = checklistPractice(['q1', 'q2'], sets, pins);
+  assert.deepEqual(p.sets, ['own']);
+  assert.deepEqual(p.stops, { q1: [[0, 'q1.1']], q2: [[0, 'q2.1']] });
+  assert.equal(p.total, 2, 'the other set is not counted');
+  assert.equal(p.stale, 0, 'nor reported as waiting to be placed');
+  assert.equal(readChecklistPins(JSON.stringify(pins)).sets[0], 'own');
+  for (const bad of [[], 'own', [''], [3]]) assert.throws(() => readChecklistPins(JSON.stringify({ ...pins, sets: bad })), /"sets"/);
+});
+
 test('injectChecklistSite adds the site block before the page data, escaped', () => {
   const html = checklistPage({ key: 'x', title: 'X', stops: [] });
   const out = injectChecklistSite(html, { shuffle: '../../shuffle/', back: '../subjects/x/y/', course: 'x', drill: 'x-drill.html', sets: ['s</script>'], stops: {} });
