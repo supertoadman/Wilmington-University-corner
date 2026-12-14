@@ -555,7 +555,7 @@
    "exam": 12,
    "area": "Forming an LLC",
    "tag": "Defective formation: de facto LLC",
-   "q": "A builder signs a site-work contract “for Ironwood Excavating LLC” on October 27. Its articles of organization had been signed and sent in good faith, under a valid LLC statute and for a lawful business, but the state did not file them until November 29. The other party dealt with Ironwood as an LLC throughout. When Ironwood defaults, it sues the builder personally, arguing no LLC existed on October 27. What is the most likely result?",
+   "q": "A builder signs a site-work contract “for Ironwood Excavating LLC” on October 27. Its articles of organization had been signed and sent in good faith, under a valid LLC statute and for a lawful business, but the state did not file them until November 29. The other party dealt with Ironwood as an LLC throughout. When Ironwood defaults, the other party sues the builder personally, arguing no LLC existed on October 27. What is the most likely result?",
    "o": [
     "He is personally liable, because an LLC does not exist for any purpose until its articles are filed.",
     "He is not personally liable, because a de facto LLC existed.",
@@ -889,7 +889,7 @@
    ],
    "a": 0,
    "oe": [
-    "Correct. Under § 105(c) the operating agreement may not eliminate the duty of loyalty or the duty of care, except as § 105(d) allows, which is limited to altering or eliminating aspects of loyalty if not manifestly unreasonable.",
+    "Correct. Under § 105(c) the operating agreement may not eliminate the duty of loyalty or the duty of care, except as § 105(d) allows. As to loyalty, that is limited to altering or eliminating aspects of the duty, or identifying activities that do not violate it, if not manifestly unreasonable.",
     "RULLCA sets limits the operating agreement cannot cross.",
     "Section 409 imposes them, and § 105(c) protects their core.",
     "It may alter aspects of them within the statutory limits.",
@@ -1298,7 +1298,7 @@
    "q": "Which statement correctly compares Delaware LLC law with RULLCA?",
    "o": [
     "Both allow the agreement to eliminate the duty of loyalty entirely.",
-    "Delaware allows fiduciary duties to be eliminated; RULLCA allows only aspects of loyalty to be altered or eliminated, if not manifestly unreasonable.",
+    "Delaware allows fiduciary duties to be eliminated; RULLCA lets the agreement narrow loyalty and care within § 105(d), but not eliminate them.",
     "RULLCA allows the implied covenant to be eliminated; Delaware does not.",
     "Both forbid any waiver of judicial dissolution.",
     "Neither allows the duty of care to be altered."
@@ -1596,7 +1596,7 @@
    "exam": 13,
    "area": "The Operating Agreement",
    "tag": "Distributions: inability to pay debts as they come due",
-   "q": "An LLC has $200,000 in the bank and owes $180,000 on trade bills due next month. Its assets, including illiquid real estate, exceed its total liabilities. Its members vote to distribute $150,000 to themselves today. Is the distribution permitted?",
+   "q": "An LLC has $200,000 in the bank, expects no other receipts soon, and owes $180,000 on trade bills due next month. Its total assets, including illiquid real estate, would still exceed its total liabilities after any distribution. Its members vote to distribute $150,000 to themselves today. Is the distribution permitted?",
    "o": [
     "Yes, because the company's total assets would still exceed its total liabilities.",
     "Yes, because the members unanimously approved it.",
@@ -1658,7 +1658,7 @@
     "Liability is limited to the excess over the lawful amount.",
     "Consenting to it is the basis of liability, whether or not he received any."
    ],
-   "e": "RULLCA § 406: one who consents to an improper distribution is personally liable to the company for the excess."
+   "e": "RULLCA § 406(a): a member (member-managed) or manager (manager-managed) who consents to a distribution that violates § 405, and in consenting fails to comply with § 409, is personally liable to the company for the excess."
   },
   {
    "id": "13.35",
@@ -1677,11 +1677,11 @@
    "oe": [
     "RULLCA has no rule charging members with losses beyond their agreed contributions.",
     "The right to distributions does not create a duty to fund losses.",
-    "Correct. Unlike a general partner under RUPA § 401(a), an LLC member is not liable for the company's obligations by status (§ 304(a)) and is not required to contribute more than it agreed (§ 403).",
+    "Correct. Unlike a general partner under RUPA § 401(a), an LLC member is not liable for the company's obligations by status, “by way of contribution or otherwise” (§ 304(a)), and RULLCA has no rule charging members with the company's losses.",
     "It can. The members simply need not make them up.",
     "Voting power does not create liability for losses."
    ],
-   "e": "LLC members are not chargeable with losses beyond their agreed contributions (RULLCA §§ 304(a), 403); partners are (RUPA § 401(a))."
+   "e": "LLC members are not chargeable with losses beyond their agreed contributions (RULLCA §§ 304(a), 407(f)); partners are (RUPA § 401(a))."
   },
   {
    "id": "13.36",
@@ -1701,10 +1701,10 @@
     "The default is equal shares per capita.",
     "There is no right to an interim distribution unless the company decides to make one.",
     "Correct. That is one of the two limits in § 405.",
-    "He is personally liable for the excess.",
+    "If he fails to comply with § 409 in consenting, he is personally liable for the excess (§ 406(a)).",
     "Dissociation does not entitle a person to a distribution."
    ],
-   "e": "Per capita; no right to interim distributions; no distribution that leaves the company insolvent; personal liability for consenting to an improper one.",
+   "e": "Per capita; no right to interim distributions; no distribution that leaves the company insolvent; personal liability for consenting, in breach of § 409, to an improper one.",
    "fixed": true
   },
   {
@@ -1728,7 +1728,7 @@
     "The classification does not depend on the size of her interest.",
     "They can sue, derivatively, on the company's behalf."
    ],
-   "e": "RULLCA §§ 801–802: the suit is derivative if the company suffered the most immediate injury or the duty ran to the company."
+   "e": "The suit is derivative if the company suffered the most immediate and direct injury or the duty ran to the company. A direct action needs an injury not solely the result of the company's (RULLCA § 801(b)); § 802 governs derivative suits."
   },
   {
    "id": "13.38",
@@ -2515,7 +2515,7 @@
     "It may, from members who agree to make them.",
     "He owes nothing whether or not he dissociates."
    ],
-   "e": "No member must contribute more than it agreed; a member who advances more is a lender (RULLCA §§ 403, 407(f))."
+   "e": "No member must contribute more than it agreed; a member who advances more is a lender (RULLCA §§ 304(a), 407(f))."
   },
   {
    "id": "14.28",
@@ -2695,7 +2695,7 @@
    "oe": [
     "No such inherent power exists.",
     "A breach might support a damages claim, but it did not by itself end his membership.",
-    "A member can be expelled under an expulsion clause, by unanimous vote on statutory grounds, or by a court.",
+    "An expulsion clause would have given that power, and RULLCA § 602 also allows expulsion by unanimous vote on listed grounds or by court order.",
     "Recording the letter would add nothing.",
     "Correct. Under Walker, without an expulsion clause in the agreement, members cannot expel a member or take away his interest. Nothing in the agreement or the law gave them that power."
    ],
@@ -2879,12 +2879,12 @@
    "a": 1,
    "oe": [
     "They are distinct remedies, and the court may choose expulsion alone.",
-    "Correct. Under Reese and Dunbar a court may choose expulsion over dissolution. Dissolution of a viable company is a drastic remedy that is not required merely because one member's misconduct has caused discord.",
+    "Correct. Expulsion and dissolution are alternative remedies, and under Reese the choice between them is the court's. Under Dunbar, once expelling the wrongdoer cures the problem, a viable company should not be dissolved.",
     "An LLC may have a single member.",
     "The statute provides for judicial expulsion and dissolution.",
     "Priority of filing does not decide the remedy."
    ],
-   "e": "Reese; Dunbar: a court may choose to expel a member rather than dissolve a viable LLC."
+   "e": "Reese; Dunbar: expulsion and dissolution are alternative remedies, and the court may expel a member rather than dissolve a viable LLC."
   },
   {
    "id": "15.6",
@@ -3563,7 +3563,7 @@
    "exam": 16,
    "area": "Comparing the Entities",
    "tag": "Comparing duties: changing them by agreement",
-   "q": "The owners of a general partnership, a RULLCA LLC, and a Delaware LLC each want their governing agreement to say that the owners owe no duty of loyalty at all. In which of the three would that clause be effective?",
+   "q": "The owners of a RUPA general partnership, a RULLCA LLC, and a Delaware LLC each want their governing agreement to say that the owners owe no duty of loyalty at all. In which of the three would that clause be effective?",
    "o": [
     "In all three, because fiduciary duties are default rules everywhere.",
     "In none of them, because the duty of loyalty is mandatory in every entity.",
@@ -3636,20 +3636,20 @@
    "q": "A limited partner in an LP with a 20-year term wants to withdraw in year six and be paid for her interest. Under the default rules, what are her rights?",
    "o": [
     "She may withdraw at any time and must be bought out at going-concern value.",
-    "She may withdraw at any time but becomes a transferee with no buyout.",
-    "She cannot withdraw before the LP ends, and she gets no buyout.",
+    "She has a right to withdraw at any time, becoming a transferee with no buyout.",
+    "She has no right to withdraw before the LP ends, and she gets no buyout.",
     "She may withdraw only by dissolving the limited partnership.",
     "She may withdraw on six months' notice and receive her capital account."
    ],
    "a": 2,
    "oe": [
     "That describes a dissociated general partner under RUPA, not a limited partner.",
-    "That describes an LLC member.",
-    "Correct. A limited partner cannot withdraw before the limited partnership ends, and it gets no buyout.",
+    "A limited partner has no right to withdraw before the LP ends. Leaving at any time and becoming a transferee is the LLC member's rule.",
+    "Correct. A limited partner has no right to withdraw before the limited partnership ends, and it gets no buyout.",
     "A limited partner has no power to dissolve the LP by leaving.",
     "That is not the default rule described for limited partners."
    ],
-   "e": "LP: a limited partner can't withdraw before the LP ends and gets no buyout."
+   "e": "LP: a limited partner has no right to withdraw before the LP ends and gets no buyout."
   },
   {
    "id": "16.13",
