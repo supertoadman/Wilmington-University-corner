@@ -124,7 +124,7 @@
     "Correct. Agency is never presumed; the party who asserts that an agency exists must prove it, so evenly balanced evidence means the caterer fails.",
     "Reliance may matter to apparent authority or estoppel, but it does not shift the burden of proving the relationship."
    ],
-   "e": "The party asserting that an agency exists has the burden of proving its elements (R3d § 1.01)."
+   "e": "The party asserting that an agency exists has the burden of proving it."
   },
   {
    "id": "1.5",
@@ -820,7 +820,7 @@
     "Every agent acts within limits. Petra's continuing series of transactions makes her a general agent.",
     "Subagent and coagent describe relationships among agents, not employee status."
    ],
-   "e": "A general agent conducts a continuous series of transactions; a special agent is authorized for a single transaction (R2d § 3)."
+   "e": "A general agent conducts a continuous series of transactions; a special agent is authorized for a single transaction, or a series not involving continuity of service (R2d § 3)."
   },
   {
    "id": "1.35",
@@ -850,7 +850,7 @@
    "exam": 1,
    "area": "Creating the Agency Relationship",
    "tag": "Kinds of agents: appointing agent answers for the subagent",
-   "q": "A manufacturer hires an export agent and authorizes it to engage local representatives abroad. The export agent appoints a representative in Lisbon, who carelessly misdirects a shipment and causes the manufacturer a $60,000 loss. As between the manufacturer and the export agent, who bears responsibility for the Lisbon representative's conduct?",
+   "q": "A manufacturer hires an export agent and authorizes it to use local representatives of its own to carry out the export work it has undertaken. The export agent appoints a representative in Lisbon, who carelessly misdirects a shipment and causes the manufacturer a $60,000 loss. As between the manufacturer and the export agent, who bears responsibility for the Lisbon representative's conduct?",
    "o": [
     "The manufacturer, because by authorizing the appointment it assumed all risk of the subagent's errors.",
     "The manufacturer, because the Lisbon representative became its coagent on appointment.",
@@ -861,7 +861,7 @@
    "a": 3,
    "oe": [
     "Authorizing subagents does not relieve the appointing agent of responsibility to the principal.",
-    "A subagent is not a coagent. Coagents are appointed by the same principal and neither answers for the other.",
+    "Coagents have agency relationships with the same principal, and one does not answer for another. This representative was appointed by the export agent to do the export agent's own work, which makes her a subagent.",
     "A subagent is an agent of both the principal and the appointing agent.",
     "Correct. The appointing agent is responsible to the principal for the subagent's conduct, even though the subagent is also the principal's agent (R3d § 3.15).",
     "The appointing agent's responsibility for a subagent does not depend on negligent selection."
@@ -1110,7 +1110,7 @@
    "o": [
     "Actual authority, because actual authority exists only if the third party knows of the principal.",
     "Apparent authority, because he knew of no principal on whose manifestations to rely.",
-    "Ratification, because a principal who is unknown to the seller has no power to affirm a sale.",
+    "Ratification, because a purchase the principal forbade in advance can never be affirmed afterward.",
     "Inherent authority, because that doctrine applies only when the principal has been disclosed.",
     "Every ground, because an undisclosed principal can never be bound by its agent's contracts."
    ],
@@ -1118,7 +1118,7 @@
    "oe": [
     "Actual authority does not depend on the third party's knowledge. It is missing here because the owner forbade the purchase.",
     "Correct. Apparent authority requires a belief traceable to the principal's manifestations. A third party who thinks the agent is the owner cannot have one, which is why Watteau v. Fenwick turned to inherent authority.",
-    "Under the Third Restatement any principal may ratify. Ratification is unavailable only if the owner does not affirm.",
+    "A forbidden act is exactly what ratification can cure, if the principal is able to affirm and does.",
     "Inherent authority under R2d §§ 194–195 applies precisely to undisclosed principals.",
     "An undisclosed principal is bound by authorized contracts and, under the Second Restatement, by usual ones."
    ],
@@ -2584,7 +2584,7 @@
    "exam": 2,
    "area": "Contract Liability of Principal: Authority",
    "tag": "Ratification: knowledge of the material facts",
-   "q": "A husband and wife own a farm as tenants in common. The husband, without her authority, signs a lease giving the tenant an option to buy the whole farm. The wife knows the tenant has moved in and accepts her share of the monthly rent for two years, but she never learns that the lease contains an option. The tenant then tries to exercise the option against her. Did she ratify it?",
+   "q": "A husband and wife own a farm as tenants in common. The husband, without her authority, signs a lease giving the tenant an option to buy the whole farm. The wife knows the tenant has moved in and accepts her share of the monthly rent for two years, but she never learns that the lease contains an option, and nothing puts her on notice of it. The tenant then tries to exercise the option against her. Did she ratify it?",
    "o": [
     "Yes, because accepting the benefits of a transaction always ratifies the whole of it.",
     "Yes, because spouses who co-own property are each other's agents for dealing with it.",
@@ -2596,18 +2596,18 @@
    "oe": [
     "Accepting benefits ratifies only when the principal knows the material facts.",
     "Marriage and co-ownership do not create an agency.",
-    "Correct. Ratification requires that the principal know, or have reason to know, all the material facts. Accepting payments while unaware of the option is not an affirmance of it, as in Botticello v. Stefanovicz.",
+    "Correct. A principal is not bound by a ratification made without knowledge of the material facts (R3d § 4.06). Accepting payments while unaware of the option is not an affirmance of it, as in Botticello v. Stefanovicz.",
     "She could ratify with knowledge. She simply lacked it.",
     "No seal is required. The missing element is knowledge of the material facts."
    ],
-   "e": "A principal ratifies only if it knows or has reason to know the material facts (R3d § 4.06; Botticello v. Stefanovicz)."
+   "e": "A principal is not bound by a ratification made without knowledge of the material facts, unless it knew it lacked that knowledge (R3d § 4.06; Botticello v. Stefanovicz)."
   },
   {
    "id": "2.72",
    "exam": 2,
    "area": "Contract Liability of Principal: Authority",
    "tag": "Ratification: implied by accepting benefits",
-   "q": "Without authority, a gallery assistant sells one of the owner's paintings on credit for $7,000, signing the owner's name to the bill of sale. The owner learns every detail of the sale the next day. He says nothing to the buyer, but when the buyer's check arrives he deposits it and spends the money. The owner later demands the painting back. What is the most likely result?",
+   "q": "A gallery assistant whose only job is to hang and pack works, and whom the owner has never held out as able to sell, sells one of the owner's paintings on credit for $7,000, signing the owner's name to the bill of sale. The owner learns every detail of the sale the next day. He says nothing to the buyer, but when the buyer's check arrives he deposits it and spends the money. The owner later demands the painting back. What is the most likely result?",
    "o": [
     "He can recover it, because ratification must be communicated in words to the third party.",
     "He can recover it, because an act done without any authority is void and cannot be cured.",
@@ -2620,7 +2620,7 @@
     "Ratification may be express or implied from conduct such as keeping the proceeds.",
     "Curing an unauthorized act is exactly what ratification does.",
     "Correct. Ratification can be implied, most often by accepting the benefits of the transaction with knowledge of the material facts. It gives the sale the effect of actual authority.",
-    "That might also be argued, but on these facts the clear ground is ratification by accepting the price.",
+    "The facts rule out apparent authority. The owner is bound because he ratified.",
     "No such doctrine is needed. The owner's own affirmance binds him."
    ],
    "e": "Ratification may be implied from conduct, most often accepting the benefits of the transaction with knowledge of the material facts."
@@ -2744,7 +2744,7 @@
    "id": "2.78",
    "exam": 2,
    "area": "Contract Liability of Principal: Authority",
-   "tag": "Ratification: capacity when the act was done",
+   "tag": "Ratification: the ratifier must have existed",
    "q": "In January a promoter signs an office lease “on behalf of Tidewater Labs, Inc.,” a corporation that does not yet exist. Tidewater is incorporated in March, and its board votes to “ratify” the lease. Why is this not a true ratification that relates back to January?",
    "o": [
     "Because a corporation can never be bound by any contract signed by its promoter.",
@@ -2757,11 +2757,11 @@
    "oe": [
     "It can adopt the contract after it is formed.",
     "A board vote can affirm a lease. The obstacle is nonexistence at the time of the act.",
-    "He did purport to act for it. The missing requirement is capacity.",
+    "He did purport to act for it. The missing requirement is that the ratifier existed when the act was done.",
     "Nothing suggests the board was uninformed.",
-    "Correct. Ratification requires capacity, including that the ratifier existed when the act was done (R3d § 4.04). A later-formed corporation can adopt the lease going forward, but it cannot ratify it back to January."
+    "Correct. A person may ratify only if it existed at the time of the act (R3d § 4.04(1)). A later-formed corporation can adopt the lease going forward, but it cannot ratify it back to January."
    ],
-   "e": "The ratifier must have had capacity, and must have existed, when the act was done (R3d § 4.04)."
+   "e": "A person may ratify only if it existed when the act was done and has capacity when it ratifies (R3d § 4.04(1))."
   },
   {
    "id": "2.79",
@@ -2999,7 +2999,7 @@
    "exam": 2,
    "area": "Contract Liability of Principal: Authority",
    "tag": "Limits on ratification: capacity when the agent acted",
-   "q": "While a collector is under a court-ordered guardianship for incompetency, his former secretary, without authority, signs a contract in his name to buy a sculpture. A year later the guardianship is lifted. The collector, now fully competent and fully informed, says he ratifies the purchase as of its original date. Why is retroactive effect denied?",
+   "q": "While a collector is under a court-ordered guardianship for incompetency, his former secretary, without authority, signs a contract in his name to buy a sculpture. A year later the guardianship is lifted. The collector, now fully competent and fully informed, says he ratifies the purchase as of its original date. On the course's list of limits on ratification, which follows the Second Restatement on this point, why is retroactive effect denied?",
    "o": [
     "Because the principal lacked capacity at the time the agent acted.",
     "Because the seller of the sculpture had already withdrawn from the transaction.",
@@ -3009,13 +3009,13 @@
    ],
    "a": 0,
    "oe": [
-    "Correct. Ratification has no retroactive effect if the principal lacked capacity when the agent acted. The act cannot be treated as authorized at a time when he could not have authorized it.",
+    "Correct. On the course's list, ratification has no retroactive effect if the principal lacked capacity when the agent acted, which is the Second Restatement's rule (R2d § 84). The Third Restatement's text differs: § 4.04(1) asks only that the principal existed when the act was done and has capacity when it ratifies.",
     "Nothing in the facts shows a withdrawal.",
     "Buying a sculpture is not illegal.",
     "He was fully informed.",
     "Anyone with minimal capacity can be an agent. The limit concerns the principal's capacity."
    ],
-   "e": "Ratification is not given retroactive effect where the principal lacked capacity when the agent acted (R3d § 4.04)."
+   "e": "Course list (R2d § 84): no retroactive effect where the principal lacked capacity when the agent acted. Compare R3d § 4.04(1): the principal must have existed at the time of the act and have capacity when ratifying."
   },
   {
    "id": "2.90",
@@ -3038,7 +3038,7 @@
     "A material change in circumstances is also a bar.",
     "Correct. There is no ratification if performance was illegal at the time of ratification, the third party has withdrawn, or there has been a material change in circumstances."
    ],
-   "e": "No ratification after illegality, the third party's withdrawal, or a material change in circumstances (R3d §§ 4.02, 4.05).",
+   "e": "No ratification after the third party's withdrawal or a material change in circumstances (R3d § 4.05), or, on the course's list, where performance was illegal at the time of ratification.",
    "fixed": true
   },
   {
@@ -3485,7 +3485,7 @@
    "exam": 2,
    "area": "Contract Liability of Principal: Authority",
    "tag": "Agent's liability: classifying the principal",
-   "q": "A third party signs a contract with an agent. The third party knows the agent is acting for someone else but does not know for whom. How is the principal classified, and who is liable on the contract?",
+   "q": "A third party signs a contract with an authorized agent. The third party knows the agent is acting for someone else but does not know for whom. How is the principal classified, and who is liable on the contract?",
    "o": [
     "Disclosed; only the principal is liable.",
     "Unidentified, or partially disclosed; both the principal and the agent are liable.",
@@ -3728,7 +3728,7 @@
    "a": 2,
    "oe": [
     "Imputation does not depend on whether the knowledge reached management.",
-    "Merely failing to report does not block imputation. Only acting adversely to the principal does.",
+    "Merely failing to report does not block imputation. It is blocked only where the agent acts adversely to the principal (§ 5.04) or owes someone else a duty not to disclose the fact (§ 5.03(b)).",
     "Correct. What an agent knows about facts material to its duties is imputed to the principal (R3d § 5.03), even if the agent never reported it.",
     "Imputation is limited to facts material to the agent's duties.",
     "The rule applies to any agent acting within its duties."
