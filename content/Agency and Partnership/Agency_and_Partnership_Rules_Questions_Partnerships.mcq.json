@@ -3958,13 +3958,13 @@
    ],
    "a": 0,
    "oe": [
-    "Correct. Under § 301 the partnership is not bound if the partner lacked authority and the third party knew or had notice of it. A person who has received a notification has notice whether or not it reads it.",
+    "Correct. Under § 301 the partnership is not bound if the partner lacked authority and the third party knew or had notice of it. Under § 103(b) a person has notice of a fact it has reason to know from the facts known to it, and a supplier that signed for a registered letter from the firm has reason to know what the letter says, read or not.",
     "The statute says knew or had notice.",
     "Ordinary course is not enough where the third party had notice of the lack of authority.",
     "A limit is effective against a third party only with knowledge or notice.",
     "A partner ordinarily may. The notification is what changed things."
    ],
-   "e": "The third party's knowledge or notice of the partner's lack of authority, including a notification it received, defeats the partnership's liability under § 301."
+   "e": "The third party's knowledge or notice (reason to know, § 103(b)) of the partner's lack of authority defeats the partnership's liability under § 301; leaving the firm's letter unread does not avoid notice."
   },
   {
    "id": "8.22",
@@ -3997,7 +3997,7 @@
    "q": "A partner's act apparently carrying on the partnership's business in the ordinary course does NOT bind the partnership when:",
    "o": [
     "The partner lacked authority to act for the partnership in the matter.",
-    "The third party knew or had notice that the partner lacked authority.",
+    "The third party believed, or had been told, that the partner lacked authority.",
     "The other partners later regret the transaction.",
     "Both A and B are true.",
     "Either A or B is true."
@@ -4005,7 +4005,7 @@
    "a": 3,
    "oe": [
     "Lack of authority alone is not enough.",
-    "The third party's knowledge matters only if the partner in fact lacked authority.",
+    "That matters only if the partner in fact lacked authority.",
     "Regret is irrelevant.",
     "Correct. Both conditions must be met.",
     "Both are required, not either one."
@@ -4354,10 +4354,10 @@
     "For ordinary negligence in the ordinary course, indemnity runs from the firm to the partner.",
     "The statute places the loss on the partnership.",
     "A partner can be liable for breach of the agreement or of a fiduciary duty. Ordinary negligence at work is not that.",
-    "Correct. Under RUPA § 401(c) the partnership must indemnify a partner for liabilities incurred in the ordinary course of its business. She was working in the ordinary course, so the loss stays with the partnership, as in Moren ex rel. Moren v. Jax Restaurant.",
+    "Correct. Under RUPA § 401(c) the partnership must indemnify a partner for liability incurred by reason of her capacity as a partner, unless it arises from her breach of § 401, 407 or 409. Ordinary negligence at work is not such a breach, so the loss stays with the partnership, as in Moren ex rel. Moren v. Jax Restaurant.",
     "A vote cannot create a right of indemnity the statute denies."
    ],
-   "e": "RUPA § 401(c): the partnership indemnifies a partner for liabilities incurred in the ordinary course; the partner does not indemnify the partnership for ordinary negligence (Moren)."
+   "e": "RUPA § 401(c): the partnership indemnifies a partner for liability incurred as a partner, unless it arises from the partner's breach of § 401, 407 or 409; the partner does not indemnify the partnership for ordinary negligence (Moren)."
   },
   {
    "id": "8.39",
@@ -5151,7 +5151,7 @@
    "tag": "Agreement and statute: may and may not",
    "q": "Under RUPA § 105, which of the following MAY a partnership agreement do, if not manifestly unreasonable?",
    "o": [
-    "Eliminate the duty of loyalty.",
+    "Eliminate the duty of care.",
     "Alter the duty of care.",
     "Relieve a partner of liability for a knowing violation of law.",
     "Eliminate the obligation of good faith and fair dealing.",
@@ -5159,7 +5159,7 @@
    ],
    "a": 1,
    "oe": [
-    "It may alter or eliminate aspects of loyalty, but not the duty itself.",
+    "It may alter the duty of care (§ 105(d)(3)) but may not eliminate it (§ 105(c)).",
     "Correct. The agreement may alter the duty of care, though not so as to authorize bad faith, intentional misconduct, or knowing violations.",
     "It may not exonerate knowing violations of law.",
     "It may not eliminate good faith and fair dealing.",
@@ -5556,9 +5556,9 @@
     "The UPA follows the aggregate theory.",
     "No vote is needed under the UPA.",
     "Dissolution starts winding up, not termination.",
-    "Correct. Under UPA § 29 any partner's departure dissolves the partnership, and death is one of the listed causes of dissolution."
+    "Correct. Under UPA § 29 dissolution is the change in relation when any partner ceases to be associated, and § 31(4) lists death as a cause."
    ],
-   "e": "UPA § 29: any partner's departure, including death, dissolves the partnership."
+   "e": "UPA §§ 29, 31(4): any partner's departure, including death, dissolves the partnership."
   },
   {
    "id": "10.6",
@@ -5667,13 +5667,13 @@
    ],
    "a": 0,
    "oe": [
-    "Correct. Under UPA § 30 the partnership is not terminated on dissolution but continues until winding up is completed, and the partners' fiduciary duties continue.",
+    "Correct. Under UPA § 30 the partnership is not terminated on dissolution but continues until winding up is completed, and under § 21 a partner must still account for any benefit from its liquidation.",
     "The relation continues for winding up.",
     "Duties continue through winding up whether the dissolution was rightful or wrongful.",
     "It can. The duties simply survive the dissolution.",
     "The duty covers business pending at dissolution."
    ],
-   "e": "UPA § 30: dissolution starts winding up, not termination; fiduciary duties continue."
+   "e": "UPA §§ 30, 21: dissolution starts winding up, not termination; fiduciary duties continue."
   },
   {
    "id": "10.11",
@@ -6190,7 +6190,7 @@
    "exam": 10,
    "area": "Dissociation and Dissolution",
    "tag": "Buyout: a computation",
-   "q": "A RUPA partnership has three equal partners and no debts. One partner dies, and the partnership continues. On the date of death the firm's assets would bring $300,000 if sold piecemeal and $450,000 if the business were sold as a going concern without her. Ignoring interest, what is the buyout price owed to her estate?",
+   "q": "A RUPA partnership has three partners who contributed equal amounts and share equally, and it has no debts. One partner dies, and the partnership continues. On the date of death the firm's assets would bring $300,000 if sold piecemeal and $450,000 if the business were sold as a going concern without her. Ignoring interest, what is the buyout price owed to her estate?",
    "o": [
     "$100,000.",
     "$125,000.",
@@ -6239,7 +6239,7 @@
    "q": "A partner rightfully dissociates from an at-will partnership whose agreement provides that the firm continues after a withdrawal. She makes a written demand for payment. The partners cannot agree with her on the price. What must the partnership do, and by when?",
    "o": [
     "Nothing until a court has fixed the price.",
-    "Pay her its estimate of the price within 120 days of the demand.",
+    "Pay her its estimate of the price once 120 days pass after the demand without agreement.",
     "Pay her the amount she demands within 30 days.",
     "Liquidate the business so that the true value can be established.",
     "Pay her in equal installments over the remaining life of the partnership."
@@ -6252,7 +6252,7 @@
     "The point of the buyout is to avoid liquidation.",
     "The statute calls for payment of the estimate, not installments by default."
    ],
-   "e": "RUPA § 701: absent agreement, the partnership pays its estimate of the buyout price within 120 days of a written demand."
+   "e": "RUPA § 701(e): if no agreement is reached within 120 days after a written demand, the partnership must pay its estimate of the buyout price, with interest."
   },
   {
    "id": "10.36",
@@ -6367,7 +6367,7 @@
     "Correct. A filed statement of dissociation cuts off the lingering power 90 days after filing, because nonpartners are then deemed to have notice of the dissociation.",
     "No court order is required."
    ],
-   "e": "A filed statement of dissociation cuts off lingering power and liability after 90 days (RUPA § 704)."
+   "e": "A filed statement of dissociation cuts off lingering power and liability after 90 days (RUPA §§ 103(d)(2)(A), 704)."
   },
   {
    "id": "10.41",
@@ -6552,7 +6552,7 @@
     "Correct. Admitting a new partner causes neither dissolution nor dissociation.",
     "This is the fourth event."
    ],
-   "e": "RUPA § 801: express will (at will); half vote, unanimous agreement, or expiry (term); agreed event; court order on a partner's application; court order on a transferee's application.",
+   "e": "RUPA § 801: express will (at will); half vote, unanimous agreement, or expiry (term); agreed event; court order on a partner's application; court order on a transferee's application; and 90 consecutive days with fewer than two partners (§ 801(6)).",
    "fixed": true
   },
   {
@@ -6745,7 +6745,7 @@
    "exam": 10,
    "area": "Loss Sharing: Kovacik v. Reed",
    "tag": "Kovacik: the statutory default",
-   "q": "Same facts: Lucan contributed $10,000, Marit only unpaid services, profits were to be equal, losses were never discussed, and the $10,000 is gone. This time the court applies the statutory default of UPA § 18(a) and RUPA § 401 and declines to follow Kovacik. What is the result?",
+   "q": "Same facts: Lucan contributed $10,000, Marit only unpaid services, profits were to be equal, losses were never discussed, and the $10,000 is gone. This time the court applies the UPA (1914) default, §§ 18(a) and 40, and declines to follow Kovacik. What is the result?",
    "o": [
     "Marit owes nothing, because a service partner has already lost the value of her labor.",
     "Marit must pay Lucan $5,000, because capital losses are shared like profits.",
@@ -6756,12 +6756,12 @@
    "a": 1,
    "oe": [
     "That is Kovacik's reasoning, which the statutory rule does not adopt.",
-    "Correct. By statute losses, including capital losses, are shared like profits, so the service partner pays in his share. RUPA's comment rejects Kovacik.",
+    "Correct. Under UPA § 18(a) each partner must contribute toward losses, whether of capital or otherwise, according to his share in the profits, and § 40 makes the partners contribute what is needed to repay capital, so Marit pays in $5,000.",
     "She bears her half of the loss, not all of it.",
     "Partners get no pay for services by default.",
     "Capital losses are losses and are shared like profits."
    ],
-   "e": "By statute (UPA § 18(a); RUPA § 401) losses, including capital losses, are shared like profits; RUPA rejects Kovacik."
+   "e": "UPA §§ 18(a), 40: capital losses are shared like profits, so the service partner pays in. RUPA § 401(a) also charges losses by distribution share and its comment rejects Kovacik, but the printed § 806(c), (e) requires contributions only for unpaid creditor claims and returns an insufficient surplus in proportion to unreturned contributions."
   },
   {
    "id": "10.58",
