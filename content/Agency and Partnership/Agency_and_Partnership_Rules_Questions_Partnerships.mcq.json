@@ -144,7 +144,7 @@
     "A general partnership requires no filing. An LLC must file a certificate.",
     "An LLC is member-managed by default.",
     "An LLC needs only one member, and the number of owners is not one of the eight factors.",
-    "Correct. Under RUPA § 105 a partnership agreement may narrow but not eliminate the duties of loyalty and care, while Delaware gives LLC agreements maximum freedom of contract, leaving only the implied covenant of good faith and fair dealing."
+    "Correct. Under RUPA § 105 the agreement may alter the duty of care and, if not manifestly unreasonable, alter or eliminate the listed aspects of the duty of loyalty, but it may not eliminate either duty outright. Delaware gives LLC agreements maximum freedom of contract, leaving only the implied covenant of good faith and fair dealing."
    ],
    "e": "The fiduciary-duty factor matters most where the statute lets the agreement cut duties back: RUPA § 105 sets a floor; Delaware LLC law leaves only the implied covenant."
   },
@@ -1103,7 +1103,7 @@
    "exam": 6,
    "area": "Partnership Basics and Formation",
    "tag": "Profit sharing: gross returns",
-   "q": "A stadium agrees to pay a souvenir vendor's landlord, in place of rent, 5% of the vendor's gross sales. Separately, a booking agent receives 10% of a band's gross ticket receipts. Neither has any control over the business. What is the significance of the fact that each receives a share of gross returns rather than net profits?",
+   "q": "A souvenir vendor agrees to pay its landlord, a stadium, 5% of the vendor's gross sales in place of rent. Separately, a booking agent receives 10% of a band's gross ticket receipts. Neither the stadium nor the agent has any control over the business. What is the significance of the fact that each receives a share of gross returns rather than net profits?",
    "o": [
     "Sharing gross returns raises a stronger presumption of partnership than sharing net profits.",
     "Sharing gross returns does not by itself establish a partnership or raise a presumption.",
@@ -1556,7 +1556,7 @@
     "The court did not treat it as conclusive. It weighed all the terms together.",
     "The provision's validity was not the issue. Its effect on partnership status was.",
     "Nothing about the provision suggests employment.",
-    "Correct. In Martin v. Peyton the lenders held the partners' resignations in escrow, along with other protections. The court treated each as a reasonable safeguard for a large and risky loan.",
+    "Correct. In Martin v. Peyton each partner's resignation was lodged with a partner the lenders trusted, to be accepted only if he and the lenders' trustees agreed, along with other protections. The court treated each as a reasonable safeguard for a large and risky loan.",
     "Control provisions are highly relevant. This one was simply not enough."
    ],
    "e": "In Martin v. Peyton even holding the partners' resignations in escrow was a reasonable protection for the loan, not partnership."
@@ -1673,7 +1673,7 @@
     "Correct. Under RUPA § 308 a person who represents himself, or consents to being represented, as a partner is liable to a third party who relies on the representation in entering a transaction.",
     "Consenting to another's representation is enough.",
     "There is no such presumption. His liability rests on consent and reliance.",
-    "His liability extends to the obligation the distributor incurred in reliance."
+    "His liability extends to the whole debt for the wine the distributor shipped in reliance."
    ],
    "e": "RUPA § 308 / UPA § 16: one who represents himself, or consents to being represented, as a partner is liable to a third party who relies."
   },
@@ -2121,7 +2121,7 @@
    "exam": 7,
    "area": "Partners' Economic Rights and Property",
    "tag": "Default economics: sharing a capital loss",
-   "q": "Leontyne contributed $60,000 and Marek $20,000 to a partnership with no agreement on profits or losses. On liquidation, after creditors are paid, only $50,000 remains. Under the statutory default, how is the $50,000 distributed?",
+   "q": "Leontyne contributed $60,000 and Marek $20,000 to a partnership with no agreement on profits or losses. On liquidation, after creditors are paid, only $50,000 remains. Under UPA (1914) §§ 18(a) and 40, how is the $50,000 distributed?",
    "o": [
     "$25,000 to each, because the partners share equally.",
     "$37,500 to Leontyne and $12,500 to Marek, in proportion to their capital.",
@@ -2132,12 +2132,12 @@
    "a": 4,
    "oe": [
     "They share the loss equally, not the remaining cash. Capital accounts differ.",
-    "A pro rata return of capital would make the loss follow capital. The default makes it follow profit shares.",
+    "That pro rata return is what RUPA (2013) § 806(e) prescribes when the surplus cannot return all contributions. Under the UPA the capital loss is shared like profits.",
     "There is no priority for the larger contributor.",
     "Neither partner has priority. Each capital account is reduced by an equal share of the loss.",
-    "Correct. Capital totals $80,000 and only $50,000 is left, so there is a $30,000 loss. Losses are shared like profits, equally, so each bears $15,000: $60,000 − $15,000 and $20,000 − $15,000."
+    "Correct. Capital totals $80,000 and only $50,000 is left, so there is a $30,000 loss. Under the UPA, losses, whether of capital or otherwise, are shared like profits, here equally, so each bears $15,000: $60,000 − $15,000 and $20,000 − $15,000."
    ],
-   "e": "A capital loss is a loss like any other and is shared like profits; each partner's capital account is reduced by its share."
+   "e": "UPA §§ 18(a), 40: a capital loss is shared like profits, so each capital account is reduced by its share. RUPA (2013) § 806(e) instead distributes an insufficient surplus in proportion to unreturned contributions."
   },
   {
    "id": "7.9",
@@ -2435,7 +2435,7 @@
     "The statute itself allows unanimous expulsion on this ground.",
     "The statute requires the unanimous vote of the other partners.",
     "The transferee is not a partner and cannot be substituted without admission.",
-    "Correct. Under RUPA § 601(4), the other partners may unanimously expel a partner who has transferred all or substantially all of the partner's transferable interest.",
+    "Correct. Under RUPA § 601(4)(B), the other partners may unanimously expel a partner who has transferred all of the partner's transferable interest, other than a transfer for security or an unforeclosed charging order.",
     "Judicial expulsion is a separate route. Unanimous expulsion is available here without a court."
    ],
    "e": "The other partners may unanimously expel a partner who has transferred all of the partner's transferable interest (RUPA § 601(4))."
@@ -2473,15 +2473,15 @@
     "The creditor may vote the debtor-partner's share to compel a distribution.",
     "The creditor becomes a partner once the order has been in effect for a year.",
     "The creditor may demand the partnership's books to prove profits are being hidden.",
-    "The creditor must wait, because the order reaches only distributions and gives no voice in whether they are made.",
+    "The creditor receives nothing until a distribution is made, because the order reaches only distributions and gives no voice in whether they are made.",
     "The debtor-partner is dissociated the moment the charging order is entered."
    ],
    "a": 3,
    "oe": [
     "The creditor acquires no management rights.",
     "No passage of time makes a creditor a partner.",
-    "The creditor has only the rights of a transferee, which do not include information rights.",
-    "Correct. A charging order is a lien on distributions. It gives the creditor no management rights, so the creditor cannot force the partnership to distribute.",
+    "The creditor has no information rights of its own. At most the court may appoint a receiver with power to make the inquiries the debtor-partner could have made (§ 504(b)(1)).",
+    "Correct. A charging order is a lien on distributions. It gives the creditor no management rights, so the creditor cannot force the partnership to distribute. If distributions will not pay the judgment within a reasonable time, the court may foreclose the lien and sell the transferable interest; the buyer gets only that interest and does not become a partner (§ 504(c)).",
     "A charging order is not a dissociation."
    ],
    "e": "A charging order gives the creditor the debtor-partner's distributions, not management or information rights, and is not a dissociation."
@@ -2491,7 +2491,7 @@
    "exam": 7,
    "area": "Partners' Economic Rights and Property",
    "tag": "Transferable interest: transferee and judicial dissolution",
-   "q": "A transferee holds a deceased partner's entire transferable interest in an at-will partnership. For three years the remaining partners pay themselves generous “consulting fees” and distribute nothing. Does the transferee have any remedy under RUPA § 801?",
+   "q": "A transferee holds the entire transferable interest that a partner in an at-will partnership assigned to it three years ago; the assignor remains a partner. Since then the partners have paid themselves generous “consulting fees” and distributed nothing. Does the transferee have any remedy under RUPA § 801?",
    "o": [
     "No, because only a partner may ask a court to dissolve a partnership.",
     "No, because a transferee's only right is to whatever distributions the partners choose to make.",
@@ -3045,7 +3045,7 @@
    "exam": 7,
    "area": "Partners' Economic Rights and Property",
    "tag": "Liability: obligations incurred before dissociation",
-   "q": "While Quentin is a partner, his RUPA partnership signs a three-year supply contract. A year later Quentin dissociates, and the partnership continues without him. In the third year the partnership breaches the contract. The supplier never released Quentin. Is he personally liable?",
+   "q": "While Quentin is a partner, his RUPA partnership signs a three-year supply contract. A year later Quentin dissociates, and the partnership continues without him. In the third year the partnership breaches the contract. The supplier never released Quentin, and the contract was never modified. Is he personally liable?",
    "o": [
     "No, because liability for partnership obligations ends when partner status ends.",
     "Yes, because a dissociated partner stays liable for earlier obligations.",
@@ -3056,12 +3056,12 @@
    "a": 1,
    "oe": [
     "Leaving the firm does not erase liability already incurred.",
-    "Correct. Dissociation does not discharge liability for obligations incurred while a partner. He remains liable unless released by agreement with the creditor (RUPA § 703).",
+    "Correct. Dissociation does not discharge liability for obligations incurred while a partner (RUPA § 306(a)). He remains liable unless released by agreement with the creditor and the partnership, or by the creditor's agreeing, with notice of his dissociation and without his consent, to a material change in the obligation (§ 703(c)–(d)).",
     "The two-year period concerns obligations incurred after dissociation, not earlier ones.",
     "His liability rests on having been a partner when the obligation was incurred.",
     "Indemnity gives him a claim against the firm. It does not bind the creditor."
    ],
-   "e": "A dissociated partner remains liable for obligations incurred while a partner, unless released (RUPA § 703)."
+   "e": "A dissociated partner remains liable for obligations incurred while a partner (RUPA § 306(a)), unless released under § 703(c)–(d)."
   },
   {
    "id": "7.49",
@@ -5832,7 +5832,7 @@
    "oe": [
     "The statute limits unanimous expulsion to three grounds.",
     "That is a ground for judicial expulsion, which requires a court order.",
-    "Correct. Section 601(4) allows unanimous expulsion only if it is unlawful to carry on with the partner, the partner transferred all or substantially all of its transferable interest, or an entity partner has dissolved.",
+    "Correct. Section 601(4) allows unanimous expulsion only if it is unlawful to carry on with the partner, the partner transferred all of its transferable interest, or an entity partner has dissolved.",
     "A partner can be expelled under the agreement, by unanimous vote on the listed grounds, or by a court.",
     "Recording the vote adds nothing."
    ],
