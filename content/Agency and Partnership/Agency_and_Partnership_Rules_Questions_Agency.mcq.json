@@ -4226,7 +4226,7 @@
    "exam": 3,
    "area": "Tort Liability of Principal",
    "tag": "Vicarious liability: joint and several",
-   "q": "A hotel's employee-valet negligently crashes a guest's car while parking it. The guest obtains a judgment for $40,000. From whom may the guest collect?",
+   "q": "A hotel's employee-valet negligently crashes a guest's car while parking it. The guest sues the hotel and the valet and obtains a $40,000 judgment against both. From whom may the guest collect?",
    "o": [
     "From the hotel, the valet, or both, up to $40,000 in total.",
     "From the hotel only, because the valet's liability merged into his employer's.",
@@ -4725,7 +4725,7 @@
    "oe": [
     "Branding standards are not control. That is why apparent agency is the theory.",
     "Correct. A franchisor may be liable on apparent agency when uniform branding holds the franchisee out and the plaintiff relies, as in Miller v. McDonald's.",
-    "Inherent authority concerns contracts, and the chain was anything but undisclosed.",
+    "The course's inherent-authority rules (R2d §§ 161, 194–195) bind a principal to an agent's unauthorized contracts, and the chain was anything but undisclosed.",
     "Accepting royalties is not an affirmance of the franchisee's negligence.",
     "Apparent agency is an alternative that rests on holding out and reliance."
    ],
@@ -5817,7 +5817,7 @@
     "Correct. The price paid is not an exception. The five are retained control, negligent selection, inherently dangerous work, abnormally dangerous activity, and nondelegable duty.",
     "Nondelegable duty is an exception."
    ],
-   "e": "Exceptions: retained control, negligent selection, inherently dangerous work, abnormally dangerous activity, and nondelegable duty (Majestic Realty).",
+   "e": "Exceptions: retained control, negligent selection, inherently dangerous work, abnormally dangerous activity, and nondelegable duty (Majestic Realty; Kleeman v. Rheingold).",
    "fixed": true
   },
   {
@@ -5838,7 +5838,7 @@
     "That describes a contracting party. A fiduciary's obligation of loyalty goes further.",
     "A fiduciary is not an insurer of results.",
     "The agent must put the principal's interests first in matters connected with the agency.",
-    "Correct. A fiduciary is duty-bound to act with the utmost good faith for the other's benefit and, having accepted the other's confidence, can take no advantage without the other's knowledge or consent (R3d § 8.01).",
+    "Correct. A fiduciary is duty-bound to act with the utmost good faith for the other's benefit and, having accepted the other's confidence, can take no advantage without the other's knowledge or consent. Under R3d § 8.01 an agent must act loyally for the principal's benefit in all matters connected with the agency.",
     "Arm's-length dealing is the opposite of a fiduciary relationship."
    ],
    "e": "A fiduciary must act with the utmost good faith for the other's benefit and take no advantage without the other's knowledge or consent; an agent must act loyally for the principal's benefit (R3d § 8.01)."
@@ -5956,7 +5956,7 @@
     "There is no such guarantee. Liability rests on disobeying the instruction.",
     "Secret profit goes to loyalty. Obedience is breached without it."
    ],
-   "e": "The duty of obedience: an agent must obey all reasonable directions and is liable for losses from a breach (R3d § 8.09)."
+   "e": "The duty of obedience: an agent must comply with the principal's lawful instructions (R3d § 8.09(2); R2d § 385 says “all reasonable directions”) and is liable for losses from a breach."
   },
   {
    "id": "4.7",
@@ -5969,7 +5969,7 @@
     "Yes, but his breach is excused because he acted from conscience.",
     "No, because a salesman is a nonagent service provider who owes no duties to the dealer.",
     "No, because the duty of obedience applies only to written instructions.",
-    "No, because the duty of obedience covers only lawful, reasonable orders."
+    "No, because the duty of obedience covers only lawful instructions."
    ],
    "a": 4,
    "oe": [
@@ -5977,9 +5977,9 @@
     "There is no breach to excuse. The instruction was outside the duty.",
     "A salesman is an agent and owes fiduciary duties. This instruction simply was not one he had to obey.",
     "Oral instructions count. The limit is reasonableness and lawfulness.",
-    "Correct. An agent must obey the principal's reasonable directions, which means lawful instructions. An instruction to commit fraud is neither."
+    "Correct. An agent must comply with the principal's lawful instructions (R3d § 8.09(2)); the Second Restatement speaks of reasonable directions (R2d § 385). An instruction to commit fraud is neither lawful nor reasonable."
    ],
-   "e": "The agent's duty of obedience is to reasonable, lawful directions (R3d § 8.09)."
+   "e": "An agent must comply with the principal's lawful instructions (R3d § 8.09(2)); the Second Restatement says “all reasonable directions” (R2d § 385)."
   },
   {
    "id": "4.8",
@@ -6322,12 +6322,12 @@
    "a": 2,
    "oe": [
     "Lack of damage does not excuse profiting from the principal's property.",
-    "The principal may claim the profits he made, not merely a rental charge.",
+    "Where the principal's equipment predominates in producing the profit, as here, the principal may elect the profit instead of the value of the use (R2d § 404).",
     "Correct. An agent may not use the principal's property for its own purposes and must account for the profits, whether or not the property was harmed.",
     "Scope of employment governs liability to third parties. Loyalty covers use of the principal's property at any time.",
     "The company need not show it lost those customers."
    ],
-   "e": "Using the principal's property for the agent's own purposes breaches loyalty, and the agent must account for the profit (R3d § 8.05)."
+   "e": "An agent who uses the principal's property for its own purposes owes the value of the use, or the profit at the principal's election where that use predominates in producing it (R3d § 8.05; R2d § 404)."
   },
   {
    "id": "4.23",
@@ -6601,7 +6601,7 @@
     "They may compete, but not by using the former employer's confidential list.",
     "Correct. After leaving, an agent may compete but may not use trade secrets, written customer lists, or confidential information. A list compiled through such effort is protected, as in Town & Country House & Home Service.",
     "The names of homes willing to hire a service were found only by the employer's screening effort.",
-    "Contact from memory or public sources would be allowed. Using the written list is the wrong.",
+    "Soliciting customers found from public sources would be allowed, and R2d § 396 lets a former agent use names merely retained in memory. Exploiting the employer's confidential, screened customer list is the wrong.",
     "Using the list after leaving is itself the breach."
    ],
    "e": "After leaving, an agent may not use the principal's trade secrets, written customer lists, or confidential information (Town & Country House & Home Service)."
